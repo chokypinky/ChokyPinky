@@ -3428,8 +3428,278 @@ export default {
     <p><strong>MENJAGA MODAL DENGAN DISIPLIN.</strong></p>
     <p><strong>TERUS BERKEMBANG TANPA TERBURU-BURU.</strong></p>
   `
-}
+},
+    
+{
+    title: "Contoh Trading Journal Harian, Mingguan, dan Bulanan",
+    content: `
+<div class="material-content">
 
+    <div style="background:linear-gradient(135deg,#3b203b,#713b68);padding:25px;border-radius:18px;color:white;margin-bottom:25px;">
+        <div style="font-size:12px;letter-spacing:2px;color:#f3b5df;">CHOKY PINKY</div>
+        <h2 style="color:white;margin:8px 0;">MY TRADING JOURNAL</h2>
+        <p style="color:#f5d9ed;margin:0;">Catat proses. Evaluasi keputusan. Kembangkan disiplin.</p>
+        <div style="margin-top:18px;display:inline-block;background:#ffffff20;padding:7px 13px;border-radius:20px;font-size:12px;">
+            CONTOH JURNAL EDUKASI
+        </div>
+    </div>
+
+    <div style="background:#fff0f8;border:1px solid #f4c5df;padding:16px;border-radius:14px;margin-bottom:25px;color:#63334f;">
+        <strong>Catatan penting:</strong>
+        <p style="margin:7px 0 0;font-size:14px;">Seluruh tanggal, transaksi, dan angka pada jurnal ini merupakan simulasi untuk pembelajaran. Bukan hasil trading nyata atau janji keuntungan.</p>
+    </div>
+
+    <!-- JURNAL HARIAN -->
+    <h2 style="color:#d45a9c;">01. JURNAL TRADING HARIAN</h2>
+    <p>Jurnal harian digunakan untuk mencatat setiap transaksi dan alasan di balik keputusan entry.</p>
+
+    <div style="background:#fff7fb;border:1px solid #f1d3e3;border-radius:14px;padding:16px;margin:15px 0;">
+        <div style="font-size:12px;color:#9b6683;">PERIODE SIMULASI</div>
+        <strong style="font-size:18px;color:#713b68;">14–18 Desember 2026</strong>
+        <div style="overflow-x:auto;margin-top:15px;">
+            <table style="width:100%;border-collapse:collapse;min-width:470px;font-size:13px;">
+                <thead>
+                    <tr style="background:#f5d8e9;color:#66334f;">
+                        <th style="padding:11px;text-align:left;">Tanggal</th>
+                        <th style="padding:11px;">Posisi</th>
+                        <th style="padding:11px;">Lot</th>
+                        <th style="padding:11px;">Hasil</th>
+                    </tr>
+                </thead>
+                <tbody>
+                    <tr>
+                        <td style="padding:11px;border-bottom:1px solid #f0dce7;">14 Des</td>
+                        <td style="text-align:center;">BUY</td>
+                        <td style="text-align:center;">0.01</td>
+                        <td style="text-align:center;color:#16834a;font-weight:bold;">+$3.00</td>
+                    </tr>
+                    <tr>
+                        <td style="padding:11px;border-bottom:1px solid #f0dce7;">15 Des</td>
+                        <td style="text-align:center;">SELL</td>
+                        <td style="text-align:center;">0.01</td>
+                        <td style="text-align:center;color:#d34c60;font-weight:bold;">-$2.00</td>
+                    </tr>
+                    <tr>
+                        <td style="padding:11px;border-bottom:1px solid #f0dce7;">16 Des</td>
+                        <td style="text-align:center;">BUY</td>
+                        <td style="text-align:center;">0.01</td>
+                        <td style="text-align:center;color:#16834a;font-weight:bold;">+$4.00</td>
+                    </tr>
+                    <tr>
+                        <td style="padding:11px;border-bottom:1px solid #f0dce7;">17 Des</td>
+                        <td style="text-align:center;">-</td>
+                        <td style="text-align:center;">-</td>
+                        <td style="text-align:center;color:#777;">No Entry</td>
+                    </tr>
+                    <tr>
+                        <td style="padding:11px;">18 Des</td>
+                        <td style="text-align:center;">SELL</td>
+                        <td style="text-align:center;">0.01</td>
+                        <td style="text-align:center;color:#16834a;font-weight:bold;">+$2.00</td>
+                    </tr>
+                </tbody>
+            </table>
+        </div>
+        <div style="display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:10px;margin-top:18px;">
+            <div style="background:white;padding:13px;border-radius:10px;">
+                <div style="font-size:12px;color:#888;">Total Transaksi</div>
+                <strong style="font-size:23px;color:#713b68;">4</strong>
+            </div>
+            <div style="background:white;padding:13px;border-radius:10px;">
+                <div style="font-size:12px;color:#888;">Hasil Simulasi</div>
+                <strong style="font-size:23px;color:#16834a;">+$7.00</strong>
+            </div>
+        </div>
+    </div>
+
+    <h3>Contoh Catatan Harian</h3>
+    <div style="border-left:4px solid #d45a9c;background:#fff7fb;padding:15px;border-radius:0 12px 12px 0;margin:12px 0;">
+        <strong style="color:#713b68;">14 Desember 2026 – BUY</strong>
+        <p style="font-size:14px;">Alasan entry: Struktur market mendukung kenaikan dan harga menunjukkan reaksi di area support.</p>
+        <p style="font-size:14px;">Evaluasi: Entry sesuai rencana. Stop Loss dan Take Profit sudah ditentukan sebelum transaksi.</p>
+        <p style="font-size:14px;margin-bottom:0;">Pelajaran: Tetap mengikuti rencana dan tidak terburu-buru mengambil posisi.</p>
+    </div>
+
+    <div style="border-left:4px solid #d45a9c;background:#fff7fb;padding:15px;border-radius:0 12px 12px 0;margin:12px 0;">
+        <strong style="color:#713b68;">15 Desember 2026 – SELL</strong>
+        <p style="font-size:14px;">Alasan entry: Mencoba mengikuti peluang penurunan harga berdasarkan analisis sebelumnya.</p>
+        <p style="font-size:14px;">Evaluasi: Transaksi berakhir dengan kerugian sesuai hasil simulasi.</p>
+        <p style="font-size:14px;margin-bottom:0;">Pelajaran: Kerugian harus dievaluasi berdasarkan aturan sistem, bukan hanya hasil akhirnya.</p>
+    </div>
+
+    <div style="background:#f8eaf3;padding:15px;border-radius:12px;margin:15px 0;">
+        <strong style="color:#713b68;">Pertanyaan Evaluasi Harian</strong>
+        <ul style="font-size:14px;padding-left:20px;">
+            <li>Apakah entry sesuai trading plan?</li>
+            <li>Apakah risiko sudah dihitung?</li>
+            <li>Apakah saya mengikuti aturan Stop Loss?</li>
+            <li>Apa yang bisa diperbaiki besok?</li>
+        </ul>
+    </div>
+
+    <hr style="border:0;border-top:1px solid #ead2e0;margin:30px 0;">
+
+    <!-- JURNAL MINGGUAN -->
+    <h2 style="color:#d45a9c;">02. JURNAL TRADING MINGGUAN</h2>
+    <p>Jurnal mingguan digunakan untuk melihat perkembangan performa dan menemukan kesalahan yang berulang.</p>
+
+    <div style="background:#fff7fb;border:1px solid #f1d3e3;border-radius:14px;padding:16px;margin:15px 0;">
+        <div style="font-size:12px;color:#9b6683;">PERIODE EVALUASI</div>
+        <strong style="font-size:18px;color:#713b68;">Minggu, 14–18 Desember 2026</strong>
+
+        <div style="display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:10px;margin-top:18px;">
+            <div style="background:white;padding:13px;border-radius:10px;">
+                <div style="font-size:12px;color:#888;">Total Transaksi</div>
+                <strong style="font-size:24px;color:#713b68;">4</strong>
+            </div>
+            <div style="background:white;padding:13px;border-radius:10px;">
+                <div style="font-size:12px;color:#888;">Win Rate</div>
+                <strong style="font-size:24px;color:#713b68;">75%</strong>
+            </div>
+            <div style="background:white;padding:13px;border-radius:10px;">
+                <div style="font-size:12px;color:#888;">Profit</div>
+                <strong style="font-size:24px;color:#16834a;">3</strong>
+            </div>
+            <div style="background:white;padding:13px;border-radius:10px;">
+                <div style="font-size:12px;color:#888;">Loss</div>
+                <strong style="font-size:24px;color:#d34c60;">1</strong>
+            </div>
+        </div>
+
+        <div style="background:#f4e1ed;padding:16px;border-radius:12px;margin-top:12px;">
+            <div style="font-size:12px;color:#885875;">HASIL SIMULASI MINGGUAN</div>
+            <strong style="font-size:28px;color:#16834a;">+$7.00</strong>
+            <div style="font-size:11px;color:#805e73;">Sebelum biaya trading.</div>
+        </div>
+    </div>
+
+    <h3>Grafik Hasil Transaksi Mingguan</h3>
+    <div style="background:#fff7fb;border:1px solid #f1d3e3;border-radius:14px;padding:17px;margin:12px 0;">
+        <div style="display:flex;align-items:end;gap:12px;height:150px;border-bottom:1px solid #d9c2d0;padding:0 8px;">
+            <div style="flex:1;text-align:center;">
+                <div style="height:65px;background:#38a16a;border-radius:6px 6px 0 0;"></div>
+                <small>14 Des</small>
+            </div>
+            <div style="flex:1;text-align:center;">
+                <div style="height:42px;background:#d65d70;border-radius:6px 6px 0 0;"></div>
+                <small>15 Des</small>
+            </div>
+            <div style="flex:1;text-align:center;">
+                <div style="height:90px;background:#38a16a;border-radius:6px 6px 0 0;"></div>
+                <small>16 Des</small>
+            </div>
+            <div style="flex:1;text-align:center;">
+                <div style="height:4px;background:#bbb;border-radius:6px 6px 0 0;"></div>
+                <small>17 Des</small>
+            </div>
+            <div style="flex:1;text-align:center;">
+                <div style="height:52px;background:#38a16a;border-radius:6px 6px 0 0;"></div>
+                <small>18 Des</small>
+            </div>
+        </div>
+        <div style="display:flex;gap:15px;flex-wrap:wrap;font-size:11px;margin-top:12px;color:#77576b;">
+            <span>🟢 Profit</span>
+            <span>🔴 Loss</span>
+            <span>⚪ Tidak entry</span>
+        </div>
+        <p style="font-size:11px;color:#888;margin-bottom:0;">Visualisasi ilustratif, tinggi batang bukan skala nilai uang yang presisi.</p>
+    </div>
+
+    <h3>Evaluasi Mingguan</h3>
+    <div style="background:#fff7fb;padding:15px;border-radius:12px;">
+        <p style="font-size:14px;"><strong style="color:#713b68;">Hal yang sudah baik:</strong><br>Sudah memiliki rencana entry dan tidak memaksakan transaksi ketika tidak ada peluang.</p>
+        <p style="font-size:14px;"><strong style="color:#713b68;">Hal yang perlu diperbaiki:</strong><br>Perlu mengevaluasi alasan entry yang mengalami kerugian dan memastikan risiko tetap sesuai rencana.</p>
+        <p style="font-size:14px;margin-bottom:0;"><strong style="color:#713b68;">Rencana minggu depan:</strong><br>Mempertahankan aturan risiko, mencatat setiap transaksi, dan tidak menaikkan lot hanya karena hasil minggu ini positif.</p>
+    </div>
+
+    <hr style="border:0;border-top:1px solid #ead2e0;margin:30px 0;">
+
+    <!-- JURNAL BULANAN -->
+    <h2 style="color:#d45a9c;">03. JURNAL TRADING BULANAN</h2>
+    <p>Jurnal bulanan digunakan untuk mengevaluasi sistem trading secara lebih menyeluruh, bukan hanya melihat berapa banyak profit yang diperoleh.</p>
+
+    <div style="background:#fff7fb;border:1px solid #f1d3e3;border-radius:14px;padding:16px;margin:15px 0;">
+        <div style="font-size:12px;color:#9b6683;">PERIODE EVALUASI</div>
+        <strong style="font-size:18px;color:#713b68;">Desember 2026</strong>
+
+        <div style="display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:10px;margin-top:18px;">
+            <div style="background:white;padding:13px;border-radius:10px;">
+                <div style="font-size:12px;color:#888;">Total Transaksi</div>
+                <strong style="font-size:24px;color:#713b68;">16</strong>
+            </div>
+            <div style="background:white;padding:13px;border-radius:10px;">
+                <div style="font-size:12px;color:#888;">Win Rate</div>
+                <strong style="font-size:24px;color:#713b68;">62.5%</strong>
+            </div>
+            <div style="background:white;padding:13px;border-radius:10px;">
+                <div style="font-size:12px;color:#888;">Profit</div>
+                <strong style="font-size:24px;color:#16834a;">10</strong>
+            </div>
+            <div style="background:white;padding:13px;border-radius:10px;">
+                <div style="font-size:12px;color:#888;">Loss</div>
+                <strong style="font-size:24px;color:#d34c60;">6</strong>
+            </div>
+        </div>
+
+        <div style="background:#f4e1ed;padding:16px;border-radius:12px;margin-top:12px;">
+            <div style="font-size:12px;color:#885875;">HASIL SIMULASI BULANAN</div>
+            <strong style="font-size:28px;color:#16834a;">+$18.00</strong>
+            <div style="font-size:11px;color:#805e73;">Sebelum biaya trading.</div>
+        </div>
+    </div>
+
+    <h3>Ringkasan Performa Bulanan</h3>
+    <div style="background:#fff7fb;border:1px solid #f1d3e3;border-radius:14px;padding:16px;margin:12px 0;">
+        <div style="margin-bottom:15px;">
+            <div style="display:flex;justify-content:space-between;font-size:13px;margin-bottom:6px;">
+                <span>Transaksi Profit</span><strong>62.5%</strong>
+            </div>
+            <div style="height:11px;background:#f0dce7;border-radius:20px;overflow:hidden;">
+                <div style="width:62.5%;height:100%;background:#38a16a;border-radius:20px;"></div>
+            </div>
+        </div>
+        <div>
+            <div style="display:flex;justify-content:space-between;font-size:13px;margin-bottom:6px;">
+                <span>Transaksi Loss</span><strong>37.5%</strong>
+            </div>
+            <div style="height:11px;background:#f0dce7;border-radius:20px;overflow:hidden;">
+                <div style="width:37.5%;height:100%;background:#d65d70;border-radius:20px;"></div>
+            </div>
+        </div>
+        <p style="font-size:11px;color:#888;margin:12px 0 0;">Persentase dihitung dari 16 transaksi yang selesai. Tidak termasuk transaksi yang tidak terpicu.</p>
+    </div>
+
+    <h3>Evaluasi Bulanan</h3>
+    <div style="background:#fff7fb;padding:15px;border-radius:12px;margin:12px 0;">
+        <strong style="color:#713b68;">1. Evaluasi Strategi</strong>
+        <p style="font-size:14px;">Apakah setup yang digunakan masih sesuai dengan aturan yang sudah diuji? Apakah hasilnya tetap baik setelah biaya trading diperhitungkan?</p>
+
+        <strong style="color:#713b68;">2. Evaluasi Manajemen Risiko</strong>
+        <p style="font-size:14px;">Apakah ukuran lot sesuai dengan risiko yang direncanakan? Apakah ada transaksi yang melanggar batas risiko?</p>
+
+        <strong style="color:#713b68;">3. Evaluasi Psikologi</strong>
+        <p style="font-size:14px;">Apakah pernah melakukan revenge trading, FOMO, atau entry karena takut kehilangan peluang?</p>
+
+        <strong style="color:#713b68;">4. Rencana Bulan Berikutnya</strong>
+        <p style="font-size:14px;margin-bottom:0;">Pertahankan aturan yang berjalan baik. Perbaiki bagian yang memiliki bukti masalah, kemudian uji kembali perubahan tersebut.</p>
+    </div>
+
+    <hr style="border:0;border-top:1px solid #ead2e0;margin:30px 0;">
+
+    <!-- PENUTUP -->
+    <div style="background:linear-gradient(135deg,#713b68,#3b203b);padding:22px;border-radius:16px;color:white;">
+        <h2 style="color:white;margin-top:0;">KESIMPULAN</h2>
+        <p style="color:#f8e7f1;">Trading Journal bukan alat untuk membuktikan bahwa seorang trader selalu benar. Jurnal adalah alat untuk melihat proses, memahami kesalahan, mengukur risiko, dan mengevaluasi perkembangan.</p>
+        <p style="color:#f8e7f1;">Trader yang disiplin tidak hanya mencatat berapa banyak uang yang diperoleh, tetapi juga memeriksa apakah setiap keputusan sudah sesuai dengan sistemnya.</p>
+        <div style="border-top:1px solid #ffffff40;padding-top:15px;margin-top:15px;">
+            <strong style="font-size:16px;">CHOKY PINKY</strong>
+            <p style="font-size:13px;color:#f5d9ed;margin-bottom:0;">Catat setiap proses. Belajar dari setiap keputusan. Berkembang secara bertahap.</p>
+        </div>
+    </div>
+
+</div>
+`
+}
 
   ]
 };
