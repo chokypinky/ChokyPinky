@@ -819,6 +819,239 @@ export default {
           <li>Jangan menyalahkan broker saat loss sebelum kamu cek dulu apakah analisamu dan manajemen risikomu sudah benar.</li>
         </ul>
       `
+    },
+    {
+      title: "Jam Perdagangan Dunia dan Sesi Market XAUUSD",
+      content: `
+        <h2>1. Pengertian</h2>
+
+        <p>Jam perdagangan adalah jam di mana pasar Forex dan XAUUSD buka dan bisa ditransaksikan.</p>
+
+        <p>Berbeda dengan pasar saham Indonesia yang hanya buka jam 09.00 - 15.00, pasar Forex dan XAUUSD itu buka 24 jam, dari Senin pagi sampai Sabtu pagi waktu Indonesia.</p>
+
+        <p><strong>Kenapa bisa buka 24 jam?</strong><br>
+        Karena dunia itu bulat. Saat pasar di satu negara tutup, pasar di negara lain baru buka. Jadi estafet terus, tidak pernah berhenti selama 5 hari itu.</p>
+
+        <p>Sesi market adalah pembagian waktu perdagangan berdasarkan pusat keuangan dunia yang sedang aktif.</p>
+
+        <p>Ada 4 sesi utama:</p>
+        <ol>
+          <li>Sydney</li>
+          <li>Tokyo / Asia</li>
+          <li>London / Eropa</li>
+          <li>New York / Amerika</li>
+        </ol>
+
+        <p>Untuk XAUUSD, tidak semua sesi itu bagus untuk trading. Ada sesi yang sepi, ada sesi yang ramai. Dan di materi ini, kamu akan belajar membedakan mana yang sepi dan mana yang ramai.</p>
+
+        <h2>2. Fungsi</h2>
+
+        <p>Kenapa materi jam ini penting banget buat kamu?</p>
+        <p>Karena 3 alasan ini:</p>
+
+        <ol>
+          <li>
+            <strong>Supaya kamu tidak trading di jam yang sepi.</strong>
+            <p>Banyak pemula loss bukan karena analisanya salah, tapi karena trading di jam yang marketnya tidak bergerak. Harga diam, kamu bosan, lalu kamu paksakan entry. Akhirnya loss.</p>
+          </li>
+          <li>
+            <strong>Supaya kamu bisa atur waktu tidur dan aktivitas.</strong>
+            <p>Kamu tidak perlu begadang 24 jam. Kamu cukup pilih 1-2 sesi yang cocok dengan aktivitas kamu, lalu fokus di jam itu saja.</p>
+          </li>
+          <li>
+            <strong>Supaya kamu paham kapan XAUUSD paling aktif.</strong>
+            <p>XAUUSD itu paling aktif saat ada banyak pelaku pasar besar yang sedang online. Kalau kamu tahu jamnya, kamu bisa menunggu di jam yang tepat, bukan menebak-nebak.</p>
+          </li>
+        </ol>
+
+        <p>Fungsi materi ini adalah membuat kamu punya jam kerja sebagai trader. Trader profesional itu punya jam kerja, bukan trading kapan saja sesuka hati.</p>
+
+        <h2>3. Cara Kerja</h2>
+
+        <p>Cara kerja sesi market itu seperti estafet lari.</p>
+        <p>Bayangkan ada 4 pelari yang saling oper tongkat.</p>
+
+        <ul>
+          <li>Pelari 1: Sydney, mulai lari jam 05.00 WIB</li>
+          <li>Pelari 2: Tokyo, mulai lari jam 07.00 WIB</li>
+          <li>Pelari 3: London, mulai lari jam 14.00 WIB</li>
+          <li>Pelari 4: New York, mulai lari jam 19.00 WIB</li>
+        </ul>
+
+        <p>Saat pelari 1 mulai capek, pelari 2 sudah mulai lari. Saat pelari 2 mulai capek, pelari 3 sudah mulai lari. Begitu terus sampai pelari 4 selesai, lalu kembali lagi ke pelari 1 besok paginya.</p>
+
+        <p>Jadi pasar tidak pernah benar-benar tidur dari Senin sampai Jumat. Yang berubah hanya siapa yang sedang aktif.</p>
+
+        <p><strong>Untuk kamu, cara kerjanya sederhana:</strong></p>
+        <ul>
+          <li>Kamu pilih 1 sesi yang mau kamu jadikan jam kerja.</li>
+          <li>Kamu buka chart hanya di jam itu.</li>
+          <li>Di luar jam itu, kamu tidak perlu memaksakan diri untuk trading.</li>
+        </ul>
+
+        <p><strong>Contoh cara kerja Choky Pinky:</strong><br>
+        Saya memilih sesi New York sebagai jam kerja utama, yaitu sekitar jam 19.00 - 23.00 WIB. Di jam itu, Saya fokus analisis dan cari peluang. Di luar jam itu, Saya istirahat atau melakukan aktivitas lain.</p>
+
+        <h2>4. Penjelasan Mendalam</h2>
+
+        <h3>A. 4 Sesi Market Dalam Waktu Indonesia (WIB)</h3>
+
+        <p>Ini perkiraan jamnya. Bisa bergeser 1 jam saat ada perubahan daylight saving di Amerika / Eropa, tapi patokan ini sudah cukup untuk pemula.</p>
+
+        <h4>1. Sesi Sydney / Australia</h4>
+        <p><strong>Jam:</strong> 05.00 - 14.00 WIB</p>
+        <p><strong>Karakter:</strong> Sepi, pergerakan lambat.</p>
+        <p><strong>Cocok untuk XAUUSD?</strong> Kurang cocok. Harga biasanya bergerak sangat pelan, naik turunnya kecil. Banyak pemula bosan di sesi ini.</p>
+
+        <h4>2. Sesi Tokyo / Asia</h4>
+        <p><strong>Jam:</strong> 07.00 - 16.00 WIB</p>
+        <p><strong>Karakter:</strong> Mulai ramai untuk pasangan Yen, tapi untuk XAUUSD masih cenderung lambat.</p>
+        <p><strong>Cocok untuk XAUUSD?</strong> Masih kurang cocok untuk pemula. Harga sering bergerak bolak-balik dalam range kecil. Kalau kamu entry di sini, kamu harus sabar menunggu lama.</p>
+
+        <h4>3. Sesi London / Eropa</h4>
+        <p><strong>Jam:</strong> 14.00 - 23.00 WIB</p>
+        <p><strong>Karakter:</strong> Ramai. Ini mulai bagus untuk XAUUSD.</p>
+        <p><strong>Cocok untuk XAUUSD?</strong> Ya, mulai bagus. Di sesi ini, bank-bank besar Eropa sudah mulai aktif. Pergerakan XAUUSD mulai cepat dan lebih jelas arahnya.</p>
+
+        <h4>4. Sesi New York / Amerika</h4>
+        <p><strong>Jam:</strong> 19.00 - 04.00 WIB</p>
+        <p><strong>Karakter:</strong> Paling ramai. Ini adalah jam paling aktif untuk XAUUSD.</p>
+        <p><strong>Cocok untuk XAUUSD?</strong> Ya, paling cocok. Banyak berita penting Amerika keluar di jam ini. Volatilitas atau kecepatan pergerakan harga paling tinggi.</p>
+
+        <h3>B. Jam Paling Ramai: London + New York Bertemu</h3>
+
+        <p>Jam yang paling ramai adalah saat Sesi London dan Sesi New York buka bersamaan.</p>
+        <p><strong>Jamnya:</strong> Sekitar 19.00 - 23.00 WIB.</p>
+
+        <p><strong>Kenapa ramai?</strong><br>
+        Karena di jam itu, pelaku pasar dari Eropa masih aktif, dan pelaku pasar dari Amerika baru mulai aktif. Dua kekuatan besar bertemu. Akibatnya volume transaksi sangat besar, harga bergerak cepat, dan peluang muncul lebih banyak.</p>
+
+        <p>Untuk kamu yang masih pemula, jam 19.00 - 23.00 WIB ini adalah jam terbaik untuk belajar melihat pergerakan XAUUSD yang sebenarnya.</p>
+
+        <h3>C. Jam Berita Penting</h3>
+
+        <p>Di Sesi New York, sering ada berita besar Amerika yang bisa membuat harga XAUUSD melonjak naik turun sangat cepat dalam 1 menit.</p>
+
+        <p>Contoh berita yang sering keluar jam 19.30 - 21.00 WIB:</p>
+        <ul>
+          <li>NFP (Non Farm Payroll)</li>
+          <li>CPI (Inflasi Amerika)</li>
+          <li>FOMC (Keputusan Suku Bunga The Fed)</li>
+        </ul>
+
+        <p>Nanti di Level 5, kamu akan belajar detail masing-masing berita ini. Untuk sekarang, yang perlu kamu tanamkan adalah: Kalau ada berita besar, harga bisa bergerak sangat liar. Kamu tidak perlu ikut-ikutan entry di detik berita keluar kalau belum paham.</p>
+
+        <h3>D. Kapan Market Tutup?</h3>
+
+        <p>Pasar Forex dan XAUUSD tutup di hari Sabtu dan Minggu waktu Indonesia.</p>
+        <ul>
+          <li><strong>Tutup:</strong> Sabtu pagi sekitar jam 04.00 WIB</li>
+          <li><strong>Buka lagi:</strong> Senin pagi sekitar jam 05.00 WIB</li>
+        </ul>
+
+        <p>Di hari Sabtu - Minggu, kamu tidak bisa trading. Waktu ini justru bagus untuk kamu pakai istirahat, evaluasi journal, dan backtesting. Nanti di Level 8, kamu akan belajar cara backtesting di akhir pekan.</p>
+
+        <h2>5. Contoh Nyata</h2>
+
+        <p><strong>Semua angka di bawah ini adalah SIMULASI UNTUK BELAJAR, bukan prediksi harga hari ini.</strong></p>
+
+        <h3>Contoh 1 - Trading Di Jam Sepi</h3>
+        <p>Saya buka chart XAUUSD jam 06.00 WIB (Sesi Sydney).</p>
+        <p>Harga di 3.658.</p>
+        <p>Saya tunggu 2 jam, harga hanya bergerak ke 3.659, lalu balik lagi ke 3.658.</p>
+        <p>Pergerakan hanya 1 Dolar dalam 2 jam. Saya bosan, lalu Saya paksakan BUY tanpa alasan jelas.</p>
+        <p><strong>Hasilnya:</strong> Saya loss karena tidak sabar.</p>
+
+        <h3>Contoh 2 - Trading Di Jam Ramai</h3>
+        <p>Saya buka chart XAUUSD jam 20.00 WIB (Sesi London + New York).</p>
+        <p>Harga di 3.658.</p>
+        <p>Dalam 1 jam, harga bergerak ke 3.668, lalu ke 3.648, lalu balik ke 3.663.</p>
+        <p>Pergerakan 10-20 Dolar dalam 1 jam. Peluang muncul lebih banyak, dan arahnya lebih jelas.</p>
+
+        <h3>Contoh 3 - Contoh Jadwal Saya</h3>
+        <p>Saya punya aktivitas siang hari. Saya tidak bisa trading jam 14.00.</p>
+        <p>Maka Saya memilih jam kerja 19.00 - 23.00 WIB saja.</p>
+        <p>Di jam itu, Saya buka chart, Saya analisis, Saya cari 1 peluang terbaik.</p>
+        <p>Kalau tidak ada peluang yang jelas, Saya tidak entry. Saya tutup laptop dan istirahat.</p>
+        <p><strong>Prinsipnya: Tidak ada peluang = Tidak ada entry.</strong></p>
+
+        <h2>6. Penerapan</h2>
+
+        <p>Bagaimana cara kamu menerapkan ilmu jam ini?</p>
+
+        <h3>1. Pilih 1 Sesi Sebagai Jam Kerja Utama</h3>
+        <p>Jangan coba trading di semua sesi. Pilih 1 yang paling cocok dengan aktivitas kamu.</p>
+        <ul>
+          <li>Kalau kamu sibuk pagi, pilih Sesi London / New York sore - malam.</li>
+          <li>Kalau kamu punya waktu sore, pilih Sesi London jam 14.00 - 18.00 WIB.</li>
+          <li>Kalau kamu suka begadang, pilih Sesi New York jam 19.00 - 23.00 WIB.</li>
+        </ul>
+
+        <h3>2. Buat Aturan Jam Untuk Diri Sendiri</h3>
+        <p>Contoh aturan kamu:</p>
+        <ul>
+          <li>Saya hanya buka chart jam 19.00 - 23.00 WIB.</li>
+          <li>Di luar jam itu, Saya tidak buka MT4 / MT5.</li>
+          <li>Kalau Saya melanggar aturan ini, Saya catat di journal.</li>
+        </ul>
+
+        <p>Aturan ini yang akan menyelamatkan kamu dari overtrading atau trading berlebihan.</p>
+
+        <h3>3. Hindari Entry 5 Menit Sebelum Berita Besar</h3>
+        <p>Kalau kamu tahu ada berita besar jam 19.30 WIB, kamu tidak entry jam 19.25 WIB hanya karena tidak sabar.</p>
+        <p>Lebih baik kamu tunggu berita keluar, lihat reaksi harganya, baru kamu putuskan mau entry atau tidak.</p>
+        <p>Nanti di Level 5, kamu akan belajar cara baca kalender ekonomi agar kamu tahu kapan berita besar itu muncul.</p>
+
+        <h2>7. Kesalahan Umum</h2>
+
+        <ol>
+          <li>
+            <strong>Trading 24 Jam Nonstop</strong>
+            <p>Karena pasar buka 24 jam, banyak pemula merasa harus trading terus. Padahal trader profesional itu justru banyak menunggu. Mereka hanya entry di jam yang sudah direncanakan.</p>
+          </li>
+          <li>
+            <strong>Trading Di Jam Sepi Lalu Menyalahkan Market</strong>
+            <p>Trading jam 05.00 - 07.00 WIB, harga tidak bergerak, lalu menyalahkan market yang jelek. Padahal yang salah adalah pilihan jamnya. Di jam sepi, memang harga cenderung diam.</p>
+          </li>
+          <li>
+            <strong>Begadang Sampai Jam 04.00 Pagi Setiap Hari</strong>
+            <p>Akibatnya badan lelah, fokus hilang, emosi tidak stabil. Besoknya kamu trading dalam kondisi ngantuk dan akhirnya loss beruntun. Trading itu butuh fokus, bukan butuh begadang.</p>
+          </li>
+          <li>
+            <strong>Tidak Punya Jam Kerja Yang Jelas</strong>
+            <p>Hari ini trading jam 07.00, besok jam 14.00, lusa jam 02.00 pagi. Tidak konsisten. Akibatnya kamu tidak pernah hafal karakter market di satu jam tertentu. Padahal kalau kamu konsisten di satu jam, kamu akan mulai hafal: Oh, di jam ini biasanya harga bergerak seperti ini.</p>
+          </li>
+          <li>
+            <strong>Entry Saat Berita Besar Tanpa Persiapan</strong>
+            <p>Harga melonjak 20 Dolar dalam 1 menit, kamu panik dan ikut entry. Ternyata harga langsung balik arah dan kamu loss besar. Ini sering terjadi di jam berita NFP dan CPI.</p>
+          </li>
+        </ol>
+
+        <h2>8. Tips Mentor</h2>
+
+        <h3>Prinsip 1: Pasar Tidak Akan Kemana-mana</h3>
+        <p>Kalau kamu ketinggalan peluang hari ini, besok masih ada peluang lagi. Pasar buka setiap hari Senin - Jumat. Tidak perlu FOMO atau takut ketinggalan. Peluang itu seperti bus, akan selalu ada bus berikutnya.</p>
+
+        <h3>Prinsip 2: Kualitas Lebih Penting Dari Kuantitas</h3>
+        <p>Lebih baik kamu trading 1 kali dalam sehari di jam yang tepat, dengan alasan yang jelas, daripada kamu trading 10 kali dalam sehari di semua jam tapi tanpa alasan.</p>
+
+        <h3>Prinsip 3: Istirahat Itu Bagian Dari Trading</h3>
+        <p>Trader yang istirahat cukup akan punya kepala yang jernih saat analisis. Trader yang kelelahan akan membuat keputusan yang buruk. Jadi jadwal tidur itu juga bagian dari sistem trading kamu.</p>
+
+        <h2>9. Rangkuman</h2>
+
+        <ul>
+          <li>Pasar Forex dan XAUUSD buka 24 jam Senin - Jumat, tutup Sabtu - Minggu.</li>
+          <li>Ada 4 sesi: Sydney (05.00 - 14.00 WIB), Tokyo (07.00 - 16.00 WIB), London (14.00 - 23.00 WIB), New York (19.00 - 04.00 WIB).</li>
+          <li>Sesi Sydney dan Tokyo cenderung sepi untuk XAUUSD.</li>
+          <li>Sesi London mulai ramai untuk XAUUSD.</li>
+          <li>Sesi New York paling ramai untuk XAUUSD.</li>
+          <li>Jam paling ramai adalah saat London dan New York bertemu, yaitu sekitar 19.00 - 23.00 WIB.</li>
+          <li>Kamu tidak perlu trading 24 jam. Kamu cukup pilih 1 sesi yang cocok dengan aktivitas kamu dan konsisten di jam itu.</li>
+          <li>Hindari entry 5 menit sebelum berita besar kalau kamu belum paham cara membaca berita.</li>
+          <li>Istirahat itu bagian dari trading. Kepala yang jernih menghasilkan keputusan yang lebih baik.</li>
+        </ul>
+      `
     }
   ]
 };
