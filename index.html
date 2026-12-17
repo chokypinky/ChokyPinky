@@ -1,70 +1,73 @@
+
 <!DOCTYPE html>
 <html lang="id">
 <head>
-  <meta charset="UTF-8" />
-  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-  <title>Choky Pinky - Trader Profile</title>
-  <link rel="stylesheet" href="styles.css" />
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Choky Pinky | XAUUSD Academy</title>
+  <link rel="stylesheet" href="style.css">
 </head>
 <body>
+  <header class="topbar">
+    <a class="brand" href="#home">CHOKY <span>PINKY</span></a>
+    <button class="menu-btn" id="menuBtn">☰</button>
+  </header>
 
-  <nav class="navbar">
-    <div class="nav-inner">
-      <h2 class="logo">Choky Pinky</h2>
-      <ul class="nav-menu">
-        <li><a href="index.html" class="active">Beranda</a></li>
-        <li><a href="research.html">Apa Itu Trading</a></li>
-        <li><a href="blog.html">Fondasi Trading</a></li>
-        <li><a href="trading-psychology.html">Psychology Trading</a></li>
-        <li><a href="faq.html">FAQ</a></li>
-      </ul>
+  <aside class="sidebar" id="sidebar">
+    <div class="profile">
+      <div class="avatar">CP</div>
+      <h2>Choky Pinky</h2>
+      <p>XAUUSD Learning Academy</p>
     </div>
-  </nav>
+    <nav>
+      <a href="#home">⌂ Beranda</a>
+      <a href="#roadmap">▤ Roadmap Belajar</a>
+      <a href="#mentor">♙ Tentang Mentor</a>
+      <div class="nav-label">MATERI PEMBELAJARAN</div>
+      <div id="levelLinks"></div>
+    </nav>
+  </aside>
 
-  <section class="hero-section">
-    <div class="hero-flex">
-      <div class="hero-text">
-        <h1>Choky Pinky</h1>
-        <p><strong>Gold Trader | Price Action Trader</strong></p>
+  <main>
+    <section id="home" class="hero">
+      <div class="eyebrow">XAUUSD • TRADING EDUCATION</div>
+      <h1>Bangun kemampuan trading dari <span>nol hingga mandiri.</span></h1>
+      <p>Belajar memahami market, membaca chart, menyusun strategi, dan mengelola risiko. Bukan sekadar mengikuti sinyal, tetapi memahami alasan di balik setiap keputusan.</p>
+      <a class="primary-btn" href="#roadmap">Mulai Belajar →</a>
+    </section>
 
-        <p>
-          Choky Pinky adalah seorang trader gold yang mengandalkan pendekatan
-          <strong>Price Action</strong> sebagai fondasi utama dalam membaca dan
-          mengeksekusi market. Tanpa ketergantungan pada indikator kompleks,
-          Saya meyakini bahwa pergerakan harga adalah refleksi paling jujur dari
-          psikologi pasar.
-        </p>
+    <section class="stats">
+      <div><strong>11</strong><span>Level Belajar</span></div>
+      <div><strong>100%</strong><span>Fokus Pemahaman</span></div>
+      <div><strong>0 → 10</strong><span>Roadmap Bertahap</span></div>
+    </section>
 
-        <p>
-          Pengalaman di pasar Emas yang dinamis membentuk gaya trading yang
-          berfokus pada pemahaman <em>market structure</em>, area penting
-          (key levels), serta validasi Price Action sebelum mengambil keputusan.
-          Setiap analisa dibangun berdasarkan konteks pasar, bukan spekulasi.
-        </p>
-
-        <p>
-          Choky Pinky <strong>Bukan Seorang Educator</strong> dan tidak menjual
-          janji profit instan. Namun, Saya memiliki ketertarikan untuk
-          <strong>membagikan Pengalaman, Pemikiran, dan Analisa Pribadi</strong>
-          kepada publik sebagai bentuk dokumentasi perjalanan trading dan
-          sharing insight dengan sesama trader.
-        </p>
-
-        <p>
-          Bagi Saya, trading adalah proses jangka panjang yang menuntut disiplin,
-          konsistensi, dan kontrol emosi. Fokus utama bukan pada seberapa sering
-          benar, tetapi pada bagaimana menjaga risiko, mengikuti rencana, dan
-          bertahan dalam jangka panjang.
-        </p>
-
-        <p>
-          Website ini dibangun sebagai ruang berbagi proses berpikir dan pengalaman nyata seorang trader dalam menjaga konsistensi profit di market gold. Fokus utama bukan pada hasil instan, melainkan pada disiplin membaca struktur pasar, mengeksekusi setup dengan probabilitas tinggi, serta mengelola risiko secara terukur.
-        </p>
+    <section id="roadmap" class="section">
+      <div class="eyebrow">LEARNING PATH</div>
+      <h2>Roadmap Pembelajaran</h2>
+      <p class="muted">Ikuti materi secara bertahap. Selesaikan setiap level sebelum melanjutkan ke tahap berikutnya.</p>
+      <div class="progress-wrap">
+        <div class="progress-info"><span>Progress belajar</span><strong id="progressText">0%</strong></div>
+        <div class="progress-track"><div id="progressBar"></div></div>
       </div>
+      <div class="level-grid" id="levelCards"></div>
+    </section>
 
-      <img src="Bangjoe.jpg" class="hero-photo" alt="Choky Pinky" />
-    </div>
-  </section>
+    <section id="mentor" class="section mentor">
+      <div class="eyebrow">ABOUT THE MENTOR</div>
+      <h2>Kenali Choky Pinky</h2>
+      <p>Materi pembelajaran ini disusun berdasarkan proses belajar dan pengalaman Choky selama lebih dari 3 tahun mempelajari trading, khususnya XAUUSD.</p>
+      <p>Tujuannya bukan membuat kamu bergantung pada mentor, grup, atau signal. Tujuannya adalah membantu kamu membangun pemahaman dan sistem trading sendiri.</p>
+      <div class="quote">"Jangan hanya mengikuti signal. Pelajari alasan entry, lakukan backtest, dan bangun pendirian berdasarkan sistem yang sudah kamu uji sendiri."</div>
+    </section>
+
+    <section class="section disclaimer">
+      <h3>Catatan Penting</h3>
+      <p>Trading memiliki risiko kerugian. Materi ini bersifat edukasi, bukan ajakan membeli atau menjual instrumen keuangan dan bukan jaminan keuntungan. Selalu lakukan latihan, backtesting, dan manajemen risiko.</p>
+    </section>
+
+    <footer>© 2026 CHOKY PINKY • XAUUSD LEARNING ACADEMY</footer>
+  </main>
 
   <script src="script.js"></script>
 </body>
