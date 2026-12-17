@@ -1,7 +1,7 @@
 
 export default {
-  title: "Support dan Resistance",
-  description: "Template materi untuk memahami area penting pada chart.",
+  title: "PENGEMBANGAN STRATEGI DAN SISTEM TRADING",
+  description: "Membaca Struktur Market, Memahami Pergerakan Harga, dan Membangun Trading Plan",
   lessons: [
     
 {
