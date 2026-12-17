@@ -10,7 +10,6 @@
   --gold-light: #f0d49b;
   --text: #f4f1e9;
   --muted: #969ba8;
-  --green: #71c99b;
 }
 
 * {
@@ -120,8 +119,7 @@ button {
 }
 
 .sidebar-profile p,
-.sidebar-bottom,
-.sidebar-progress p {
+.sidebar-bottom {
   font-size: 12px;
   color: var(--muted);
 }
@@ -146,22 +144,8 @@ button {
   background: #242019;
 }
 
-.sidebar-progress {
-  margin-top: auto;
-  padding: 18px 0;
-}
-
-.sidebar-progress p {
-  margin-bottom: 10px;
-  letter-spacing: 1px;
-}
-
-.sidebar-progress strong {
-  font-size: 12px;
-  color: var(--gold);
-}
-
 .sidebar-bottom {
+  margin-top: auto;
   border-top: 1px solid var(--border);
   padding-top: 18px;
 }
@@ -183,8 +167,15 @@ button {
 }
 
 @keyframes fadeIn {
-  from { opacity: 0; transform: translateY(8px); }
-  to { opacity: 1; transform: translateY(0); }
+  from {
+    opacity: 0;
+    transform: translateY(8px);
+  }
+
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
 }
 
 .welcome-card {
@@ -196,7 +187,9 @@ button {
     linear-gradient(135deg, #1a1b20, #11141c);
 }
 
-h1, h2, h3 {
+h1,
+h2,
+h3 {
   line-height: 1.25;
 }
 
@@ -230,15 +223,14 @@ h1, h2, h3 {
 
 .stats-grid {
   display: grid;
-  grid-template-columns: repeat(3, 1fr);
+  grid-template-columns: repeat(2, 1fr);
   gap: 14px;
   margin: 24px 0 40px;
 }
 
 .stat-card,
 .profile-card,
-.notice-card,
-.continue-card {
+.notice-card {
   background: var(--panel);
   border: 1px solid var(--border);
   border-radius: 13px;
@@ -269,56 +261,6 @@ h1, h2, h3 {
 .section-heading h2 {
   font-size: 22px;
   margin-top: 5px;
-}
-
-.section-heading > strong {
-  color: var(--gold);
-  font-size: 22px;
-}
-
-.progress-track {
-  width: 100%;
-  height: 7px;
-  background: #292e3a;
-  border-radius: 20px;
-  overflow: hidden;
-  margin: 10px 0;
-}
-
-.progress-track.large {
-  height: 11px;
-}
-
-.progress-fill {
-  height: 100%;
-  width: 0;
-  background: linear-gradient(90deg, #a87935, #f0d49b);
-  border-radius: inherit;
-  transition: width .3s;
-}
-
-.continue-card {
-  display: flex;
-  justify-content: space-between;
-  align-items: center;
-  gap: 15px;
-}
-
-.continue-card p {
-  color: var(--muted);
-  font-size: 13px;
-}
-
-.continue-card button,
-.level-button,
-.lesson-action {
-  background: var(--gold);
-  color: #17130d;
-  border: 0;
-  border-radius: 7px;
-  padding: 10px 15px;
-  font-weight: 700;
-  cursor: pointer;
 }
 
 .page-heading {
@@ -379,16 +321,30 @@ h1, h2, h3 {
   min-height: 42px;
 }
 
-.level-card .progress-track {
-  margin: 18px 0 12px;
-}
-
 .level-footer {
   display: flex;
   justify-content: space-between;
   align-items: center;
+  gap: 12px;
+  margin-top: 20px;
   color: var(--muted);
   font-size: 12px;
+}
+
+.level-button {
+  background: var(--gold);
+  color: #17130d;
+  border: 0;
+  border-radius: 7px;
+  padding: 10px 15px;
+  font-weight: 700;
+  cursor: pointer;
+}
+
+.level-button:hover,
+.continue-card button:hover,
+.primary-button:hover {
+  background: var(--gold-light);
 }
 
 .profile-card {
@@ -501,6 +457,11 @@ blockquote {
   color: var(--gold-light);
 }
 
+.lesson-toggle {
+  color: var(--gold);
+  font-size: 20px;
+}
+
 .lesson-body {
   padding: 5px 22px 22px;
   color: #c5c8d0;
@@ -535,27 +496,6 @@ blockquote {
   border-radius: 0 8px 8px 0;
 }
 
-.lesson-complete {
-  display: flex;
-  align-items: center;
-  justify-content: space-between;
-  gap: 12px;
-  border-top: 1px solid var(--border);
-  padding-top: 15px;
-  margin-top: 20px;
-}
-
-.lesson-complete label {
-  color: var(--muted);
-  font-size: 13px;
-}
-
-.lesson-complete input {
-  accent-color: var(--gold);
-  width: 17px;
-  height: 17px;
-}
-
 .footer {
   border-top: 1px solid var(--border);
   margin-top: 60px;
@@ -565,27 +505,6 @@ blockquote {
   gap: 15px;
   color: var(--muted);
   font-size: 12px;
-}
-
-.toast {
-  position: fixed;
-  bottom: 25px;
-  left: 50%;
-  transform: translateX(-50%);
-  background: var(--gold);
-  color: #17130d;
-  border-radius: 8px;
-  padding: 10px 18px;
-  font-size: 13px;
-  font-weight: 700;
-  opacity: 0;
-  pointer-events: none;
-  transition: .25s;
-  z-index: 50;
-}
-
-.toast.show {
-  opacity: 1;
 }
 
 @media (max-width: 800px) {
@@ -647,16 +566,20 @@ blockquote {
 }
 
 @media (max-width: 420px) {
-  .continue-card {
-    align-items: flex-start;
-    flex-direction: column;
-  }
-
   .welcome-card {
     padding: 25px 20px;
   }
 
   .profile-card {
     padding: 22px;
+  }
+
+  .level-footer {
+    align-items: flex-start;
+    flex-direction: column;
+  }
+
+  .level-button {
+    width: 100%;
   }
 }
