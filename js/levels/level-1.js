@@ -1,7 +1,7 @@
 
 export default {
-  title: "Mengenal Chart dan Pergerakan Harga",
-  description: "Template materi Level 1. Isi materi dapat ditambahkan secara bertahap.",
+  title: "PERSIAPAN DAN DASAR OPERASIONAL",
+  description: "Mengenal Platform, Broker, dan Cara Melakukan Transaksi XAUUSD",
   lessons: [
     
 {
