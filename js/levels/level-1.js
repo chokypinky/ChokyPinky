@@ -1,9 +1,8 @@
-
 export default {
   title: "PERSIAPAN DAN DASAR OPERASIONAL",
   description: "Mengenal Platform, Broker, dan Cara Melakukan Transaksi XAUUSD",
   lessons: [
-    
+
 {
   title: "Cara Download, Install, dan Setting MT5 untuk Pemula",
   content: `
@@ -364,19 +363,21 @@ Nilai transaksi XAUUSD bisa berbeda antarbroker karena spesifikasi kontraknya. J
 <p>Setelah menemukan tampilan chart yang nyaman, ambil screenshot dan simpan. Screenshot ini bisa menjadi referensi jika suatu saat pengaturan MT5 berubah atau ter-reset.</p>
 
 <p><strong>Prinsip 4: Biasakan Memeriksa Order Sebelum Dikirim</strong></p>
-<p>Sebelum membuka posisi, periksa kembali instrumen, BUY atau SELL, volume, Stop Loss, dan Take Profit. Jangan mengirim order hanya karena ingin cepat masuk market.</p>
+<p>Sebelum membuka posisi, periksa kembali instrumen, BUY atau SELL, volume, Stop Loss, dan Take Profit. Jangan terburu-buru menekan tombol order.</p>
+
+<p><strong>Prinsip 5: Latihan di Demo Sampai Terbiasa</strong></p>
+<p>Gunakan akun Demo untuk mengenali menu dan fitur MT5. Jangan menjadikan akun Demo sebagai alasan untuk membuka volume sembarangan. Latihan tetap harus mengikuti aturan risiko.</p>
 
 <h2>9. RANGKUMAN</h2>
 
 <ul>
-  <li>MT5 adalah platform trading yang menghubungkan pengguna dengan server broker.</li>
-  <li>MT5 dapat diunduh secara gratis melalui sumber resmi.</li>
-  <li>Untuk login, kamu membutuhkan nomor akun, password trading, dan server.</li>
-  <li>Nama simbol emas bisa berbeda tergantung broker.</li>
-  <li>Kenali bagian Quotes, Chart, Trade, New Order, dan History.</li>
+  <li>MT5 adalah platform untuk melihat harga, menganalisis market, dan mengirim perintah transaksi melalui broker.</li>
+  <li>MT5 bukan broker dan bukan pasar itu sendiri.</li>
+  <li>Harga, spread, instrumen, dan pelaksanaan transaksi mengikuti ketentuan broker.</li>
+  <li>Kenali fungsi Quotes, Chart, Trade, New Order, dan History.</li>
   <li>Gunakan tampilan chart yang sederhana dan nyaman.</li>
-  <li>Timeframe H1 digunakan sebagai awal pembelajaran, bukan aturan wajib untuk semua strategi.</li>
-  <li>One Click Trading bersifat opsional dan sebaiknya belum diaktifkan oleh pemula.</li>
+  <li>H1 digunakan sebagai timeframe awal dalam materi ini, bukan aturan wajib untuk semua strategi.</li>
+  <li>Selalu periksa simbol, volume, dan risiko sebelum mengirim order.</li>
   <li>Latihan menggunakan akun Demo sebelum mempertimbangkan akun Real.</li>
   <li>Selalu periksa volume dan spesifikasi kontrak sebelum membuka transaksi.</li>
 </ul>
@@ -398,521 +399,283 @@ Nilai transaksi XAUUSD bisa berbeda antarbroker karena spesifikasi kontraknya. J
 <p><strong>Pelajari alatnya terlebih dahulu. Jangan terburu-buru mengejar hasil sebelum memahami cara menggunakannya.</strong></p>
 `
 },
-    
 {
-  title: "Cara Membuat Akun Broker, Akun Demo, dan Akun Real yang Aman",
+  title: "Cara Membuat Akun Broker, Akun Demo, dan Akun Real dengan Cermat",
   content: `
 <h2>1. PENGERTIAN</h2>
 
-<p>Broker adalah perusahaan yang menyediakan layanan untuk menghubungkan trader dengan instrumen keuangan yang ingin diperdagangkan, seperti XAUUSD.</p>
+<p>Broker adalah perusahaan atau penyedia layanan yang memberikan akses kepada trader untuk melakukan transaksi pada instrumen keuangan, seperti XAUUSD. Melalui broker, trader dapat memperoleh akun trading, melihat kuotasi harga, dan mengirim perintah transaksi melalui platform yang disediakan.</p>
 
-<p>Dalam trading menggunakan MT5, broker menyediakan akun trading, informasi harga, dan fasilitas untuk mengirim perintah BUY atau SELL melalui server mereka.</p>
+<p>MT5 adalah platform trading, sedangkan broker menyediakan akun dan layanan transaksi. Karena itu, harga, spread, komisi, swap, leverage, ukuran kontrak, pelaksanaan order, serta aturan deposit dan withdrawal dapat berbeda antara satu broker dan broker lainnya.</p>
 
-<p>Perlu dipahami, MT5 bukan pasar itu sendiri. Harga dan pelaksanaan transaksi mengikuti sistem, penyedia likuiditas, serta ketentuan broker yang kamu gunakan.</p>
+<p>Sebelum membuka akun, kamu perlu memahami bahwa trading XAUUSD melalui platform broker umumnya merupakan produk derivatif seperti CFD, bukan pembelian emas fisik. Pastikan kamu membaca jenis produk dan perjanjian yang berlaku pada akun yang akan digunakan.</p>
 
-<p><strong>Di metode pembelajaran Choky Pinky, kita menggunakan dua broker dengan tujuan yang berbeda:</strong></p>
+<h3>Jenis Akun yang Umum Ditemui</h3>
 
-<h3>1. JUNO MARKETS - Akun Jembatan</h3>
+<p><strong>1. Akun Demo</strong><br>
+Akun Demo menggunakan dana virtual untuk latihan. Kamu dapat belajar membuka dan menutup posisi, mencoba fitur platform, serta menguji strategi tanpa mempertaruhkan uang sungguhan. Namun, kondisi eksekusi dan tekanan psikologis akun Demo bisa berbeda dari akun Real.</p>
 
-<p>Juno akan digunakan sebagai bagian dari tahapan belajar setelah akun Demo, apabila tersedia jenis akun Cent yang sesuai dengan kebutuhan dan kemampuan modal kamu.</p>
+<p><strong>2. Akun Real</strong><br>
+Akun Real menggunakan dana sungguhan. Keuntungan maupun kerugian akan berdampak pada saldo atau ekuitas akun. Jangan menggunakannya sebelum memahami cara kerja transaksi, biaya, spesifikasi kontrak, dan risiko kehilangan dana.</p>
 
-<p>Akun Cent adalah jenis akun yang menggunakan satuan cent sebagai mata uang dasar atau tampilan saldo sesuai ketentuan broker.</p>
+<p><strong>3. Akun Cent</strong><br>
+Akun Cent menampilkan saldo atau menggunakan denominasi cent sesuai ketentuan penyedia layanan. Akun seperti ini dapat membantu sebagian trader berlatih dengan nominal transaksi yang berbeda, tetapi tidak otomatis membuat trading aman. Ukuran kontrak, volume minimum, nilai tick, biaya, dan pergerakan harga tetap harus diperiksa.</p>
 
-<p>Contoh sederhana konversi satuan:</p>
-<ul>
-  <li>1 USD = 100 cent.</li>
-  <li>10 USD setara dengan 1.000 cent.</li>
-  <li>20 USD setara dengan 2.000 cent.</li>
-</ul>
+<p><strong>4. Akun Standard, Pro, ECN, atau Jenis Lainnya</strong><br>
+Nama dan ketentuan akun berbeda-beda. Nama akun tidak menjamin spread, komisi, kualitas eksekusi, atau tingkat keamanan tertentu. Periksa spesifikasi dan seluruh biaya pada dokumen resmi serta platform trading.</p>
 
-<p>Namun, pastikan broker benar-benar menyediakan akun dengan denominasi cent. Jangan hanya melihat angka saldo di MT5, tetapi periksa juga mata uang dasar dan spesifikasi kontraknya.</p>
+<h3>Demo, Real, dan Pengelolaan Modal</h3>
 
-<p>Tujuan akun Jembatan dalam metode Choky Pinky adalah mengenalkan pengalaman trading menggunakan uang sungguhan secara bertahap, setelah kamu memahami dasar-dasar trading dan risiko.</p>
+<p>Dalam proses belajar, akun Demo sebaiknya digunakan terlebih dahulu untuk memahami platform dan menguji aturan trading. Akun Real bukan tahapan yang wajib segera dilakukan setelah Demo. Kamu dapat terus berlatih di Demo selama masih perlu memperbaiki pemahaman atau menguji strategi.</p>
 
-<p><strong>Catatan penting:</strong> Akun Cent tetap menggunakan uang sungguhan. Kerugian tetap bisa terjadi. Saldo dalam cent tidak otomatis membuat risiko transaksi menjadi kecil. Risiko tetap bergantung pada volume, spesifikasi kontrak, leverage, dan pergerakan harga.</p>
-
-<h3>2. VALETAX - Akun dengan Aturan Compound</h3>
-
-<p>Valetax akan digunakan dalam metode Choky Pinky sebagai akun yang memiliki aturan trading lebih ketat dan rencana pengelolaan modal.</p>
-
-<p>Untuk tahap awal, materi ini menggunakan akun Standard sebagai contoh. Akun PRO merupakan jenis akun yang berbeda dan memiliki ketentuan tersendiri.</p>
-
-<p>Compound adalah proses ketika keuntungan yang diperoleh ditambahkan ke modal, sehingga modal dapat berkembang apabila hasil trading bersih positif.</p>
-
-<p>Contoh sederhana:</p>
-<ul>
-  <li>Modal awal: 100 USD.</li>
-  <li>Setelah memperoleh keuntungan bersih 2 USD, saldo menjadi 102 USD.</li>
-  <li>Jika keuntungan berikutnya diperoleh dan tidak ditarik, saldo dapat bertambah lagi.</li>
-</ul>
-
-<p>Tetapi compound tidak selalu menghasilkan pertumbuhan. Jika mengalami kerugian, saldo juga bisa berkurang. Tidak ada jaminan keuntungan harian atau pertumbuhan modal secara konsisten.</p>
-
-<p>Dalam metode Choky Pinky, ada aturan untuk berhenti ketika batas keuntungan atau batas kerugian harian tercapai. Tujuannya adalah membantu mengendalikan perilaku trading dan mencegah overtrading.</p>
-
-<h3>3. Tiga Jenis Akun yang Harus Kamu Pahami</h3>
-
-<p><strong>Akun Demo</strong><br>
-Akun latihan dengan dana virtual. Digunakan untuk memahami MT5, menguji strategi, dan berlatih tanpa mempertaruhkan uang sungguhan.</p>
-
-<p><strong>Akun Cent</strong><br>
-Akun trading sungguhan yang menggunakan denominasi cent sesuai ketentuan broker. Tetap memiliki risiko kehilangan uang asli.</p>
-
-<p><strong>Akun Standard / PRO</strong><br>
-Akun trading sungguhan dengan ketentuan ukuran kontrak, biaya, dan leverage sesuai jenis akun. Jangan menganggap akun Standard dan PRO memiliki kondisi yang sama.</p>
-
-<p><strong>Urutan pembelajaran yang digunakan di Choky Pinky:</strong></p>
-<ol>
-  <li>Demo: memahami platform dan berlatih.</li>
-  <li>Akun Jembatan: mengenal pengalaman trading dengan uang sungguhan secara bertahap, jika syarat dan risikonya sesuai.</li>
-  <li>Akun dengan aturan Compound: menerapkan strategi, manajemen risiko, dan disiplin yang sudah diuji.</li>
-</ol>
-
-<p>Urutan ini adalah metode pembelajaran, bukan kewajiban untuk membuka dua broker. Kamu tidak harus membuka akun Real jika belum siap atau jika ketentuannya tidak sesuai dengan kondisi keuanganmu.</p>
+<p>Istilah <strong>compound</strong> berarti keuntungan bersih yang diperoleh ditambahkan kembali ke modal. Compound hanya dapat meningkatkan modal jika hasil bersih positif. Jika trading mengalami kerugian, modal juga dapat berkurang. Tidak ada jaminan keuntungan harian atau pertumbuhan modal yang konsisten.</p>
 
 <h2>2. FUNGSI</h2>
 
-<p>Kenapa kita mempelajari perbedaan akun Demo, Cent, dan Standard?</p>
+<p>Kenapa kamu perlu memahami broker dan jenis akun sebelum trading?</p>
 
-<p><strong>1. Memahami Perbedaan Uang Virtual dan Uang Sungguhan</strong><br>
-Di akun Demo, keuntungan dan kerugian hanya berupa simulasi. Di akun Real, keuntungan dan kerugian memengaruhi uang sungguhan.</p>
+<p><strong>1. Agar tahu siapa penyedia layanan transaksi.</strong><br>
+Kamu perlu mengetahui badan hukum yang menjadi pihak dalam perjanjian, lokasi operasional, regulator yang berwenang, dan perlindungan yang benar-benar berlaku untuk akunmu.</p>
 
-<p>Perbedaan ini bisa memengaruhi psikologi saat mengambil keputusan. Karena itu, jangan menganggap hasil Demo otomatis akan sama ketika menggunakan akun Real.</p>
+<p><strong>2. Agar tidak salah memilih jenis akun.</strong><br>
+Setiap jenis akun dapat memiliki ukuran kontrak, volume minimum, spread, komisi, swap, leverage, dan aturan yang berbeda. Jangan memilih hanya berdasarkan nama akun atau promosi.</p>
 
-<p><strong>2. Memahami Risiko Sebelum Menggunakan Uang Sungguhan</strong><br>
-Akun Cent dapat menjadi sarana latihan apabila ukuran kontrak dan minimum transaksinya memungkinkan risiko yang sesuai dengan kemampuan modal. Namun, akun Cent bukan jaminan bahwa kerugian akan selalu kecil.</p>
+<p><strong>3. Agar memahami biaya dan risiko.</strong><br>
+Biaya transaksi dan ketentuan penarikan dapat memengaruhi hasil serta akses terhadap dana. Kamu perlu memeriksanya sebelum menyetor uang.</p>
 
-<p><strong>3. Membiasakan Diri dengan Aturan Trading</strong><br>
-Akun yang digunakan untuk trading sungguhan harus memiliki aturan yang jelas. Kamu perlu menentukan batas risiko, batas kerugian, dan kondisi kapan harus berhenti.</p>
-
-<p>Aturan tersebut bukan jaminan akun akan bertumbuh. Fungsinya adalah membantu membatasi risiko dan menjaga keputusan tetap terencana.</p>
+<p><strong>4. Agar dapat menjaga keamanan data dan dana.</strong><br>
+Pendaftaran, verifikasi identitas, penyimpanan password, deposit, dan withdrawal harus dilakukan melalui saluran resmi serta mengikuti ketentuan yang berlaku.</p>
 
 <h2>3. CARA KERJA</h2>
 
-<p>Secara umum, proses membuat akun broker adalah sebagai berikut:</p>
-
+<p>Secara umum, proses membuka dan menggunakan akun trading adalah sebagai berikut:</p>
 <ol>
-  <li>Kunjungi situs resmi broker yang ingin kamu gunakan.</li>
-  <li>Daftar menggunakan data pribadi yang benar dan email aktif.</li>
-  <li>Lakukan verifikasi identitas jika diminta oleh broker.</li>
-  <li>Buka akun trading dengan memilih platform, jenis akun, mata uang dasar, dan leverage yang tersedia.</li>
-  <li>Broker memberikan informasi akun seperti nomor Login, password trading, dan server.</li>
-  <li>Masukkan informasi tersebut ke MT5 untuk menghubungkan akun.</li>
-  <li>Periksa kembali jenis akun, mata uang, dan saldo sebelum melakukan aktivitas apa pun.</li>
+  <li>Mempelajari informasi penyedia layanan dan badan hukum yang akan menjadi pihak dalam perjanjian.</li>
+  <li>Membaca jenis produk, risiko, biaya, dan ketentuan akun.</li>
+  <li>Mendaftar menggunakan data pribadi yang benar.</li>
+  <li>Melakukan verifikasi identitas jika diwajibkan.</li>
+  <li>Membuat akun Demo untuk latihan, jika tersedia.</li>
+  <li>Menghubungkan akun ke platform trading dengan nomor akun, password trading, dan server yang sesuai.</li>
+  <li>Memeriksa spesifikasi simbol XAUUSD sebelum melakukan simulasi transaksi.</li>
+  <li>Mempertimbangkan akun Real hanya setelah memahami risiko dan memiliki rencana yang sudah diuji.</li>
 </ol>
 
-<p><strong>Contoh metode Choky Pinky:</strong></p>
-
-<p>Di akun Jembatan, tujuan pembelajarannya adalah memahami bagaimana keputusan trading terasa ketika menggunakan uang sungguhan. Namun, latihan tetap harus menggunakan batas risiko yang sudah ditentukan. Bukan berarti boleh trading sembarangan atau membiarkan kerugian terus bertambah.</p>
-
-<p>Di akun Compound, pendekatannya lebih terstruktur. Sebelum trading, sudah ada rencana, batas risiko, batas kerugian harian, dan aturan berhenti.</p>
-
-<p>Kedua akun tetap membutuhkan manajemen risiko. Jangan menjadikan satu akun sebagai tempat membuang semua kesalahan atau kerugian.</p>
+<p>Broker dapat menggunakan model operasional dan pengelolaan order yang berbeda. Sebagian order dapat diteruskan ke penyedia likuiditas, sebagian dapat dikelola secara internal, atau menggunakan model gabungan. Karena itu, jangan menyimpulkan kualitas atau keamanan broker hanya dari istilah pemasaran seperti STP, ECN, atau Market Maker.</p>
 
 <h2>4. PENJELASAN MENDALAM</h2>
 
-<h3>Bagian A: Daftar Akun Juno Markets</h3>
+<h3>Bagian A: Cara Memilih dan Memeriksa Broker</h3>
 
-<p>Langkah umum pendaftaran:</p>
+<p>Sebelum membuat akun, lakukan pemeriksaan berikut:</p>
 <ol>
-  <li>Buka situs resmi Juno Markets.</li>
-  <li>Pilih menu Register atau Daftar.</li>
-  <li>Isi nama sesuai dokumen identitas resmi.</li>
-  <li>Masukkan email dan nomor HP yang aktif.</li>
-  <li>Buat password yang kuat untuk akun website.</li>
-  <li>Selesaikan proses verifikasi email jika diminta.</li>
+  <li><strong>Periksa nama badan hukum.</strong> Pastikan kamu mengetahui perusahaan mana yang benar-benar menjadi pihak dalam perjanjian akun, bukan hanya nama merek atau nama situs.</li>
+  <li><strong>Periksa regulator dan izin.</strong> Cari informasi melalui situs regulator terkait. Pastikan izin tersebut milik badan hukum yang sama dan mencakup layanan yang ditawarkan kepada kamu.</li>
+  <li><strong>Periksa wilayah layanan.</strong> Ketahui apakah layanan tersebut menerima klien dari negara tempat kamu tinggal dan perlindungan apa yang berlaku.</li>
+  <li><strong>Baca dokumen risiko dan perjanjian.</strong> Pahami kemungkinan kehilangan dana, kebijakan margin call dan stop out, serta kondisi penghentian layanan.</li>
+  <li><strong>Periksa biaya.</strong> Pelajari spread, komisi, swap, biaya deposit, biaya withdrawal, dan biaya lain yang mungkin dikenakan.</li>
+  <li><strong>Periksa spesifikasi XAUUSD.</strong> Lihat contract size, tick size, tick value, volume minimum, volume step, jam perdagangan, dan ketentuan margin.</li>
+  <li><strong>Periksa layanan pelanggan.</strong> Pastikan tersedia saluran bantuan resmi dan prosedur pengaduan yang jelas.</li>
 </ol>
 
-<p><strong>Verifikasi identitas atau KYC:</strong></p>
+<p>Regulasi atau pendaftaran perusahaan tidak menghilangkan risiko trading dan tidak otomatis menjamin seluruh dana akan kembali jika terjadi masalah. Perlindungan bergantung pada badan hukum, regulator, jenis layanan, dan ketentuan yang berlaku.</p>
 
-<p>KYC adalah proses pemeriksaan identitas pelanggan oleh broker. Dokumen yang diminta bisa berbeda sesuai kebijakan dan wilayah layanan broker.</p>
+<h3>Bagian B: Cara Membuat Akun Demo</h3>
 
-<p>Secara umum, dokumen yang mungkin diminta meliputi:</p>
+<p>Secara umum, langkah pembuatan akun Demo adalah:</p>
+<ol>
+  <li>Buka situs atau aplikasi resmi penyedia layanan yang ingin kamu pelajari.</li>
+  <li>Cari pilihan Open Demo Account, Try Demo, atau istilah sejenis.</li>
+  <li>Isi informasi yang diminta sesuai ketentuan.</li>
+  <li>Pilih platform trading, misalnya MT5, jika tersedia.</li>
+  <li>Pilih jenis akun, mata uang dasar, dan saldo virtual sesuai pilihan yang tersedia.</li>
+  <li>Catat nomor akun, password trading, dan server yang diberikan.</li>
+  <li>Login ke MT5 dan pastikan akun yang aktif benar-benar akun Demo.</li>
+</ol>
+
+<p>Menu dan proses pendaftaran dapat berbeda tergantung penyedia layanan, negara, perangkat, dan versi aplikasi. Ikuti petunjuk resmi yang berlaku saat kamu mendaftar.</p>
+
+<h3>Bagian C: Cara Membuat Akun Real</h3>
+
+<p>Akun Real menggunakan dana sungguhan. Jangan membuat atau mendanai akun hanya karena ingin segera mencoba trading.</p>
+<ol>
+  <li>Baca kembali dokumen produk, perjanjian klien, dan peringatan risiko.</li>
+  <li>Pastikan badan hukum dan regulator yang relevan sudah diperiksa.</li>
+  <li>Isi formulir pendaftaran dengan identitas sendiri dan informasi yang benar.</li>
+  <li>Selesaikan proses verifikasi sesuai permintaan resmi penyedia layanan.</li>
+  <li>Periksa jenis akun, mata uang dasar, leverage, minimum deposit, biaya, dan spesifikasi instrumen.</li>
+  <li>Pastikan metode pembayaran dan aturan withdrawal dipahami.</li>
+  <li>Jika tetap memutuskan untuk melanjutkan, gunakan hanya dana yang bukan untuk kebutuhan pokok, bukan dana darurat, dan bukan uang pinjaman.</li>
+</ol>
+
+<p>Minimum deposit adalah syarat pendanaan akun, bukan rekomendasi jumlah modal yang aman. Kamu tidak wajib melakukan deposit setelah membuat akun.</p>
+
+<h3>Bagian D: Verifikasi Identitas atau KYC</h3>
+
+<p>KYC adalah proses mengenali dan memverifikasi identitas pelanggan. Penyedia layanan dapat meminta dokumen identitas, bukti alamat, foto wajah, atau informasi tambahan sesuai kebijakan dan peraturan yang berlaku.</p>
+
+<p>Ketentuan dokumen berbeda-beda. Kirim dokumen hanya melalui situs atau aplikasi resmi yang alamatnya sudah kamu pastikan. Jangan mengirim identitas melalui akun media sosial atau tautan tidak jelas.</p>
+
+<h3>Bagian E: Menghubungkan Akun ke MT5</h3>
+
+<p>Untuk menambahkan akun ke MT5, kamu umumnya membutuhkan:</p>
 <ul>
-  <li>Identitas resmi seperti KTP atau paspor.</li>
-  <li>Foto wajah atau selfie untuk pemeriksaan identitas.</li>
-  <li>Bukti alamat jika diperlukan.</li>
+  <li>Nomor akun atau Login.</li>
+  <li>Password trading.</li>
+  <li>Nama server yang tepat.</li>
 </ul>
 
-<p>Ikuti petunjuk yang muncul di Member Area resmi. Jangan mengirim dokumen identitas melalui akun pribadi, nomor WhatsApp tidak resmi, atau link yang tidak bisa dipastikan keasliannya.</p>
+<p>Di MT5, cari menu untuk menambahkan akun atau login ke akun yang sudah ada. Cari nama penyedia layanan, pilih server sesuai informasi akun, lalu masukkan data login. Nama menu dapat berbeda pada Android, iPhone, Windows, dan versi aplikasi lainnya.</p>
 
-<p><strong>Membuat akun Cent Jembatan:</strong></p>
+<p>MT5 dapat menyimpan lebih dari satu akun. Sebelum mengirim order, selalu periksa akun yang sedang aktif, nomor akun, server, dan status Demo atau Real.</p>
 
-<ol>
-  <li>Masuk ke Member Area Juno Markets.</li>
-  <li>Cari menu Open Account atau Buka Akun.</li>
-  <li>Pilih platform MT5 jika tersedia.</li>
-  <li>Periksa apakah jenis akun STP Cent tersedia untuk akun kamu.</li>
-  <li>Periksa mata uang dasar dan spesifikasi akun.</li>
-  <li>Periksa pilihan leverage yang tersedia.</li>
-  <li>Baca informasi biaya, spread, komisi, minimum deposit, dan ketentuan lainnya.</li>
-  <li>Jika seluruh ketentuan sudah dipahami, ikuti proses pembukaan akun.</li>
-</ol>
+<h3>Bagian F: Deposit dan Withdrawal</h3>
 
-<p><strong>Catatan penting tentang Juno:</strong></p>
+<p>Sebelum melakukan deposit, periksa minimum dan maksimum transaksi, mata uang, metode pembayaran, biaya, serta nama penerima dana. Gunakan metode pembayaran yang memang diizinkan dan tercantum pada saluran resmi.</p>
 
-<p>Informasi pada situs resmi Juno yang diperiksa saat penyusunan materi ini mencantumkan akun STP Cent dengan minimum deposit USD 500 dan komisi USD 7 per lot. Angka tersebut dapat berubah berdasarkan ketentuan broker dan metode pembayaran.</p>
+<p>Sebelum melakukan withdrawal, periksa persyaratan verifikasi, ketentuan metode penarikan, biaya, batas minimum atau maksimum, dan kemungkinan pemeriksaan tambahan. Waktu pemrosesan dapat berbeda-beda. Jangan menganggap penarikan pasti selesai dalam hitungan menit atau dalam jangka waktu tertentu.</p>
 
-<p>Karena itu, jangan menganggap deposit USD 10 sampai USD 20 pasti bisa digunakan untuk membuka akun Cent Juno. Periksa minimum deposit terbaru langsung di Member Area atau tanyakan kepada layanan pelanggan resmi sebelum mengambil keputusan.</p>
+<p>Jangan pernah mengirim dana tambahan kepada pihak yang mengaku dapat mempercepat withdrawal atau membuka dana yang tertahan tanpa verifikasi resmi. Hubungi layanan pelanggan melalui kanal resmi jika mengalami kendala.</p>
 
-<p>Leverage 1:100 juga tidak boleh dianggap sebagai pilihan yang pasti tersedia. Pilihan leverage dan ketentuannya mengikuti kebijakan broker serta jenis akun.</p>
+<h3>Bagian G: Aturan STOP dan Pengelolaan Modal</h3>
 
-<p><strong>Membuat akun Demo di Juno:</strong></p>
-<ol>
-  <li>Masuk ke Member Area atau aplikasi MT5 sesuai fasilitas broker.</li>
-  <li>Cari pilihan akun Demo.</li>
-  <li>Pilih platform MT5 jika tersedia.</li>
-  <li>Pilih saldo virtual dan leverage sesuai kebutuhan latihan.</li>
-  <li>Selesaikan proses pembuatan akun.</li>
-</ol>
+<p>Aturan STOP adalah aturan pribadi untuk membatasi aktivitas trading ketika kondisi tertentu tercapai, misalnya batas kerugian harian, batas jumlah transaksi, atau kondisi emosional yang tidak mendukung pengambilan keputusan.</p>
 
-<p>Jika pilihan akun Demo tidak terlihat, hubungi layanan pelanggan resmi untuk mengetahui cara membuatnya.</p>
-
-<h3>Bagian B: Daftar Akun Valetax</h3>
-
-<p>Langkah umum pendaftaran:</p>
-<ol>
-  <li>Buka situs resmi Valetax.</li>
-  <li>Pilih Register atau Daftar.</li>
-  <li>Isi data pribadi sesuai dokumen identitas.</li>
-  <li>Masukkan email dan nomor HP aktif.</li>
-  <li>Buat password yang kuat.</li>
-  <li>Selesaikan verifikasi email jika diminta.</li>
-</ol>
-
-<p><strong>Verifikasi KYC di Valetax:</strong></p>
-
-<p>Masuk ke Member Area Valetax dan ikuti proses verifikasi yang tersedia. Broker dapat meminta identitas resmi, foto wajah, atau bukti alamat sesuai kebijakan mereka.</p>
-
-<p>Pastikan proses dilakukan melalui situs atau aplikasi resmi. Jangan memberikan password, kode OTP, atau akses akun kepada pihak yang mengaku membantu proses verifikasi.</p>
-
-<p><strong>Membuat akun Standard:</strong></p>
-<ol>
-  <li>Masuk ke Member Area Valetax.</li>
-  <li>Pilih menu Open Account atau Buka Akun.</li>
-  <li>Pilih platform MT5.</li>
-  <li>Pilih jenis akun Standard jika tersedia.</li>
-  <li>Periksa mata uang dasar akun.</li>
-  <li>Periksa pilihan leverage yang tersedia.</li>
-  <li>Baca ketentuan minimum deposit, ukuran kontrak, spread, komisi, dan biaya lainnya.</li>
-  <li>Ikuti proses pembuatan akun.</li>
-</ol>
-
-<p>Valetax juga menyediakan jenis akun lain, termasuk Cent dan PRO. Jangan menyamakan ketentuan Standard dengan PRO.</p>
-
-<p>Informasi yang tercantum di situs resmi Valetax saat materi ini diperiksa menunjukkan minimum deposit akun Standard sebesar USD 8, sedangkan akun PRO sebesar USD 500. Angka dan ketentuan dapat berubah. Periksa kembali sebelum membuat akun atau melakukan deposit.</p>
-
-<p><strong>Membuat akun Demo di Valetax:</strong></p>
-<ol>
-  <li>Masuk ke Member Area Valetax.</li>
-  <li>Pilih pembuatan akun Demo jika tersedia.</li>
-  <li>Pilih platform MT5.</li>
-  <li>Pilih saldo virtual dan leverage untuk latihan.</li>
-  <li>Selesaikan proses pembuatan akun.</li>
-</ol>
-
-<h3>Bagian C: Memasukkan Beberapa Akun Broker ke Satu MT5</h3>
-
-<p>Kamu tidak harus menginstal aplikasi MT5 terpisah untuk setiap akun. MT5 dapat menyimpan beberapa akun dari broker yang berbeda.</p>
-
-<p>Namun, perlu diingat: hanya satu akun yang aktif terhubung pada satu waktu. Ketika kamu berpindah akun, pastikan akun yang sedang aktif benar-benar sesuai dengan tujuan latihanmu.</p>
-
-<p><strong>Cara menambahkan akun di HP:</strong></p>
-<ol>
-  <li>Buka aplikasi MT5.</li>
-  <li>Buka menu akun atau Manage Accounts.</li>
-  <li>Tekan tanda tambah (+) atau New Account.</li>
-  <li>Pilih Login to an Existing Account.</li>
-  <li>Cari nama broker.</li>
-  <li>Pilih server yang sesuai dengan informasi broker.</li>
-  <li>Masukkan nomor Login dan password trading.</li>
-  <li>Tekan Login atau Sign In.</li>
-  <li>Ulangi langkah tersebut untuk akun lainnya.</li>
-</ol>
-
-<p><strong>Contoh daftar akun yang bisa kamu simpan:</strong></p>
+<p>Contoh aturan latihan yang dapat kamu susun dan uji:</p>
 <ul>
-  <li>Juno Demo.</li>
-  <li>Juno Cent Real, jika tersedia.</li>
-  <li>Valetax Demo.</li>
-  <li>Valetax Standard Real.</li>
+  <li>Berhenti jika batas kerugian harian yang sudah ditentukan tercapai.</li>
+  <li>Batasi jumlah entry sesuai rencana tertulis.</li>
+  <li>Jangan membuka posisi untuk membalas kerugian.</li>
+  <li>Jangan menaikkan volume hanya karena transaksi sebelumnya profit.</li>
+  <li>Catat transaksi dan evaluasi hasilnya secara berkala.</li>
 </ul>
 
-<p>Jumlah dan jenis akun yang dapat dibuat tetap mengikuti ketentuan masing-masing broker.</p>
-
-<p><strong>Hal yang wajib dilakukan sebelum membuka posisi:</strong></p>
-<ul>
-  <li>Periksa nama broker yang sedang aktif.</li>
-  <li>Periksa nomor akun.</li>
-  <li>Pastikan akun tersebut Demo atau Real.</li>
-  <li>Periksa saldo dan mata uang akun.</li>
-  <li>Periksa volume sebelum mengirim order.</li>
-</ul>
-
-<p>Jangan hanya mengandalkan ingatan atau posisi menu. Biasakan memeriksa informasi akun secara langsung sebelum melakukan transaksi.</p>
-
-<h3>Bagian D: Cara Deposit yang Lebih Aman</h3>
-
-<p>Deposit adalah proses memasukkan dana ke akun trading melalui metode pembayaran yang disediakan broker.</p>
-
-<p>Sebelum melakukan deposit, perhatikan hal berikut:</p>
-
-<p><strong>1. Periksa Ketentuan Minimum Deposit</strong></p>
-<p>Setiap jenis akun bisa memiliki minimum deposit yang berbeda. Jangan mengirim uang sebelum memastikan jumlah minimum, mata uang, dan biaya yang berlaku.</p>
-
-<p><strong>2. Pahami Metode Pembayaran</strong></p>
-<p>Gunakan metode pembayaran yang tersedia di Member Area resmi. Metode seperti transfer bank atau pembayaran elektronik bisa berbeda menurut negara dan waktu.</p>
-
-<p><strong>3. Pastikan Data Pembayaran Benar</strong></p>
-<p>Periksa nama penerima, nomor rekening atau tujuan pembayaran, jumlah, dan instruksi transaksi. Jangan mengirim dana ke rekening pribadi seseorang yang mengaku sebagai perwakilan broker.</p>
-
-<p><strong>4. Gunakan Dana yang Siap Menanggung Risiko</strong></p>
-<p>Jangan menggunakan uang kebutuhan pokok, biaya sekolah, biaya kesehatan, uang sewa, dana darurat, atau uang pinjaman untuk trading.</p>
-
-<p>Trading menggunakan leverage memiliki risiko tinggi. Kamu bisa kehilangan sebagian atau seluruh dana yang digunakan, bahkan dalam kondisi tertentu kerugian dapat melebihi deposit awal sesuai ketentuan produk dan broker.</p>
-
-<p><strong>5. Simpan Bukti Transaksi</strong></p>
-<p>Simpan bukti deposit dan catat nomor referensi transaksi. Jika dana belum masuk, gunakan bukti tersebut saat menghubungi layanan pelanggan resmi.</p>
-
-<p><strong>6. Jangan Terburu-buru Deposit</strong></p>
-<p>Dalam tahapan pembelajaran Choky Pinky, kamu tidak perlu deposit hanya karena sudah berhasil membuat akun. Selesaikan materi dasar, pahami risiko, dan pastikan kamu siap terlebih dahulu.</p>
-
-<h3>Bagian E: Cara Withdrawal yang Lebih Aman</h3>
-
-<p>Withdrawal adalah proses penarikan dana dari akun broker.</p>
-
-<p>Langkah umumnya:</p>
-<ol>
-  <li>Login ke Member Area resmi broker.</li>
-  <li>Pilih menu Withdraw atau Penarikan.</li>
-  <li>Pilih akun yang dananya ingin ditarik.</li>
-  <li>Masukkan jumlah penarikan sesuai ketentuan.</li>
-  <li>Pilih metode pembayaran yang tersedia.</li>
-  <li>Periksa kembali data rekening atau tujuan pembayaran.</li>
-  <li>Kirim permintaan penarikan.</li>
-  <li>Simpan bukti dan pantau status permintaan.</li>
-</ol>
-
-<p><strong>Hal yang perlu diperhatikan:</strong></p>
-<ul>
-  <li>Broker dapat meminta proses KYC selesai sebelum penarikan.</li>
-  <li>Nama pemilik rekening biasanya harus sesuai dengan ketentuan kepemilikan akun broker.</li>
-  <li>Metode penarikan dapat mengikuti aturan pengembalian dana ke sumber deposit awal atau kebijakan pembayaran broker.</li>
-  <li>Permintaan penarikan bisa tertunda karena pemeriksaan dokumen, data yang salah, atau margin yang sedang digunakan.</li>
-  <li>Biaya dan waktu proses berbeda menurut metode serta kebijakan broker.</li>
-</ul>
-
-<p>Jangan percaya pihak yang meminta kamu membayar biaya tambahan ke rekening pribadi agar withdrawal dapat dicairkan. Jika ada permintaan yang mencurigakan, konfirmasikan langsung melalui layanan pelanggan resmi.</p>
-
-<h3>Bagian F: Aturan STOP pada Akun Compound</h3>
-
-<p>Dalam metode Choky Pinky, akun yang digunakan untuk menerapkan rencana Compound memiliki aturan berhenti harian.</p>
-
-<p><strong>Aturan 1: Target Harian Tercapai, Berhenti</strong></p>
-<p>Contoh simulasi: modal 100 USD dan target keuntungan harian yang direncanakan 2 USD. Jika target tersebut tercapai, aktivitas trading hari itu dihentikan.</p>
-
-<p>Target 2 USD bukan angka yang wajib untuk semua orang dan bukan jaminan keuntungan. Target harus dinilai berdasarkan strategi, biaya transaksi, risiko, dan hasil pengujian.</p>
-
-<p><strong>Aturan 2: Batas Kerugian Harian Tercapai, Berhenti</strong></p>
-<p>Jika batas kerugian harian yang sudah ditentukan tercapai, hentikan trading hari itu. Jangan mencoba mengembalikan kerugian dengan membuka posisi secara emosional.</p>
-
-<p><strong>Aturan 3: Batas Jumlah Entry</strong></p>
-<p>Dalam metode Choky Pinky, maksimal 2 entry sehari dapat digunakan sebagai aturan disiplin pribadi. Ini bukan aturan universal untuk semua trader.</p>
-
-<p>Jika tidak ada setup yang sesuai, kamu tidak harus membuka transaksi. Tidak trading juga merupakan keputusan yang benar ketika kondisi market tidak sesuai dengan rencana.</p>
-
-<p><strong>Aturan 4: Evaluasi Sebelum Melanjutkan</strong></p>
-<p>Setelah berhenti, catat alasan entry, hasil transaksi, dan apakah kamu mengikuti rencana. Jangan otomatis menganggap semua kerugian sebagai kesalahan. Ada kerugian yang memang merupakan bagian dari risiko strategi, dan ada kerugian yang muncul karena kesalahan eksekusi.</p>
-
-<p><strong>Ingat:</strong> Aturan STOP membantu mengendalikan aktivitas trading, tetapi tidak menjamin akun akan selalu profit atau terhindar dari kerugian besar.</p>
+<p>Aturan STOP membantu mengendalikan perilaku, tetapi tidak menjamin profit dan tidak dapat menghilangkan risiko pasar.</p>
 
 <h2>5. CONTOH NYATA</h2>
 
-<p><strong>Semua angka di bawah ini adalah simulasi untuk belajar, bukan janji profit atau gambaran pasti ketentuan broker.</strong></p>
+<p><strong>Semua angka berikut hanya simulasi untuk belajar, bukan ketentuan broker atau rekomendasi deposit.</strong></p>
 
-<p><strong>Contoh 1 - Konversi Saldo Cent</strong></p>
-<p>Misalnya sebuah akun benar-benar menggunakan denominasi USD Cent.</p>
-<ul>
-  <li>Deposit: 10 USD.</li>
-  <li>Saldo ekuivalen: 1.000 cent.</li>
-</ul>
+<p><strong>Contoh 1 - Memeriksa Jenis Akun</strong></p>
+<p>Seseorang melihat sebuah akun dengan nama Cent dan akun lain dengan nama Standard. Ia tidak langsung memilih berdasarkan nama. Ia memeriksa mata uang dasar, contract size XAUUSD, volume minimum, tick value, spread, komisi, swap, dan leverage pada masing-masing akun.</p>
 
-<p>Angka tersebut hanya menjelaskan konversi satuan uang. Nilai kerugian transaksi tetap harus dihitung berdasarkan spesifikasi kontrak instrumen yang digunakan.</p>
+<p><strong>Contoh 2 - Minimum Deposit Bukan Modal Aman</strong></p>
+<p>Sebuah layanan mencantumkan minimum deposit tertentu. Angka tersebut hanya menunjukkan syarat pendanaan. Itu tidak berarti jumlah tersebut cukup untuk menanggung risiko transaksi atau cocok dengan kemampuan keuangan setiap orang.</p>
 
-<p><strong>Contoh 2 - Simulasi Aturan Compound</strong></p>
-<p>Modal awal: 100 USD.</p>
-<ul>
-  <li>Hari 1: hasil bersih +2 USD, saldo 102 USD.</li>
-  <li>Hari 2: hasil bersih +2 USD, saldo 104 USD.</li>
-  <li>Hari 3: hasil bersih -2 USD, saldo 102 USD.</li>
-  <li>Hari 4: hasil bersih +2 USD, saldo 104 USD.</li>
-</ul>
+<p><strong>Contoh 3 - Akun Cent Tidak Otomatis Aman</strong></p>
+<p>Budi melihat saldo akun Cent sebesar 1.000 cent. Ia mengira angka tersebut membuatnya bebas membuka volume besar. Padahal, risiko tetap dipengaruhi ukuran kontrak, volume, tick value, pergerakan harga, biaya, dan aturan margin.</p>
 
-<p>Dalam simulasi ini, saldo berakhir di 104 USD. Namun, hasil tersebut hanya contoh perhitungan. Tidak ada jaminan bahwa keuntungan harian akan terjadi secara berurutan.</p>
+<p><strong>Contoh 4 - Salah Memilih Akun di MT5</strong></p>
+<p>Kamu berniat latihan di akun Demo, tetapi ternyata MT5 sedang terhubung ke akun Real. Sebelum mengirim order, periksa kembali nomor akun dan status akun. Jangan hanya mengandalkan tampilan chart.</p>
 
-<p><strong>Contoh 3 - Tidak Menghentikan Trading</strong></p>
-<p>Modal awal: 100 USD.</p>
-<ul>
-  <li>Profit awal: +2 USD.</li>
-  <li>Profit berikutnya: +3 USD.</li>
-  <li>Kerugian berikutnya: -10 USD.</li>
-  <li>Kerugian berikutnya: -10 USD.</li>
-</ul>
-
-<p>Saldo akhir menjadi 85 USD sebelum memperhitungkan biaya tambahan. Contoh ini menunjukkan bagaimana keputusan tanpa batas risiko dapat menghapus keuntungan sebelumnya dan mengurangi modal.</p>
-
-<p><strong>Contoh 4 - Menganggap Akun Cent Selalu Aman</strong></p>
-<p>Budi memiliki akun Cent dan melihat saldo 1.000 cent. Ia mengira angka tersebut berarti ia bebas membuka transaksi dengan volume besar.</p>
-
-<p>Padahal, nilai risiko tetap dipengaruhi oleh ukuran kontrak, volume, leverage, spread, dan pergerakan harga. Jika salah menghitung risiko, akun Cent pun bisa mengalami kerugian besar.</p>
-
-<p><strong>Contoh 5 - Salah Memasukkan Data Saat Pendaftaran</strong></p>
-<p>Nama pada dokumen identitas Budi berbeda dengan nama yang ia masukkan saat mendaftar. Ketika melakukan verifikasi atau withdrawal, broker meminta klarifikasi dan dokumen tambahan.</p>
-
-<p>Karena itu, isi data dengan benar sejak awal. Jangan menggunakan nama panggilan atau data milik orang lain.</p>
-
-<p><strong>Contoh 6 - Salah Memilih Akun di MT5</strong></p>
-<p>Kamu sedang latihan di akun Demo. Setelah selesai, kamu berpindah ke akun Real tetapi tidak menyadarinya.</p>
-
-<p>Kamu kemudian membuka posisi dengan mengira masih berada di Demo. Transaksi tersebut ternyata menggunakan uang sungguhan.</p>
-
-<p>Untuk menghindarinya, selalu periksa nama broker, nomor akun, dan status Demo atau Real sebelum mengirim order.</p>
+<p><strong>Contoh 5 - Data Pendaftaran Tidak Sesuai</strong></p>
+<p>Nama yang dimasukkan saat pendaftaran berbeda dengan dokumen identitas. Proses verifikasi atau penarikan dapat tertunda karena penyedia layanan perlu melakukan pemeriksaan tambahan. Gunakan data yang benar sejak awal.</p>
 
 <h2>6. PENERAPAN</h2>
 
 <p>Bagaimana cara mempraktikkan materi ini?</p>
+<ol>
+  <li>Pelajari cara memeriksa badan hukum, regulator, dan wilayah layanan suatu penyedia broker.</li>
+  <li>Baca jenis produk, perjanjian, peringatan risiko, dan ketentuan akun.</li>
+  <li>Bandingkan biaya dan spesifikasi XAUUSD, bukan hanya nama atau promosi jenis akun.</li>
+  <li>Jika tersedia, buat akun Demo dan hubungkan ke MT5.</li>
+  <li>Latih cara berpindah akun dan pastikan status Demo atau Real sebelum membuka order.</li>
+  <li>Pelajari proses deposit dan withdrawal tanpa harus langsung mengirim uang.</li>
+  <li>Tulis aturan STOP dan batas risiko yang ingin kamu gunakan dalam latihan.</li>
+</ol>
 
-<p><strong>1. Pelajari Informasi Broker</strong></p>
-<p>Buka situs resmi Juno Markets dan Valetax. Pelajari jenis akun, ketentuan layanan, risiko, minimum deposit, biaya, dan informasi badan hukum yang akan menjadi pihak dalam perjanjian akun kamu.</p>
-
-<p><strong>2. Jika Memutuskan Mendaftar, Gunakan Data yang Benar</strong></p>
-<p>Gunakan data pribadi milik sendiri dan email yang aktif. Jangan menggunakan identitas orang lain.</p>
-
-<p><strong>3. Pahami Proses KYC</strong></p>
-<p>Ikuti instruksi verifikasi hanya melalui Member Area resmi. Pastikan kamu mengetahui dokumen apa saja yang diminta dan bagaimana data pribadi kamu digunakan.</p>
-
-<p><strong>4. Pelajari Jenis Akun</strong></p>
-<ul>
-  <li>Demo untuk latihan.</li>
-  <li>Cent untuk memahami akun dengan denominasi cent, jika tersedia dan sesuai.</li>
-  <li>Standard untuk memahami akun dengan ketentuan kontrak Standard.</li>
-  <li>PRO untuk memahami jenis akun dengan persyaratan tersendiri.</li>
-</ul>
-
-<p><strong>5. Tambahkan Akun Demo ke MT5</strong></p>
-<p>Untuk tahap ini, prioritaskan akun Demo. Pelajari cara menambahkan akun, berpindah akun, dan memastikan akun aktif sebelum membuka order.</p>
-
-<p><strong>6. Buat Aturan STOP Tertulis</strong></p>
-<p>Contoh aturan yang bisa kamu pelajari dan sesuaikan setelah melakukan pengujian:</p>
-<ul>
-  <li>Jika batas keuntungan harian tercapai, berhenti.</li>
-  <li>Jika batas kerugian harian tercapai, berhenti.</li>
-  <li>Batasi jumlah entry sesuai rencana.</li>
-  <li>Jangan membuka posisi hanya untuk membalas kerugian.</li>
-  <li>Catat dan evaluasi transaksi.</li>
-</ul>
-
-<p><strong>7. Jangan Terburu-buru Deposit</strong></p>
-<p>Materi ini berfokus pada pengenalan broker, akun, dan keamanan. Kamu tidak harus melakukan deposit setelah menyelesaikan materi ini.</p>
+<p>Jika suatu saat mempertimbangkan akun Real, lakukan penilaian secara mandiri. Jangan merasa wajib deposit setelah menyelesaikan materi ini.</p>
 
 <h2>7. KESALAHAN UMUM</h2>
 
-<p><strong>1. Menganggap Semua Broker Memiliki Ketentuan yang Sama</strong><br>
-Setiap broker memiliki jenis akun, minimum deposit, leverage, spread, komisi, dan aturan withdrawal yang berbeda.</p>
+<p><strong>1. Memilih Broker Hanya karena Promosi</strong><br>
+Promosi, bonus, atau minimum deposit rendah tidak cukup untuk menilai kualitas layanan. Periksa badan hukum, regulasi, biaya, spesifikasi, dan risiko.</p>
 
-<p><strong>2. Menganggap Akun Cent Pasti Aman</strong><br>
-Akun Cent tetap menggunakan uang sungguhan. Risiko tidak otomatis kecil hanya karena saldo ditampilkan dalam cent.</p>
+<p><strong>2. Menganggap Semua Broker Memiliki Ketentuan yang Sama</strong><br>
+Jenis akun, leverage, spread, komisi, swap, ukuran kontrak, dan aturan penarikan dapat berbeda.</p>
 
-<p><strong>3. Memilih Leverage Tinggi Tanpa Memahami Risikonya</strong><br>
-Leverage dapat memperbesar kemampuan membuka posisi, tetapi juga dapat memperbesar kerugian terhadap modal. Jangan memilih leverage hanya karena ingin membuka volume lebih besar.</p>
+<p><strong>3. Menganggap Akun Cent Pasti Aman</strong><br>
+Denominasi cent tidak menghilangkan risiko. Hitung risiko berdasarkan spesifikasi kontrak dan volume transaksi.</p>
 
-<p><strong>4. Menganggap Minimum Deposit Sama dengan Modal yang Aman</strong><br>
-Minimum deposit hanya syarat pembukaan atau pendanaan akun. Itu bukan rekomendasi jumlah modal yang aman untuk trading.</p>
+<p><strong>4. Memilih Leverage Tinggi Tanpa Memahami Margin</strong><br>
+Leverage memengaruhi kebutuhan margin. Leverage yang lebih besar dapat memungkinkan eksposur lebih besar dengan margin lebih kecil, tetapi tidak mengurangi untung atau rugi untuk volume yang sama.</p>
 
-<p><strong>5. Memberikan Password atau OTP kepada Orang Lain</strong><br>
-Jangan membagikan password trading, password Member Area, kode OTP, atau akses akun kepada siapa pun.</p>
+<p><strong>5. Menganggap Minimum Deposit Sama dengan Modal yang Aman</strong><br>
+Minimum deposit hanya ketentuan pendanaan akun, bukan ukuran modal yang aman atau cocok untuk semua orang.</p>
 
-<p><strong>6. Menyimpan Password Tanpa Perlindungan</strong><br>
-Jangan mencatat password lengkap di tempat yang mudah ditemukan orang lain. Gunakan pengelola password yang aman dan aktifkan perlindungan tambahan jika tersedia.</p>
+<p><strong>6. Memberikan Password atau OTP kepada Orang Lain</strong><br>
+Jangan membagikan password trading, password area anggota, kode OTP, atau akses akun kepada siapa pun.</p>
 
 <p><strong>7. Menganggap Withdrawal Pasti Diproses dalam Waktu Tertentu</strong><br>
-Waktu penarikan bergantung pada pemeriksaan broker, metode pembayaran, dan ketentuan yang berlaku. Jangan menganggap semua penarikan pasti selesai dalam beberapa menit atau 24 jam.</p>
+Waktu penarikan bergantung pada pemeriksaan, metode pembayaran, bank atau penyedia pembayaran, dan ketentuan layanan.</p>
 
-<p><strong>8. Menganggap Akun Compound Pasti Berkembang</strong><br>
-Compound hanya memperbesar modal jika hasil bersih positif dan keuntungan tidak ditarik. Jika mengalami kerugian, modal juga bisa berkurang.</p>
+<p><strong>8. Menganggap Compound Pasti Berkembang</strong><br>
+Compound dapat memperbesar modal ketika hasil bersih positif, tetapi kerugian juga dapat mengurangi modal.</p>
 
 <p><strong>9. Tidak Memeriksa Akun Aktif di MT5</strong><br>
-Salah memilih akun bisa membuat transaksi yang seharusnya dilakukan di Demo justru terkirim ke akun Real.</p>
+Kesalahan memilih akun dapat membuat order Demo terkirim ke akun Real atau sebaliknya.</p>
 
-<p><strong>10. Tidak Memeriksa Legalitas dan Pihak yang Mengelola Akun</strong><br>
-Sebelum mendaftar, periksa nama badan hukum yang menjadi pihak dalam perjanjian, regulator yang mengawasinya, negara tempat entitas tersebut beroperasi, dan apakah layanannya dapat digunakan secara sah di wilayah tempat tinggal kamu.</p>
+<p><strong>10. Menganggap Nama Regulasi Sudah Cukup</strong><br>
+Periksa badan hukum yang tepat, ruang lingkup izin, negara layanan, dan perlindungan yang berlaku untuk akunmu. Jangan menganggap izin dari satu entitas otomatis berlaku untuk seluruh perusahaan dalam satu grup.</p>
 
 <h2>8. TIPS CHOKY PINKY</h2>
 
-<p><strong>Prinsip 1: Satu Identitas, Data yang Konsisten</strong></p>
-<p>Gunakan nama dan informasi pribadi yang benar saat mendaftar. Pastikan data sesuai dengan dokumen identitas dan ketentuan broker. Jangan membuat akun menggunakan identitas orang lain.</p>
+<p><strong>Prinsip 1: Pelajari Sebelum Mendaftar.</strong><br>
+Jangan membuka akun hanya karena mengikuti orang lain. Pahami penyedia layanan, produk, biaya, dan risiko terlebih dahulu.</p>
 
-<p><strong>Prinsip 2: Catat Informasi Akun dengan Aman</strong></p>
-<p>Catat informasi yang diperlukan untuk mengenali akun:</p>
+<p><strong>Prinsip 2: Gunakan Data yang Benar.</strong><br>
+Gunakan identitas sendiri dan pastikan data pendaftaran sesuai dengan dokumen resmi.</p>
+
+<p><strong>Prinsip 3: Catat Informasi Akun dengan Aman.</strong></p>
 <ul>
-  <li>Nama broker.</li>
+  <li>Nama penyedia layanan dan badan hukum.</li>
   <li>Jenis akun: Demo atau Real.</li>
   <li>Nomor akun.</li>
   <li>Nama server.</li>
   <li>Mata uang dasar akun.</li>
 </ul>
+<p>Jangan menulis password lengkap di catatan yang mudah ditemukan. Gunakan pengelola password yang aman.</p>
 
-<p>Jangan menulis password lengkap di catatan yang bisa dibaca orang lain. Simpan password di tempat yang aman.</p>
+<p><strong>Prinsip 4: Periksa Spesifikasi Sebelum Transaksi.</strong><br>
+Jangan menganggap nilai 0.01 Lot, leverage, atau ukuran kontrak selalu sama di semua akun. Periksa spesifikasi simbol XAUUSD di MT5.</p>
 
-<p><strong>Prinsip 3: Pahami Ketentuan Sebelum Deposit</strong></p>
-<p>Jangan hanya melihat promosi atau minimum deposit. Periksa juga spread, komisi, swap, spesifikasi kontrak, aturan withdrawal, dan risiko produk yang ditawarkan.</p>
+<p><strong>Prinsip 5: Jangan Terburu-buru Compound.</strong><br>
+Pastikan strategi sudah diuji, manajemen risiko dipahami, dan hasilnya dievaluasi. Compound bukan cara untuk menjamin pertumbuhan modal.</p>
 
-<p><strong>Prinsip 4: Jangan Menganggap Dua Broker Menghilangkan Risiko</strong></p>
-<p>Menggunakan dua broker tidak otomatis membuat modal lebih aman. Setiap broker memiliki risiko operasional, risiko pihak lawan, dan ketentuan layanan masing-masing.</p>
-
-<p><strong>Prinsip 5: Jangan Terburu-buru Compound</strong></p>
-<p>Pastikan strategi sudah diuji, manajemen risiko dipahami, dan hasilnya dievaluasi. Jangan mengejar pertumbuhan modal dengan memaksakan target keuntungan harian.</p>
-
-<p><strong>Prinsip 6: Deposit Hanya Jika Sudah Siap</strong></p>
-<p>Jangan deposit hanya karena melihat orang lain sudah trading. Pastikan kamu memahami risiko dan hanya menggunakan dana yang sanggup kamu tanggung jika hilang.</p>
+<p><strong>Prinsip 6: Lindungi Dana Pribadi.</strong><br>
+Jangan menggunakan uang kebutuhan pokok, dana darurat, atau uang pinjaman untuk trading. Kamu bisa kehilangan sebagian atau seluruh dana yang digunakan.</p>
 
 <h2>9. RANGKUMAN</h2>
-
 <ul>
-  <li>Broker menyediakan layanan untuk menghubungkan trader dengan instrumen keuangan melalui platform trading.</li>
-  <li>MT5 adalah platform trading, sedangkan akun dan pelaksanaan transaksi mengikuti ketentuan broker.</li>
+  <li>Broker menyediakan layanan untuk mengakses instrumen keuangan melalui platform trading.</li>
+  <li>MT5 adalah platform; akun, kuotasi, spesifikasi, dan pelaksanaan transaksi mengikuti penyedia layanan.</li>
   <li>Akun Demo menggunakan dana virtual untuk latihan.</li>
-  <li>Akun Cent menggunakan denominasi cent jika jenis akun tersebut tersedia.</li>
-  <li>Akun Standard dan PRO memiliki ketentuan yang berbeda.</li>
-  <li>Dalam metode Choky Pinky, Juno digunakan sebagai akun Jembatan dan Valetax digunakan untuk menerapkan aturan Compound. Ini adalah pilihan metode, bukan jaminan keamanan atau keuntungan.</li>
-  <li>Selalu periksa jenis akun, minimum deposit, leverage, spread, komisi, dan spesifikasi kontrak.</li>
-  <li>Gunakan data pribadi yang benar dan lakukan KYC melalui saluran resmi.</li>
-  <li>MT5 dapat menyimpan beberapa akun, tetapi pastikan akun yang aktif sebelum mengirim order.</li>
-  <li>Deposit dan withdrawal mengikuti ketentuan broker serta metode pembayaran yang tersedia.</li>
+  <li>Akun Real menggunakan dana sungguhan dan memiliki risiko kehilangan dana.</li>
+  <li>Akun Cent, Standard, Pro, ECN, dan jenis lain dapat memiliki ketentuan berbeda.</li>
+  <li>Nama akun atau istilah pemasaran tidak menjamin keamanan maupun kualitas eksekusi.</li>
+  <li>Periksa badan hukum, regulator, wilayah layanan, biaya, spesifikasi kontrak, dan aturan withdrawal.</li>
+  <li>Gunakan data pribadi yang benar dan lakukan verifikasi melalui saluran resmi.</li>
+  <li>Pastikan akun Demo atau Real yang aktif sebelum mengirim order.</li>
+  <li>Minimum deposit bukan rekomendasi modal yang aman.</li>
+  <li>Compound tidak menjamin pertumbuhan modal.</li>
   <li>Jangan menggunakan uang pinjaman atau uang kebutuhan pokok untuk trading.</li>
-  <li>Aturan STOP membantu mengendalikan aktivitas trading, tetapi tidak menjamin profit.</li>
-  <li>Jangan terburu-buru deposit atau compound sebelum memahami risiko.</li>
 </ul>
 
 <h3>TUGAS HARI INI</h3>
-
 <ol>
-  <li>Pelajari informasi resmi Juno Markets dan Valetax.</li>
-  <li>Bandingkan jenis akun dan ketentuan masing-masing broker.</li>
-  <li>Pelajari proses pendaftaran dan KYC melalui situs resmi.</li>
-  <li>Jika sudah siap mendaftar, gunakan data pribadi yang benar.</li>
-  <li>Buat akun Demo jika tersedia.</li>
-  <li>Tambahkan akun Demo ke MT5 dan pelajari cara berpindah akun.</li>
-  <li>Catat nama broker, nomor akun, jenis akun, dan server dengan aman.</li>
-  <li>Tulis aturan STOP dan batas risiko yang ingin kamu pelajari.</li>
+  <li>Pelajari cara memeriksa badan hukum dan regulator penyedia broker.</li>
+  <li>Baca jenis akun, dokumen risiko, biaya, dan spesifikasi XAUUSD.</li>
+  <li>Jika tersedia, buat akun Demo dan hubungkan ke MT5.</li>
+  <li>Latih cara berpindah akun dan memeriksa status Demo atau Real.</li>
+  <li>Catat nomor akun dan server dengan aman tanpa menuliskan password secara terbuka.</li>
+  <li>Tulis aturan STOP dan batas risiko untuk latihan.</li>
 </ol>
 
-<p><strong>Jangan deposit dulu hanya karena sudah berhasil membuat akun.</strong> Fokus memahami cara kerja broker, jenis akun, keamanan data, dan risiko transaksi.</p>
+<p><strong>Jangan deposit hanya karena sudah berhasil membuat akun.</strong> Fokus memahami cara kerja broker, jenis akun, keamanan data, dan risiko transaksi.</p>
 
-<p>Tujuan materi ini bukan mengajak kamu segera membuka akun Real. Tujuannya adalah membuat kamu memahami apa yang sedang kamu gunakan, siapa yang menyediakan layanan tersebut, bagaimana dana kamu dikelola, dan risiko apa saja yang harus kamu pahami sebelum mengambil keputusan.</p>
+<p>Tujuan materi ini bukan mengajak kamu menggunakan broker tertentu atau segera membuka akun Real. Tujuannya adalah membantu kamu memahami layanan yang digunakan dan membuat keputusan secara lebih sadar.</p>
 `
 },
-    {
+{
   title: "Apa Itu XAUUSD, Lot, Leverage, Spread, dan Swap",
   content: `
     <h2>1. PENGERTIAN</h2>
@@ -1028,8 +791,8 @@ Sebelum mendaftar, periksa nama badan hukum yang menjadi pihak dalam perjanjian,
     <p><strong>Perkiraan perubahan profit/loss = perubahan harga × ukuran kontrak × volume Lot.</strong></p>
     <p>Rumus ini merupakan gambaran sederhana. Hasil akhir juga dapat dipengaruhi oleh mata uang akun, komisi, spread, swap, dan ketentuan perhitungan broker.</p>
 
-    <p><strong>Contoh pada Valetax Standard/PRO:</strong></p>
-    <p>Spesifikasi XAUUSD Standard dan PRO yang dipublikasikan Valetax mencantumkan ukuran kontrak 100 per Lot.</p>
+    <p><strong>Contoh simulasi berdasarkan ukuran kontrak hipotetis:</strong></p>
+    <p>Misalnya, suatu akun memiliki ukuran kontrak XAUUSD sebesar 100 unit per Lot. Angka ini hanya contoh untuk menjelaskan cara kerja perhitungan, bukan spesifikasi universal atau ketentuan semua akun.</p>
     <ul>
       <li>0.01 Lot = 1 unit kontrak.</li>
       <li>0.02 Lot = 2 unit kontrak.</li>
@@ -1038,38 +801,29 @@ Sebelum mendaftar, periksa nama badan hukum yang menjadi pihak dalam perjanjian,
       <li>0.50 Lot = 50 unit kontrak.</li>
       <li>1.00 Lot = 100 unit kontrak.</li>
     </ul>
-    <p>Dengan spesifikasi tersebut, jika harga bergerak 1.00 Dolar:</p>
+    <p>Dengan asumsi ukuran kontrak tersebut, perubahan harga 1.00 Dolar akan menghasilkan perubahan kotor sekitar:</p>
     <ul>
-      <li>0.01 Lot: perubahan sekitar 1 Dolar.</li>
-      <li>0.02 Lot: perubahan sekitar 2 Dolar.</li>
-      <li>0.05 Lot: perubahan sekitar 5 Dolar.</li>
-      <li>0.10 Lot: perubahan sekitar 10 Dolar.</li>
-      <li>0.50 Lot: perubahan sekitar 50 Dolar.</li>
-      <li>1.00 Lot: perubahan sekitar 100 Dolar.</li>
+      <li>0.01 Lot: 1 Dolar.</li>
+      <li>0.02 Lot: 2 Dolar.</li>
+      <li>0.05 Lot: 5 Dolar.</li>
+      <li>0.10 Lot: 10 Dolar.</li>
+      <li>0.50 Lot: 50 Dolar.</li>
+      <li>1.00 Lot: 100 Dolar.</li>
     </ul>
-    <p>Angka tersebut adalah ilustrasi berdasarkan ukuran kontrak 100, sebelum biaya transaksi dan penyesuaian lainnya. Jangan menerapkan tabel ini ke akun Cent atau broker lain.</p>
+    <p>Perhitungan tersebut hanya ilustrasi sebelum spread, komisi, swap, slippage, dan konversi mata uang akun. Jika ukuran kontrak akunmu berbeda, hasilnya juga berbeda.</p>
 
-    <p><strong>Perhatian untuk akun Cent:</strong></p>
-    <p>Valetax mencantumkan ukuran kontrak XAUUSD Cent sebesar 1, sedangkan XAUUSD Standard dan PRO sebesar 100. Artinya, nilai pergerakan harga untuk volume Lot yang sama bisa berbeda sangat jauh.</p>
-    <p>Untuk Juno Cent, jangan menggunakan perhitungan di atas sebelum memeriksa spesifikasi XAUUSD pada akun Juno yang kamu gunakan.</p>
+    <p><strong>Bagaimana jika ukuran kontraknya lebih kecil?</strong></p>
+    <p>Misalnya suatu akun memiliki ukuran kontrak hipotetis sebesar 1 unit per Lot. Dengan volume 0.01 Lot dan perubahan harga 1.00 Dolar, perubahan kotor secara sederhana sekitar 0.01 Dolar. Contoh ini hanya untuk menunjukkan bahwa ukuran kontrak yang berbeda menghasilkan nilai transaksi yang berbeda. Jangan menganggap semua akun Cent menggunakan ukuran kontrak yang sama.</p>
 
     <p><strong>Aturan Lot Choky Pinky:</strong></p>
-    <p>Di Juno Jembatan:</p>
     <ul>
-      <li>Gunakan 0.01 Lot sebagai volume latihan hanya jika sesuai dengan spesifikasi dan batas risiko akun.</li>
-      <li>Tujuan latihan adalah memahami transaksi dan mengendalikan emosi, bukan mengejar profit besar.</li>
+      <li>Jangan menganggap 0.01 Lot selalu menjadi volume yang aman.</li>
+      <li>Hitung volume berdasarkan batas risiko uang, jarak Stop Loss, tick value, contract size, dan biaya.</li>
       <li>Jangan menaikkan Lot hanya karena beberapa transaksi sebelumnya menghasilkan profit.</li>
+      <li>Gunakan spesifikasi akun yang benar-benar sedang kamu pakai, bukan tabel dari akun atau penyedia layanan lain.</li>
     </ul>
 
-    <p>Di Valetax Compound:</p>
-    <ul>
-      <li>0.01 Lot dapat dijadikan contoh volume awal pada akun Standard, tetapi tetap harus dihitung berdasarkan Stop Loss dan risiko uang.</li>
-      <li>Modal 100 Dolar tidak otomatis membuat 0.01 Lot aman.</li>
-      <li>Modal 200 Dolar tidak otomatis berarti kamu harus menggunakan 0.02 Lot.</li>
-      <li>Volume harus disesuaikan dengan risiko yang sanggup kamu terima.</li>
-    </ul>
-
-    <p><strong>Ingat:</strong> Lot yang tepat bukan ditentukan hanya dari jumlah modal. Kamu harus mempertimbangkan jarak Stop Loss, nilai pergerakan harga, dan batas risiko transaksi.</p>
+    <p><strong>Ingat:</strong> Lot yang tepat bukan ditentukan hanya dari jumlah modal. Kamu harus mempertimbangkan jarak Stop Loss, nilai pergerakan harga, spesifikasi kontrak, dan batas risiko transaksi.</p>
 
     <h3>Bagian C: LEVERAGE Secara Mendalam</h3>
 
@@ -1093,8 +847,6 @@ Sebelum mendaftar, periksa nama badan hukum yang menjadi pihak dalam perjanjian,
     <h3>Bagian D: SPREAD Secara Mendalam</h3>
 
     <p>Spread XAUUSD bisa berbeda di setiap broker, jenis akun, dan kondisi pasar. Spread juga dapat berubah mengikuti likuiditas dan volatilitas.</p>
-
-    <p>Valetax mempublikasikan rata-rata Spread dalam satuan poin untuk setiap jenis simbol dan akun. Angka tersebut bukan jaminan Spread tetap pada setiap waktu.</p>
 
     <p><strong>Contoh perhitungan Spread pada kontrak Standard:</strong></p>
     <p>Misalnya:</p>
@@ -1142,8 +894,8 @@ Sebelum mendaftar, periksa nama badan hukum yang menjadi pihak dalam perjanjian,
 
     <p><strong>Aturan Choky Pinky:</strong></p>
     <ul>
-      <li>Di Juno Jembatan, pelajari cara membaca Swap melalui akun demo terlebih dahulu.</li>
-      <li>Di Valetax Compound, biasakan menutup posisi sebelum tidur jika strategi yang digunakan memang strategi harian.</li>
+      <li>Pelajari nilai Swap pada akun Demo dan periksa spesifikasi simbol yang digunakan.</li>
+      <li>Jika strategi yang digunakan adalah strategi harian, masukkan jadwal rollover ke dalam rencana pengelolaan posisi.</li>
       <li>Jangan menutup posisi secara terburu-buru hanya karena takut Swap. Keputusan harus tetap mengikuti rencana trading dan manajemen risiko.</li>
     </ul>
 
@@ -1152,7 +904,7 @@ Sebelum mendaftar, periksa nama badan hukum yang menjadi pihak dalam perjanjian,
     <p><strong>Semua angka berikut adalah simulasi untuk belajar, bukan janji profit.</strong></p>
 
     <p><strong>Contoh 1 - Perhitungan Lot 0.01:</strong></p>
-    <p>Misalnya kamu menggunakan Valetax Standard dengan ukuran kontrak XAUUSD 100.</p>
+    <p>Misalnya suatu akun memiliki ukuran kontrak XAUUSD hipotetis sebesar 100 unit per Lot.</p>
     <ul>
       <li>Volume: 0.01 Lot.</li>
       <li>Harga BUY: 2650.00.</li>
@@ -1162,7 +914,7 @@ Sebelum mendaftar, periksa nama badan hukum yang menjadi pihak dalam perjanjian,
     <p>Hasil bersih masih harus memperhitungkan Spread, komisi jika ada, Swap jika terkena, dan biaya lainnya.</p>
 
     <p><strong>Contoh 2 - Lot Terlalu Besar:</strong></p>
-    <p>Misalnya kamu menggunakan Valetax Standard dengan ukuran kontrak 100.</p>
+    <p>Misalnya suatu akun memiliki ukuran kontrak XAUUSD hipotetis sebesar 100 unit per Lot.</p>
     <ul>
       <li>Volume: 1.00 Lot.</li>
       <li>Harga bergerak melawan posisi sebesar 1.00 Dolar.</li>
@@ -1171,14 +923,9 @@ Sebelum mendaftar, periksa nama badan hukum yang menjadi pihak dalam perjanjian,
     <p>Jika modal hanya 100 Dolar, kerugian tersebut dapat menghabiskan seluruh modal sebelum biaya lainnya. Bahkan posisi dapat terkena Stop Out lebih dahulu karena margin tidak mencukupi.</p>
     <p>Inilah alasan mengapa kamu harus menghitung risiko sebelum membuka transaksi.</p>
 
-    <p><strong>Contoh 3 - Perbedaan Akun Cent dan Standard:</strong></p>
-    <p>Valetax mencantumkan ukuran kontrak XAUUSD Cent sebesar 1 dan Standard sebesar 100.</p>
-    <p>Dengan volume 0.01 Lot dan pergerakan harga 1.00 Dolar:</p>
-    <ul>
-      <li>Akun Cent: perubahan kotor sekitar 0.01 Dolar.</li>
-      <li>Akun Standard: perubahan kotor sekitar 1 Dolar.</li>
-    </ul>
-    <p>Ini adalah ilustrasi berdasarkan spesifikasi kontrak yang dipublikasikan. Pastikan simbol yang kamu gunakan benar karena nama simbol akun Cent dapat berbeda.</p>
+    <p><strong>Contoh 3 - Perbedaan Ukuran Kontrak:</strong></p>
+    <p>Misalnya akun A memiliki ukuran kontrak 1 unit per Lot dan akun B memiliki ukuran kontrak 100 unit per Lot. Dengan volume 0.01 Lot dan perubahan harga 1.00 Dolar, perubahan kotor secara sederhana masing-masing sekitar 0.01 Dolar dan 1 Dolar.</p>
+    <p>Ini hanya simulasi untuk menunjukkan dampak perbedaan ukuran kontrak. Jangan menyimpulkan bahwa jenis akun tertentu selalu memiliki ukuran kontrak tersebut. Periksa spesifikasi simbol pada akunmu.</p>
 
     <p><strong>Contoh 4 - Spread:</strong></p>
     <p>Misalnya kamu membuka BUY dengan Ask 2650.20 dan Bid 2650.00.</p>
@@ -1187,7 +934,7 @@ Sebelum mendaftar, periksa nama badan hukum yang menjadi pihak dalam perjanjian,
 
     <p><strong>Contoh 5 - Swap:</strong></p>
     <p>Kamu membuka posisi BUY dan membiarkannya melewati rollover. Jika ketentuan broker mengenakan Swap negatif sebesar 0.50 Dolar untuk posisi tersebut, maka hasil akun akan disesuaikan sebesar nilai itu.</p>
-    <p>Angka 0.50 Dolar hanya contoh simulasi, bukan tarif Swap tetap dari Juno atau Valetax.</p>
+    <p>Angka 0.50 Dolar hanya contoh simulasi, bukan tarif Swap tetap dari broker mana pun.</p>
 
     <p><strong>Contoh 6 - Leverage:</strong></p>
     <p>Misalnya nilai transaksi yang harus dijaminkan adalah 10.000 Dolar.</p>
@@ -1201,7 +948,7 @@ Sebelum mendaftar, periksa nama badan hukum yang menjadi pihak dalam perjanjian,
 
     <p>Bagaimana cara kamu mempraktikkan materi ini hari ini?</p>
 
-    <p><strong>1. Buka MT5 di akun Demo Juno.</strong></p>
+    <p><strong>1. Buka MT5 di akun Demo yang kamu gunakan.</strong></p>
     <p>Pilih simbol XAUUSD. Lihat harga Ask dan Bid. Hitung selisihnya dan catat Spread yang sedang berlaku.</p>
 
     <p><strong>2. Periksa spesifikasi XAUUSD.</strong></p>
@@ -1215,7 +962,7 @@ Sebelum mendaftar, periksa nama badan hukum yang menjadi pihak dalam perjanjian,
       <li>Spread.</li>
       <li>Swap Long dan Swap Short.</li>
     </ul>
-    <p>Catat spesifikasi akun Juno dan Valetax secara terpisah. Jangan menyamakan keduanya.</p>
+    <p>Catat spesifikasi setiap akun secara terpisah. Jangan menganggap dua akun memiliki ketentuan yang sama.</p>
 
     <p><strong>3. Latihan menghitung Lot.</strong></p>
     <p>Gunakan spesifikasi kontrak dari akun Demo kamu. Coba hitung berapa perkiraan untung atau rugi jika harga bergerak 1.00 Dolar pada volume 0.01 Lot.</p>
@@ -1236,7 +983,7 @@ Sebelum mendaftar, periksa nama badan hukum yang menjadi pihak dalam perjanjian,
       <li>Jangan menaikkan Lot hanya karena baru mendapatkan profit.</li>
     </ul>
 
-    <p><strong>7. Jangan terburu-buru menggunakan Valetax Compound.</strong></p>
+    <p><strong>7. Jangan terburu-buru menggunakan akun Real.</strong></p>
     <p>Hari ini fokus pada latihan Demo dan memahami spesifikasi akun. Jangan menggunakan akun real untuk mencoba perhitungan yang belum kamu pahami.</p>
 
     <h2>7. KESALAHAN UMUM</h2>
@@ -1277,7 +1024,7 @@ Sebelum mendaftar, periksa nama badan hukum yang menjadi pihak dalam perjanjian,
     <p>Jika kamu memilih strategi harian, biasakan menyelesaikan transaksi sesuai rencana sebelum beristirahat. Jangan membawa posisi hanya karena berharap harga pasti kembali.</p>
 
     <p><strong>Prinsip 5: Periksa Spesifikasi Sebelum Trading.</strong></p>
-    <p>Juno Cent, Valetax Cent, Valetax Standard, dan Valetax PRO dapat memiliki ketentuan berbeda. Jangan menggunakan satu tabel perhitungan untuk semua akun.</p>
+    <p>Akun Cent, Standard, Pro, ECN, atau jenis lainnya dapat memiliki ketentuan berbeda. Jangan menggunakan satu tabel perhitungan untuk semua akun.</p>
 
     <h2>9. RANGKUMAN</h2>
 
@@ -1461,8 +1208,7 @@ Sebelum mendaftar, periksa nama badan hukum yang menjadi pihak dalam perjanjian,
     </ul>
     <p>Jarak harga menuju Stop Loss adalah 2.00 Dolar. Jarak harga menuju Take Profit juga 2.00 Dolar.</p>
     <p>Perbandingan jarak risiko dan target harga adalah 1:1, sebelum memperhitungkan biaya dan perbedaan eksekusi.</p>
-
-    <h3>Bagian C: Cara Memasang Stop Loss dan Take Profit</h3>
+        <h3>Bagian C: Cara Memasang Stop Loss dan Take Profit</h3>
 
     <p>Ada dua cara memasang Stop Loss dan Take Profit.</p>
 
@@ -1529,24 +1275,24 @@ Sebelum mendaftar, periksa nama badan hukum yang menjadi pihak dalam perjanjian,
 
     <p><strong>Aturan Close Manual Choky Pinky:</strong></p>
     <ul>
-      <li>Di Juno Jembatan: Close Manual boleh digunakan untuk latihan memahami pengelolaan posisi.</li>
-      <li>Di Valetax Compound: Close Manual dapat dilakukan jika ada alasan yang sesuai dengan rencana trading, misalnya sudah waktunya berhenti, kondisi pasar berubah, atau batas risiko harus dijaga.</li>
+      <li>Di akun Demo: Close Manual boleh digunakan untuk latihan memahami pengelolaan posisi.</li>
+      <li>Di akun Real: Close Manual hanya dilakukan jika ada alasan yang sesuai dengan rencana trading, misalnya kondisi pasar berubah atau batas risiko harus dijaga.</li>
       <li>Jangan Close Manual hanya karena panik melihat pergerakan harga kecil.</li>
     </ul>
 
-    <h3>Bagian E: Perbedaan Penggunaan Stop Loss di Juno Jembatan dan Valetax Compound</h3>
+    <h3>Bagian E: Menyesuaikan Stop Loss dengan Rencana dan Risiko</h3>
 
-    <p><strong>Di Juno Jembatan:</strong></p>
+    <p><strong>Dalam latihan di akun Demo:</strong></p>
     <p>Tujuan akun ini dalam metode belajar Choky Pinky adalah latihan memahami transaksi dan mengendalikan emosi.</p>
     <p>Jarak Stop Loss dapat disesuaikan dengan latihan dan kondisi analisa. Contohnya, jarak harga 5.00 Dolar. Namun, jarak yang lebih besar berarti potensi kerugian uang juga dapat lebih besar jika volume tidak disesuaikan.</p>
     <p>Jangan menggunakan jarak Stop Loss besar hanya karena ingin memberi ruang lebih luas kepada harga.</p>
 
-    <p><strong>Di Valetax Compound:</strong></p>
+    <p><strong>Jika suatu saat menggunakan akun Real:</strong></p>
     <p>Metode latihan Choky Pinky menggunakan aturan STOP setelah target atau batas kerugian tercapai.</p>
     <p>Contoh jarak harga 2.00 Dolar dapat digunakan sebagai simulasi latihan, tetapi bukan angka wajib untuk semua kondisi market.</p>
     <p>Jarak Stop Loss harus mempertimbangkan analisa, volatilitas, ukuran kontrak, volume, dan kemampuan risiko akun.</p>
 
-    <p><strong>Contoh aturan latihan Valetax Compound:</strong></p>
+    <p><strong>Contoh aturan latihan:</strong></p>
     <ul>
       <li>Modal simulasi: 100 Dolar.</li>
       <li>Volume contoh: 0.01 Lot.</li>
@@ -1602,7 +1348,7 @@ Sebelum mendaftar, periksa nama badan hukum yang menjadi pihak dalam perjanjian,
     <p>Kesempatan profit yang sebelumnya ada bisa hilang dan posisi bahkan dapat berubah menjadi rugi.</p>
     <p>Take Profit atau aturan keluar manual dapat membantu kamu menjalankan rencana. Namun, jangan menganggap semua strategi harus selalu menggunakan Take Profit dengan jarak yang sama.</p>
 
-    <p><strong>Contoh 5 - Juno Jembatan:</strong></p>
+    <p><strong>Contoh 5 - Simulasi Akun dengan Denominasi Cent:</strong></p>
     <ul>
       <li>Modal simulasi: 10 Dolar atau 1000 Cent.</li>
       <li>Volume contoh: 0.01 Lot.</li>
@@ -1611,7 +1357,7 @@ Sebelum mendaftar, periksa nama badan hukum yang menjadi pihak dalam perjanjian,
       <li>Take Profit: 2655.00.</li>
     </ul>
     <p>Jarak harga ke Stop Loss dan Take Profit masing-masing adalah 5.00 Dolar.</p>
-    <p>Perhitungan uang harus mengikuti spesifikasi XAUUSD pada akun Juno Cent. Jangan menganggap jarak 5.00 Dolar otomatis sama dengan kerugian atau keuntungan 5 Dolar.</p>
+    <p>Perhitungan uang harus mengikuti spesifikasi XAUUSD pada akun yang digunakan. Jangan menganggap jarak 5.00 Dolar otomatis sama dengan kerugian atau keuntungan 5 Dolar.</p>
 
     <p><strong>Contoh 6 - Close Manual:</strong></p>
     <ul>
@@ -1627,7 +1373,7 @@ Sebelum mendaftar, periksa nama badan hukum yang menjadi pihak dalam perjanjian,
     <p>Bagaimana cara kamu mempraktikkan materi ini hari ini?</p>
 
     <p><strong>1. Latihan di Demo terlebih dahulu.</strong></p>
-    <p>Di akun Demo Juno, lakukan latihan berikut:</p>
+    <p>Di akun Demo yang kamu gunakan, lakukan latihan berikut:</p>
     <ul>
       <li>Buka posisi BUY dengan volume minimum yang tersedia.</li>
       <li>Pasang Stop Loss dan Take Profit.</li>
@@ -1653,7 +1399,7 @@ Sebelum mendaftar, periksa nama badan hukum yang menjadi pihak dalam perjanjian,
       <li>Catat hasil transaksi dan lakukan evaluasi.</li>
     </ul>
 
-    <p><strong>5. Jangan terburu-buru menggunakan Valetax Compound.</strong></p>
+    <p><strong>5. Jangan terburu-buru menggunakan akun Real.</strong></p>
     <p>Hari ini fokus latihan di Demo dan memahami cara kerja SL, TP, serta Close Manual. Jangan menggunakan akun real hanya karena sudah hafal tombol BUY dan SELL.</p>
 
     <h2>7. KESALAHAN UMUM</h2>
@@ -1712,7 +1458,7 @@ Sebelum mendaftar, periksa nama badan hukum yang menjadi pihak dalam perjanjian,
       <li>Setiap posisi harus memiliki rencana risiko dan rencana keluar.</li>
       <li>Stop Loss tidak menjamin eksekusi tepat di harga yang ditentukan.</li>
       <li>Jarak harga 2.00 Dolar tidak otomatis berarti kerugian atau keuntungan uang sebesar 2 Dolar.</li>
-      <li>Di Juno Jembatan dan Valetax Compound, perhitungan risiko harus mengikuti spesifikasi akun masing-masing.</li>
+      <li>Pada setiap akun, perhitungan risiko harus mengikuti spesifikasi akun masing-masing.</li>
       <li>Jangan memperlebar Stop Loss hanya karena takut mengalami kerugian.</li>
       <li>Setelah transaksi selesai, catat hasilnya dan lakukan evaluasi.</li>
     </ul>
@@ -1722,8 +1468,7 @@ Sebelum mendaftar, periksa nama badan hukum yang menjadi pihak dalam perjanjian,
     <p>Tujuan kita bukan memenangkan setiap transaksi. Tujuan kita adalah membangun kebiasaan trading yang disiplin dan memiliki pengelolaan risiko yang jelas.</p>
   `
 },
-    
-{
+    {
   title: "Cara Baca Candle, Timeframe, dan Setting Chart yang Benar untuk XAUUSD",
   content: `
     <h2>1. PENGERTIAN</h2>
@@ -1874,13 +1619,13 @@ Sebelum mendaftar, periksa nama badan hukum yang menjadi pihak dalam perjanjian,
 
     <p><strong>Aturan Timeframe di Choky Pinky:</strong></p>
 
-    <p><strong>Untuk Valetax Compound:</strong></p>
+    <p><strong>Untuk latihan mencari peluang entry:</strong></p>
     <ul>
       <li>Timeframe utama untuk latihan mencari entry: M15.</li>
       <li>Timeframe untuk melihat gambaran lebih besar: H1.</li>
     </ul>
 
-    <p><strong>Untuk Juno Jembatan:</strong></p>
+    <p><strong>Untuk mengamati pergerakan yang lebih besar:</strong></p>
     <ul>
       <li>Gunakan H1 untuk mengamati kondisi pergerakan yang lebih besar.</li>
       <li>Gunakan M15 untuk latihan mencari peluang entry.</li>
@@ -1901,7 +1646,7 @@ Sebelum mendaftar, periksa nama badan hukum yang menjadi pihak dalam perjanjian,
     <p>Karena pergerakan pada M1 dan M5 lebih cepat berubah. Bagi pemula, kondisi ini bisa membuat keputusan menjadi terburu-buru dan meningkatkan godaan untuk terlalu sering entry.</p>
     <p>Namun, bukan berarti M1 dan M5 selalu buruk atau pasti menyebabkan kerugian. Pemilihan Timeframe harus disesuaikan dengan strategi, pengalaman, dan kemampuan mengelola risiko.</p>
 
-    <h3>Bagian C: Setting Chart yang Benar</h3>
+        <h3>Bagian C: Setting Chart yang Benar</h3>
 
     <p>Ini adalah pengaturan chart yang digunakan dalam latihan Choky Pinky. Tujuannya adalah membuat tampilan sederhana dan nyaman dibaca.</p>
 
@@ -2020,7 +1765,7 @@ Sebelum mendaftar, periksa nama badan hukum yang menjadi pihak dalam perjanjian,
     <p>Jika menemukan kondisi yang sesuai dengan aturan latihan, tulis rencana entry, alasan entry, titik Stop Loss, Take Profit, dan risiko uang yang mungkin terjadi.</p>
     <p>Jangan menggunakan lot 0.01 atau jarak SL/TP tertentu secara otomatis tanpa memeriksa spesifikasi kontrak dan menghitung risikonya terlebih dahulu.</p>
 
-    <p><strong>5. Jangan Trading di Valetax Compound Dulu.</strong></p>
+    <p><strong>5. Jangan Terburu-buru Menggunakan Akun Real.</strong></p>
     <p>Untuk tahap ini, fokus pada latihan membaca Candle dan Timeframe di akun Demo. Jangan terburu-buru menggunakan akun Real sebelum memahami risiko dan mampu menjalankan rencana trading secara konsisten.</p>
 
     <h2>7. KESALAHAN UMUM</h2>
