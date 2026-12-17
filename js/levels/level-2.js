@@ -1140,7 +1140,992 @@ export default {
 
     <p><strong>Ingat:</strong> Pending Order bukan alat untuk memastikan profit. Pending Order adalah alat untuk menjalankan rencana entry dengan lebih teratur. Yang paling penting bukan seberapa sering order terpicu, tetapi seberapa baik kamu merencanakan dan mengelola risikonya.</p>
   `
+},
+    
+{
+  title: "Manajemen Risiko, Cara Hitung Lot, dan Aturan 1 Entry 1 Hari",
+  content: `
+    <h2>1. PENGERTIAN</h2>
+
+    <p>Di Materi 1 sampai 4, kamu sudah belajar cara melihat lantai, atap, arah, tanda, dan cara memesan entry. Di Materi 5 ini, kamu belajar cara menjaga modalmu supaya tidak habis.</p>
+
+    <p>Manajemen Risiko itu seperti sabuk pengaman di mobil. Sabuk pengaman tidak membuatmu sampai lebih cepat. Tapi sabuk pengaman membantu mengurangi risiko cedera kalau terjadi kecelakaan. Manajemen Risiko juga begitu. Tidak membuatmu profit lebih cepat, tetapi membantu membatasi kerugian ketika kamu terkena SL.</p>
+
+    <p>Ada tiga kata yang harus kamu hafal.</p>
+
+    <p><strong>Risiko:</strong> Berapa banyak uang yang bersedia kamu tanggung jika posisi terkena SL. Di wadah belajar ini, kita menggunakan contoh risiko maksimal sebesar 5 Dolar per entry. Namun, angka ini adalah aturan latihan, bukan ukuran risiko yang pasti aman untuk semua modal.</p>
+
+    <p><strong>Lot:</strong> Ukuran posisi yang kamu gunakan. Semakin besar Lot, semakin besar potensi profit dan semakin besar pula potensi loss untuk pergerakan harga yang sama. Untuk pemula di Level 2, kita berlatih menggunakan Lot 0.01 terlebih dahulu.</p>
+
+    <p><strong>Compound:</strong> Profit yang tidak ditarik, tetapi dibiarkan menambah saldo akun untuk aktivitas trading berikutnya. Compound dapat membantu pertumbuhan modal jika hasil trading bersih positif. Namun, jika mengalami kerugian, modal juga bisa berkurang.</p>
+
+    <p>Menurut Choky Pinky, trader yang bertahan lama bukan hanya trader yang pintar membaca chart, tetapi juga trader yang disiplin menjaga risiko. Membaca chart bisa terus dipelajari, sedangkan disiplin menjaga risiko membutuhkan latihan dan evaluasi secara berkelanjutan.</p>
+
+    <h2>2. FUNGSI</h2>
+
+    <p>Kenapa Manajemen Risiko itu penting?</p>
+
+    <p><strong>Pertama, supaya satu SL tidak menghabiskan modalmu.</strong></p>
+    <p>Banyak pemula mengalami kerugian besar karena menggunakan Lot terlalu besar atau tidak memiliki batas kerugian yang jelas. Contohnya, modal 100 Dolar dengan risiko 50 Dolar dalam satu entry berarti kamu mempertaruhkan setengah modal hanya dalam satu posisi.</p>
+
+    <p>Dengan menentukan risiko sebelum entry dan memasang SL, kamu bisa memperkirakan kerugian yang mungkin terjadi. Namun, ingat bahwa SL tidak selalu menjamin posisi ditutup tepat di harga yang ditentukan. Slippage dan kondisi market dapat membuat hasil aktual berbeda.</p>
+
+    <p><strong>Kedua, supaya kamu tidak balas dendam setelah loss.</strong></p>
+    <p>Banyak pemula setelah kena SL langsung entry lagi dengan Lot lebih besar untuk mengembalikan kerugian. Ini disebut revenge trading atau trading balas dendam.</p>
+
+    <p>Dengan aturan 1 entry 1 hari, kamu melatih diri untuk berhenti setelah posisi selesai. Kalau sudah kena SL, evaluasi dan lanjutkan latihan pada hari berikutnya.</p>
+
+    <p><strong>Ketiga, supaya compound bisa berjalan dengan terukur.</strong></p>
+    <p>Compound membutuhkan pengelolaan modal dan hasil trading yang konsisten. Jika modal habis karena risiko terlalu besar, proses tersebut tidak bisa dilanjutkan. Karena itu, menjaga modal dan mengevaluasi hasil lebih penting daripada mengejar profit besar dalam waktu singkat.</p>
+
+    <h2>3. CARA KERJA</h2>
+
+    <p>Cara kerja Manajemen Risiko di wadah belajar ini seperti berikut.</p>
+
+    <ol>
+      <li>Kamu tentukan modal akun. Contohnya 100 Dolar.</li>
+      <li>Kamu tentukan batas risiko per entry. Contohnya 5 Dolar atau 5% dari modal 100 Dolar.</li>
+      <li>Kamu berlatih menggunakan Lot 0.01. Namun, Lot 0.01 tidak otomatis menghasilkan risiko 5 Dolar. Kamu tetap harus menghitung berdasarkan spesifikasi kontrak XAUUSD dan jarak SL.</li>
+      <li>Kamu menentukan SL sebelum entry agar batas kerugian sudah direncanakan.</li>
+      <li>Kamu melakukan maksimal satu entry sesuai aturan latihan harian.</li>
+      <li>Kalau posisi mencapai TP, kamu mencatat hasilnya. Kalau terkena SL, kamu mencatat kerugiannya. Kalau pending order tidak terpicu, tidak ada hasil profit atau loss dari posisi tersebut.</li>
+      <li>Setelah aktivitas hari itu selesai, kamu berhenti dan melakukan evaluasi.</li>
+    </ol>
+
+    <p>Sederhana bukan berarti asal-asalan. Justru sebelum entry, kamu harus tahu berapa risiko yang sedang kamu ambil.</p>
+
+    <h2>4. PENJELASAN MENDALAM</h2>
+
+    <h3>Bagian A: Cara Hitung Lot yang Benar</h3>
+
+    <p>Di wadah belajar ini, kita memakai aturan latihan yang sederhana.</p>
+
+    <p>Selama masih di Level 2, kamu berlatih menggunakan Lot 0.01 terlebih dahulu. Jangan menaikkan Lot hanya karena merasa sudah bisa membaca chart atau baru mendapatkan profit.</p>
+
+    <p>Tujuan latihan ini bukan mengejar profit besar, tetapi membangun kebiasaan menghitung risiko dan menjalankan aturan.</p>
+
+    <p><strong>Perhatikan hal penting berikut:</strong></p>
+    <p>Lot 0.01 dengan SL 50 pips tidak selalu berarti risiko 5 Dolar. Nilai uang yang bergerak bergantung pada contract size, tick size, tick value, mata uang akun, serta biaya transaksi dari broker.</p>
+
+    <p>Contoh perhitungan berikut hanya ilustrasi dengan asumsi nilai kerugian 1 Lot untuk jarak SL tersebut sudah diketahui.</p>
+
+    <ul>
+      <li>Jika 0.01 Lot memiliki perkiraan kerugian 5 Dolar, maka 1 SL diperkirakan rugi 5 Dolar.</li>
+      <li>Jika 0.02 Lot memiliki perkiraan kerugian 10 Dolar, maka 1 SL diperkirakan rugi 10 Dolar.</li>
+      <li>Jika 0.05 Lot memiliki perkiraan kerugian 25 Dolar, maka 1 SL diperkirakan rugi 25 Dolar.</li>
+      <li>Jika 0.10 Lot memiliki perkiraan kerugian 50 Dolar, maka 1 SL diperkirakan rugi 50 Dolar.</li>
+    </ul>
+
+    <p>Angka di atas bukan patokan universal. Nilai tersebut hanya berlaku jika spesifikasi kontrak dan asumsi perhitungannya sesuai dengan akun yang digunakan.</p>
+
+    <p>Untuk mengetahui nilai yang benar, buka MT5 dan periksa <strong>Specification</strong> pada simbol XAUUSD. Perhatikan contract size, tick size, tick value, volume minimum, dan biaya transaksi.</p>
+
+    <p>Rumus dasarnya:</p>
+    <p><strong>Risiko uang = Saldo akun × Persentase risiko</strong></p>
+    <p><strong>Ukuran posisi = Batas risiko uang ÷ Perkiraan kerugian untuk 1 Lot</strong></p>
+
+    <p>Perhitungan juga harus mempertimbangkan spread, komisi, swap jika berlaku, serta kemungkinan slippage.</p>
+
+    <p>Contohnya, modal 100 Dolar dengan risiko 5% berarti batas risiko yang direncanakan adalah 5 Dolar. Risiko 5% tergolong cukup tinggi untuk satu entry. Jangan menganggapnya sebagai risiko kecil atau aman hanya karena nominalnya terlihat sedikit.</p>
+
+    <h3>Bagian B: Aturan 1 Entry 1 Hari</h3>
+
+    <p>Ini adalah aturan latihan di wadah belajar Choky Pinky. Baca pelan-pelan dan hafalkan.</p>
+
+    <p><strong>Aturan 1: Satu hari, satu entry.</strong></p>
+    <p>Kalau pending order sudah terpicu dan menjadi posisi, kamu tidak boleh membuka entry baru lagi pada hari yang sama. Kalau pending order belum terpicu, kamu juga tidak boleh sembarangan memasang pending order tambahan.</p>
+
+    <p><strong>Aturan 2: Pengecualian kecil.</strong></p>
+    <p>Kalau pending order pertama tidak terpicu dan harga belum mencapai level yang direncanakan, kamu boleh menghapusnya dan memasang satu pending order pengganti, tetapi hanya jika masih sebelum jam 6 sore. Jika sudah jam 6 sore, jangan memasang order baru. Berhenti dan lanjutkan besok.</p>
+
+    <p>Aturan waktu ini merupakan aturan latihan pribadi, bukan ketentuan market atau broker.</p>
+
+    <p><strong>Aturan 3: Kalau kena TP, berhenti.</strong></p>
+    <p>Kalau posisi sudah mencapai target yang direncanakan, kamu berhenti. Kamu tidak boleh entry lagi pada hari yang sama meskipun melihat peluang lain. Peluang besok masih ada.</p>
+
+    <p><strong>Aturan 4: Kalau kena SL, berhenti.</strong></p>
+    <p>Kalau posisi sudah terkena SL, kamu berhenti. Jangan membuka posisi baru untuk mengembalikan kerugian. Terima hasilnya, catat, dan evaluasi.</p>
+
+    <p><strong>Aturan 5: Kalau tidak terpicu, berhenti.</strong></p>
+    <p>Kalau pending order tidak terpicu sampai batas waktu yang sudah ditentukan, hapus order tersebut dan lanjutkan besok. Tidak terpicu bukan kegagalan. Artinya harga belum mencapai level entry yang kamu rencanakan.</p>
+
+    <p>Pending order yang belum terpicu tidak menghasilkan profit atau loss dari posisi tersebut. Namun, tetap periksa apakah masih ada posisi atau order lain yang aktif.</p>
+
+    <h3>Bagian C: Cara Hitung Compound</h3>
+
+    <p>Compound berarti hasil trading yang dibiarkan di akun ikut memengaruhi saldo untuk aktivitas berikutnya. Kamu perlu mencatat profit dan loss setiap hari.</p>
+
+    <p><strong>Contoh simulasi:</strong></p>
+
+    <ul>
+      <li>Hari 1: Modal 100 Dolar. Profit bersih 5 Dolar. Modal menjadi 105 Dolar.</li>
+      <li>Hari 2: Modal 105 Dolar. Profit bersih 5 Dolar. Modal menjadi 110 Dolar.</li>
+      <li>Hari 3: Modal 110 Dolar. Loss bersih 5 Dolar. Modal menjadi 105 Dolar.</li>
+      <li>Hari 4: Modal 105 Dolar. Tidak ada posisi yang terpicu. Modal tetap 105 Dolar.</li>
+    </ul>
+
+    <p>Lihat, compound tidak selalu naik. Ada hari profit, ada hari loss, dan ada hari tanpa entry. Hasil di atas hanya simulasi, bukan target atau janji hasil trading.</p>
+
+    <p>Aturan latihan:</p>
+    <ul>
+      <li>Profit boleh dibiarkan di akun selama satu bulan pertama sebagai latihan compound. Pastikan kamu tetap bisa memenuhi kebutuhan dana dan memahami risiko dana yang berada di akun trading.</li>
+      <li>Lot tetap 0.01 selama satu bulan pertama sebagai aturan latihan. Jangan menaikkan Lot hanya karena saldo bertambah sedikit.</li>
+      <li>Catat setiap entry di buku. Tulis tanggal, arah entry, SL, TP, hasil, biaya transaksi, dan saldo akhir.</li>
+      <li>Evaluasi hasil bersih, bukan hanya melihat profit kotor.</li>
+    </ul>
+
+    <h3>Bagian D: Kapan Kamu Sudah Boleh Naik Level?</h3>
+
+    <p>Kamu boleh melanjutkan ke materi berikutnya jika:</p>
+    <ul>
+      <li>Kamu sudah memahami cara menghitung risiko dan membaca spesifikasi kontrak.</li>
+      <li>Kamu mampu menjalankan aturan latihan selama dua minggu.</li>
+      <li>Kamu bisa berhenti setelah TP atau SL tanpa balas dendam.</li>
+      <li>Kamu mencatat setiap entry dan mengevaluasi hasilnya selama dua minggu.</li>
+    </ul>
+
+    <p>Kamu sebaiknya mengulang latihan jika:</p>
+    <ul>
+      <li>Masih sering entry lebih dari satu kali sehari meskipun sudah menetapkan aturan.</li>
+      <li>Masih sering menaikkan Lot tanpa perhitungan.</li>
+      <li>Masih sering memindahkan SL semakin jauh saat posisi mengalami kerugian.</li>
+      <li>Masih sering entry tanpa rencana SL.</li>
+      <li>Belum memahami berapa nilai uang yang sebenarnya berisiko pada setiap posisi.</li>
+    </ul>
+
+    <p>Tidak ada yang mengejarmu untuk cepat naik level. Lebih baik menguasai dasar-dasarnya terlebih dahulu daripada terburu-buru melanjutkan materi tanpa memahami risiko.</p>
+
+    <h2>5. CONTOH NYATA</h2>
+
+    <h3>Contoh 1 - Compound yang Disiplin</h3>
+    <p>Modal 100 Dolar. Hari 1 mendapatkan profit bersih 5 Dolar, modal menjadi 105 Dolar. Hari 2 mendapatkan profit bersih 5 Dolar, modal menjadi 110 Dolar. Hari 3 terkena SL dengan loss bersih 5 Dolar, modal menjadi 105 Dolar.</p>
+    <p>Hasil simulasi tiga hari: modal 100 Dolar menjadi 105 Dolar. Ini contoh perhitungan sederhana, bukan jaminan hasil yang akan terjadi.</p>
+
+    <h3>Contoh 2 - Balas Dendam yang Menghabiskan Modal</h3>
+    <p>Modal 100 Dolar. Hari 1 terkena SL dengan kerugian 5 Dolar, saldo menjadi 95 Dolar.</p>
+    <p>Kamu tidak berhenti dan membuka entry kedua dengan Lot lebih besar. Kerugian berikutnya 25 Dolar, saldo menjadi 70 Dolar.</p>
+    <p>Kamu kembali membuka entry ketiga dengan risiko 50 Dolar. Jika kerugian tersebut benar-benar terjadi, saldo menjadi 20 Dolar.</p>
+    <p>Hasil simulasi: modal 100 Dolar menjadi 20 Dolar hanya karena tidak disiplin membatasi risiko. Inilah perilaku yang harus dihindari.</p>
+
+    <h3>Contoh 3 - Lot Terlalu Besar</h3>
+    <p>Modal 100 Dolar. Kamu menggunakan 0.10 Lot dengan perkiraan risiko 50 Dolar untuk jarak SL yang dipilih. Satu kali SL dapat membuat saldo turun menjadi sekitar 50 Dolar. Kerugian berikutnya sebesar 50 Dolar dapat menghabiskan sisa saldo.</p>
+    <p>Namun, jika menggunakan 0.01 Lot, bukan berarti risiko otomatis 5 Dolar. Kamu tetap harus memastikan nilai kerugian berdasarkan spesifikasi kontrak dan jarak SL.</p>
+
+    <h3>Contoh 4 - Tidak Entry Karena Tidak Ada Peluang</h3>
+    <p>Hari 1 kamu memasang pending order, tetapi harga tidak sampai ke level yang direncanakan. Order dihapus dan tidak ada posisi yang terbuka. Saldo tetap 100 Dolar.</p>
+    <p>Hari 2 kejadian yang sama terulang. Tidak ada posisi yang terbuka dan saldo tetap 100 Dolar.</p>
+    <p>Keputusan untuk tidak memaksakan entry adalah bagian dari disiplin trading. Tidak setiap hari harus ada transaksi.</p>
+
+    <h3>Contoh 5 - Catatan Buku Tulis yang Benar</h3>
+    <p>Contoh berikut hanya simulasi pencatatan. Nilai profit atau loss harus dihitung berdasarkan spesifikasi akun yang digunakan.</p>
+
+    <ul>
+      <li>Tanggal: 17 Desember.</li>
+      <li>Modal awal: 100 Dolar.</li>
+      <li>Trend H1: Naik.</li>
+      <li>Entry: BUY 0.01 di 2641.</li>
+      <li>SL: 2636.</li>
+      <li>TP1: 2646.</li>
+      <li>Hasil: Kena TP.</li>
+      <li>Profit bersih: Isi sesuai hasil transaksi aktual.</li>
+      <li>Modal akhir: Isi setelah profit atau loss dan biaya transaksi diperhitungkan.</li>
+      <li>Catatan: Saya menunggu candle konfirmasi di area Support. Saya berhenti setelah posisi selesai dan tidak melakukan revenge trading.</li>
+    </ul>
+
+    <h2>6. PENERAPAN</h2>
+
+    <p><strong>Praktik hari ini:</strong></p>
+
+    <ol>
+      <li>
+        <strong>Hitung risiko kamu hari ini.</strong>
+        <p>Tulis di buku: modal saya berapa, Lot saya berapa, jarak SL berapa, dan perkiraan risiko saya berapa Dolar. Jangan menganggap Lot 0.01 dengan SL 50 pips selalu menghasilkan risiko 5 Dolar. Periksa spesifikasi XAUUSD terlebih dahulu.</p>
+      </li>
+      <li>
+        <strong>Tulis aturan 1 entry 1 hari di buku.</strong>
+        <p>Tempel aturan berikut di tempat yang mudah terlihat:</p>
+        <ul>
+          <li>1 HARI, 1 ENTRY.</li>
+          <li>KENA TP, BERHENTI.</li>
+          <li>KENA SL, BERHENTI.</li>
+          <li>TIDAK TERPICU, HAPUS, BERHENTI.</li>
+          <li>LATIHAN LOT 0.01 SAJA.</li>
+        </ul>
+      </li>
+      <li>
+        <strong>Latihan mencatat setiap entry.</strong>
+        <p>Setiap kali entry di akun Demo, catat tanggal, trend, entry, SL, TP, hasil, biaya transaksi, dan modal akhir. Jangan entry tanpa rencana dan catatan.</p>
+      </li>
+      <li>
+        <strong>Latihan berhenti setelah TP atau SL.</strong>
+        <p>Di akun Demo, setelah posisi mencapai TP atau SL, berhenti membuka posisi baru pada hari yang sama. Latihan mengendalikan diri merupakan bagian penting dari proses belajar.</p>
+      </li>
+      <li>
+        <strong>Cek Lot kamu.</strong>
+        <p>Buka MT5 dan pastikan ukuran posisi sesuai aturan latihan. Untuk Level 2, gunakan 0.01 Lot terlebih dahulu, tetapi tetap hitung risiko aktualnya.</p>
+      </li>
+    </ol>
+
+    <h2>7. KESALAHAN UMUM</h2>
+
+    <ol>
+      <li>
+        <strong>Menaikkan Lot setelah profit.</strong>
+        <p>Setelah mendapatkan profit, merasa hebat lalu menaikkan Lot menjadi 0.05 atau 0.10 tanpa perhitungan. Padahal, semakin besar Lot, semakin besar pula potensi kerugiannya.</p>
+      </li>
+      <li>
+        <strong>Balas dendam setelah loss.</strong>
+        <p>Setelah terkena SL, langsung entry lagi dengan Lot lebih besar untuk mengembalikan kerugian. Perilaku ini bisa membuat kerugian semakin besar.</p>
+      </li>
+      <li>
+        <strong>Entry lebih dari satu kali sehari.</strong>
+        <p>Melakukan banyak entry karena tidak sabar atau takut kehilangan peluang. Dalam aturan latihan ini, kamu belajar membatasi jumlah entry agar bisa lebih fokus mengevaluasi kualitas keputusan.</p>
+      </li>
+      <li>
+        <strong>Trading tanpa SL.</strong>
+        <p>Takut terkena SL lalu memilih tidak memasangnya. Padahal, tanpa batas kerugian yang jelas, posisi dapat mengalami kerugian jauh lebih besar ketika harga bergerak berlawanan.</p>
+      </li>
+      <li>
+        <strong>Memindahkan SL semakin jauh saat loss.</strong>
+        <p>Contohnya, SL awal di 2636. Saat harga mendekati SL, kamu memindahkannya ke 2630 karena tidak mau menerima kerugian. Tindakan ini memperbesar risiko yang sebelumnya sudah direncanakan. Jangan mengubah SL hanya karena panik.</p>
+      </li>
+      <li>
+        <strong>Tidak mencatat entry.</strong>
+        <p>Tidak tahu berapa profit dan loss, tidak tahu apakah sudah disiplin, dan tidak bisa mengevaluasi kesalahan. Mencatat adalah cara untuk melihat perkembangan diri sendiri.</p>
+      </li>
+      <li>
+        <strong>Menarik profit terlalu cepat tanpa rencana.</strong>
+        <p>Jika tujuanmu sedang berlatih compound, kamu bisa membiarkan sebagian hasil tetap berada di akun. Namun, jangan menganggap semua profit wajib ditahan. Penarikan dana tetap perlu disesuaikan dengan kebutuhan dan pengelolaan keuanganmu.</p>
+      </li>
+    </ol>
+
+    <h2>8. TIPS CHOKY PINKY</h2>
+
+    <p><strong>Prinsip 1: Lindungi Modalmu Dulu, Jangan Mengejar Profit Besar.</strong></p>
+    <p>Trader pemula sering bertanya: Bagaimana cara mendapatkan profit besar? Padahal, pertanyaan yang tidak kalah penting adalah: Berapa kerugian yang sanggup saya tanggung jika analisis saya salah?</p>
+
+    <p><strong>Prinsip 2: Satu Entry yang Disiplin Lebih Baik daripada Lima Entry yang Asal.</strong></p>
+    <p>Dalam latihan ini, satu entry yang memiliki alasan, rencana, dan batas risiko lebih berguna untuk dievaluasi daripada banyak entry yang dilakukan tanpa perhitungan.</p>
+
+    <p><strong>Prinsip 3: Berhenti Itu Adalah Skill, Bukan Kegagalan.</strong></p>
+    <p>Banyak pemula merasa gagal ketika harus berhenti setelah SL. Padahal, berhenti sesuai aturan adalah bagian dari disiplin. Kamu tidak harus selalu berada di market untuk menjadi trader yang lebih baik.</p>
+
+    <p><strong>Prinsip 4: Nikmati Prosesnya.</strong></p>
+    <p>Jangan merasa kurang hanya karena mendapatkan hasil sesuai target pertama. Fokus pada kualitas keputusan dan jalankan rencana yang sudah diuji. Jangan memaksakan target lebih jauh hanya karena ingin mendapatkan profit tambahan.</p>
+
+    <h2>9. RANGKUMAN</h2>
+
+    <ul>
+      <li>Manajemen Risiko adalah cara mengatur dan membatasi potensi kerugian agar modal tidak habis karena satu atau beberapa kesalahan.</li>
+      <li>Risiko 5 Dolar dari modal 100 Dolar berarti 5% dari modal. Angka ini merupakan contoh latihan, bukan ukuran risiko yang pasti aman.</li>
+      <li>Lot 0.01 digunakan sebagai aturan latihan Level 2. Namun, Lot 0.01 dengan SL 50 pips tidak selalu berarti loss 5 Dolar.</li>
+      <li>Selalu periksa spesifikasi kontrak XAUUSD, tick value, jarak SL, dan biaya transaksi sebelum menentukan ukuran posisi.</li>
+      <li>Aturan latihan: 1 hari, 1 entry. Jika kena TP, berhenti. Jika kena SL, berhenti. Jika tidak terpicu, hapus order sesuai batas waktu yang ditentukan.</li>
+      <li>Compound berarti membiarkan hasil trading tetap berada di akun untuk memengaruhi modal berikutnya. Saldo bisa naik maupun turun.</li>
+      <li>Jangan balas dendam setelah loss, jangan menaikkan Lot tanpa perhitungan, jangan trading tanpa rencana SL, dan jangan memperlebar SL hanya karena panik.</li>
+      <li>Catat setiap entry di buku: tanggal, trend, entry, SL, TP, hasil, biaya transaksi, dan modal akhir.</li>
+    </ul>
+
+    <p><strong>Pesan Choky Pinky:</strong> Tujuan utama Level 2 bukan membuatmu cepat mendapatkan profit. Tujuannya adalah membiasakanmu berpikir sebelum entry, menghitung risiko sebelum membuka posisi, dan berani berhenti ketika rencana sudah selesai.</p>
+
+    <p>Ingat, market selalu punya peluang baru. Tetapi modal yang sudah habis tidak bisa digunakan untuk belajar lagi.</p>
+  `
+},
+
+{
+  title: "Cara Baca Berita, Jam Trading Terbaik, dan Kapan Harus Tidak Trading",
+  content: `
+    <h2>1. PENGERTIAN</h2>
+
+    <p>Materi ini tentang kapan kamu boleh trading, dan kapan kamu harus istirahat.</p>
+
+    <p>Banyak pemula fokusnya hanya ke analisa. Support sudah digambar, trend sudah ditentukan, candle sudah ditunggu. Tapi mereka lupa satu hal: hari ini ada berita ekonomi apa, dan jam berapa berita itu diumumkan?</p>
+
+    <p>Padahal, berita ekonomi bisa memengaruhi pergerakan harga dan kondisi trading. Harga dapat bergerak sangat cepat ketika ada pengumuman penting. Spread juga bisa melebar dan eksekusi order bisa mengalami slippage.</p>
+
+    <p>Bayangkan kamu sudah menyiapkan semuanya dengan rapi, lalu beberapa menit kemudian ada berita besar. Harga bergerak cepat dan bahkan bisa menembus area Support atau Resistance yang sudah kamu gambar.</p>
+
+    <p>Analisa teknikal tetap bisa digunakan, tetapi kamu harus memahami bahwa berita dan kondisi market dapat memengaruhi hasil trading.</p>
+
+    <p>Di wadah belajar ini, kita belajar untuk tidak memaksakan trading di semua kondisi. Kita memilih waktu yang sesuai dengan rencana dan menghindari kondisi yang belum kita pahami.</p>
+
+    <p>Menurut Choky Pinky, trader yang pintar bukan hanya yang bisa membaca chart, tetapi juga yang tahu kapan harus menunggu dan kapan harus diam.</p>
+
+    <h2>2. FUNGSI</h2>
+
+    <p>Kenapa materi ini penting?</p>
+
+    <p><strong>Pertama, supaya kamu lebih siap menghadapi lonjakan berita.</strong></p>
+    <p>Berita ekonomi penting bisa membuat harga bergerak sangat cepat dalam waktu singkat. Kalau kamu entry tepat sebelum berita, kamu harus siap menghadapi volatilitas yang mungkin lebih tinggi dari biasanya.</p>
+
+    <p><strong>Kedua, supaya kamu memahami waktu aktif market.</strong></p>
+    <p>Tidak semua jam memiliki aktivitas yang sama. Ada waktu ketika aktivitas market relatif rendah, dan ada waktu ketika aktivitas meningkat karena pasar London dan New York sedang aktif.</p>
+
+    <p>Dengan memahami waktu tersebut, kamu tidak perlu menatap chart sepanjang hari.</p>
+
+    <p><strong>Ketiga, supaya kamu punya tenaga dan pikiran yang tenang.</strong></p>
+    <p>Trading bukan soal siapa yang paling lama di depan chart. Trading juga membutuhkan konsentrasi dan kondisi pikiran yang baik.</p>
+
+    <p>Kalau kamu tahu kapan harus istirahat, kamu bisa mengurangi keputusan yang dibuat karena bosan, lelah, atau emosi.</p>
+
+    <h2>3. CARA KERJA</h2>
+
+    <p><strong>Cara kerja berita ekonomi:</strong></p>
+
+    <p>Setiap hari ada jadwal pengumuman ekonomi dari berbagai negara. Beberapa berita memiliki dampak yang lebih besar terhadap market, terutama berita dari Amerika Serikat karena USD merupakan mata uang yang berhubungan langsung dengan XAUUSD.</p>
+
+    <p>Sebelum berita diumumkan, market bisa bergerak biasa saja, bergerak tidak menentu, atau justru sudah mulai aktif. Tidak ada aturan bahwa harga pasti bergerak pelan 30 menit sebelum berita.</p>
+
+    <p>Begitu berita diumumkan, harga bisa bergerak cepat. Bisa naik, turun, atau bergerak bolak-balik. Reaksi harga tidak selalu sama karena market juga mempertimbangkan ekspektasi dan isi berita secara keseluruhan.</p>
+
+    <p>Kalau kamu tidak tahu ada berita, kamu bisa bingung ketika harga tiba-tiba bergerak jauh. Karena itu, biasakan memeriksa kalender ekonomi sebelum membuat rencana trading.</p>
+
+    <p><strong>Cara kerja jam trading:</strong></p>
+
+    <p>Perdagangan XAUUSD umumnya tersedia hampir 24 jam selama hari kerja, tetapi jadwal pembukaan, penutupan, dan jeda harian mengikuti ketentuan broker.</p>
+
+    <p>Dalam satu hari, ada beberapa sesi perdagangan dunia:</p>
+
+    <ul>
+      <li>Sesi Asia.</li>
+      <li>Sesi London.</li>
+      <li>Sesi New York.</li>
+    </ul>
+
+    <p>Ketika sesi London dan New York aktif secara bersamaan, aktivitas market sering meningkat. Namun, aktivitas tinggi tidak otomatis berarti lebih mudah mendapatkan profit.</p>
+
+    <p>Tugasmu bukan memantau semua sesi. Tugasmu adalah memilih waktu yang sesuai dengan strategi, jadwal, dan kondisi pikiranmu.</p>
+
+    <h2>4. PENJELASAN MENDALAM</h2>
+
+    <h3>Bagian A: Tiga Berita yang Paling Perlu Kamu Perhatikan</h3>
+
+    <p>Kamu tidak perlu menghafal semua berita ekonomi. Untuk awal, kenali tiga berita penting berikut.</p>
+
+    <p><strong>1. NFP (Non-Farm Payrolls)</strong></p>
+    <p>NFP adalah laporan ketenagakerjaan Amerika Serikat yang menunjukkan perubahan jumlah pekerjaan di luar sektor pertanian.</p>
+
+    <p>Berita ini biasanya dirilis pada Jumat pertama setiap bulan, tetapi jadwalnya dapat berubah karena hari libur atau penyesuaian kalender.</p>
+
+    <p>NFP dapat memengaruhi USD, ekspektasi suku bunga, dan pergerakan emas. Namun, arah pergerakan XAUUSD tidak bisa ditentukan hanya dari angka NFP yang lebih tinggi atau lebih rendah.</p>
+
+    <p><strong>2. CPI (Consumer Price Index)</strong></p>
+    <p>CPI adalah laporan yang mengukur perubahan harga barang dan jasa yang dibeli konsumen. Data ini digunakan untuk melihat perkembangan inflasi di Amerika Serikat.</p>
+
+    <p>CPI umumnya dirilis setiap bulan. Hasilnya dapat memengaruhi ekspektasi kebijakan suku bunga The Federal Reserve dan pergerakan USD serta emas.</p>
+
+    <p><strong>3. FOMC (Federal Open Market Committee)</strong></p>
+    <p>FOMC adalah komite di Federal Reserve yang menentukan kebijakan moneter Amerika Serikat, termasuk keputusan suku bunga.</p>
+
+    <p>Pengumuman keputusan FOMC biasanya disertai informasi kebijakan. Pada pertemuan tertentu, ada juga proyeksi ekonomi dan konferensi pers Ketua The Fed.</p>
+
+    <p>FOMC penting diperhatikan karena perubahan suku bunga dan pernyataan The Fed dapat memengaruhi USD, imbal hasil obligasi, dan harga emas.</p>
+
+    <p><strong>Perhatikan jam rilis berita:</strong></p>
+
+    <p>NFP dan CPI umumnya dijadwalkan pukul 08.30 waktu Eastern Amerika Serikat. Di Indonesia bagian WIB, waktunya dapat menjadi:</p>
+
+    <ul>
+      <li>Sekitar pukul 19.30 WIB ketika Amerika Serikat menggunakan daylight saving time.</li>
+      <li>Sekitar pukul 20.30 WIB ketika Amerika Serikat menggunakan waktu standar.</li>
+    </ul>
+
+    <p>Keputusan FOMC umumnya diumumkan pukul 14.00 waktu Eastern, sedangkan konferensi pers biasanya dimulai pukul 14.30. Di WIB, waktunya juga berubah mengikuti daylight saving time dan bisa berlangsung dini hari.</p>
+
+    <p>Jangan menghafalkan jam secara permanen. Selalu periksa kalender ekonomi untuk mengetahui tanggal dan jam yang benar.</p>
+
+    <p><strong>Cara mengecek berita:</strong></p>
+
+    <ol>
+      <li>Buka kalender ekonomi, misalnya Forex Factory.</li>
+      <li>Pilih tanggal hari ini atau minggu ini.</li>
+      <li>Perhatikan mata uang USD.</li>
+      <li>Periksa tingkat dampak berita. Warna merah pada beberapa kalender biasanya menunjukkan dampak tinggi, tetapi arti warna bisa berbeda antarplatform.</li>
+      <li>Baca nama berita, waktu rilis, dan hasil aktual ketika sudah diumumkan.</li>
+    </ol>
+
+    <p>Untuk pemula, jika ada NFP, CPI, atau keputusan FOMC, lebih baik tidak membuka posisi baru menjelang pengumuman dan selama kondisi market masih belum stabil.</p>
+
+    <p>Aturan tidak trading pada hari berita besar boleh digunakan sebagai aturan latihan Choky Pinky. Namun, bukan berarti setiap hari yang memiliki berita USD pasti berbahaya sepanjang hari. Perhatikan waktu pengumuman, kondisi market, dan strategi yang kamu gunakan.</p>
+
+    <h3>Bagian B: Jam Trading yang Perlu Kamu Kenali</h3>
+
+    <p>Berikut gambaran umum sesi perdagangan dalam WIB. Jam ini bersifat perkiraan karena waktu London dan New York berubah mengikuti daylight saving time.</p>
+
+    <p><strong>1. Sesi Asia</strong></p>
+    <p>Sekitar pukul 07.00 sampai 14.00 atau 15.00 WIB.</p>
+    <p>Aktivitas market dapat lebih rendah dibandingkan periode London dan New York, meskipun bukan berarti harga selalu diam. Sesi ini bisa digunakan untuk mengamati pergerakan harga dan menandai area Support serta Resistance.</p>
+
+    <p><strong>2. Sesi London</strong></p>
+    <p>Kurang lebih mulai pukul 14.00 atau 15.00 WIB, tergantung daylight saving time di Inggris.</p>
+    <p>Aktivitas market sering mulai meningkat ketika pasar Eropa dibuka. Periode ini dapat menjadi waktu latihan untuk mengamati pergerakan XAUUSD.</p>
+
+    <p><strong>3. Sesi New York</strong></p>
+    <p>Kurang lebih mulai pukul 19.00 atau 20.00 WIB, tergantung daylight saving time di Amerika Serikat.</p>
+    <p>Aktivitas market sering meningkat, terutama ketika sesi New York bertepatan dengan sesi London. Namun, periode ini juga sering berdekatan dengan pengumuman data ekonomi Amerika.</p>
+
+    <p><strong>Waktu yang perlu diperhatikan:</strong></p>
+
+    <ul>
+      <li>Periode pergantian sesi dapat membuat aktivitas market berubah.</li>
+      <li>Ketika London dan New York sama-sama aktif, volatilitas bisa meningkat.</li>
+      <li>Menjelang berita besar, spread dan pergerakan harga bisa berubah.</li>
+      <li>Menjelang penutupan perdagangan hari kerja, likuiditas dapat berubah dan broker bisa memiliki jeda perdagangan.</li>
+    </ul>
+
+    <p>Untuk latihan Level 2, Choky Pinky menyarankan kamu mencoba mengamati sesi London, misalnya sekitar pukul 14.00 sampai 17.00 WIB ketika jadwalnya sesuai.</p>
+
+    <p>Ini adalah pilihan waktu latihan, bukan jaminan bahwa jam tersebut selalu paling bagus atau paling menguntungkan.</p>
+
+    <p>Kamu tidak perlu begadang hanya untuk trading. Pilih waktu yang sesuai dengan kondisi tubuh dan jadwal harianmu.</p>
+
+    <h3>Bagian C: Kapan Harus Tidak Trading?</h3>
+
+    <p>Ada lima kondisi ketika keputusan terbaik bisa jadi adalah tidak trading.</p>
+
+    <p><strong>1. Ketika ada berita besar.</strong></p>
+    <p>Jika ada NFP, CPI, FOMC, atau berita penting lainnya, jangan memaksakan entry menjelang pengumuman. Tunggu sampai pergerakan harga, spread, dan kondisi market lebih jelas.</p>
+
+    <p><strong>2. Ketika market belum menunjukkan arah yang jelas.</strong></p>
+    <p>Misalnya pada awal pekan, harga sedang membentuk struktur baru atau bergerak tidak beraturan. Kamu tidak harus entry hanya karena hari sudah berganti menjadi Senin.</p>
+
+    <p>Amati terlebih dahulu. Jika arah belum jelas, tunggu.</p>
+
+    <p><strong>3. Ketika menjelang akhir pekan.</strong></p>
+    <p>Menjelang penutupan pasar hari Jumat, kondisi likuiditas dan pergerakan harga bisa berubah. Jika belum memiliki rencana yang jelas, jangan memaksakan entry baru.</p>
+
+    <p>Dalam aturan latihan ini, kamu bisa menghindari entry baru pada Jumat malam, misalnya setelah pukul 21.00 WIB. Jam tersebut merupakan batas latihan pribadi, bukan aturan universal market.</p>
+
+    <p><strong>4. Ketika kamu sedang tidak enak badan, capek, atau emosi.</strong></p>
+    <p>Trading sambil emosi atau mengantuk dapat membuat keputusan menjadi tidak objektif. Kalau pikiran sedang tidak tenang, lebih baik istirahat.</p>
+
+    <p><strong>5. Ketika kamu sudah menyelesaikan entry hari itu.</strong></p>
+    <p>Dalam aturan latihan Level 2, satu entry sudah cukup untuk satu hari. Kalau posisi sudah selesai, baik profit maupun loss, sudahi aktivitas trading hari itu.</p>
+
+    <p>Tidak trading bukan berarti malas. Tidak trading saat kondisi tidak mendukung adalah bagian dari disiplin.</p>
+
+    <h3>Bagian D: Cara Menggabungkan Semuanya dalam Satu Rutinitas</h3>
+
+    <p>Biar tidak bingung, berikut rutinitas sederhana yang bisa kamu gunakan.</p>
+
+    <p><strong>Pagi hari:</strong></p>
+    <ul>
+      <li>Cek kalender ekonomi untuk hari ini.</li>
+      <li>Catat berita penting USD dan jam rilisnya dalam WIB.</li>
+      <li>Tentukan apakah hari ini cocok untuk latihan atau lebih baik istirahat.</li>
+    </ul>
+
+    <p><strong>Siang hari:</strong></p>
+    <ul>
+      <li>Buka chart H1.</li>
+      <li>Amati trend dan struktur harga.</li>
+      <li>Tentukan area Support dan Resistance yang relevan.</li>
+      <li>Buat rencana BUY atau SELL jika memang ada peluang yang sesuai strategi.</li>
+    </ul>
+
+    <p><strong>Ketika waktu trading tiba:</strong></p>
+    <ul>
+      <li>Periksa kembali kalender ekonomi.</li>
+      <li>Pastikan tidak ada berita penting yang berdekatan dengan waktu entry.</li>
+      <li>Tunggu konfirmasi sesuai metode yang sudah kamu pelajari.</li>
+      <li>Pastikan risiko dan SL sudah dihitung sebelum membuka posisi.</li>
+    </ul>
+
+    <p><strong>Setelah aktivitas selesai:</strong></p>
+    <ul>
+      <li>Catat hasil trading atau alasan tidak entry.</li>
+      <li>Hapus pending order yang tidak lagi sesuai rencana.</li>
+      <li>Pastikan tidak ada posisi atau order aktif yang terlupakan.</li>
+      <li>Tutup chart dan lanjutkan aktivitas harianmu.</li>
+    </ul>
+
+    <p>Rutinitas sederhana seperti ini membantu kamu trading dengan lebih terencana daripada membuka chart sepanjang hari tanpa tujuan.</p>
+
+    <h2>5. CONTOH NYATA</h2>
+
+    <h3>Contoh 1 - Memilih Tidak Trading karena Berita</h3>
+    <p>Hari ini adalah jadwal pengumuman NFP. Pagi hari kamu mengecek kalender ekonomi dan melihat pengumuman dijadwalkan malam hari.</p>
+    <p>Kamu memutuskan tidak membuka posisi menjelang berita tersebut. Setelah berita keluar, harga bergerak cepat naik dan turun.</p>
+    <p>Kamu mengamati tanpa posisi karena belum memiliki strategi khusus untuk menghadapi volatilitas berita. Keputusan ini merupakan bentuk disiplin, bukan kehilangan peluang.</p>
+
+    <h3>Contoh 2 - Trading pada Waktu yang Sesuai</h3>
+    <p>Hari ini tidak ada berita besar yang berdekatan dengan waktu latihanmu. Trend H1 terlihat naik dan area Support sudah ditandai.</p>
+    <p>Sekitar sesi London, kamu mengamati harga dan menunggu candle konfirmasi sesuai metode yang dipelajari.</p>
+    <p>Jika semua syarat strategi terpenuhi dan risiko sudah dihitung, barulah kamu mempertimbangkan entry. Jika tidak ada konfirmasi, kamu tidak perlu memaksakan transaksi.</p>
+
+    <h3>Contoh 3 - Entry pada Waktu yang Kurang Cocok</h3>
+    <p>Kamu membuka chart tengah malam karena tidak sabar menunggu kesempatan. Harga bergerak lambat dan tidak sesuai harapan.</p>
+    <p>Kamu mulai bosan lalu mengubah rencana dan menutup posisi bukan berdasarkan aturan strategi, melainkan karena tidak sabar.</p>
+    <p>Masalahnya bukan semata-mata jam tersebut, tetapi kamu melakukan transaksi tanpa alasan yang jelas dan tanpa mengikuti rencana.</p>
+
+    <h3>Contoh 4 - Trading Saat Emosi</h3>
+    <p>Kamu baru saja bertengkar dengan teman. Pikiran masih panas, tetapi kamu tetap membuka chart dan mencari entry.</p>
+    <p>Ketika harga bergerak berlawanan, kamu semakin emosi dan mulai ingin membalas pergerakan market.</p>
+    <p>Padahal, jika sejak awal kamu memilih istirahat, kamu bisa menghindari keputusan yang dibuat karena emosi.</p>
+
+    <h3>Contoh 5 - Menunggu sampai Market Lebih Jelas</h3>
+    <p>Hari Senin pagi kamu membuka chart dan melihat harga masih bergerak dalam range yang belum jelas.</p>
+    <p>Kamu tidak entry. Kamu hanya mengamati dan menandai area penting.</p>
+    <p>Ketika sesi London dimulai, kamu memeriksa kembali struktur harga. Jika arah dan peluang belum jelas, kamu tetap menunggu.</p>
+    <p>Keputusan untuk menunggu lebih baik daripada memaksakan entry hanya karena ingin segera melakukan transaksi.</p>
+
+    <h2>6. PENERAPAN</h2>
+
+    <p><strong>Bagaimana cara praktiknya hari ini?</strong></p>
+
+    <ol>
+      <li>
+        <strong>Cek kalender ekonomi.</strong>
+        <p>Tulis di buku: Hari ini ada berita penting USD atau tidak? Apa nama beritanya? Jam berapa diumumkan dalam WIB?</p>
+      </li>
+      <li>
+        <strong>Tentukan jam latihanmu.</strong>
+        <p>Tulis: Hari ini saya akan melihat chart jam berapa? Kamu bisa mencoba mengamati sesi London sekitar pukul 14.00 sampai 17.00 WIB, dengan memperhatikan perubahan daylight saving time.</p>
+      </li>
+      <li>
+        <strong>Gambar Support dan Resistance.</strong>
+        <p>Buka chart H1 pada waktu yang sudah kamu tentukan. Tandai area penting dan amati pergerakan harga. Jangan menganggap jam tertentu pasti memberikan sinyal yang lebih akurat.</p>
+      </li>
+      <li>
+        <strong>Latihan membuat keputusan tidak trading.</strong>
+        <p>Coba satu hari ini kamu hanya mengamati tanpa entry. Rasakan perbedaannya. Belajar bahwa tidak semua kondisi harus diikuti dengan transaksi.</p>
+      </li>
+      <li>
+        <strong>Tulis aturanmu sendiri di buku.</strong>
+        <p>Contohnya:</p>
+        <ul>
+          <li>Cek berita sebelum membuka chart.</li>
+          <li>Kalau ada berita besar, saya tidak membuka posisi menjelang pengumuman.</li>
+          <li>Jam latihan saya adalah sesi London.</li>
+          <li>Kalau pikiran sedang tidak tenang, saya memilih istirahat.</li>
+          <li>Kalau sudah menyelesaikan satu entry, saya berhenti.</li>
+        </ul>
+      </li>
+    </ol>
+
+    <p>Aturan yang ditulis dengan bahasamu sendiri akan lebih mudah kamu ingat dan jalankan.</p>
+
+    <h2>7. KESALAHAN UMUM</h2>
+
+    <ol>
+      <li>
+        <strong>Tidak pernah mengecek berita.</strong>
+        <p>Langsung membuka chart dan entry tanpa mengetahui bahwa sebentar lagi ada pengumuman ekonomi penting.</p>
+      </li>
+      <li>
+        <strong>Trading di semua jam.</strong>
+        <p>Dari pagi sampai tengah malam menatap chart. Akhirnya capek, bosan, dan mengambil keputusan tanpa pertimbangan yang matang.</p>
+      </li>
+      <li>
+        <strong>Memaksakan trading saat ada berita besar.</strong>
+        <p>Merasa bisa menebak arah harga setelah berita. Padahal, reaksi market dipengaruhi banyak faktor dan tidak bisa dipastikan hanya dari satu angka berita.</p>
+      </li>
+      <li>
+        <strong>Trading saat emosi, capek, atau sakit.</strong>
+        <p>Tetap memaksakan diri padahal pikiran sedang tidak jernih. Kondisi seperti ini dapat membuatmu lebih mudah melanggar aturan sendiri.</p>
+      </li>
+      <li>
+        <strong>Membiarkan posisi menginap tanpa rencana.</strong>
+        <p>Posisi dibiarkan terbuka semalaman tanpa memahami risiko berita, swap, perubahan spread, dan kemungkinan gap. Setiap posisi yang dibiarkan terbuka harus memiliki rencana pengelolaan risiko.</p>
+      </li>
+      <li>
+        <strong>Menganggap tidak trading itu gagal.</strong>
+        <p>Padahal, tidak trading ketika kondisi tidak sesuai strategi merupakan keputusan yang benar-benar boleh diambil oleh seorang trader.</p>
+      </li>
+    </ol>
+
+    <h2>8. TIPS CHOKY PINKY</h2>
+
+    <p><strong>Prinsip 1: Cek Berita Dulu, Baru Cek Chart.</strong></p>
+    <p>Biasakan memeriksa kalender ekonomi sebelum membuat rencana. Berita penting dapat memengaruhi volatilitas, spread, dan eksekusi. Jangan menganggap Support dan Resistance menjamin harga akan berhenti di area tersebut.</p>
+
+    <p><strong>Prinsip 2: Pilih Waktu yang Sesuai dengan Strategimu.</strong></p>
+    <p>Jam yang ramai tidak selalu lebih mudah untuk trading. Pilih waktu ketika kamu bisa fokus, memahami kondisi market, dan menjalankan strategi yang sudah kamu pelajari.</p>
+
+    <p><strong>Prinsip 3: Istirahat Itu Bagian dari Trading.</strong></p>
+    <p>Trader yang disiplin bukan trader yang setiap hari harus membuka posisi. Trader yang disiplin tahu kapan harus mengamati, kapan harus bertindak, dan kapan harus menutup chart untuk beristirahat.</p>
+
+    <p><strong>Prinsip 4: Nikmati Proses Menunggu.</strong></p>
+    <p>Menunggu memang membosankan di awal. Tetapi semakin kamu terbiasa, semakin mudah kamu menerima bahwa tidak semua pergerakan harga harus menjadi peluang entry.</p>
+
+    <h2>9. RANGKUMAN</h2>
+
+    <ul>
+      <li>Berita ekonomi penting dapat meningkatkan volatilitas dan memengaruhi pergerakan XAUUSD.</li>
+      <li>Tiga berita yang perlu kamu kenali adalah NFP, CPI, dan FOMC.</li>
+      <li>Jadwal berita dan jam rilis harus diperiksa melalui kalender ekonomi. Jangan menghafalkan jam WIB secara permanen karena daylight saving time dapat mengubah waktunya.</li>
+      <li>Sesi Asia, London, dan New York memiliki karakteristik aktivitas yang berbeda. Periode London dan New York sering lebih aktif, tetapi tidak menjamin profit.</li>
+      <li>Jam latihan sekitar pukul 14.00 sampai 17.00 WIB dapat digunakan untuk mengamati sesi London, dengan menyesuaikan perubahan waktu.</li>
+      <li>Jangan memaksakan trading ketika ada berita besar, market belum jelas, kondisi tubuh tidak baik, atau pikiran sedang emosi.</li>
+      <li>Perhatikan jadwal perdagangan dan jeda harian dari broker karena jam XAUUSD dapat berbeda antarbroker.</li>
+      <li>Rutinitas sederhana: cek berita, tentukan waktu latihan, amati trend dan Support Resistance, buat rencana, hitung risiko, lalu berhenti ketika aktivitas selesai.</li>
+      <li>Tidak trading juga merupakan keputusan. Kamu tidak harus membuka posisi setiap hari untuk terus belajar.</li>
+    </ul>
+
+    <p><strong>Pesan Choky Pinky:</strong> Jangan merasa harus selalu mendapatkan peluang dari market. Terkadang keputusan terbaik adalah menutup chart dan melanjutkan aktivitasmu.</p>
+
+    <p>Ingat, market akan selalu buka kembali sesuai jadwalnya. Kamu tidak perlu mengejar setiap pergerakan harga. Belajarlah menunggu kondisi yang sesuai dengan rencanamu.</p>
+  `
+},
+
+{
+  title: "Cara Buat Jurnal Trading, Evaluasi Harian, dan Cara Naik ke Level 3",
+  content: `
+    <h2>1. PENGERTIAN</h2>
+
+    <p>Jurnal trading itu bukan sekadar catatan. Jurnal itu cermin.</p>
+
+    <p>Banyak trader merasa sudah trading dengan benar, padahal kalau dilihat catatannya, ternyata mereka mengulang kesalahan yang sama setiap minggu. Jurnal membantu kita melihat pola tersebut.</p>
+
+    <p>Bayangkan kamu lagi belajar naik motor. Kalau kamu jatuh, kamu harus mengevaluasi kenapa kamu jatuh. Apakah karena rem terlalu kencang? Apakah karena belok terlalu tajam? Kalau tidak mengingat dan mengevaluasi penyebabnya, besok kamu bisa melakukan kesalahan yang sama lagi.</p>
+
+    <p>Trading juga begitu.</p>
+
+    <p>Di wadah belajar ini, jurnal bukan untuk pamer profit. Jurnal itu untuk jujur sama diri sendiri. Jujur kalau hari ini kita serakah, jujur kalau hari ini kita tidak sabar, atau jujur kalau hari ini kita melanggar rencana trading.</p>
+
+    <p>Menurut Choky Pinky, trader yang memiliki jurnal dan rutin mengevaluasinya memiliki alat bantu untuk memahami perkembangan dirinya. Karena ingatan bisa melupakan detail kejadian, sedangkan catatan membantu kita melihat kembali apa yang benar-benar terjadi.</p>
+
+    <h2>2. FUNGSI</h2>
+
+    <p>Kenapa jurnal itu penting banget?</p>
+
+    <p>Ada tiga alasan sederhana.</p>
+
+    <p><strong>Pertama, supaya kamu tahu pola kesalahanmu.</strong></p>
+
+    <p>Tanpa jurnal, kamu mungkin merasa kesalahanmu terjadi secara acak. Padahal setelah dicatat dan diperiksa selama beberapa minggu, bisa saja terlihat pola tertentu.</p>
+
+    <p>Contohnya:</p>
+    <ul>
+      <li>Ternyata saya sering entry sebelum candle konfirmasi selesai.</li>
+      <li>Ternyata saya sering melanggar aturan ketika merasa bosan.</li>
+      <li>Ternyata saya sering entry ketika ada berita besar.</li>
+    </ul>
+
+    <p>Dari catatan tersebut, kamu bisa mengetahui bagian mana yang perlu diperbaiki.</p>
+
+    <p><strong>Kedua, supaya kamu tidak mengulang kesalahan yang sama.</strong></p>
+
+    <p>Kesalahan bisa menjadi pelajaran kalau kamu mau mengevaluasinya. Tetapi kalau kesalahan yang sama terus dilakukan tanpa perbaikan, kamu tidak mendapatkan banyak manfaat dari pengalaman tersebut.</p>
+
+    <p>Jurnal membantu kamu mengingat kesalahan dan membuat rencana untuk menghindarinya.</p>
+
+    <p><strong>Ketiga, supaya kamu bisa melihat perkembanganmu.</strong></p>
+
+    <p>Kadang kita merasa tidak berkembang. Padahal kalau dilihat dari jurnal, mungkin kita sudah jauh lebih disiplin daripada minggu lalu.</p>
+
+    <p>Contohnya, minggu lalu kamu masih sering entry lima kali sehari. Minggu ini kamu sudah mampu menjalankan aturan satu entry sehari dan berhenti setelah TP atau SL.</p>
+
+    <p>Itu adalah perkembangan dalam kedisiplinan, meskipun hasil profit belum tentu selalu meningkat.</p>
+
+    <h2>3. CARA KERJA</h2>
+
+    <p>Cara kerja jurnal sebenarnya sederhana. Jangan dibuat terlalu ribet.</p>
+
+    <p>Setiap kali selesai melakukan aktivitas trading, kamu tulis tiga hal:</p>
+
+    <ol>
+      <li>Apa yang kamu rencanakan?</li>
+      <li>Apa yang benar-benar terjadi?</li>
+      <li>Apa yang akan kamu perbaiki berikutnya?</li>
+    </ol>
+
+    <p><strong>Contohnya begini:</strong></p>
+
+    <p><strong>Rencana:</strong> Hari ini saya mau BUY di Support karena trend H1 naik.</p>
+
+    <p><strong>Yang terjadi:</strong> Saya tidak sabar. Saya BUY di tengah jalan sebelum harga sampai ke Support. Akhirnya posisi terkena SL.</p>
+
+    <p><strong>Yang diperbaiki:</strong> Berikutnya saya harus menunggu harga sampai ke area yang sudah direncanakan dan menunggu konfirmasi sesuai strategi.</p>
+
+    <p>Sudah, seperti itu saja sudah cukup untuk memulai. Tidak perlu menulis esai panjang.</p>
+
+    <p>Yang penting, jurnal ditulis setelah aktivitas selesai, saat kejadian masih mudah diingat. Jangan ditunda terlalu lama karena detail keputusan, emosi, dan alasan entry bisa terlupakan.</p>
+
+    <h2>4. PENJELASAN MENDALAM</h2>
+
+    <h3>Bagian A: Isi Jurnal yang Benar</h3>
+
+    <p>Kamu tidak perlu aplikasi mahal. Buku tulis saja sudah cukup. Kalau mau menggunakan HP, aplikasi Notes juga bisa digunakan.</p>
+
+    <p>Ini format sederhana yang bisa kamu pakai:</p>
+
+    <ul>
+      <li><strong>Tanggal:</strong> Tanggal melakukan aktivitas trading.</li>
+      <li><strong>Pair:</strong> XAUUSD.</li>
+      <li><strong>Trend H1:</strong> Naik / Turun / Belum Jelas.</li>
+      <li><strong>Rencana:</strong> BUY di Support / SELL di Resistance / Tidak Entry.</li>
+      <li><strong>Entry:</strong> Harga ketika posisi terbuka.</li>
+      <li><strong>SL dan TP:</strong> Harga Stop Loss dan Take Profit yang direncanakan.</li>
+      <li><strong>Hasil:</strong> TP / SL / Ditutup Manual / Tidak Terpicu / Tidak Entry.</li>
+      <li><strong>Alasan Entry:</strong> Apakah sesuai dengan aturan strategi yang digunakan?</li>
+      <li><strong>Emosi:</strong> Tenang / Tidak Sabar / Takut / Serakah / Capek.</li>
+      <li><strong>Risiko:</strong> Perkiraan risiko uang sebelum entry.</li>
+      <li><strong>Catatan:</strong> Apa yang bisa diperbaiki berikutnya?</li>
+    </ul>
+
+    <p>Kalau memungkinkan, simpan juga screenshot chart sebelum entry dan setelah posisi selesai. Screenshot membantu kamu mengingat kondisi market saat keputusan dibuat.</p>
+
+    <p>Bagian emosi juga penting untuk dicatat. Namun, jangan langsung menganggap semua kerugian terjadi karena emosi. Kerugian bisa berasal dari banyak hal, termasuk strategi yang belum teruji, kondisi market, dan biaya transaksi.</p>
+
+    <p>Karena itu, jurnal harus mencatat dua hal: kualitas keputusan dan hasil transaksi.</p>
+
+    <h3>Bagian B: Cara Evaluasi Harian, 10 Menit Saja</h3>
+
+    <p>Evaluasi bukan berarti marah-marah sama diri sendiri. Evaluasi adalah waktu untuk melihat kembali keputusan yang sudah kamu ambil.</p>
+
+    <p>Setiap malam, luangkan sekitar 10 menit. Tanya tiga pertanyaan ini:</p>
+
+    <p><strong>1. Hari ini saya mengikuti rencana atau tidak?</strong></p>
+
+    <p>Kalau mengikuti rencana, bagus. Kalau tidak, kenapa? Apa yang membuat saya melanggar aturan?</p>
+
+    <p>Contohnya, apakah kamu entry karena FOMO, memindahkan SL karena panik, atau membuka posisi tambahan padahal sudah berjanji berhenti?</p>
+
+    <p><strong>2. Entry hari ini sesuai aturan strategi atau tidak?</strong></p>
+
+    <p>Untuk metode latihan Choky Pinky di Level 2, kamu mempelajari kombinasi Trend, Support atau Resistance, dan Candle Konfirmasi.</p>
+
+    <p>Periksa apakah syarat yang sudah kamu tetapkan benar-benar terpenuhi sebelum entry.</p>
+
+    <p>Ingat, hasil profit tidak otomatis membuktikan bahwa entry sudah benar. Sebaliknya, hasil loss juga tidak otomatis membuktikan bahwa keputusan entry salah.</p>
+
+    <p>Yang harus dinilai adalah apakah keputusan tersebut sesuai dengan rencana dan aturan strategi yang sudah diuji.</p>
+
+    <p><strong>3. Besok apa satu hal yang mau saya perbaiki?</strong></p>
+
+    <p>Jangan mencoba memperbaiki sepuluh hal sekaligus. Pilih satu hal yang paling penting.</p>
+
+    <p>Contohnya: Besok saya mau lebih sabar menunggu candle selesai sebelum mengambil keputusan.</p>
+
+    <p>Evaluasi yang baik bukan yang panjang. Evaluasi yang baik adalah evaluasi yang jujur dan bisa digunakan untuk memperbaiki kebiasaan berikutnya.</p>
+
+    <h3>Bagian C: Cara Evaluasi Mingguan</h3>
+
+    <p>Kalau evaluasi harian digunakan untuk memperbaiki kesalahan kecil, evaluasi mingguan digunakan untuk melihat gambaran yang lebih besar.</p>
+
+    <p>Setiap akhir pekan, buka kembali jurnal selama satu minggu. Periksa beberapa hal berikut:</p>
+
+    <ol>
+      <li>Berapa kali kamu melakukan entry?</li>
+      <li>Berapa kali posisi profit dan berapa kali posisi loss?</li>
+      <li>Berapa hari kamu memutuskan tidak entry?</li>
+      <li>Apa kesalahan yang paling sering muncul?</li>
+      <li>Apakah kamu mengikuti aturan risiko dan jumlah entry?</li>
+      <li>Apakah ada waktu atau kondisi market tertentu yang hasilnya berbeda?</li>
+    </ol>
+
+    <p>Kamu juga bisa menghitung:</p>
+
+    <ul>
+      <li><strong>Total Profit:</strong> Jumlah seluruh hasil transaksi yang profit.</li>
+      <li><strong>Total Loss:</strong> Jumlah seluruh hasil transaksi yang loss.</li>
+      <li><strong>Hasil Bersih:</strong> Total profit dikurangi total loss dan biaya transaksi.</li>
+      <li><strong>Win Rate:</strong> Persentase transaksi yang menghasilkan profit dari seluruh transaksi yang dihitung.</li>
+      <li><strong>Rata-rata Profit:</strong> Rata-rata hasil dari transaksi yang profit.</li>
+      <li><strong>Rata-rata Loss:</strong> Rata-rata kerugian dari transaksi yang loss.</li>
+    </ul>
+
+    <p><strong>Contoh sederhana:</strong></p>
+
+    <p>Dalam satu minggu kamu melakukan 10 transaksi. Enam transaksi profit dan empat transaksi loss.</p>
+
+    <p>Win Rate kamu adalah 60%. Tetapi angka 60% saja belum cukup untuk membuktikan strategi tersebut menguntungkan.</p>
+
+    <p>Kenapa? Karena kamu juga harus melihat berapa besar rata-rata profit, berapa besar rata-rata loss, dan biaya transaksi.</p>
+
+    <p>Contohnya, jika rata-rata profit lebih kecil daripada rata-rata loss, strategi dengan Win Rate 60% pun belum tentu menghasilkan keuntungan bersih.</p>
+
+    <p>Selain itu, 10 transaksi masih merupakan sampel yang kecil. Jangan langsung menyimpulkan bahwa suatu jam atau metode pasti lebih bagus hanya dari beberapa transaksi.</p>
+
+    <p>Gunakan catatan lebih banyak dan lakukan evaluasi secara berkelanjutan sebelum mengubah strategi.</p>
+
+    <h3>Bagian D: Tanda Kamu Sudah Siap Naik ke Level 3</h3>
+
+    <p>Naik level bukan soal sudah berapa lama kamu belajar. Naik level adalah soal seberapa baik kamu memahami dan menjalankan fondasi yang sudah dipelajari.</p>
+
+    <p>Menurut Choky Pinky, kamu sudah siap melanjutkan ke Level 3 jika:</p>
+
+    <p><strong>1. Kamu sudah bisa menunggu.</strong></p>
+    <p>Kamu tidak lagi entry karena bosan atau tidak sabar. Kamu mampu menunggu harga sampai ke area yang sudah direncanakan.</p>
+
+    <p><strong>2. Kamu sudah bisa berhenti.</strong></p>
+    <p>Kamu bisa berhenti setelah terkena TP atau SL sesuai aturan latihan. Kamu tidak lagi melakukan revenge trading atau mengejar-ngejar market.</p>
+
+    <p><strong>3. Kamu sudah bisa jujur dalam jurnal.</strong></p>
+    <p>Jurnalmu bukan hanya berisi profit. Ada juga loss, hari tanpa entry, kesalahan, dan alasan kenapa kamu mengambil keputusan tertentu.</p>
+
+    <p><strong>4. Kamu sudah bisa menjelaskan alasan entry.</strong></p>
+    <p>Kalau ditanya temanmu, "Kenapa kamu BUY di sini?" Kamu bisa menjawab dengan jelas berdasarkan rencana dan aturan strategi, bukan hanya menjawab "Feeling saja" atau "Katanya orang".</p>
+
+    <p><strong>5. Kamu sudah memahami dasar manajemen risiko.</strong></p>
+    <p>Kamu tahu ukuran Lot yang digunakan, memahami jarak SL, dan mampu memperkirakan risiko uang berdasarkan spesifikasi kontrak XAUUSD serta biaya transaksi.</p>
+
+    <p>Kalau beberapa hal tersebut belum dikuasai, tidak apa-apa. Berarti kamu masih membutuhkan latihan di Level 2.</p>
+
+    <p>Ingat, naik ke Level 3 berarti kamu siap mempelajari materi berikutnya. Bukan berarti kamu sudah terbukti memiliki strategi yang selalu profit atau siap mendapatkan hasil konsisten di akun Real.</p>
+
+    <p>Lebih baik lama di Level 2 tetapi fondasinya kuat, daripada buru-buru naik level tanpa memahami materi sebelumnya.</p>
+
+    <h2>5. CONTOH NYATA</h2>
+
+    <p>Berikut contoh jurnal yang jujur dan mudah dibaca. Semua contoh harga dan hasil berikut hanya simulasi pembelajaran.</p>
+
+    <h3>Contoh 1 - Hari yang Disiplin</h3>
+
+    <ul>
+      <li>Tanggal: 17 Desember.</li>
+      <li>Trend H1: Naik.</li>
+      <li>Rencana: BUY di Support.</li>
+      <li>Entry: BUY di 2641.</li>
+      <li>Hasil: Kena TP.</li>
+      <li>Alasan Entry: Harga berada di area Support, trend H1 naik, dan muncul Bullish Engulfing sesuai aturan latihan.</li>
+      <li>Emosi: Tenang, tidak terburu-buru.</li>
+      <li>Catatan: Hari ini saya menunggu dengan sabar. Saya mengikuti rencana dan tidak mengejar harga.</li>
+    </ul>
+
+    <h3>Contoh 2 - Hari yang Tidak Disiplin</h3>
+
+    <ul>
+      <li>Tanggal: 18 Desember.</li>
+      <li>Trend H1: Turun.</li>
+      <li>Rencana: SELL di Resistance, tetapi harga tidak sampai.</li>
+      <li>Entry: Saya malah BUY di tengah jalan karena tidak sabar.</li>
+      <li>Hasil: Kena SL.</li>
+      <li>Alasan Entry: Tidak sesuai rencana, tidak ada alasan teknikal yang memenuhi aturan strategi.</li>
+      <li>Emosi: Tidak sabar dan bosan menunggu.</li>
+      <li>Catatan: Berikutnya saya tidak boleh entry hanya karena bosan. Saya harus menunggu kondisi yang sesuai dengan strategi.</li>
+    </ul>
+
+    <h3>Contoh 3 - Hari Tidak Entry</h3>
+
+    <ul>
+      <li>Tanggal: 19 Desember.</li>
+      <li>Trend H1: Belum Jelas.</li>
+      <li>Rencana: Tidak entry.</li>
+      <li>Entry: Tidak ada.</li>
+      <li>Hasil: Tidak ada transaksi.</li>
+      <li>Emosi: Awalnya gelisah karena tidak entry, tetapi akhirnya merasa lebih tenang.</li>
+      <li>Catatan: Hari ini saya memilih menunggu karena kondisi market belum sesuai dengan strategi.</li>
+    </ul>
+
+    <p>Lihat, jurnal yang bagus bukan jurnal yang isinya selalu profit. Jurnal yang bagus adalah jurnal yang jujur dan bisa digunakan untuk belajar.</p>
+
+    <h2>6. PENERAPAN</h2>
+
+    <p><strong>Bagaimana cara mulai praktik hari ini?</strong></p>
+
+    <ol>
+      <li>
+        <strong>Siapkan satu buku khusus untuk jurnal.</strong>
+        <p>Jangan dicampur dengan buku lain. Dengan begitu, ketika dibuka kembali sebulan kemudian, kamu bisa melihat perjalanan dan perkembanganmu.</p>
+      </li>
+      <li>
+        <strong>Tulis jurnal setelah aktivitas trading selesai.</strong>
+        <p>Catat apa yang direncanakan, apa yang terjadi, hasilnya, dan apa yang perlu diperbaiki. Jangan menunggu terlalu lama sampai detailnya terlupakan.</p>
+      </li>
+      <li>
+        <strong>Mulai dengan satu hari dulu.</strong>
+        <p>Jangan langsung menargetkan jurnal selama satu bulan. Target hari ini saja: saya mau menulis satu jurnal dengan jujur.</p>
+      </li>
+      <li>
+        <strong>Besok, baca lagi jurnal sebelumnya sebelum membuka chart.</strong>
+        <p>Periksa apa kesalahan kemarin dan apa yang sudah kamu rencanakan untuk diperbaiki. Usahakan tidak mengulangi kesalahan yang sama.</p>
+      </li>
+      <li>
+        <strong>Kalau kamu trading di akun Demo atau akun kecil untuk latihan, tetap tulis jurnalnya.</strong>
+        <p>Jurnal bukan soal besar kecilnya modal. Jurnal adalah soal membangun kebiasaan. Namun, ingat bahwa hasil latihan Demo tidak sepenuhnya menggambarkan tekanan psikologis ketika menggunakan uang sungguhan.</p>
+      </li>
+      <li>
+        <strong>Simpan screenshot chart.</strong>
+        <p>Ambil screenshot sebelum entry dan setelah posisi selesai jika memungkinkan. Ini membantu kamu mengevaluasi alasan entry dan kondisi market secara lebih objektif.</p>
+      </li>
+    </ol>
+
+    <h2>7. KESALAHAN UMUM</h2>
+
+    <ol>
+      <li>
+        <strong>Hanya menulis entry yang profit.</strong>
+        <p>Ini kesalahan yang sering terjadi. Transaksi yang loss tidak ditulis karena malu atau kecewa. Padahal transaksi loss juga penting untuk dievaluasi.</p>
+      </li>
+      <li>
+        <strong>Menulis jurnal tetapi tidak pernah membacanya lagi.</strong>
+        <p>Jurnal yang hanya ditulis tanpa dievaluasi tidak akan memberikan banyak manfaat. Biasakan membaca kembali catatan sebelum memulai aktivitas trading berikutnya.</p>
+      </li>
+      <li>
+        <strong>Hanya menyalahkan market.</strong>
+        <p>Banyak jurnal berisi kalimat seperti "Market jahat", "Saya sial", atau "Market dimanipulasi". Padahal yang perlu kamu evaluasi adalah keputusan yang bisa kamu kontrol, seperti alasan entry, ukuran risiko, dan kepatuhan terhadap rencana.</p>
+      </li>
+      <li>
+        <strong>Ingin langsung sempurna.</strong>
+        <p>Baru menulis jurnal dua hari, sudah ingin disiplin 100%. Padahal kebiasaan membutuhkan latihan. Fokus pada perbaikan bertahap dan jangan menyerah hanya karena masih ada kesalahan.</p>
+      </li>
+      <li>
+        <strong>Jurnal terlalu panjang dan ribet.</strong>
+        <p>Kalau jurnal terlalu rumit, kamu bisa malas mengisinya. Mulai dengan format sederhana. Yang penting informasi utamanya lengkap dan jujur.</p>
+      </li>
+      <li>
+        <strong>Menganggap satu minggu sudah cukup untuk membuktikan strategi.</strong>
+        <p>Hasil beberapa hari belum tentu menggambarkan performa strategi dalam jangka panjang. Kumpulkan catatan yang cukup dan evaluasi hasil bersih sebelum mengambil kesimpulan.</p>
+      </li>
+      <li>
+        <strong>Hanya melihat profit tanpa melihat risiko.</strong>
+        <p>Profit besar belum tentu menunjukkan keputusan yang baik jika risiko yang diambil terlalu besar. Evaluasi juga ukuran Lot, jarak SL, potensi kerugian, dan biaya transaksi.</p>
+      </li>
+    </ol>
+
+    <h2>8. TIPS CHOKY PINKY</h2>
+
+    <p><strong>Prinsip 1: Jujur Itu Lebih Penting daripada Profit.</strong></p>
+
+    <p>Di jurnal, tidak ada yang perlu kamu tutupi. Jadi jujurlah. Kalau hari ini kamu serakah, tulis serakah. Kalau hari ini kamu tidak sabar, tulis tidak sabar.</p>
+
+    <p>Kejujuran membuat kamu lebih mudah mengenali apa yang perlu diperbaiki.</p>
+
+    <p><strong>Prinsip 2: Satu Perbaikan Sehari Sudah Cukup.</strong></p>
+
+    <p>Jangan mencoba memperbaiki semua kesalahan dalam satu hari. Pilih satu hal yang paling penting.</p>
+
+    <p>Satu perbaikan sehari, jika dilakukan secara konsisten selama 30 hari, dapat memberikan banyak kesempatan untuk membangun kebiasaan yang lebih baik.</p>
+
+    <p><strong>Prinsip 3: Tidak Entry Itu Juga Sebuah Keputusan.</strong></p>
+
+    <p>Banyak orang merasa jurnalnya kosong kalau tidak entry. Padahal catatan seperti "Hari ini saya memutuskan tidak entry karena trend belum jelas" adalah catatan yang berguna.</p>
+
+    <p>Itu menunjukkan bahwa kamu mampu mengikuti rencana dan tidak memaksakan transaksi.</p>
+
+    <p><strong>Prinsip 4: Nikmati Prosesnya.</strong></p>
+
+    <p>Trading itu perjalanan panjang, bukan lomba lari sprint. Kalau kamu menikmati proses mencatat, mengevaluasi, dan memperbaiki sedikit demi sedikit, kamu sedang membangun kebiasaan belajar yang lebih terarah.</p>
+
+    <p><strong>Prinsip 5: Nilai Keputusan, Bukan Hanya Hasil.</strong></p>
+
+    <p>Transaksi profit belum tentu berasal dari keputusan yang baik. Transaksi loss juga belum tentu berasal dari keputusan yang buruk.</p>
+
+    <p>Karena itu, jangan hanya melihat warna hijau atau merah pada riwayat transaksi. Periksa apakah keputusanmu sudah sesuai dengan rencana dan apakah risiko sudah dikelola dengan benar.</p>
+
+    <h2>9. RANGKUMAN</h2>
+
+    <ul>
+      <li>Jurnal trading adalah alat untuk melihat pola kesalahan, mengevaluasi keputusan, dan memahami perkembangan diri.</li>
+      <li>Isi jurnal yang penting: tanggal, trend, rencana, entry, SL, TP, hasil, alasan entry, risiko, emosi, dan hal yang perlu diperbaiki.</li>
+      <li>Evaluasi harian bisa dilakukan sekitar 10 menit dengan tiga pertanyaan: Apakah saya mengikuti rencana? Apakah entry saya sesuai aturan strategi? Apa satu hal yang mau saya perbaiki?</li>
+      <li>Evaluasi mingguan digunakan untuk melihat jumlah transaksi, profit, loss, hasil bersih, biaya transaksi, dan kesalahan yang paling sering muncul.</li>
+      <li>Jangan menyimpulkan strategi berhasil hanya dari beberapa transaksi. Perhatikan jumlah sampel dan hasil secara keseluruhan.</li>
+      <li>Kamu siap melanjutkan ke Level 3 jika sudah bisa menunggu, berhenti sesuai aturan, jujur dalam jurnal, menjelaskan alasan entry, dan memahami dasar manajemen risiko.</li>
+      <li>Naik ke Level 3 bukan berarti sudah pasti profit atau sudah menjadi trader profesional. Artinya kamu siap mempelajari materi berikutnya dengan fondasi yang lebih baik.</li>
+      <li>Lebih baik lama di Level 2 tetapi memahami dasarnya, daripada terburu-buru naik level tanpa menguasai materi sebelumnya.</li>
+    </ul>
+
+    <p><strong>Pesan Choky Pinky:</strong> Jangan hanya mencatat berapa banyak uang yang kamu hasilkan dari market. Catat juga bagaimana kamu mengambil keputusan, bagaimana kamu mengendalikan diri, dan apa yang kamu pelajari dari setiap transaksi.</p>
+
+    <p>Karena tujuan belajar trading bukan hanya mencari profit. Tujuannya adalah membangun kemampuan untuk berpikir, mengambil keputusan, mengelola risiko, dan terus memperbaiki diri.</p>
+
+    <p>Jika kamu sudah mampu melakukan itu, berarti fondasi Level 2 sedang kamu bangun dengan baik. Selanjutnya, kita akan melanjutkan perjalanan belajar ke Level 3.</p>
+  `
 }
+
     
     
   ]
