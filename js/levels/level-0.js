@@ -7,225 +7,228 @@ export default {
     {
       title: "Pengertian Trading dan Cara Kerja Trading XAUUSD",
       content: `
-        <h2>1. Pengertian</h2>
+        <h2>1. PENGERTIAN</h2>
 
-        <p>Trading artinya jual-beli dalam jangka waktu pendek untuk mengambil selisih harga.</p>
+        <p>Trading adalah aktivitas membeli atau menjual instrumen keuangan dengan tujuan memperoleh keuntungan dari perubahan harga.</p>
 
         <p><strong>Bedanya dengan investasi:</strong></p>
-        <p>Investasi itu beli lalu disimpan lama, contoh beli emas batangan disimpan 5 tahun. Trading itu beli hari ini, bisa dijual lagi sejam kemudian atau 5 menit kemudian kalau harganya sudah bergerak.</p>
+        <p>Investasi umumnya dilakukan untuk jangka waktu lebih panjang. Contohnya membeli emas fisik lalu menyimpannya selama beberapa tahun.</p>
+        <p>Trading biasanya berfokus pada pergerakan harga dalam jangka waktu lebih pendek. Posisi bisa dibuka dan ditutup dalam hitungan menit, jam, atau hari, tergantung strategi yang digunakan.</p>
 
         <h3>Apa Itu XAUUSD?</h3>
         <ul>
-          <li><strong>XAU = Kode untuk Emas (Gold)</strong><br>
-          X artinya komoditas, AU itu simbol kimia emas dari bahasa Latin Aurum yang artinya emas.</li>
-          <li><strong>USD = US Dollar</strong></li>
-          <li><strong>XAUUSD = Harga 1 Troy Ounce emas dalam US Dollar.</strong></li>
+          <li><strong>XAU</strong> = Kode internasional untuk emas.</li>
+          <li><strong>USD</strong> = US Dollar atau Dolar Amerika Serikat.</li>
+          <li><strong>XAUUSD</strong> = Harga emas yang dinyatakan dalam Dolar Amerika Serikat.</li>
         </ul>
 
-        <p>Jadi kalau di chart tertulis XAUUSD = 3.658, artinya 1 Troy Ounce emas harganya 3.658 US Dollar.</p>
-        <p>Kalau naik jadi 3.668, artinya harga emas naik.</p>
-        <p>Kalau turun jadi 3.648, artinya harga emas turun.</p>
+        <p>Secara umum, harga XAUUSD mengacu pada nilai 1 troy ounce emas dalam USD. Satu troy ounce setara sekitar 31,1035 gram.</p>
+
+        <p>Contoh ilustrasi:</p>
+        <ul>
+          <li>XAUUSD = 3.658 berarti harga acuan emas sekitar 3.658 USD per troy ounce.</li>
+          <li>Jika naik menjadi 3.668, harga emas dalam USD naik.</li>
+          <li>Jika turun menjadi 3.648, harga emas dalam USD turun.</li>
+        </ul>
 
         <div class="material-highlight">
-          Kamu tidak perlu pegang emas fisiknya. Kamu hanya mengikuti pergerakan angkanya lewat aplikasi trading.
+          <strong>Penting untuk dipahami:</strong>
+          <p>Ketika kamu trading XAUUSD melalui banyak broker MT5, instrumen yang digunakan biasanya berupa CFD atau kontrak derivatif. Artinya, kamu memperdagangkan perubahan harga, bukan otomatis membeli atau memiliki emas fisik.</p>
         </div>
 
-        <h2>2. Fungsi</h2>
+        <h2>2. FUNGSI</h2>
 
-        <p>Materi ini adalah fondasi dari semua materi Level 1 sampai Level 10.</p>
+        <p>Materi ini adalah fondasi awal sebelum kamu mempelajari analisis, strategi, dan manajemen risiko.</p>
 
-        <p>Kalau fondasi ini tidak paham, semua materi berikutnya akan terasa membingungkan.</p>
+        <p>Fungsinya adalah membantu kamu memahami terlebih dahulu apa yang sedang diperdagangkan, bagaimana cara kerja BUY dan SELL, serta dari mana keuntungan dan kerugian bisa muncul.</p>
 
-        <p>Fungsi materi ini adalah membuat kamu paham dulu cara permainan ini bekerja, sebelum belajar cara memenangkannya.</p>
+        <p>Kalau fondasi ini belum dipahami, materi berikutnya akan terasa membingungkan.</p>
 
-        <h2>3. Cara Kerja</h2>
+        <h2>3. CARA KERJA</h2>
 
-        <p>Cara kerja trading XAUUSD selalu sama, 5 langkah ini berulang terus:</p>
+        <p>Cara kerja trading XAUUSD dapat dipahami melalui lima langkah sederhana.</p>
 
-        <h3>Langkah 1: Kamu Mengamati Pasar</h3>
-        <p>Kamu membuka aplikasi trading dan melihat chart XAUUSD. Chart itu adalah grafik pergerakan harga.</p>
+        <h3>Langkah 1: Mengamati Pasar</h3>
+        <p>Kamu membuka aplikasi trading seperti MT5, lalu melihat chart XAUUSD. Chart adalah grafik yang menunjukkan perubahan harga dari waktu ke waktu.</p>
 
-        <h3>Langkah 2: Kamu Membuka Posisi</h3>
-        <p>Kamu memilih salah satu dari dua tombol:</p>
+        <h3>Langkah 2: Membuka Posisi</h3>
+        <p>Kamu memilih salah satu dari dua arah transaksi:</p>
         <ul>
-          <li><strong>BUY (Beli / Long)</strong> = Kamu berpendapat harga akan NAIK</li>
-          <li><strong>SELL (Jual / Short)</strong> = Kamu berpendapat harga akan TURUN</li>
+          <li><strong>BUY / Long</strong> = Membuka posisi dengan harapan harga naik.</li>
+          <li><strong>SELL / Short</strong> = Membuka posisi dengan harapan harga turun.</li>
         </ul>
-
-        <p>Long artinya sama dengan BUY.</p>
-        <p>Short artinya sama dengan SELL.</p>
 
         <h3>Langkah 3: Harga Bergerak</h3>
-        <p>Setelah kamu klik BUY atau SELL, harga akan terus bergerak naik atau turun.</p>
+        <p>Setelah posisi dibuka, harga bisa bergerak naik maupun turun. Pergerakan tersebut memengaruhi nilai keuntungan atau kerugian posisi kamu.</p>
 
-        <h3>Langkah 4: Kamu Menutup Posisi</h3>
-        <p>Ketika sudah cukup, atau harga sudah sampai targetmu, kamu klik tombol CLOSE (Tutup). Transaksi selesai.</p>
+        <h3>Langkah 4: Menutup Posisi</h3>
+        <p>Posisi bisa ditutup secara manual atau melalui pengaturan seperti Stop Loss dan Take Profit jika tersedia dan terpasang dengan benar.</p>
 
-        <h3>Langkah 5: Selisih Dihitung</h3>
-        <p>Sistem akan menghitung: Apakah arah yang kamu pilih benar atau salah?</p>
+        <h3>Langkah 5: Hasil Transaksi Dihitung</h3>
+        <p>Hasil transaksi ditentukan oleh perubahan harga, ukuran posisi, dan biaya transaksi.</p>
         <ul>
-          <li><strong>Benar arah</strong> = Profit (Untung)</li>
-          <li><strong>Salah arah</strong> = Loss (Rugi)</li>
+          <li><strong>Profit</strong> = Hasil transaksi positif setelah memperhitungkan biaya.</li>
+          <li><strong>Loss</strong> = Hasil transaksi negatif setelah memperhitungkan biaya.</li>
         </ul>
 
-        <h2>4. Penjelasan Mendalam</h2>
+        <h2>4. PENJELASAN MENDALAM</h2>
 
-        <h3>A. Siapa Yang Menggerakkan Harga?</h3>
+        <h3>A. Siapa yang Menggerakkan Harga?</h3>
 
-        <p>Harga emas tidak digerakkan oleh satu orang atau satu broker. Harga digerakkan oleh jutaan pembeli dan penjual di seluruh dunia.</p>
+        <p>Harga emas tidak ditentukan oleh satu orang atau satu broker saja. Pergerakannya dipengaruhi oleh aktivitas jual beli dan perubahan penilaian para pelaku pasar di seluruh dunia.</p>
 
-        <p>Bayangkan pasar itu seperti pasar lelang:</p>
-        <ul>
-          <li>Pembeli teriak: Saya mau beli di 3.658!</li>
-          <li>Penjual teriak: Saya mau jual di 3.658!</li>
-          <li>Kalau ketemu, transaksi terjadi di 3.658.</li>
-        </ul>
+        <p>Bayangkan pasar seperti sebuah lelang. Ada pembeli yang bersedia membayar pada harga tertentu dan penjual yang bersedia menjual pada harga tertentu.</p>
 
-        <p>Kalau pembeli lebih banyak dan lebih agresif, mereka rela beli lebih mahal: 3.659, 3.660, 3.661... Maka harga naik.</p>
-
-        <p>Kalau penjual lebih banyak, mereka rela jual lebih murah: 3.657, 3.656, 3.655... Maka harga turun.</p>
+        <p>Ketika pembeli lebih agresif mengambil harga jual yang tersedia, harga transaksi dapat bergerak naik. Sebaliknya, ketika penjual lebih agresif mengambil harga beli yang tersedia, harga transaksi dapat bergerak turun.</p>
 
         <div class="material-highlight">
-          Jadi harga itu adalah hasil tarik-menarik.
+          Harga bergerak karena perubahan penawaran, permintaan, likuiditas, dan agresivitas transaksi. Setiap transaksi tetap memiliki pihak pembeli dan penjual.
         </div>
 
-        <p><strong>Siapa saja pelaku pasar ini?</strong></p>
+        <p><strong>Siapa saja pelaku pasar?</strong></p>
         <ul>
-          <li><strong>Bank Sentral (Central Bank)</strong> = Bank milik negara, contohnya The Fed di Amerika. Dananya paling besar.</li>
-          <li><strong>Bank Besar dan Institusi (Institution)</strong> = Bank-bank besar dunia dan perusahaan pengelola dana besar.</li>
-          <li><strong>Perusahaan (Corporation)</strong> = Perusahaan tambang, perhiasan, atau perusahaan yang butuh emas beneran.</li>
-          <li><strong>Trader Retail (Retail Trader)</strong> = Seperti kamu dan aku. Dananya kecil, tapi jumlahnya jutaan.</li>
+          <li><strong>Bank Sentral</strong> = Lembaga yang mengatur kebijakan moneter suatu negara.</li>
+          <li><strong>Bank dan Institusi Keuangan</strong> = Pelaku besar yang melakukan transaksi untuk kebutuhan bisnis, investasi, lindung nilai, atau pengelolaan dana.</li>
+          <li><strong>Perusahaan</strong> = Misalnya perusahaan tambang, perhiasan, dan perusahaan yang membutuhkan emas.</li>
+          <li><strong>Investor dan Trader</strong> = Pihak yang melakukan transaksi untuk berbagai tujuan, termasuk mencari keuntungan dari perubahan harga.</li>
+          <li><strong>Trader Retail</strong> = Trader individu yang melakukan transaksi melalui broker.</li>
         </ul>
 
-        <p>Sebagai trader retail, kita tidak bisa menggerakkan harga. Tugas kita adalah mengikuti arah pergerakan uang besar itu, bukan melawannya.</p>
+        <p>Trader retail umumnya tidak memiliki kemampuan untuk menggerakkan harga pasar emas dunia sendirian. Tugas kita adalah memahami kondisi pasar dan mengambil keputusan berdasarkan rencana.</p>
 
-        <h3>B. Apa Bedanya Trader, Investor, Broker, dan Market Maker?</h3>
+        <h3>B. Perbedaan Trader, Investor, Broker, dan Penyedia Likuiditas</h3>
 
         <ul>
-          <li><strong>Trader</strong> = Cari selisih harga jangka pendek. Beli hari ini, jual hari ini juga.</li>
-          <li><strong>Investor</strong> = Beli dan simpan jangka panjang. Beli emas batangan, simpan 5 tahun, baru jual.</li>
-          <li><strong>Broker</strong> = Perantara. Perusahaan yang menyediakan aplikasi agar kamu bisa terhubung ke pasar.</li>
-          <li><strong>Market Maker</strong> = Pihak yang menyediakan harga BUY dan SELL. Pihak yang selalu siap melayani ketika kamu mau Buy atau Sell.</li>
-          <li><strong>Liquidity Provider (Penyedia Likuiditas)</strong> = Pihak yang menyediakan stok uang dan harga di pasar agar transaksi bisa berjalan lancar.</li>
+          <li><strong>Trader</strong> = Melakukan transaksi dengan tujuan memperoleh keuntungan dari perubahan harga.</li>
+          <li><strong>Investor</strong> = Menempatkan dana pada aset untuk tujuan jangka menengah atau panjang.</li>
+          <li><strong>Broker</strong> = Perusahaan yang menyediakan layanan akun dan fasilitas agar nasabah dapat melakukan transaksi.</li>
+          <li><strong>Liquidity Provider</strong> = Pihak yang menyediakan kuotasi harga dan likuiditas, misalnya bank atau institusi keuangan.</li>
+          <li><strong>Market Maker</strong> = Pihak yang bersedia menyediakan harga beli dan jual serta dapat menjadi lawan transaksi dalam model bisnis tertentu.</li>
         </ul>
+
+        <p>Broker dapat meneruskan order ke penyedia likuiditas, menginternalisasi transaksi, melakukan lindung nilai, atau menggunakan model gabungan. Cara kerjanya bergantung pada broker dan jenis akun.</p>
 
         <h3>C. Kenapa Kita Bisa Profit Saat Harga Turun?</h3>
 
-        <p>Di kehidupan sehari-hari, kalau kamu jualan baju, kamu hanya untung kalau harga naik. Tapi di trading, kamu bisa untung juga saat harga turun, karena ada fasilitas SELL.</p>
+        <p>Dalam trading, terdapat fasilitas SELL atau posisi Short.</p>
 
-        <p><strong>Logikanya:</strong> Ketika kamu klik SELL, sistem menganggap kamu meminjam emas di harga tinggi, lalu menjualnya. Nanti ketika harga sudah turun, kamu membeli kembali di harga lebih rendah. Selisihnya adalah profitmu.</p>
+        <p>Jika kamu membuka posisi SELL pada instrumen XAUUSD, kamu mendapatkan eksposur terhadap penurunan harga. Jika harga turun sesuai arah posisi, kamu berpotensi memperoleh keuntungan.</p>
 
-        <div class="material-highlight">
-          Yang perlu kamu pahami: SELL = kamu dapat profit kalau harga turun.
-        </div>
-
-        <h2>5. Contoh Nyata</h2>
+        <p>Jika harga justru naik, posisi SELL berpotensi mengalami kerugian.</p>
 
         <div class="material-highlight">
-          Semua angka di bawah ini adalah SIMULASI UNTUK BELAJAR, bukan prediksi harga hari ini.
+          BUY berpotensi profit ketika harga naik. SELL berpotensi profit ketika harga turun. Keduanya tetap memiliki risiko kerugian.
         </div>
 
-        <p>Anggap harga XAUUSD sekarang 3.658.</p>
+        <p>Pada transaksi CFD, membuka SELL tidak berarti kamu harus meminjam dan menyerahkan emas fisik. Mekanisme transaksinya mengikuti kontrak dengan broker.</p>
 
-        <h3>Contoh 1 - Kamu BUY dan Benar</h3>
+        <h2>5. CONTOH NYATA</h2>
+
+        <div class="material-highlight">
+          Semua angka berikut adalah SIMULASI UNTUK BELAJAR, bukan harga pasar saat ini.
+        </div>
+
+        <p>Anggap harga XAUUSD berada di 3.658.</p>
+
+        <h3>Contoh 1 - BUY dan Harga Naik</h3>
         <ul>
-          <li>Kamu BUY di 3.658</li>
-          <li>Harga naik ke 3.668 (naik 10 dolar)</li>
-          <li>Kamu CLOSE di 3.668</li>
-          <li><strong>Hasil: PROFIT</strong></li>
+          <li>Kamu membuka BUY di 3.658.</li>
+          <li>Harga bergerak naik ke 3.668.</li>
+          <li>Kamu menutup posisi di 3.668.</li>
+          <li>Posisi memperoleh keuntungan kotor sebelum biaya transaksi.</li>
         </ul>
 
-        <h3>Contoh 2 - Kamu BUY dan Salah</h3>
+        <h3>Contoh 2 - BUY dan Harga Turun</h3>
         <ul>
-          <li>Kamu BUY di 3.658</li>
-          <li>Harga malah turun ke 3.648 (turun 10 dolar)</li>
-          <li>Kamu CLOSE di 3.648</li>
-          <li><strong>Hasil: LOSS</strong></li>
+          <li>Kamu membuka BUY di 3.658.</li>
+          <li>Harga turun ke 3.648.</li>
+          <li>Kamu menutup posisi di 3.648.</li>
+          <li>Posisi mengalami kerugian sebelum memperhitungkan biaya lainnya.</li>
         </ul>
 
-        <h3>Contoh 3 - Kamu SELL dan Benar</h3>
+        <h3>Contoh 3 - SELL dan Harga Turun</h3>
         <ul>
-          <li>Kamu SELL di 3.658</li>
-          <li>Harga turun ke 3.648 (turun 10 dolar)</li>
-          <li>Kamu CLOSE di 3.648</li>
-          <li><strong>Hasil: PROFIT</strong></li>
+          <li>Kamu membuka SELL di 3.658.</li>
+          <li>Harga turun ke 3.648.</li>
+          <li>Kamu menutup posisi di 3.648.</li>
+          <li>Posisi memperoleh keuntungan kotor sebelum biaya transaksi.</li>
         </ul>
 
-        <h3>Contoh 4 - Kamu SELL dan Salah</h3>
+        <h3>Contoh 4 - SELL dan Harga Naik</h3>
         <ul>
-          <li>Kamu SELL di 3.658</li>
-          <li>Harga malah naik ke 3.668 (naik 10 dolar)</li>
-          <li>Kamu CLOSE di 3.668</li>
-          <li><strong>Hasil: LOSS</strong></li>
+          <li>Kamu membuka SELL di 3.658.</li>
+          <li>Harga naik ke 3.668.</li>
+          <li>Kamu menutup posisi di 3.668.</li>
+          <li>Posisi mengalami kerugian sebelum memperhitungkan biaya lainnya.</li>
         </ul>
 
-        <p><strong>Seberapa besar nominal profit / loss-nya?</strong> Tergantung 2 hal:</p>
+        <p><strong>Seberapa besar nominal profit atau loss?</strong></p>
+        <p>Besarnya hasil transaksi dipengaruhi oleh:</p>
         <ol>
-          <li>Seberapa jauh harga bergerak</li>
-          <li>Seberapa besar ukuran transaksimu (namanya Lot)</li>
+          <li>Seberapa jauh harga bergerak.</li>
+          <li>Ukuran transaksi atau Lot.</li>
+          <li>Contract Size dan spesifikasi simbol broker.</li>
+          <li>Tick Size, Tick Value, dan mata uang akun.</li>
+          <li>Spread, komisi, swap, dan slippage.</li>
         </ol>
 
-        <p>Lot ini akan kita bahas tuntas di Level 1.</p>
+        <p>Jadi, perubahan harga 10 Dolar tidak otomatis berarti profit atau loss 10 Dolar. Perhitungan uangnya bergantung pada spesifikasi kontrak dan ukuran posisi.</p>
 
-        <h3>Contoh dalam kehidupan sehari-hari</h3>
-        <p>Harga emas di toko Rp 1.000.000 per gram. Kamu beli 1 gram. Besok naik jadi Rp 1.020.000, kamu jual. Kamu untung Rp 20.000. Kalau besok malah turun jadi Rp 980.000 dan kamu jual, kamu rugi Rp 20.000. Prinsipnya persis sama.</p>
+        <h2>6. PENERAPAN</h2>
 
-        <h2>6. Penerapan</h2>
-
-        <p>Sebelum kamu klik BUY atau SELL, trader profesional selalu punya jawaban untuk 3 pertanyaan ini:</p>
+        <p>Sebelum membuka posisi BUY atau SELL, biasakan menjawab tiga pertanyaan berikut:</p>
 
         <ol>
-          <li>Kenapa saya BUY / SELL di sini?</li>
-          <li>Kalau saya salah, sampai mana saya akan Cut Loss?</li>
-          <li>Kalau saya benar, di mana saya akan ambil profit?</li>
+          <li>Kenapa saya ingin membuka posisi di area ini?</li>
+          <li>Di mana batas kerugian jika analisis saya salah?</li>
+          <li>Di mana rencana saya untuk mengambil keuntungan atau keluar dari posisi?</li>
         </ol>
 
         <div class="material-highlight">
-          Kalau tiga pertanyaan itu belum bisa kamu jawab, artinya kamu belum siap entry. Lebih baik menunggu dan tidak trading, daripada entry tanpa alasan.
+          Jika kamu belum memiliki alasan entry, batas risiko, dan rencana keluar yang jelas, lebih baik menunggu daripada memaksakan transaksi.
         </div>
 
-        <p>Tanamkan kebiasaan ini: <strong>Tidak ada alasan = Tidak ada entry.</strong></p>
+        <p>Tanamkan kebiasaan: <strong>Tidak ada alasan yang jelas = Tidak ada entry.</strong></p>
 
-        <h2>7. Kesalahan Umum</h2>
+        <h2>7. KESALAHAN UMUM</h2>
 
-        <h3>1. Trading karena kayaknya naik</h3>
-        <p>Tanpa melihat chart, tanpa alasan jelas. Ini bukan trading, ini menebak.</p>
+        <h3>1. Trading karena merasa harga akan naik</h3>
+        <p>Tanpa alasan dan rencana yang jelas, keputusan tersebut hanya menjadi tebakan.</p>
 
-        <h3>2. Ikut kata teman / grup sinyal tanpa paham</h3>
-        <p>Kalau profit, kamu tidak tahu kenapa profit. Kalau loss, kamu juga tidak tahu kenapa loss. Akhirnya jadi bergantung selamanya pada orang lain.</p>
+        <h3>2. Mengikuti sinyal tanpa memahami alasannya</h3>
+        <p>Jika hanya mengikuti orang lain, kamu akan kesulitan mengevaluasi keputusan sendiri ketika hasilnya profit maupun loss.</p>
 
-        <h3>3. Tidak mau Cut Loss, berharap harga balik</h3>
-        <p>Harga turun terus, tapi tetap ditahan karena berharap nanti juga naik lagi. Padahal loss makin besar.</p>
+        <h3>3. Tidak mau menerima kerugian</h3>
+        <p>Menahan posisi yang sudah tidak sesuai rencana hanya karena berharap harga kembali dapat membuat kerugian semakin besar.</p>
 
-        <h3>4. Mengira trading = cepat kaya</h3>
-        <p>Padahal trading adalah bisnis. Butuh modal, sistem, disiplin, dan waktu.</p>
+        <h3>4. Menganggap trading sebagai cara cepat kaya</h3>
+        <p>Trading memiliki risiko dan membutuhkan pengetahuan, pengujian strategi, serta pengelolaan modal.</p>
 
-        <h3>5. Langsung pakai uang besar sebelum paham cara kliknya</h3>
-        <p>Belum paham cara buka posisi, cara tutup posisi, atau cara pasang Stop Loss. Akibatnya panik saat harga bergerak sedikit.</p>
+        <h3>5. Menggunakan uang besar sebelum memahami platform</h3>
+        <p>Pelajari dahulu cara membuka posisi, menutup posisi, dan mengatur risiko melalui akun Demo.</p>
 
-        <h2>8. Tips Mentor</h2>
+        <h2>8. TIPS CHOKY PINKY</h2>
 
-        <h3>Prinsip 1: Market Selalu Benar, Kamu Yang Bisa Salah</h3>
-        <p>Kalau harga bergerak berlawanan, jangan salahkan market. Terima bahwa analisamu yang salah saat itu.</p>
+        <h3>Prinsip 1: Market Tidak Harus Mengikuti Keinginanmu</h3>
+        <p>Harga bisa bergerak berlawanan dengan analisis. Terima kemungkinan salah dan jalankan rencana risiko yang sudah dibuat.</p>
 
-        <h3>Prinsip 2: Jangan Mengejar Harga Yang Sudah Jalan</h3>
-        <p>Kalau harga sudah naik jauh, jangan panik ikut Buy karena takut ketinggalan (FOMO - Fear of Missing Out). Harga selalu naik dan turun. Akan selalu ada kesempatan berikutnya.</p>
+        <h3>Prinsip 2: Jangan Mengejar Harga karena FOMO</h3>
+        <p>Jika harga sudah bergerak jauh, jangan langsung ikut BUY atau SELL karena takut ketinggalan. Tunggu peluang lain yang sesuai dengan sistem.</p>
 
-        <h3>Prinsip 3: Perlindungan Modal Lebih Penting Dari Profit</h3>
-        <p>Tujuan utama di awal bukan bagaimana cara profit besar, tapi bagaimana cara tidak kehilangan modal dengan cepat. Kalau modalmu habis, kamu tidak bisa trading lagi.</p>
+        <h3>Prinsip 3: Perlindungan Modal Harus Diperhatikan</h3>
+        <p>Jangan hanya memikirkan berapa besar keuntungan yang bisa didapat. Pikirkan juga berapa besar kerugian yang mungkin terjadi jika analisis salah.</p>
 
-        <h2>9. Rangkuman</h2>
+        <h2>9. RANGKUMAN</h2>
 
         <ul>
-          <li>Trading = jual-beli jangka pendek untuk mengambil selisih harga.</li>
-          <li>XAUUSD = harga 1 Troy Ounce emas dalam US Dollar.</li>
-          <li>BUY (Long) = prediksi harga akan naik. Profit kalau harga benar-benar naik.</li>
-          <li>SELL (Short) = prediksi harga akan turun. Profit kalau harga benar-benar turun.</li>
-          <li>Profit terjadi kalau arahmu benar. Loss terjadi kalau arahmu salah.</li>
-          <li>Harga bergerak karena tarik-menarik jutaan pembeli dan penjual di seluruh dunia.</li>
-          <li>Trader cari selisih harga jangka pendek. Investor simpan jangka panjang. Broker adalah perantara. Market Maker / Liquidity Provider adalah pihak yang menyediakan harga.</li>
-          <li>Sebelum entry, kamu harus bisa jawab: Kenapa entry di sini? Di mana Cut Loss kalau salah? Di mana ambil profit kalau benar?</li>
-          <li>Tanpa alasan yang jelas, trading berubah menjadi menebak.</li>
+          <li>Trading adalah aktivitas mengambil posisi untuk memperoleh keuntungan dari perubahan harga.</li>
+          <li>XAUUSD menunjukkan harga emas dalam Dolar Amerika Serikat.</li>
+          <li>Di banyak broker MT5, XAUUSD diperdagangkan sebagai CFD atau kontrak derivatif, bukan kepemilikan emas fisik.</li>
+          <li>BUY berpotensi profit ketika harga naik.</li>
+          <li>SELL berpotensi profit ketika harga turun.</li>
+          <li>Hasil transaksi dipengaruhi pergerakan harga, ukuran posisi, spesifikasi kontrak, dan biaya.</li>
+          <li>Harga dipengaruhi aktivitas pasar, penawaran, permintaan, likuiditas, dan berbagai faktor ekonomi.</li>
+          <li>Sebelum entry, tentukan alasan, batas risiko, dan rencana keluar.</li>
         </ul>
       `
     },
@@ -233,271 +236,217 @@ export default {
     {
       title: "Apa Itu Forex dan Bagaimana Cara Kerja Pasar Forex?",
       content: `
-        <h2>1. Pengertian</h2>
+        <h2>1. PENGERTIAN</h2>
 
-        <p>Forex adalah singkatan dari Foreign Exchange.</p>
-        <p>Dalam bahasa Indonesia artinya Pertukaran Mata Uang Asing.</p>
+        <p>Forex adalah singkatan dari <strong>Foreign Exchange</strong>.</p>
+        <p>Dalam bahasa Indonesia artinya pertukaran mata uang asing.</p>
 
-        <p>Jadi Forex itu adalah pasar tempat orang saling menukar mata uang dari satu negara ke mata uang negara lain.</p>
+        <p>Forex adalah pasar tempat mata uang dari berbagai negara diperdagangkan atau ditukarkan satu sama lain.</p>
 
-        <p><strong>Contoh paling gampang:</strong></p>
-        <p>Kamu punya Rupiah, kamu mau pergi ke Amerika. Kamu tukar Rupiah kamu ke US Dollar di money changer. Itu adalah Forex dalam bentuk paling sederhana.</p>
+        <p><strong>Contoh paling sederhana:</strong></p>
+        <p>Kamu memiliki Rupiah dan ingin pergi ke Amerika. Kamu menukarkan Rupiah menjadi US Dollar di money changer. Itu merupakan contoh pertukaran mata uang.</p>
 
-        <p>Di trading, Forex itu lebih luas. Kamu tidak tukar uang secara fisik. Kamu hanya mengikuti naik turunnya nilai tukar antar mata uang itu.</p>
+        <p>Dalam trading Forex, transaksi dilakukan melalui platform dan broker. Pada banyak produk retail, kamu tidak menerima mata uang fisik, melainkan memperoleh eksposur terhadap perubahan nilai tukar.</p>
 
-        <p><strong>Contoh pasangan mata uang di Forex:</strong></p>
+        <p><strong>Contoh pasangan mata uang:</strong></p>
         <ul>
-          <li>EUR / USD = Euro lawan US Dollar</li>
-          <li>GBP / USD = Poundsterling Inggris lawan US Dollar</li>
-          <li>USD / JPY = US Dollar lawan Yen Jepang</li>
-          <li>USD / IDR = US Dollar lawan Rupiah</li>
+          <li>EUR/USD = Euro terhadap US Dollar.</li>
+          <li>GBP/USD = Poundsterling terhadap US Dollar.</li>
+          <li>USD/JPY = US Dollar terhadap Yen Jepang.</li>
+          <li>USD/IDR = US Dollar terhadap Rupiah.</li>
         </ul>
 
-        <p><strong>Lalu apa hubungannya dengan XAUUSD?</strong></p>
-        <p>XAUUSD itu sebenarnya juga diperdagangkan di pasar yang sama dengan Forex. Bedanya, XAUUSD itu bukan mata uang lawan mata uang. Tapi Emas lawan US Dollar.</p>
+        <h3>Lalu, Apa Hubungannya dengan XAUUSD?</h3>
+
+        <p>XAUUSD bukan pasangan mata uang biasa karena XAU adalah kode emas, bukan mata uang suatu negara.</p>
+
+        <p>XAUUSD menunjukkan harga emas yang dinyatakan dalam US Dollar. Instrumen ini sering tersedia di platform broker yang juga menyediakan Forex, tetapi karakter dan mekanisme kontraknya dapat berbeda.</p>
 
         <div class="material-highlight">
-          Makanya XAUUSD sering disebut pasangan Forex rasa Emas. Cara tradingnya sama, platformnya sama, tapi karakternya beda. Emas lebih liar dan lebih cepat bergerak daripada pasangan mata uang biasa. Itu kenapa kita belajar khusus XAUUSD.
+          Forex memperdagangkan pasangan mata uang. XAUUSD memperlihatkan harga emas terhadap US Dollar. Keduanya dapat tersedia pada platform yang sama, tetapi XAUUSD bukan pasangan mata uang biasa.
         </div>
 
-        <h2>2. Fungsi</h2>
+        <h2>2. FUNGSI</h2>
 
-        <p>Kenapa kamu harus paham Forex dulu sebelum fokus ke XAUUSD?</p>
-        <p>Karena 3 alasan ini:</p>
+        <p>Kenapa kamu perlu memahami Forex sebelum fokus belajar XAUUSD?</p>
 
-        <h3>1. XAUUSD itu harganya dalam US Dollar.</h3>
-        <p>Jadi kalau US Dollar menguat atau melemah, harga emas ikut terpengaruh. Ini akan kita bahas tuntas di Level 5 nanti.</p>
+        <h3>1. Memahami Peran US Dollar</h3>
+        <p>Harga XAUUSD dinyatakan dalam US Dollar. Karena itu, perubahan kekuatan Dollar dapat memengaruhi harga emas.</p>
 
-        <h3>2. Semua istilah trading berasal dari Forex.</h3>
-        <p>Lot, Pip, Spread, Leverage, Margin, semua itu lahir dari pasar Forex. Kalau kamu paham Forex, kamu akan paham semua istilah di Level 1 dengan mudah.</p>
+        <p>Namun, hubungan Dollar dan emas tidak selalu bergerak berlawanan. Dalam kondisi tertentu, keduanya bisa bergerak searah atau hubungan keduanya bisa melemah.</p>
 
-        <h3>3. Supaya kamu tidak bingung saat buka aplikasi trading.</h3>
-        <p>Di aplikasi nanti, kamu akan melihat banyak pasangan: EURUSD, GBPUSD, USDJPY, XAUUSD, dan lain-lain. Kalau tidak paham konsep Forex, kamu akan bingung mana yang harus dipilih dan kenapa harganya beda-beda.</p>
+        <h3>2. Mengenal Istilah Trading</h3>
+        <p>Istilah seperti Lot, Spread, Leverage, Margin, dan Pip sering digunakan dalam produk Forex maupun instrumen lain di platform trading.</p>
 
-        <div class="material-highlight">
-          Fungsi materi ini adalah membuat kamu paham peta besarnya dulu, sebelum kita fokus ke satu jalan yaitu XAUUSD.
-        </div>
+        <h3>3. Memahami Pasar yang Lebih Luas</h3>
+        <p>Dengan memahami Forex, kamu akan mengenal pasangan mata uang, pelaku pasar, dan bagaimana transaksi berlangsung di pasar keuangan global.</p>
 
-        <h2>3. Cara Kerja</h2>
+        <h2>3. CARA KERJA</h2>
 
-        <p>Cara kerja pasar Forex itu sebenarnya sederhana, ada 3 hal yang harus kamu pahami:</p>
+        <p>Ada tiga hal dasar yang perlu kamu pahami.</p>
 
-        <h3>Langkah 1: Pasar Forex Itu Berpasangan</h3>
-        <p>Di Forex tidak ada harga tunggal. Harganya selalu berpasangan.</p>
+        <h3>Langkah 1: Harga Forex Ditampilkan Berpasangan</h3>
 
-        <p><strong>Contoh: EUR / USD = 1,1700</strong></p>
-        <p>Artinya: 1 Euro = 1,1700 US Dollar.</p>
-        <p>Kalau angkanya naik jadi 1,1800, artinya Euro menguat terhadap Dollar.</p>
-        <p>Kalau angkanya turun jadi 1,1600, artinya Euro melemah terhadap Dollar.</p>
+        <p>Contoh EUR/USD = 1,1700.</p>
+        <p>Artinya, 1 Euro bernilai 1,1700 US Dollar pada kuotasi tersebut.</p>
 
-        <p><strong>Sama dengan XAUUSD:</strong></p>
-        <p>XAU / USD = 3.658</p>
-        <p>Artinya: 1 Troy Ounce Emas = 3.658 US Dollar.</p>
-        <p>Kalau naik jadi 3.668, artinya Emas menguat terhadap Dollar.</p>
-        <p>Kalau turun jadi 3.648, artinya Emas melemah terhadap Dollar.</p>
-
-        <div class="material-highlight">
-          Jadi yang kamu tradingkan itu sebenarnya adalah PERBANDINGAN nilai antara dua hal.
-        </div>
-
-        <h3>Langkah 2: Pasar Forex Itu Buka 24 Jam (Senin - Jumat)</h3>
-        <p>Pasar Forex itu tidak seperti pasar saham Indonesia yang hanya buka jam 09.00 - 15.00.</p>
-
-        <p>Pasar Forex buka dari Senin pagi sampai Sabtu pagi waktu Indonesia, nonstop 24 jam. Kenapa bisa begitu?</p>
-
-        <p>Karena dunia itu bulat. Ketika pasar di satu negara tutup, pasar di negara lain baru buka. Jadi estafet terus.</p>
-
-        <p><strong>Urutannya seperti ini:</strong></p>
-        <p>Pasar Sydney buka -&gt; Pasar Tokyo buka -&gt; Pasar London buka -&gt; Pasar New York buka -&gt; Lalu kembali ke Sydney lagi.</p>
-
-        <p>Itu sebabnya kamu bisa trading pagi, siang, sore, atau malam. Tapi tidak semua jam itu bagus untuk trading. Nanti di Materi Jam Perdagangan kita akan bahas jam mana yang paling ramai untuk XAUUSD.</p>
-
-        <h3>Langkah 3: Pasar Forex Itu Tidak Punya Gedung Pusat</h3>
-        <p>Ini yang bikin banyak pemula bingung.</p>
-
-        <p>Kalau pasar saham ada gedung Bursa Efek Indonesia di Jakarta. Kalau Forex, tidak ada gedung pusatnya.</p>
-
-        <p>Pasar Forex itu disebut Pasar OTC (Over The Counter).</p>
-
-        <div class="material-highlight">
-          Artinya: Transaksi terjadi langsung lewat jaringan komputer antar bank, broker, dan trader di seluruh dunia. Tidak ada satu gedung yang mengatur semuanya.
-        </div>
-
-        <p>Bayangkan seperti jual beli online. Tidak ada satu pasar fisiknya, tapi transaksi tetap terjadi lewat internet.</p>
-
-        <h2>4. Penjelasan Mendalam</h2>
-
-        <h3>A. Mata Uang Dasar dan Mata Uang Pembanding</h3>
-
-        <p>Di setiap pasangan, ada 2 posisi:</p>
         <ul>
-          <li><strong>Mata Uang Dasar (Base Currency)</strong> = Yang di depan</li>
-          <li><strong>Mata Uang Pembanding (Quote Currency)</strong> = Yang di belakang</li>
+          <li>Jika EUR/USD naik, Euro menguat terhadap Dollar dalam pasangan tersebut.</li>
+          <li>Jika EUR/USD turun, Euro melemah terhadap Dollar dalam pasangan tersebut.</li>
         </ul>
 
-        <p><strong>Contoh: EUR / USD</strong></p>
+        <p>Contoh XAUUSD = 3.658.</p>
+        <p>Artinya, harga acuan satu troy ounce emas sekitar 3.658 US Dollar.</p>
+
+        <h3>Langkah 2: Pasar Forex Berjalan Hampir 24 Jam pada Hari Kerja</h3>
+
+        <p>Pasar Forex global beroperasi secara berkesinambungan selama hari kerja melalui pusat-pusat keuangan dunia.</p>
+
+        <p>Aktivitas perdagangan berpindah dari kawasan Asia-Pasifik ke Eropa, kemudian Amerika, dan berlanjut kembali ke kawasan Asia-Pasifik.</p>
+
+        <p>Jadwal tepatnya dapat dipengaruhi hari libur, perubahan waktu musim panas, dan jadwal masing-masing instrumen atau broker.</p>
+
+        <h3>Langkah 3: Pasar Forex Bersifat OTC</h3>
+
+        <p>Forex global dikenal sebagai pasar <strong>OTC (Over The Counter)</strong>.</p>
+
+        <p>Artinya, perdagangan berlangsung melalui jaringan lembaga keuangan, bank, broker, dan pelaku pasar, bukan melalui satu bursa pusat yang mengatur seluruh transaksi Forex dunia.</p>
+
+        <div class="material-highlight">
+          MT5 adalah platform untuk melihat harga dan mengirim transaksi melalui server broker. MT5 bukan pasar Forex itu sendiri.
+        </div>
+
+        <h2>4. PENJELASAN MENDALAM</h2>
+
+        <h3>A. Base Currency dan Quote Currency</h3>
+
+        <p>Dalam pasangan mata uang terdapat dua bagian:</p>
         <ul>
-          <li>Base = EUR</li>
-          <li>Quote = USD</li>
+          <li><strong>Base Currency</strong> = Mata uang yang berada di depan.</li>
+          <li><strong>Quote Currency</strong> = Mata uang yang berada di belakang.</li>
         </ul>
 
-        <p>Artinya harga itu menunjukkan berapa banyak USD yang dibutuhkan untuk membeli 1 EUR.</p>
-
-        <p><strong>Contoh: XAU / USD</strong></p>
+        <p>Contoh EUR/USD:</p>
         <ul>
-          <li>Base = XAU (Emas)</li>
-          <li>Quote = USD (Dollar)</li>
+          <li>Base Currency = EUR.</li>
+          <li>Quote Currency = USD.</li>
         </ul>
 
-        <p>Artinya harga itu menunjukkan berapa banyak USD yang dibutuhkan untuk membeli 1 Troy Ounce Emas.</p>
+        <p>Harga menunjukkan berapa banyak USD yang diperlukan untuk membeli 1 EUR.</p>
 
-        <p><strong>Kenapa ini penting?</strong></p>
-        <p>Karena saat kamu klik BUY di XAUUSD, artinya kamu sedang MEMBELI Emas dan MENJUAL Dollar.</p>
-        <p>Saat kamu klik SELL di XAUUSD, artinya kamu sedang MENJUAL Emas dan MEMBELI Dollar.</p>
-
-        <div class="material-highlight">
-          Ini nanti akan sangat penting saat kita belajar Fundamental di Level 5. Karena kalau Dollar menguat, biasanya Emas akan tertekan.
-        </div>
-
-        <h3>B. Sesi Perdagangan Dunia</h3>
-
-        <p>Pasar Forex dibagi menjadi 4 sesi utama. Ini dalam Waktu Indonesia (WIB), kira-kira:</p>
-
-        <h3>1. Sesi Sydney / Australia</h3>
-        <p><strong>Jam: 05.00 - 14.00 WIB</strong></p>
-        <p>Karakter: Sepi, pergerakan lambat. Kurang bagus untuk trading XAUUSD.</p>
-
-        <h3>2. Sesi Tokyo / Asia</h3>
-        <p><strong>Jam: 07.00 - 16.00 WIB</strong></p>
-        <p>Karakter: Mulai ramai, tapi masih cenderung lambat untuk Emas. Biasanya harga bergerak pelan.</p>
-
-        <h3>3. Sesi London / Eropa</h3>
-        <p><strong>Jam: 14.00 - 23.00 WIB</strong></p>
-        <p>Karakter: Ramai. Ini mulai bagus untuk XAUUSD. Pergerakan mulai cepat.</p>
-
-        <h3>4. Sesi New York / Amerika</h3>
-        <p><strong>Jam: 19.00 - 04.00 WIB</strong></p>
-        <p>Karakter: Paling ramai. Ini adalah jam paling aktif untuk XAUUSD. Banyak berita penting Amerika keluar di jam ini. Volatilitas atau kecepatan pergerakan harga paling tinggi.</p>
-
-        <p>Jam yang paling ramai adalah saat London dan New York buka bersamaan, yaitu sekitar jam 19.00 - 23.00 WIB. Di jam ini, banyak trader besar sedang aktif.</p>
-
-        <div class="material-highlight">
-          Untuk pemula, kamu tidak perlu trading 24 jam. Cukup fokus di jam ramai saja. Nanti kita bahas detailnya di Materi Jam Perdagangan.
-        </div>
-
-        <h3>C. Siapa Yang Menggerakkan Pasar Forex?</h3>
-
-        <p>Sama seperti di Materi 1, pelaku pasarnya ada 4:</p>
-
+        <p>Pada XAUUSD:</p>
         <ul>
-          <li><strong>Bank Sentral</strong> = Yang paling besar. Mereka bisa mengubah suku bunga, dan itu bisa membuat mata uang satu negara menguat atau melemah drastis dalam hitungan menit.</li>
-          <li><strong>Bank Komersial dan Institusi</strong> = Bank-bank besar yang setiap hari menukar mata uang dalam jumlah triliunan untuk nasabahnya.</li>
-          <li><strong>Perusahaan Multinasional</strong> = Contoh perusahaan Jepang yang jual mobil ke Amerika, dia dapat Dollar, lalu dia tukar ke Yen untuk bayar gaji karyawannya di Jepang. Itu juga transaksi Forex.</li>
-          <li><strong>Trader Retail</strong> = Kita. Dananya kecil, tapi kita ikut di dalam arus besar ini.</li>
+          <li>XAU = Emas.</li>
+          <li>USD = US Dollar.</li>
         </ul>
 
-        <div class="material-highlight">
-          Bayangkan pasar Forex itu seperti lautan. Bank Sentral itu seperti kapal besar. Trader retail itu seperti perahu kecil. Perahu kecil tidak bisa melawan arah ombak dari kapal besar. Tugas perahu kecil adalah mengikuti arah ombaknya, bukan melawannya.
-        </div>
+        <p>Harga menunjukkan nilai emas dalam US Dollar berdasarkan kuotasi instrumen tersebut.</p>
 
-        <h2>5. Contoh Nyata</h2>
+        <h3>B. Hubungan Dollar dan Emas</h3>
 
-        <div class="material-highlight">
-          Semua angka di bawah ini adalah SIMULASI UNTUK BELAJAR, bukan prediksi harga hari ini.
-        </div>
+        <p>Dollar Amerika merupakan salah satu faktor penting yang memengaruhi harga emas.</p>
 
-        <h3>Contoh 1 - Forex Mata Uang</h3>
-        <p>Kamu melihat EUR / USD = 1,1700.</p>
-        <p>Artinya 1 Euro = 1,1700 Dollar.</p>
+        <p>Dalam banyak kondisi, Dollar yang menguat dapat memberikan tekanan pada harga emas karena emas menjadi lebih mahal bagi pemegang mata uang lain.</p>
 
-        <p>Kamu berpikir Euro akan menguat. Kamu klik BUY di 1,1700.</p>
-        <p>Harga naik ke 1,1800. Kamu CLOSE. Kamu PROFIT, karena tebakanmu benar.</p>
-        <p>Kalau harga malah turun ke 1,1600, kamu LOSS.</p>
+        <p>Sebaliknya, Dollar yang melemah dapat mendukung harga emas.</p>
 
-        <h3>Contoh 2 - XAUUSD (Emas lawan Dollar)</h3>
-        <p>Kamu melihat XAU / USD = 3.658.</p>
-        <p>Artinya 1 Troy Ounce Emas = 3.658 Dollar.</p>
+        <p>Namun, hubungan ini bukan aturan mutlak. Suku bunga, inflasi, permintaan bank sentral, kondisi geopolitik, dan faktor lainnya juga dapat memengaruhi emas.</p>
 
-        <p>Kamu berpikir Emas akan menguat terhadap Dollar. Kamu klik BUY di 3.658.</p>
-        <p>Harga naik ke 3.668. Kamu CLOSE. Kamu PROFIT.</p>
-        <p>Kalau harga malah turun ke 3.648, kamu LOSS.</p>
+        <h3>C. Empat Sesi Perdagangan Dunia</h3>
 
-        <h3>Contoh 3 - Dalam Kehidupan Sehari-hari</h3>
-        <p>Kamu liburan ke Singapura. Kamu tukar Rp 10.000.000 jadi Dollar Singapura di money changer.</p>
+        <p>Aktivitas pasar sering dibagi menjadi empat sesi utama:</p>
+        <ol>
+          <li>Sydney.</li>
+          <li>Tokyo / Asia.</li>
+          <li>London / Eropa.</li>
+          <li>New York / Amerika.</li>
+        </ol>
 
-        <p>Saat itu kursnya Rp 10.000 = 1 Dollar Singapura. Kamu dapat 1.000 Dollar Singapura.</p>
+        <p>Setiap sesi memiliki karakter aktivitas yang berbeda. Namun, tidak tepat jika menganggap satu sesi selalu sepi dan sesi lainnya selalu menghasilkan arah harga yang lebih jelas.</p>
 
-        <p>Seminggu kemudian kamu pulang, sisa uangmu 500 Dollar Singapura. Kamu tukar lagi ke Rupiah. Saat itu kursnya berubah jadi Rp 10.500 = 1 Dollar Singapura. Kamu dapat Rp 5.250.000.</p>
+        <p>Aktivitas XAUUSD juga dipengaruhi berita ekonomi, likuiditas, kondisi pasar, hari libur, serta jam perdagangan yang ditetapkan broker.</p>
 
-        <p>Padahal uangmu tetap 500 Dollar Singapura, tapi nilai tukarnya berubah. Itulah Forex. Nilai tukar itu selalu berubah setiap detik.</p>
-
-        <div class="material-highlight">
-          Di trading, kamu tidak perlu pergi ke money changer. Kamu hanya mengambil selisih perubahan nilai tukar itu lewat aplikasi.
-        </div>
-
-        <h2>6. Penerapan</h2>
-
-        <p>Bagaimana cara menggunakan ilmu ini saat menganalisis market XAUUSD?</p>
-
-        <h3>1. Jangan Trading Saat Pasar Sepi Kalau Belum Paham</h3>
-        <p>Kalau kamu trading jam 05.00 - 07.00 WIB, pergerakan XAUUSD biasanya lambat. Banyak pemula bosan menunggu, lalu mereka memaksakan entry. Akhirnya mereka loss karena marketnya memang lagi tidak bergerak.</p>
-
-        <p>Sebagai pemula, biasakan trading di jam yang ramai saja, yaitu sesi London dan New York, sekitar jam 14.00 - 23.00 WIB.</p>
-
-        <h3>2. Pahami Bahwa XAUUSD Itu Lawan Dollar</h3>
-        <p>Setiap kali kamu mau Buy XAUUSD, tanyakan ke diri sendiri: Apakah Dollar sedang melemah?</p>
-        <p>Setiap kali kamu mau Sell XAUUSD, tanyakan: Apakah Dollar sedang menguat?</p>
-
-        <p>Untuk sekarang, kamu belum perlu bisa menjawabnya dengan analisis. Cukup tanamkan dulu pola pikirnya: XAUUSD dan Dollar itu seperti jungkat-jungkit. Kalau satu naik, yang satu cenderung turun.</p>
-
-        <p>Nanti di Level 5, kita akan belajar cara melihat kekuatan Dollar lewat DXY (US Dollar Index).</p>
-
-        <h3>3. Jangan Trading Semua Pasangan Sekaligus</h3>
-        <p>Di aplikasi nanti ada puluhan pasangan. Pemula sering bingung, akhirnya buka banyak pasangan sekaligus: EURUSD, GBPUSD, XAUUSD, semuanya dibuka.</p>
-
-        <div class="material-highlight">
-          Fokus kita hanya satu: XAUUSD. Kuasai satu dulu sampai benar-benar paham karakternya. Baru setelah itu, kalau mau, kamu boleh lirik pasangan lain.
-        </div>
-
-        <h2>7. Kesalahan Umum</h2>
-
-        <h3>1. Mengira Forex Itu Sama Dengan Saham</h3>
-        <p>Saham itu kamu beli perusahaan. Forex itu kamu tukar mata uang. Cara analisisnya beda, jam bukanya beda, dan pergerakannya beda. Jangan samakan.</p>
-
-        <h3>2. Trading 24 Jam Nonstop</h3>
-        <p>Karena pasar buka 24 jam, banyak pemula merasa harus trading terus. Padahal trader profesional itu justru banyak menunggu. Mereka hanya entry di jam-jam tertentu yang sudah mereka rencanakan.</p>
-
-        <h3>3. Tidak Paham Pasangan Yang Di-tradingkan</h3>
-        <p>Banyak pemula asal klik pasangan yang kelihatan lagi naik. Padahal mereka tidak tahu apa itu EUR, apa itu GBP, apa itu XAU. Akibatnya mereka tidak paham kenapa harganya bergerak.</p>
-
-        <h3>4. Mengira Forex Itu Judi Karena Tidak Ada Barang Fisiknya</h3>
-        <p>Padahal di Forex, yang diperdagangkan itu adalah nilai tukar. Sama seperti kamu tukar uang di money changer, tapi versi digital dan lebih cepat. Yang membuatnya jadi judi adalah kalau kamu entry tanpa alasan dan tanpa perhitungan risiko, bukan karena Forexnya.</p>
-
-        <h3>5. Langsung Trading Di Jam Berita Besar Tanpa Persiapan</h3>
-        <p>Di jam New York, sering ada berita besar seperti NFP atau CPI. Harganya bisa melonjak naik turun sangat cepat dalam 1 menit. Banyak pemula kaget dan loss besar karena tidak tahu ada berita. Nanti kita akan belajar cara membaca kalender ekonomi di Level 5 agar kamu tidak kaget.</p>
-
-        <h2>8. Tips Mentor</h2>
-
-        <h3>Prinsip 1: Pahami Dulu Lautnya, Baru Belajar Berlayar</h3>
-        <p>Forex itu lautnya. XAUUSD itu perahu yang kamu naiki. Kalau kamu tidak paham lautnya itu luas, ombaknya kapan besar, dan kapan tenang, kamu akan panik saat ombak datang. Materi ini adalah cara kamu memahami lautnya.</p>
-
-        <h3>Prinsip 2: Fokus Satu Pasangan Sampai Ahli</h3>
-        <p>Trader profesional itu biasanya hanya fokus 1-2 pasangan saja. Mereka hafal karakternya: jam berapa biasanya bergerak cepat, berapa jauh biasanya bergerak dalam sehari, dan bagaimana reaksinya saat ada berita. Kamu juga harus begitu. Fokus XAUUSD dulu sampai hafal karakternya.</p>
-
-        <h3>Prinsip 3: Jangan Kejar Semua Sesi</h3>
-        <p>Kamu tidak perlu begadang sampai jam 04.00 pagi untuk trading. Pilih 1 sesi yang cocok dengan jam tidur dan aktivitasmu. Konsisten di jam itu lebih baik daripada trading di semua jam tapi kelelahan dan tidak fokus.</p>
-
-        <h2>9. Rangkuman</h2>
+        <h3>D. Siapa Saja Pelaku Pasar?</h3>
 
         <ul>
-          <li>Forex (Foreign Exchange) = Pasar pertukaran mata uang asing.</li>
-          <li>Di Forex, harga selalu berpasangan: Mata Uang Dasar / Mata Uang Pembanding.</li>
-          <li>XAUUSD = Emas (XAU) lawan US Dollar (USD). Artinya harga 1 Troy Ounce Emas dalam Dollar.</li>
-          <li>BUY XAUUSD = Kamu membeli Emas dan menjual Dollar. SELL XAUUSD = Kamu menjual Emas dan membeli Dollar.</li>
-          <li>Pasar Forex buka 24 jam Senin - Jumat, karena estafet antar negara: Sydney, Tokyo, London, New York.</li>
-          <li>Pasar Forex itu OTC (Over The Counter), tidak punya gedung pusat, transaksi terjadi lewat jaringan komputer di seluruh dunia.</li>
-          <li>Sesi paling ramai untuk XAUUSD adalah Sesi London dan New York, sekitar jam 14.00 - 23.00 WIB. Jam paling ramai adalah saat keduanya buka bersamaan, jam 19.00 - 23.00 WIB.</li>
-          <li>Fokus kita hanya satu pasangan: XAUUSD. Kuasai satu dulu sampai hafal karakternya.</li>
+          <li><strong>Bank Sentral</strong> = Menetapkan kebijakan moneter dan mengelola cadangan devisa.</li>
+          <li><strong>Bank Komersial</strong> = Melayani kebutuhan transaksi nasabah dan aktivitas pasar.</li>
+          <li><strong>Institusi Keuangan</strong> = Mengelola dana dan melakukan transaksi untuk berbagai tujuan.</li>
+          <li><strong>Perusahaan</strong> = Melakukan transaksi untuk kebutuhan bisnis dan lindung nilai.</li>
+          <li><strong>Investor dan Trader Retail</strong> = Melakukan transaksi melalui berbagai layanan broker.</li>
+        </ul>
+
+        <h2>5. CONTOH NYATA</h2>
+
+        <div class="material-highlight">
+          Semua angka berikut hanya simulasi untuk memahami perubahan harga.
+        </div>
+
+        <h3>Contoh 1 - EUR/USD</h3>
+        <ul>
+          <li>EUR/USD berada di 1,1700.</li>
+          <li>Harga naik menjadi 1,1800.</li>
+          <li>Artinya Euro menguat terhadap Dollar dalam pasangan tersebut.</li>
+        </ul>
+
+        <h3>Contoh 2 - XAUUSD</h3>
+        <ul>
+          <li>XAUUSD berada di 3.658.</li>
+          <li>Harga naik menjadi 3.668.</li>
+          <li>Artinya harga emas dalam US Dollar mengalami kenaikan.</li>
+        </ul>
+
+        <h3>Contoh 3 - Dollar Menguat</h3>
+        <p>Misalnya data ekonomi Amerika lebih kuat dari perkiraan dan pasar memperkirakan suku bunga akan bertahan tinggi. Kondisi tersebut dapat mendukung Dollar dan menekan emas.</p>
+
+        <p>Namun, reaksi pasar tetap bergantung pada ekspektasi sebelumnya dan faktor lain yang sedang berlangsung.</p>
+
+        <h2>6. PENERAPAN</h2>
+
+        <ul>
+          <li>Kenali perbedaan pasangan mata uang dan XAUUSD.</li>
+          <li>Ingat bahwa harga XAUUSD dinyatakan dalam US Dollar.</li>
+          <li>Jangan menganggap Dollar menguat berarti emas pasti turun.</li>
+          <li>Periksa kalender ekonomi ketika mempelajari pergerakan harga.</li>
+          <li>Gunakan informasi fundamental sebagai konteks, bukan sinyal entry otomatis.</li>
+        </ul>
+
+        <h2>7. KESALAHAN UMUM</h2>
+
+        <h3>1. Menganggap XAUUSD adalah Mata Uang</h3>
+        <p>XAU adalah kode emas, bukan mata uang suatu negara.</p>
+
+        <h3>2. Menganggap Dollar dan Emas Selalu Berlawanan</h3>
+        <p>Hubungan keduanya sering berlawanan, tetapi tidak selalu demikian.</p>
+
+        <h3>3. Menganggap Semua Instrumen Memiliki Karakter Sama</h3>
+        <p>Forex dan XAUUSD bisa memiliki perbedaan volatilitas, spesifikasi kontrak, biaya, dan jam perdagangan.</p>
+
+        <h3>4. Menganggap Semua Broker Menampilkan Harga yang Sama</h3>
+        <p>Kuotasi dan kondisi eksekusi dapat sedikit berbeda antarbroker.</p>
+
+        <h2>8. TIPS CHOKY PINKY</h2>
+
+        <h3>Prinsip 1: Pahami Hubungan Emas dan Dollar</h3>
+        <p>Pelajari bagaimana perubahan Dollar, suku bunga, dan kondisi ekonomi dapat memengaruhi emas.</p>
+
+        <h3>Prinsip 2: Jangan Mengambil Kesimpulan dari Satu Faktor</h3>
+        <p>Harga emas dipengaruhi banyak hal. Jangan mengambil keputusan hanya karena melihat satu berita atau satu indikator ekonomi.</p>
+
+        <h3>Prinsip 3: Fokus pada XAUUSD Terlebih Dahulu</h3>
+        <p>Untuk proses belajar, kamu boleh fokus pada satu instrumen agar lebih mudah mengenali karakter dan spesifikasinya. Ini merupakan pilihan belajar, bukan aturan wajib untuk semua trader.</p>
+
+        <h2>9. RANGKUMAN</h2>
+
+        <ul>
+          <li>Forex adalah pasar pertukaran mata uang.</li>
+          <li>Pasangan Forex terdiri dari Base Currency dan Quote Currency.</li>
+          <li>XAUUSD adalah harga emas dalam US Dollar, bukan pasangan mata uang biasa.</li>
+          <li>Pasar Forex global berjalan hampir 24 jam pada hari kerja.</li>
+          <li>Pasar Forex bersifat OTC dan tidak memiliki satu bursa pusat untuk seluruh transaksi global.</li>
+          <li>MT5 adalah platform, sedangkan broker menyediakan server dan layanan transaksi.</li>
+          <li>Dollar dapat memengaruhi emas, tetapi hubungannya tidak selalu berlawanan.</li>
+          <li>Jam perdagangan dan kondisi XAUUSD dapat berbeda menurut broker dan kondisi pasar.</li>
         </ul>
       `
     },
@@ -507,2065 +456,1233 @@ export default {
       content: `
         <h2>1. PENGERTIAN</h2>
 
-        <p>Di Materi 1 dan 2, kamu sudah tahu trading itu jual-beli selisih harga, dan Forex itu pasar pertukaran mata uang.</p>
+        <p>Di Materi 1 dan 2, kamu sudah belajar apa itu trading, XAUUSD, dan pasar Forex.</p>
 
-        <p>Di Materi 3 ini, kita akan bedah JALURNYA.<br>
-        Bagaimana caranya klik BUY di HP kamu bisa sampai ke pasar dunia?</p>
+        <p>Sekarang kita akan mempelajari bagaimana transaksi yang kamu lakukan melalui HP atau komputer diproses oleh broker.</p>
 
-        <p>Banyak pemula mengira kalau mereka klik BUY, uang mereka langsung sampai ke pasar dunia. Padahal tidak sesederhana itu. Ada perantara-perantara di tengahnya.</p>
-
-        <p>Perantaranya ada 3:</p>
-        <ol>
-          <li>Broker = Perantara kamu</li>
-          <li>Liquidity Provider = Penyedia stok harga</li>
-          <li>Market Maker = Pihak yang menyediakan harga Buy dan Sell</li>
-        </ol>
-
-        <p>Kalau kamu tidak paham 3 peran ini, kamu akan mudah bingung dan mudah menyalahkan broker saat loss. Padahal loss itu seringnya bukan karena broker, tapi karena analisamu yang salah.</p>
+        <p>Ada beberapa istilah penting yang perlu kamu kenal:</p>
+        <ul>
+          <li>Broker.</li>
+          <li>Liquidity Provider.</li>
+          <li>Market Maker.</li>
+          <li>Bid, Ask, dan Spread.</li>
+        </ul>
 
         <h2>2. FUNGSI</h2>
 
-        <p>Kenapa materi ini penting?</p>
+        <p>Materi ini penting agar kamu memahami bahwa aplikasi trading bukan pasar itu sendiri.</p>
 
-        <p>Karena ini yang membedakan trader yang paham sistem, dengan trader yang asal klik.</p>
+        <p>Kamu perlu mengetahui siapa yang menyediakan layanan akun, siapa yang menampilkan harga, dan bagaimana order dapat diproses.</p>
 
-        <p>Fungsinya ada 3:</p>
-
-        <ol>
-          <li>
-            <strong>Supaya kamu tahu ke mana uangmu pergi.</strong>
-            <p>Kamu deposit ke siapa? Siapa yang memproses order kamu? Siapa yang membayar profit kamu?</p>
-          </li>
-          <li>
-            <strong>Supaya kamu bisa memilih broker dengan benar.</strong>
-            <p>Nanti di Level 1, kamu akan belajar cara daftar dan pakai MT4 / MT5. Kalau kamu tidak paham peran broker, kamu bisa salah pilih broker yang abal-abal.</p>
-          </li>
-          <li>
-            <strong>Supaya kamu tidak punya mindset yang salah.</strong>
-            <p>Banyak pemula berpikir: "Broker itu musuh saya, broker sengaja membuat saya loss."<br>
-            Itu tidak sepenuhnya benar. Broker itu adalah bisnis. Tugas mereka adalah menyediakan layanan. Tugas kamu adalah trading dengan benar. Kalau kamu paham sistemnya, kamu tidak akan buang energi untuk menyalahkan broker.</p>
-          </li>
-        </ol>
+        <p>Dengan memahami alur tersebut, kamu juga bisa lebih teliti saat memilih broker.</p>
 
         <h2>3. CARA KERJA</h2>
 
-        <p>Bayangkan alur trading itu seperti kamu pesan makanan lewat aplikasi ojek online.</p>
+        <p>Secara sederhana, alurnya dapat digambarkan seperti ini:</p>
 
-        <ul>
-          <li>Kamu = Pembeli</li>
-          <li>Aplikasi Ojek Online = Broker</li>
-          <li>Restoran = Liquidity Provider</li>
-          <li>Kurir = Market Maker yang mengantarkan harga</li>
-        </ul>
+        <div class="material-highlight">
+          <strong>Trader</strong><br>
+          Mengirim order melalui platform MT5.<br><br>
+          ↓<br><br>
+          <strong>Server Broker</strong><br>
+          Menerima dan memproses permintaan transaksi.<br><br>
+          ↓<br><br>
+          <strong>Model Eksekusi Broker</strong><br>
+          Order dapat diteruskan ke penyedia likuiditas, diinternalisasi, dilindungnilaikan, atau diproses melalui model gabungan.<br><br>
+          ↓<br><br>
+          <strong>Hasil Transaksi</strong><br>
+          Status dan hasil posisi ditampilkan pada akun trading.
+        </div>
 
-        <p>Kamu tidak langsung datang ke restoran. Kamu pesan lewat aplikasi. Aplikasi meneruskan pesananmu ke restoran. Restoran menyiapkan makanan. Kurir mengantarkan ke kamu.</p>
-
-        <p>Di trading, alurnya seperti ini:</p>
-
-        <h3>Langkah 1: Kamu Klik BUY / SELL di HP</h3>
-        <p>Kamu buka MT4 / MT5, kamu lihat XAUUSD di 3.658, kamu klik BUY.</p>
-
-        <h3>Langkah 2: Order Kamu Masuk Ke Broker</h3>
-        <p>Broker menerima order kamu. Broker itu seperti aplikasi ojek online. Dia yang menghubungkan kamu ke pasar.</p>
-
-        <h3>Langkah 3: Broker Meneruskan Order Kamu Ke Liquidity Provider</h3>
-        <p>Liquidity Provider itu adalah bank-bank besar dunia, seperti JP Morgan, Citibank, Barclays, dan lain-lain. Mereka yang punya stok uang dan harga dalam jumlah sangat besar.</p>
-
-        <p>Bayangkan Liquidity Provider itu seperti grosir raksasa. Mereka punya stok barang yang sangat banyak, jadi mereka selalu siap melayani pembeli dalam jumlah besar.</p>
-
-        <h3>Langkah 4: Transaksi Terjadi</h3>
-        <p>Begitu ada pembeli dan penjual yang ketemu harganya, transaksi terjadi. Harganya bergerak.</p>
-
-        <h3>Langkah 5: Hasilnya Kembali Ke Kamu</h3>
-        <p>Kalau harga bergerak sesuai arahmu, profit masuk ke akunmu. Kalau bergerak berlawanan, loss masuk ke akunmu.</p>
-
-        <p>Semua proses ini terjadi dalam hitungan mili-detik. Kamu klik, langsung tereksekusi. Kamu tidak merasakan jedanya, tapi di belakang layar, prosesnya seperti di atas.</p>
+        <p>Perlu diingat bahwa tidak semua broker menggunakan jalur dan model eksekusi yang sama.</p>
 
         <h2>4. PENJELASAN MENDALAM</h2>
 
-        <h3>A. Broker (Perantara)</h3>
+        <h3>A. Broker</h3>
 
-        <p>Broker dalam bahasa Indonesia artinya Perantara atau Pialang.</p>
+        <p>Broker adalah perusahaan yang menyediakan layanan agar nasabah dapat melakukan transaksi pada instrumen yang ditawarkan.</p>
 
-        <p><strong>Fungsi Broker:</strong></p>
+        <p>Broker umumnya menyediakan:</p>
         <ul>
-          <li>Menyediakan aplikasi trading (MT4 / MT5) agar kamu bisa melihat chart dan klik BUY / SELL.</li>
-          <li>Menyediakan akun untuk kamu deposit dan withdraw.</li>
-          <li>Meneruskan order kamu ke pasar.</li>
-          <li>Menyediakan layanan customer service, edukasi, dan lain-lain.</li>
+          <li>Pembukaan akun trading.</li>
+          <li>Akses ke platform seperti MT5.</li>
+          <li>Kuotasi harga.</li>
+          <li>Pemrosesan order.</li>
+          <li>Informasi saldo, margin, dan posisi.</li>
+          <li>Layanan deposit dan penarikan dana sesuai ketentuan.</li>
         </ul>
 
-        <p>Tanpa broker, kamu tidak bisa masuk ke pasar Forex. Karena pasar Forex itu hanya bisa diakses oleh institusi besar dengan modal sangat besar. Broker lah yang membuat orang dengan modal kecil seperti kita bisa ikut trading.</p>
+        <p>MT5 sendiri merupakan platform. Harga, spesifikasi kontrak, dan eksekusi transaksi ditentukan oleh server serta ketentuan broker yang digunakan.</p>
 
-        <p>Ada 2 jenis Broker yang harus kamu tahu:</p>
+        <h3>B. Liquidity Provider</h3>
 
-        <h3>1. Broker STP / ECN (Straight Through Processing / Electronic Communication Network)</h3>
-        <p>Artinya: Broker ini meneruskan order kamu langsung ke Liquidity Provider.</p>
-        <p>Analogi: Broker ini seperti aplikasi ojek online yang benar-benar meneruskan pesananmu ke restoran. Dia hanya mengambil komisi kecil dari setiap transaksi.</p>
-        <p>Ini adalah jenis broker yang lebih transparan.</p>
+        <p>Liquidity Provider atau penyedia likuiditas adalah pihak yang menyediakan kuotasi harga dan kemampuan untuk melakukan transaksi pada kondisi tertentu.</p>
 
-        <h3>2. Broker Market Maker / Bandar (Dealing Desk)</h3>
-        <p>Artinya: Broker ini tidak meneruskan order kamu ke pasar. Dia sendiri yang menjadi lawan transaksi kamu.</p>
-        <p>Analogi: Broker ini seperti warung yang juga punya dapur sendiri. Kamu pesan ke dia, dia yang masak sendiri. Dia tidak meneruskan ke restoran lain.</p>
-        <p>Jadi saat kamu BUY, dia yang SELL ke kamu. Saat kamu SELL, dia yang BUY ke kamu.</p>
+        <p>Contohnya dapat berupa bank, lembaga keuangan, dan penyedia likuiditas lainnya.</p>
 
-        <p><strong>Apakah Broker Market Maker itu selalu jahat?</strong></p>
-        <p>Tidak selalu. Banyak broker besar yang legal dan teregulasi juga menggunakan sistem Market Maker untuk order kecil, karena lebih cepat. Yang berbahaya adalah broker yang tidak teregulasi dan sengaja memanipulasi harga.</p>
+        <p>Liquidity Provider bukan sekadar gudang uang. Perannya berkaitan dengan ketersediaan harga dan likuiditas agar transaksi dapat berlangsung.</p>
 
-        <p>Kuncinya bukan di jenisnya, tapi di LEGALITASNYA. Apakah broker itu punya izin resmi dari badan pengawas keuangan? Nanti kita bahas cara ceknya di Level 1.</p>
+        <p>Tidak semua order retail selalu diteruskan secara langsung ke satu Liquidity Provider. Jalur eksekusi bergantung pada model broker dan ketentuan akun.</p>
 
-        <h3>B. Liquidity Provider (Penyedia Likuiditas)</h3>
+        <h3>C. Market Maker</h3>
 
-        <p>Liquidity dalam bahasa Indonesia artinya Kelancaran atau Ketersediaan.</p>
+        <p>Market Maker adalah pihak yang bersedia menyediakan harga beli dan jual untuk suatu instrumen.</p>
 
-        <p>Liquidity Provider artinya Penyedia Kelancaran / Penyedia Stok.</p>
+        <p>Market Maker dapat membantu menyediakan likuiditas dengan menampilkan kuotasi Bid dan Ask.</p>
 
-        <p>Siapa mereka? Bank-bank besar dunia dan institusi keuangan raksasa.</p>
+        <p>Dalam model broker tertentu, broker dapat menjadi lawan transaksi nasabah. Namun, hal tersebut tidak otomatis berarti broker melakukan kecurangan.</p>
 
-        <p><strong>Tugas mereka:</strong></p>
+        <p>Yang perlu diperhatikan adalah transparansi ketentuan, kualitas eksekusi, pengawasan, dan kepentingan nasabah.</p>
+
+        <h3>D. Bid, Ask, dan Spread</h3>
+
         <ul>
-          <li>Menyediakan harga Buy dan Sell secara terus menerus.</li>
-          <li>Memastikan selalu ada pembeli dan penjual di pasar, agar transaksi tidak macet.</li>
-          <li>Menyediakan uang dalam jumlah sangat besar.</li>
+          <li><strong>Bid</strong> = Harga yang ditampilkan untuk menjual instrumen.</li>
+          <li><strong>Ask</strong> = Harga yang ditampilkan untuk membeli instrumen.</li>
+          <li><strong>Spread</strong> = Selisih antara Ask dan Bid.</li>
         </ul>
 
-        <p><strong>Analogi paling gampang:</strong></p>
-        <p>Bayangkan pasar tradisional tanpa grosir. Pedagang kecil harus cari pembeli satu per satu. Pasti macet.</p>
-
-        <p>Dengan adanya grosir (Liquidity Provider), pedagang kecil tinggal ambil barang dari grosir, pembeli tinggal beli dari pedagang. Pasar jadi lancar.</p>
-
-        <p>Tanpa Liquidity Provider, pasar Forex akan macet. Kamu klik BUY, tapi tidak ada yang mau SELL ke kamu. Transaksi tidak terjadi.</p>
-
-        <p>Makanya Liquidity Provider itu sangat penting. Mereka yang membuat pasar Forex menjadi pasar terbesar di dunia, dengan transaksi lebih dari 7 Triliun Dollar per hari.</p>
-
-        <h3>C. Market Maker (Pembuat Pasar)</h3>
-
-        <p>Market Maker dalam bahasa Indonesia artinya Pembuat Pasar.</p>
-
-        <p>Tugas Market Maker adalah membuat harga selalu tersedia.</p>
-
-        <p>Bayangkan kamu ke toko emas. Kamu mau beli emas, toko itu selalu punya harga beli dan harga jual. Kamu mau jual emas, toko itu juga selalu siap membeli. Toko itu tidak perlu menunggu ada pembeli lain. Dia sendiri yang siap melayani kamu. Itulah Market Maker.</p>
-
-        <p>Di pasar Forex, Market Maker bisa berupa:</p>
-        <ul>
-          <li>Bank besar</li>
-          <li>Broker itu sendiri</li>
-          <li>Perusahaan keuangan khusus</li>
-        </ul>
-
-        <p>Mereka selalu menampilkan 2 harga:</p>
-        <ul>
-          <li>Harga BUY (Ask) = Harga yang harus kamu bayar kalau mau membeli</li>
-          <li>Harga SELL (Bid) = Harga yang kamu dapat kalau mau menjual</li>
-        </ul>
-
-        <p>Selisih antara Harga BUY dan Harga SELL itu namanya Spread. Spread ini akan kita bahas tuntas di Level 1.</p>
-
-        <p><strong>Contoh:</strong></p>
-        <p>Harga XAUUSD di layar kamu:</p>
-        <ul>
-          <li>Bid (Sell) = 3.658,00</li>
-          <li>Ask (Buy) = 3.658,30</li>
-        </ul>
-
-        <p>Selisihnya 0,30 Dollar. Itu adalah Spread. Itu adalah biaya yang kamu bayar untuk setiap transaksi.</p>
-
-        <p><strong>Kenapa Market Maker mau menyediakan harga terus menerus?</strong></p>
-        <p>Karena mereka mendapatkan keuntungan dari Spread itu. Setiap kali kamu buka posisi, mereka dapat sedikit keuntungan dari selisih harga itu. Makanya mereka selalu siap melayani.</p>
-
-        <h3>D. Hubungan Ketiganya Dalam Satu Alur</h3>
-
-        <p>Biar tidak bingung, ini ringkasan hubungannya:</p>
-
+        <p>Rumus sederhana:</p>
         <div class="material-highlight">
-          Kamu (Trader Retail) -&gt; Kirim Order -&gt; Broker -&gt; Teruskan Ke -&gt; Liquidity Provider / Market Maker -&gt; Transaksi Terjadi -&gt; Hasil Kembali Ke Kamu
+          <strong>Spread = Ask - Bid</strong>
         </div>
 
+        <p>Spread merupakan salah satu komponen biaya transaksi. Besarnya dapat berubah mengikuti kondisi pasar, jenis akun, dan kebijakan broker.</p>
+
+        <h3>E. Apakah Semua Broker Memiliki Model yang Sama?</h3>
+
+        <p>Tidak.</p>
+
+        <p>Secara umum, broker dapat menggunakan berbagai model eksekusi, misalnya:</p>
         <ul>
-          <li>Broker = Jembatan</li>
-          <li>Liquidity Provider = Gudang Uang dan Harga</li>
-          <li>Market Maker = Pihak Yang Selalu Siap Melayani Transaksi</li>
+          <li><strong>STP</strong> = Model yang dapat meneruskan order ke penyedia likuiditas atau pihak lain.</li>
+          <li><strong>ECN</strong> = Model yang menghubungkan peserta melalui jaringan atau sistem perdagangan elektronik tertentu.</li>
+          <li><strong>Market Maker</strong> = Pihak yang dapat menyediakan kuotasi dan menjadi lawan transaksi.</li>
         </ul>
 
-        <p>Ketiganya harus ada. Kalau salah satu tidak ada, pasar tidak akan jalan.</p>
+        <p>Nama STP atau ECN bukan jaminan otomatis bahwa broker lebih baik, lebih transparan, atau bebas konflik kepentingan. Periksa ketentuan dan praktik broker yang sebenarnya.</p>
+
+        <h3>F. Apakah Broker Bisa Mendapatkan Keuntungan dari Spread?</h3>
+
+        <p>Bisa. Spread dapat menjadi salah satu sumber pendapatan atau komponen harga yang digunakan broker.</p>
+
+        <p>Namun, sumber pendapatan broker tidak selalu hanya berasal dari spread. Model bisnisnya dapat mencakup komisi, biaya lain, atau pengelolaan eksposur transaksi.</p>
 
         <h2>5. CONTOH NYATA</h2>
 
         <div class="material-highlight">
-          Semua angka di bawah ini adalah SIMULASI UNTUK BELAJAR, bukan prediksi harga hari ini.
+          Semua harga berikut adalah simulasi untuk belajar.
         </div>
 
-        <h3>Contoh 1 - Alur Order Kamu:</h3>
-        <p>Harga XAUUSD di HP kamu 3.658.</p>
-        <p>Kamu klik BUY 0,01 Lot (Lot kecil).</p>
+        <h3>Contoh 1 - Melihat Spread</h3>
 
         <ul>
-          <li>Order kamu masuk ke Broker.</li>
-          <li>Broker meneruskan ke Liquidity Provider (Bank Besar).</li>
-          <li>Di Bank Besar, ada orang lain yang sedang SELL di 3.658.</li>
-          <li>Transaksi kamu ketemu dengan orang itu. Transaksi terjadi.</li>
-          <li>Sekarang posisi kamu terbuka: Kamu BUY di 3.658.</li>
+          <li>Bid XAUUSD = 3.658,00.</li>
+          <li>Ask XAUUSD = 3.658,30.</li>
+          <li>Spread = 0,30.</li>
         </ul>
 
-        <p>1 jam kemudian harga naik ke 3.668.</p>
-        <p>Kamu klik CLOSE.</p>
+        <p>Artinya terdapat selisih 0,30 antara harga Ask dan Bid. Nilai biaya uang yang sebenarnya bergantung pada ukuran transaksi dan spesifikasi kontrak.</p>
+
+        <h3>Contoh 2 - Harga Berbeda Antarbroker</h3>
 
         <ul>
-          <li>Broker memproses penutupan kamu.</li>
-          <li>Liquidity Provider membayar selisihnya.</li>
-          <li>Profit masuk ke akunmu.</li>
+          <li>Broker A menampilkan XAUUSD = 3.658,00.</li>
+          <li>Broker B menampilkan XAUUSD = 3.658,15.</li>
         </ul>
 
-        <h3>Contoh 2 - Kenapa Harga Bisa Berbeda Sedikit Antar Broker?</h3>
-        <p>Kamu buka 2 aplikasi broker yang berbeda di waktu yang sama.</p>
+        <p>Perbedaan kecil dapat terjadi karena sumber kuotasi, penyedia likuiditas, waktu pembaruan, dan kondisi eksekusi yang berbeda.</p>
 
-        <ul>
-          <li>Broker A: XAUUSD = 3.658,00</li>
-          <li>Broker B: XAUUSD = 3.658,15</li>
-        </ul>
+        <p>Perbedaan harga tidak otomatis membuktikan adanya kecurangan. Namun, selisih yang tidak wajar atau masalah eksekusi yang berulang perlu diperiksa.</p>
 
-        <p>Kenapa beda 0,15 Dollar? Apakah ada yang menipu?</p>
+        <h3>Contoh 3 - Alur Transaksi</h3>
 
-        <p>Tidak. Ini wajar. Karena setiap Broker mengambil harga dari Liquidity Provider yang berbeda-beda. Sama seperti harga emas di 2 toko emas yang berbeda, pasti beda sedikit. Ada yang jual 1.000.000, ada yang jual 1.002.000. Selisihnya kecil dan wajar.</p>
+        <p>Kamu membuka MT5 dan mengirim order BUY XAUUSD.</p>
 
-        <p>Yang tidak wajar adalah kalau selisihnya sangat jauh, misal Broker A 3.658, Broker B 3.700. Itu baru patut dicurigai.</p>
+        <ol>
+          <li>Platform mengirim permintaan ke server broker.</li>
+          <li>Server broker memproses order sesuai model eksekusinya.</li>
+          <li>Order dapat dieksekusi melalui penyedia likuiditas, diinternalisasi, atau melalui mekanisme lainnya.</li>
+          <li>Status posisi ditampilkan di akun MT5 kamu.</li>
+        </ol>
 
-        <h3>Contoh 3 - Dalam Kehidupan Sehari-hari:</h3>
-        <p>Kamu mau tukar Rupiah ke Dollar untuk liburan.</p>
-
-        <p>Kamu tidak bisa langsung datang ke Bank Sentral Amerika. Kamu harus datang ke Money Changer.</p>
-
-        <ul>
-          <li>Kamu = Trader</li>
-          <li>Money Changer = Broker</li>
-          <li>Bank Besar yang menyediakan Dollar = Liquidity Provider</li>
-          <li>Money Changer yang selalu siap beli dan jual Dollar = Market Maker</li>
-        </ul>
-
-        <p>Money Changer mengambil untung dari selisih kurs jual dan kurs beli. Itu sama seperti Spread di trading.</p>
+        <p>Contoh ini merupakan gambaran sederhana. Jalur sesungguhnya dapat berbeda pada setiap broker.</p>
 
         <h2>6. PENERAPAN</h2>
 
-        <p>Bagaimana cara menggunakan ilmu ini saat kamu trading nanti?</p>
+        <h3>1. Periksa Legalitas Broker</h3>
+        <p>Periksa nama badan hukum yang benar-benar menerima dana dan menyediakan layanan untuk akun kamu.</p>
 
-        <h3>1. Pilih Broker Yang Teregulasi</h3>
-        <p>Jangan tergiur bonus besar, bonus deposit 100%, atau janji profit pasti. Broker yang bagus itu ciri-cirinya:</p>
-
+        <p>Jangan hanya melihat nama merek atau logo regulator. Periksa juga:</p>
         <ul>
-          <li>Punya izin resmi dari badan pengawas keuangan (Contoh di Indonesia: BAPPEBTI. Di luar: FCA Inggris, ASIC Australia)</li>
-          <li>Proses withdraw atau penarikan dana jelas dan tidak dipersulit</li>
-          <li>Spread atau biayanya wajar, tidak terlalu murah sampai tidak masuk akal, dan tidak terlalu mahal</li>
+          <li>Nama badan hukum.</li>
+          <li>Nomor izin dan status regulasi.</li>
+          <li>Negara dan yurisdiksi pengawasan.</li>
+          <li>Produk dan layanan yang diizinkan.</li>
+          <li>Ketentuan perlindungan dana nasabah.</li>
         </ul>
 
-        <p>Ingat: Uangmu itu dititipkan ke Broker. Kalau brokernya abal-abal, uangmu bisa hilang meskipun analisamu benar.</p>
+        <p>Regulasi di satu negara tidak otomatis berarti seluruh perusahaan dalam satu grup memiliki izin yang sama.</p>
 
-        <h3>2. Jangan Menyalahkan Broker Saat Loss</h3>
-        <p>Banyak pemula yang loss, lalu bilang: "Broker ini curang, harga saya digerakkan."</p>
+        <h3>2. Periksa Ketentuan Akun</h3>
+        <p>Pelajari spread, komisi, leverage, margin, contract size, swap, dan aturan penarikan dana.</p>
 
-        <p>Padahal 90% loss pemula itu karena:</p>
-        <ul>
-          <li>Entry tanpa alasan</li>
-          <li>Tidak pakai Stop Loss</li>
-          <li>Lot terlalu besar</li>
-          <li>Tidak paham cara kerja market</li>
-        </ul>
+        <h3>3. Perhatikan Kualitas Layanan</h3>
+        <p>Periksa apakah informasi biaya dan eksekusi dijelaskan secara terbuka. Jangan memilih broker hanya karena bonus atau janji keuntungan.</p>
 
-        <p>Sebelum menyalahkan broker, cek dulu 4 hal di atas. Kalau 4 hal itu sudah benar, baru kamu boleh curiga ke broker.</p>
-
-        <h3>3. Perhatikan Spread Saat Trading</h3>
-        <p>Spread itu adalah biaya kamu di setiap transaksi. Kalau Spread XAUUSD di broker kamu terlalu besar, misal 3 Dollar, maka setiap kali kamu buka posisi, kamu sudah langsung minus 3 Dollar. Kamu harus menunggu harga bergerak 3 Dollar dulu baru balik modal.</p>
-
-        <p>Makanya, untuk XAUUSD, cari broker yang Spread-nya wajar dan stabil. Nanti kita akan bahas cara menghitungnya di Level 1.</p>
+        <h3>4. Jangan Langsung Menyalahkan Broker Saat Loss</h3>
+        <p>Evaluasi terlebih dahulu analisis, ukuran posisi, spread, dan eksekusi. Namun, jika ada indikasi masalah layanan, simpan bukti transaksi dan ajukan pertanyaan kepada layanan resmi broker.</p>
 
         <h2>7. KESALAHAN UMUM</h2>
 
-        <h3>1. Deposit Ke Broker Tanpa Cek Legalitas</h3>
-        <p>Karena tergiur iklan di Instagram atau TikTok yang pamer profit dan mobil mewah. Padahal broker itu tidak punya izin. Akhirnya saat mau withdraw, dananya tidak bisa ditarik.</p>
+        <h3>1. Menganggap Semua Broker Sama</h3>
+        <p>Setiap broker dapat memiliki perbedaan biaya, kuotasi, eksekusi, dan ketentuan akun.</p>
 
-        <h3>2. Mengira Semua Broker Itu Sama</h3>
-        <p>Padahal beda broker, beda Spread, beda kecepatan eksekusi, beda layanan. Memilih broker itu seperti memilih bank. Harus hati-hati.</p>
+        <h3>2. Menganggap STP atau ECN Pasti Lebih Aman</h3>
+        <p>Label model eksekusi bukan pengganti pemeriksaan legalitas dan ketentuan broker.</p>
 
-        <h3>3. Mengira Broker Yang Membuat Harga Naik Turun</h3>
-        <p>Harga naik turun itu karena jutaan pembeli dan penjual di seluruh dunia. Broker hanya menampilkan harga itu ke kamu. Broker tidak bisa menggerakkan harga emas dunia sendirian.</p>
+        <h3>3. Menganggap Market Maker Selalu Curang</h3>
+        <p>Market Maker merupakan model penyediaan harga. Model tersebut tidak otomatis membuktikan adanya kecurangan.</p>
 
-        <h3>4. Pindah-Pindah Broker Terus</h3>
-        <p>Hari ini pakai Broker A, besok pindah ke Broker B, lusa pindah lagi. Akhirnya tidak pernah fokus belajar tradingnya, sibuk terus pindah broker. Padahal broker itu hanya alat. Yang paling penting adalah skill kamu.</p>
+        <h3>4. Menganggap Liquidity Provider adalah Gudang Uang</h3>
+        <p>Peran utamanya berkaitan dengan penyediaan harga dan likuiditas.</p>
 
-        <h3>5. Percaya Broker Yang Menjanjikan Profit Pasti</h3>
-        <p>Tidak ada broker yang bisa menjanjikan profit. Broker yang benar akan selalu menulis peringatan: Trading itu berisiko, kamu bisa kehilangan modalmu. Kalau ada broker yang bilang "Pasti profit 10% per hari", itu sudah pasti penipuan.</p>
+        <h3>5. Menganggap Seluruh Order Pasti Dikirim ke Bank Besar</h3>
+        <p>Jalur order berbeda sesuai model eksekusi broker.</p>
 
-        <h2>8. TIPS MENTOR</h2>
+        <h2>8. TIPS CHOKY PINKY</h2>
 
-        <h3>Prinsip 1: Broker Itu Partner, Bukan Musuh</h3>
-        <p>Pilih broker yang baik, lalu fokuslah ke skill tradingmu. Jangan buang energi untuk berdebat dengan broker. Energi kamu lebih baik dipakai untuk belajar baca chart dan mengelola risiko.</p>
+        <h3>Prinsip 1: Periksa Broker Sebelum Deposit</h3>
+        <p>Jangan tergiur bonus besar atau janji profit. Pahami terlebih dahulu siapa badan hukum yang mengelola akun kamu.</p>
 
-        <h3>Prinsip 2: Uangmu Lebih Penting Dari Bonus</h3>
-        <p>Broker yang menawarkan bonus deposit 100% itu seringnya punya syarat withdraw yang sangat sulit. Lebih baik pilih broker tanpa bonus tapi withdraw lancar, daripada broker bonus besar tapi withdraw dipersulit.</p>
+        <h3>Prinsip 2: Pahami Biaya Transaksi</h3>
+        <p>Spread, komisi, swap, dan slippage dapat memengaruhi hasil trading. Jangan hanya melihat tampilan harga.</p>
 
-        <h3>Prinsip 3: Jangan Titipkan Uang Yang Tidak Siap Hilang</h3>
-        <p>Ini prinsip paling penting di trading. Uang yang kamu pakai untuk trading haruslah uang dingin. Artinya uang yang kalau hilang pun, kehidupan sehari-harimu tidak terganggu. Jangan pakai uang untuk bayar kos, uang sekolah anak, atau uang pinjaman untuk trading.</p>
+        <h3>Prinsip 3: Broker adalah Bagian dari Risiko</h3>
+        <p>Selain risiko market, ada risiko broker, eksekusi, dan operasional. Karena itu, pemilihan broker juga perlu diperhatikan.</p>
 
         <h2>9. RANGKUMAN</h2>
 
         <ul>
-          <li>Broker = Perantara yang menghubungkan kamu ke pasar. Menyediakan aplikasi trading dan akun.</li>
-          <li>Liquidity Provider = Bank-bank besar dunia yang menyediakan stok uang dan harga dalam jumlah sangat besar agar pasar selalu lancar.</li>
-          <li>Market Maker = Pihak yang selalu siap menyediakan harga Buy dan Sell agar transaksi selalu bisa terjadi.</li>
-          <li>Alurnya: Kamu -&gt; Broker -&gt; Liquidity Provider / Market Maker -&gt; Transaksi Terjadi -&gt; Hasil Kembali Ke Kamu.</li>
-          <li>Ada 2 jenis Broker: STP / ECN (meneruskan order ke pasar) dan Market Maker (menjadi lawan transaksi kamu). Keduanya bisa bagus, yang penting legalitasnya jelas dan teregulasi.</li>
-          <li>Spread = Selisih antara Harga Buy (Ask) dan Harga Sell (Bid). Itu adalah biaya transaksi kamu.</li>
-          <li>Harga bisa beda sedikit antar broker itu wajar, karena setiap broker mengambil harga dari Liquidity Provider yang berbeda.</li>
-          <li>Pilih broker yang teregulasi, withdraw lancar, dan tidak menjanjikan profit pasti.</li>
-          <li>Jangan menyalahkan broker saat loss sebelum kamu cek dulu apakah analisamu dan manajemen risikomu sudah benar.</li>
+          <li>Broker menyediakan layanan akun dan fasilitas transaksi.</li>
+          <li>MT5 adalah platform, bukan pasar.</li>
+          <li>Liquidity Provider menyediakan kuotasi dan likuiditas.</li>
+          <li>Market Maker dapat menyediakan harga Bid dan Ask serta menjadi lawan transaksi.</li>
+          <li>Broker dapat meneruskan order, menginternalisasi transaksi, atau menggunakan model gabungan.</li>
+          <li>STP dan ECN bukan jaminan otomatis bahwa broker lebih baik.</li>
+          <li>Spread adalah selisih antara Ask dan Bid.</li>
+          <li>Perbedaan harga antarbroker dapat terjadi secara wajar.</li>
+          <li>Periksa badan hukum, regulasi, biaya, dan ketentuan broker sebelum menggunakan dana sungguhan.</li>
         </ul>
       `
     },
+
     {
       title: "Jam Perdagangan Dunia dan Sesi Market XAUUSD",
       content: `
-        <h2>1. Pengertian</h2>
+        <h2>1. PENGERTIAN</h2>
 
-        <p>Jam perdagangan adalah jam di mana pasar Forex dan XAUUSD buka dan bisa ditransaksikan.</p>
+        <p>Jam perdagangan adalah waktu ketika suatu instrumen dapat diperdagangkan melalui broker.</p>
 
-        <p>Berbeda dengan pasar saham Indonesia yang hanya buka jam 09.00 - 15.00, pasar Forex dan XAUUSD itu buka 24 jam, dari Senin pagi sampai Sabtu pagi waktu Indonesia.</p>
+        <p>Pasar Forex global aktif hampir 24 jam selama hari kerja karena aktivitas perdagangan berpindah dari satu pusat keuangan dunia ke pusat keuangan lainnya.</p>
 
-        <p><strong>Kenapa bisa buka 24 jam?</strong><br>
-        Karena dunia itu bulat. Saat pasar di satu negara tutup, pasar di negara lain baru buka. Jadi estafet terus, tidak pernah berhenti selama 5 hari itu.</p>
+        <p>Namun, jam perdagangan XAUUSD tidak selalu sama di semua broker. Ada jadwal pembukaan, penutupan, jeda harian, dan penyesuaian saat hari libur.</p>
 
-        <p>Sesi market adalah pembagian waktu perdagangan berdasarkan pusat keuangan dunia yang sedang aktif.</p>
-
-        <p>Ada 4 sesi utama:</p>
+        <p><strong>Ada empat sesi utama yang sering digunakan untuk memahami aktivitas pasar:</strong></p>
         <ol>
-          <li>Sydney</li>
-          <li>Tokyo / Asia</li>
-          <li>London / Eropa</li>
-          <li>New York / Amerika</li>
+          <li>Sydney.</li>
+          <li>Tokyo / Asia.</li>
+          <li>London / Eropa.</li>
+          <li>New York / Amerika.</li>
         </ol>
 
-        <p>Untuk XAUUSD, tidak semua sesi itu bagus untuk trading. Ada sesi yang sepi, ada sesi yang ramai. Dan di materi ini, kamu akan belajar membedakan mana yang sepi dan mana yang ramai.</p>
+        <h2>2. FUNGSI</h2>
 
-        <h2>2. Fungsi</h2>
-
-        <p>Kenapa materi jam ini penting banget buat kamu?</p>
-        <p>Karena 3 alasan ini:</p>
+        <p>Kenapa kamu perlu memahami jam perdagangan?</p>
 
         <ol>
-          <li>
-            <strong>Supaya kamu tidak trading di jam yang sepi.</strong>
-            <p>Banyak pemula loss bukan karena analisanya salah, tapi karena trading di jam yang marketnya tidak bergerak. Harga diam, kamu bosan, lalu kamu paksakan entry. Akhirnya loss.</p>
-          </li>
-          <li>
-            <strong>Supaya kamu bisa atur waktu tidur dan aktivitas.</strong>
-            <p>Kamu tidak perlu begadang 24 jam. Kamu cukup pilih 1-2 sesi yang cocok dengan aktivitas kamu, lalu fokus di jam itu saja.</p>
-          </li>
-          <li>
-            <strong>Supaya kamu paham kapan XAUUSD paling aktif.</strong>
-            <p>XAUUSD itu paling aktif saat ada banyak pelaku pasar besar yang sedang online. Kalau kamu tahu jamnya, kamu bisa menunggu di jam yang tepat, bukan menebak-nebak.</p>
-          </li>
+          <li><strong>Mengatur waktu belajar dan trading.</strong> Kamu tidak perlu memantau chart sepanjang hari.</li>
+          <li><strong>Mengenali perubahan aktivitas pasar.</strong> Aktivitas dapat meningkat ketika pusat keuangan besar sedang aktif.</li>
+          <li><strong>Menghindari keputusan karena bosan.</strong> Dengan jadwal yang terencana, kamu tidak perlu memaksakan entry ketika tidak ada setup.</li>
         </ol>
 
-        <p>Fungsi materi ini adalah membuat kamu punya jam kerja sebagai trader. Trader profesional itu punya jam kerja, bukan trading kapan saja sesuka hati.</p>
+        <p>Jam yang lebih ramai tidak otomatis lebih mudah, lebih aman, atau lebih menguntungkan. Volatilitas yang tinggi juga dapat meningkatkan risiko.</p>
 
-        <h2>3. Cara Kerja</h2>
+        <h2>3. CARA KERJA</h2>
 
-        <p>Cara kerja sesi market itu seperti estafet lari.</p>
-        <p>Bayangkan ada 4 pelari yang saling oper tongkat.</p>
+        <p>Bayangkan empat sesi pasar seperti estafet. Ketika aktivitas di satu kawasan mulai berkurang, kawasan lain mulai aktif.</p>
 
         <ul>
-          <li>Pelari 1: Sydney, mulai lari jam 05.00 WIB</li>
-          <li>Pelari 2: Tokyo, mulai lari jam 07.00 WIB</li>
-          <li>Pelari 3: London, mulai lari jam 14.00 WIB</li>
-          <li>Pelari 4: New York, mulai lari jam 19.00 WIB</li>
+          <li>Sydney dan kawasan Asia-Pasifik.</li>
+          <li>Tokyo dan pusat perdagangan Asia.</li>
+          <li>London dan pusat perdagangan Eropa.</li>
+          <li>New York dan pusat perdagangan Amerika.</li>
         </ul>
 
-        <p>Saat pelari 1 mulai capek, pelari 2 sudah mulai lari. Saat pelari 2 mulai capek, pelari 3 sudah mulai lari. Begitu terus sampai pelari 4 selesai, lalu kembali lagi ke pelari 1 besok paginya.</p>
+        <p>Setiap sesi dapat memiliki aktivitas yang berbeda. Ketika sesi London dan New York berlangsung bersamaan, aktivitas perdagangan sering meningkat karena dua pusat keuangan besar sedang aktif.</p>
 
-        <p>Jadi pasar tidak pernah benar-benar tidur dari Senin sampai Jumat. Yang berubah hanya siapa yang sedang aktif.</p>
+        <p><strong>Contoh kebiasaan Choky Pinky:</strong></p>
+        <p>Saya memilih waktu sore atau malam untuk melakukan analisis XAUUSD. Jadwal ini merupakan pilihan pribadi dan perlu disesuaikan dengan aktivitas, kondisi market, serta perubahan waktu musim panas.</p>
 
-        <p><strong>Untuk kamu, cara kerjanya sederhana:</strong></p>
-        <ul>
-          <li>Kamu pilih 1 sesi yang mau kamu jadikan jam kerja.</li>
-          <li>Kamu buka chart hanya di jam itu.</li>
-          <li>Di luar jam itu, kamu tidak perlu memaksakan diri untuk trading.</li>
-        </ul>
+        <h2>4. PENJELASAN MENDALAM</h2>
 
-        <p><strong>Contoh cara kerja Choky Pinky:</strong><br>
-        Saya memilih sesi New York sebagai jam kerja utama, yaitu sekitar jam 19.00 - 23.00 WIB. Di jam itu, Saya fokus analisis dan cari peluang. Di luar jam itu, Saya istirahat atau melakukan aktivitas lain.</p>
+        <h3>A. Empat Sesi Perdagangan</h3>
 
-        <h2>4. Penjelasan Mendalam</h2>
-
-        <h3>A. 4 Sesi Market Dalam Waktu Indonesia (WIB)</h3>
-
-        <p>Ini perkiraan jamnya. Bisa bergeser 1 jam saat ada perubahan daylight saving di Amerika / Eropa, tapi patokan ini sudah cukup untuk pemula.</p>
+        <p>Berikut gambaran umum sesi perdagangan. Jam dalam WIB ini hanya perkiraan, bukan jadwal tetap sepanjang tahun.</p>
 
         <h4>1. Sesi Sydney / Australia</h4>
-        <p><strong>Jam:</strong> 05.00 - 14.00 WIB</p>
-        <p><strong>Karakter:</strong> Sepi, pergerakan lambat.</p>
-        <p><strong>Cocok untuk XAUUSD?</strong> Kurang cocok. Harga biasanya bergerak sangat pelan, naik turunnya kecil. Banyak pemula bosan di sesi ini.</p>
+        <p>Aktivitas kawasan Australia dan Asia-Pasifik mulai berlangsung.</p>
+        <p>Aktivitas XAUUSD bisa berbeda-beda tergantung kondisi pasar dan berita yang sedang berlangsung.</p>
 
         <h4>2. Sesi Tokyo / Asia</h4>
-        <p><strong>Jam:</strong> 07.00 - 16.00 WIB</p>
-        <p><strong>Karakter:</strong> Mulai ramai untuk pasangan Yen, tapi untuk XAUUSD masih cenderung lambat.</p>
-        <p><strong>Cocok untuk XAUUSD?</strong> Masih kurang cocok untuk pemula. Harga sering bergerak bolak-balik dalam range kecil. Kalau kamu entry di sini, kamu harus sabar menunggu lama.</p>
+        <p>Aktivitas pasar Asia meningkat. Pergerakan instrumen dapat dipengaruhi data ekonomi Jepang, China, dan negara kawasan Asia lainnya.</p>
 
         <h4>3. Sesi London / Eropa</h4>
-        <p><strong>Jam:</strong> 14.00 - 23.00 WIB</p>
-        <p><strong>Karakter:</strong> Ramai. Ini mulai bagus untuk XAUUSD.</p>
-        <p><strong>Cocok untuk XAUUSD?</strong> Ya, mulai bagus. Di sesi ini, bank-bank besar Eropa sudah mulai aktif. Pergerakan XAUUSD mulai cepat dan lebih jelas arahnya.</p>
+        <p>Aktivitas perdagangan Eropa mulai meningkat. Pada sebagian hari, aktivitas XAUUSD dapat menjadi lebih tinggi ketika sesi London berlangsung.</p>
 
         <h4>4. Sesi New York / Amerika</h4>
-        <p><strong>Jam:</strong> 19.00 - 04.00 WIB</p>
-        <p><strong>Karakter:</strong> Paling ramai. Ini adalah jam paling aktif untuk XAUUSD.</p>
-        <p><strong>Cocok untuk XAUUSD?</strong> Ya, paling cocok. Banyak berita penting Amerika keluar di jam ini. Volatilitas atau kecepatan pergerakan harga paling tinggi.</p>
+        <p>Aktivitas pasar Amerika mulai berlangsung. Banyak data ekonomi Amerika dirilis pada sesi ini sehingga XAUUSD dapat mengalami perubahan volatilitas.</p>
 
-        <h3>B. Jam Paling Ramai: London + New York Bertemu</h3>
+        <h3>B. Perubahan Daylight Saving Time</h3>
 
-        <p>Jam yang paling ramai adalah saat Sesi London dan Sesi New York buka bersamaan.</p>
-        <p><strong>Jamnya:</strong> Sekitar 19.00 - 23.00 WIB.</p>
+        <p>Amerika Serikat dan sebagian negara Eropa menerapkan perubahan waktu musim panas atau Daylight Saving Time.</p>
 
-        <p><strong>Kenapa ramai?</strong><br>
-        Karena di jam itu, pelaku pasar dari Eropa masih aktif, dan pelaku pasar dari Amerika baru mulai aktif. Dua kekuatan besar bertemu. Akibatnya volume transaksi sangat besar, harga bergerak cepat, dan peluang muncul lebih banyak.</p>
+        <p>Akibatnya, jam sesi London, New York, dan jadwal rilis berita dalam WIB dapat bergeser sekitar satu jam pada periode tertentu.</p>
 
-        <p>Untuk kamu yang masih pemula, jam 19.00 - 23.00 WIB ini adalah jam terbaik untuk belajar melihat pergerakan XAUUSD yang sebenarnya.</p>
+        <p>Karena itu, jangan menghafal satu jadwal sebagai patokan mutlak sepanjang tahun. Periksa kalender ekonomi dan jam server broker.</p>
 
-        <h3>C. Jam Berita Penting</h3>
+        <h3>C. London dan New York Overlap</h3>
 
-        <p>Di Sesi New York, sering ada berita besar Amerika yang bisa membuat harga XAUUSD melonjak naik turun sangat cepat dalam 1 menit.</p>
+        <p>Ketika sesi London dan New York berlangsung bersamaan, aktivitas pasar sering lebih tinggi.</p>
 
-        <p>Contoh berita yang sering keluar jam 19.30 - 21.00 WIB:</p>
+        <p>Hal ini dapat membuat pergerakan XAUUSD lebih aktif. Namun, harga yang bergerak cepat tidak selalu berarti arahnya lebih jelas.</p>
+
+        <p>Volatilitas tinggi juga dapat menyebabkan spread melebar, slippage, dan pergerakan harga yang sulit diprediksi.</p>
+
+        <h3>D. Berita Ekonomi Penting</h3>
+
+        <p>Beberapa berita Amerika yang sering diperhatikan trader emas:</p>
         <ul>
-          <li>NFP (Non Farm Payroll)</li>
-          <li>CPI (Inflasi Amerika)</li>
-          <li>FOMC (Keputusan Suku Bunga The Fed)</li>
+          <li>NFP (Non-Farm Payrolls).</li>
+          <li>CPI (Consumer Price Index).</li>
+          <li>FOMC dan keputusan suku bunga Federal Reserve.</li>
+          <li>PCE Price Index.</li>
+          <li>Data GDP.</li>
+          <li>Retail Sales.</li>
+          <li>Unemployment Claims.</li>
         </ul>
 
-        <p>Nanti di Level 5, kamu akan belajar detail masing-masing berita ini. Untuk sekarang, yang perlu kamu tanamkan adalah: Kalau ada berita besar, harga bisa bergerak sangat liar. Kamu tidak perlu ikut-ikutan entry di detik berita keluar kalau belum paham.</p>
+        <p>Berita tersebut dapat meningkatkan volatilitas, tetapi arah pergerakan harga tidak selalu mudah ditebak.</p>
 
-        <h3>D. Kapan Market Tutup?</h3>
+        <h3>E. Kapan XAUUSD Tutup?</h3>
 
-        <p>Pasar Forex dan XAUUSD tutup di hari Sabtu dan Minggu waktu Indonesia.</p>
-        <ul>
-          <li><strong>Tutup:</strong> Sabtu pagi sekitar jam 04.00 WIB</li>
-          <li><strong>Buka lagi:</strong> Senin pagi sekitar jam 05.00 WIB</li>
-        </ul>
+        <p>Jam buka dan tutup XAUUSD bergantung pada broker, penyedia harga, hari libur, dan jadwal maintenance.</p>
 
-        <p>Di hari Sabtu - Minggu, kamu tidak bisa trading. Waktu ini justru bagus untuk kamu pakai istirahat, evaluasi journal, dan backtesting. Nanti di Level 8, kamu akan belajar cara backtesting di akhir pekan.</p>
+        <p>Umumnya, perdagangan memiliki jeda akhir pekan dan dapat memiliki jeda harian. Periksa jadwal resmi pada broker yang kamu gunakan.</p>
 
-        <h2>5. Contoh Nyata</h2>
+        <h2>5. CONTOH NYATA</h2>
 
-        <p><strong>Semua angka di bawah ini adalah SIMULASI UNTUK BELAJAR, bukan prediksi harga hari ini.</strong></p>
+        <div class="material-highlight">
+          Semua angka dan waktu berikut adalah ilustrasi untuk belajar, bukan jadwal pasti atau prediksi pergerakan harga.
+        </div>
 
-        <h3>Contoh 1 - Trading Di Jam Sepi</h3>
-        <p>Saya buka chart XAUUSD jam 06.00 WIB (Sesi Sydney).</p>
-        <p>Harga di 3.658.</p>
-        <p>Saya tunggu 2 jam, harga hanya bergerak ke 3.659, lalu balik lagi ke 3.658.</p>
-        <p>Pergerakan hanya 1 Dolar dalam 2 jam. Saya bosan, lalu Saya paksakan BUY tanpa alasan jelas.</p>
-        <p><strong>Hasilnya:</strong> Saya loss karena tidak sabar.</p>
+        <h3>Contoh 1 - Aktivitas Relatif Rendah</h3>
+        <p>Kamu membuka chart pada pagi hari. Harga bergerak dalam rentang yang relatif sempit.</p>
+        <p>Kondisi tersebut bukan alasan untuk memaksakan entry. Periksa apakah setup memang sesuai dengan strategi.</p>
 
-        <h3>Contoh 2 - Trading Di Jam Ramai</h3>
-        <p>Saya buka chart XAUUSD jam 20.00 WIB (Sesi London + New York).</p>
-        <p>Harga di 3.658.</p>
-        <p>Dalam 1 jam, harga bergerak ke 3.668, lalu ke 3.648, lalu balik ke 3.663.</p>
-        <p>Pergerakan 10-20 Dolar dalam 1 jam. Peluang muncul lebih banyak, dan arahnya lebih jelas.</p>
+        <h3>Contoh 2 - Aktivitas Meningkat</h3>
+        <p>Kamu membuka chart ketika sesi Eropa dan Amerika sedang aktif. Pergerakan harga menjadi lebih cepat.</p>
+        <p>Jangan langsung menganggap pergerakan cepat sebagai peluang. Periksa struktur, area, konfirmasi, dan risiko.</p>
 
-        <h3>Contoh 3 - Contoh Jadwal Saya</h3>
-        <p>Saya punya aktivitas siang hari. Saya tidak bisa trading jam 14.00.</p>
-        <p>Maka Saya memilih jam kerja 19.00 - 23.00 WIB saja.</p>
-        <p>Di jam itu, Saya buka chart, Saya analisis, Saya cari 1 peluang terbaik.</p>
-        <p>Kalau tidak ada peluang yang jelas, Saya tidak entry. Saya tutup laptop dan istirahat.</p>
-        <p><strong>Prinsipnya: Tidak ada peluang = Tidak ada entry.</strong></p>
+        <h3>Contoh 3 - Ada Berita Penting</h3>
+        <p>Kamu mengetahui bahwa data ekonomi Amerika akan dirilis.</p>
+        <p>Spread dan volatilitas dapat berubah. Jika strategi kamu tidak dirancang untuk menghadapi kondisi tersebut, kamu bisa memilih menunggu sampai kondisi lebih stabil.</p>
 
-        <h2>6. Penerapan</h2>
+        <h2>6. PENERAPAN</h2>
 
-        <p>Bagaimana cara kamu menerapkan ilmu jam ini?</p>
+        <h3>1. Pilih Waktu yang Sesuai dengan Aktivitasmu</h3>
+        <p>Tentukan waktu untuk belajar dan menganalisis market tanpa mengorbankan tidur, pekerjaan, atau kebutuhan sehari-hari.</p>
 
-        <h3>1. Pilih 1 Sesi Sebagai Jam Kerja Utama</h3>
-        <p>Jangan coba trading di semua sesi. Pilih 1 yang paling cocok dengan aktivitas kamu.</p>
-        <ul>
-          <li>Kalau kamu sibuk pagi, pilih Sesi London / New York sore - malam.</li>
-          <li>Kalau kamu punya waktu sore, pilih Sesi London jam 14.00 - 18.00 WIB.</li>
-          <li>Kalau kamu suka begadang, pilih Sesi New York jam 19.00 - 23.00 WIB.</li>
-        </ul>
+        <h3>2. Periksa Jam Trading Broker</h3>
+        <p>Lihat spesifikasi dan jadwal perdagangan XAUUSD pada broker yang kamu gunakan. Jangan hanya mengandalkan jadwal umum Forex.</p>
 
-        <h3>2. Buat Aturan Jam Untuk Diri Sendiri</h3>
-        <p>Contoh aturan kamu:</p>
-        <ul>
-          <li>Saya hanya buka chart jam 19.00 - 23.00 WIB.</li>
-          <li>Di luar jam itu, Saya tidak buka MT4 / MT5.</li>
-          <li>Kalau Saya melanggar aturan ini, Saya catat di journal.</li>
-        </ul>
+        <h3>3. Periksa Kalender Ekonomi</h3>
+        <p>Perhatikan berita yang berpotensi memengaruhi emas dan Dollar. Sesuaikan keputusan dengan aturan strategi kamu.</p>
 
-        <p>Aturan ini yang akan menyelamatkan kamu dari overtrading atau trading berlebihan.</p>
+        <h3>4. Buat Aturan Saat Berita</h3>
+        <p>Contoh aturan pribadi: menghindari entry beberapa saat sebelum dan sesudah berita berdampak tinggi sampai kondisi spread dan volatilitas kembali sesuai kriteria sistem.</p>
 
-        <h3>3. Hindari Entry 5 Menit Sebelum Berita Besar</h3>
-        <p>Kalau kamu tahu ada berita besar jam 19.30 WIB, kamu tidak entry jam 19.25 WIB hanya karena tidak sabar.</p>
-        <p>Lebih baik kamu tunggu berita keluar, lihat reaksi harganya, baru kamu putuskan mau entry atau tidak.</p>
-        <p>Nanti di Level 5, kamu akan belajar cara baca kalender ekonomi agar kamu tahu kapan berita besar itu muncul.</p>
+        <p>Tidak ada aturan bahwa semua berita merah harus membuat kamu berhenti trading sepanjang hari. Perhatikan jenis berita dan strategi yang digunakan.</p>
 
-        <h2>7. Kesalahan Umum</h2>
+        <h2>7. KESALAHAN UMUM</h2>
 
-        <ol>
-          <li>
-            <strong>Trading 24 Jam Nonstop</strong>
-            <p>Karena pasar buka 24 jam, banyak pemula merasa harus trading terus. Padahal trader profesional itu justru banyak menunggu. Mereka hanya entry di jam yang sudah direncanakan.</p>
-          </li>
-          <li>
-            <strong>Trading Di Jam Sepi Lalu Menyalahkan Market</strong>
-            <p>Trading jam 05.00 - 07.00 WIB, harga tidak bergerak, lalu menyalahkan market yang jelek. Padahal yang salah adalah pilihan jamnya. Di jam sepi, memang harga cenderung diam.</p>
-          </li>
-          <li>
-            <strong>Begadang Sampai Jam 04.00 Pagi Setiap Hari</strong>
-            <p>Akibatnya badan lelah, fokus hilang, emosi tidak stabil. Besoknya kamu trading dalam kondisi ngantuk dan akhirnya loss beruntun. Trading itu butuh fokus, bukan butuh begadang.</p>
-          </li>
-          <li>
-            <strong>Tidak Punya Jam Kerja Yang Jelas</strong>
-            <p>Hari ini trading jam 07.00, besok jam 14.00, lusa jam 02.00 pagi. Tidak konsisten. Akibatnya kamu tidak pernah hafal karakter market di satu jam tertentu. Padahal kalau kamu konsisten di satu jam, kamu akan mulai hafal: Oh, di jam ini biasanya harga bergerak seperti ini.</p>
-          </li>
-          <li>
-            <strong>Entry Saat Berita Besar Tanpa Persiapan</strong>
-            <p>Harga melonjak 20 Dolar dalam 1 menit, kamu panik dan ikut entry. Ternyata harga langsung balik arah dan kamu loss besar. Ini sering terjadi di jam berita NFP dan CPI.</p>
-          </li>
-        </ol>
+        <h3>1. Menganggap Semua Sesi Memiliki Karakter Tetap</h3>
+        <p>Aktivitas pasar dapat berubah karena berita, hari libur, dan kondisi ekonomi.</p>
 
-        <h2>8. Tips Mentor</h2>
+        <h3>2. Menganggap Jam Ramai Pasti Menghasilkan Profit</h3>
+        <p>Volatilitas tinggi dapat memberikan peluang sekaligus meningkatkan risiko.</p>
 
-        <h3>Prinsip 1: Pasar Tidak Akan Kemana-mana</h3>
-        <p>Kalau kamu ketinggalan peluang hari ini, besok masih ada peluang lagi. Pasar buka setiap hari Senin - Jumat. Tidak perlu FOMO atau takut ketinggalan. Peluang itu seperti bus, akan selalu ada bus berikutnya.</p>
+        <h3>3. Menghafal Jam WIB Tanpa Memperhatikan DST</h3>
+        <p>Jam sesi dan rilis berita dapat bergeser karena perubahan waktu di negara lain.</p>
 
-        <h3>Prinsip 2: Kualitas Lebih Penting Dari Kuantitas</h3>
-        <p>Lebih baik kamu trading 1 kali dalam sehari di jam yang tepat, dengan alasan yang jelas, daripada kamu trading 10 kali dalam sehari di semua jam tapi tanpa alasan.</p>
+        <h3>4. Entry Saat Berita Tanpa Persiapan</h3>
+        <p>Pergerakan cepat dapat disertai spread melebar dan slippage.</p>
 
-        <h3>Prinsip 3: Istirahat Itu Bagian Dari Trading</h3>
-        <p>Trader yang istirahat cukup akan punya kepala yang jernih saat analisis. Trader yang kelelahan akan membuat keputusan yang buruk. Jadi jadwal tidur itu juga bagian dari sistem trading kamu.</p>
+        <h3>5. Memaksakan Entry di Luar Jadwal</h3>
+        <p>Jadwal trading seharusnya membantu disiplin, bukan menjadi alasan untuk membuka posisi ketika tidak ada setup.</p>
 
-        <h2>9. Rangkuman</h2>
+        <h2>8. TIPS CHOKY PINKY</h2>
+
+        <h3>Prinsip 1: Pilih Waktu yang Bisa Kamu Jalankan dengan Konsisten</h3>
+        <p>Tidak perlu memantau market sepanjang hari. Pilih waktu belajar yang sesuai dengan rutinitas kamu.</p>
+
+        <h3>Prinsip 2: Jangan Menganggap Volatilitas sebagai Kepastian</h3>
+        <p>Harga yang bergerak cepat tidak menjamin arah pergerakannya mudah dibaca.</p>
+
+        <h3>Prinsip 3: Istirahat Juga Penting</h3>
+        <p>Jangan mengorbankan kesehatan dan aktivitas utama hanya untuk memantau chart.</p>
+
+        <h2>9. RANGKUMAN</h2>
 
         <ul>
-          <li>Pasar Forex dan XAUUSD buka 24 jam Senin - Jumat, tutup Sabtu - Minggu.</li>
-          <li>Ada 4 sesi: Sydney (05.00 - 14.00 WIB), Tokyo (07.00 - 16.00 WIB), London (14.00 - 23.00 WIB), New York (19.00 - 04.00 WIB).</li>
-          <li>Sesi Sydney dan Tokyo cenderung sepi untuk XAUUSD.</li>
-          <li>Sesi London mulai ramai untuk XAUUSD.</li>
-          <li>Sesi New York paling ramai untuk XAUUSD.</li>
-          <li>Jam paling ramai adalah saat London dan New York bertemu, yaitu sekitar 19.00 - 23.00 WIB.</li>
-          <li>Kamu tidak perlu trading 24 jam. Kamu cukup pilih 1 sesi yang cocok dengan aktivitas kamu dan konsisten di jam itu.</li>
-          <li>Hindari entry 5 menit sebelum berita besar kalau kamu belum paham cara membaca berita.</li>
-          <li>Istirahat itu bagian dari trading. Kepala yang jernih menghasilkan keputusan yang lebih baik.</li>
+          <li>Pasar Forex global aktif hampir 24 jam pada hari kerja.</li>
+          <li>Ada empat sesi utama: Sydney, Tokyo, London, dan New York.</li>
+          <li>Aktivitas XAUUSD dapat berbeda pada setiap sesi dan setiap hari.</li>
+          <li>Overlap London dan New York sering lebih aktif, tetapi tidak otomatis lebih aman atau menguntungkan.</li>
+          <li>Jam perdagangan XAUUSD bergantung pada broker dan dapat berubah saat hari libur atau maintenance.</li>
+          <li>Daylight Saving Time dapat menggeser jam sesi dan rilis berita dalam WIB.</li>
+          <li>Berita ekonomi dapat meningkatkan volatilitas, spread, dan slippage.</li>
+          <li>Gunakan jadwal sebagai panduan, bukan sebagai sinyal entry otomatis.</li>
         </ul>
       `
     },
+
     {
       title: "Kenapa Harga Emas Cenderung Naik dalam Jangka Panjang?",
       content: `
-        <h2>1. Pengertian</h2>
+        <h2>1. PENGERTIAN</h2>
 
-        <p>Harga emas memiliki kecenderungan menguat dalam jangka panjang. Bukan berarti setiap hari naik terus, bukan juga berarti setiap tahun pasti naik.</p>
+        <p>Emas merupakan salah satu aset yang sudah lama digunakan sebagai penyimpan nilai, perhiasan, cadangan kekayaan, dan aset investasi.</p>
 
-        <p>Kalau kamu melihat pergerakan harga emas selama puluhan tahun, secara historis arahnya menunjukkan kenaikan yang kuat. Namun, di tengah perjalanan, emas juga pernah mengalami penurunan dan masa pergerakan yang panjang.</p>
+        <p>Dalam sejarahnya, harga emas menunjukkan kecenderungan meningkat dalam beberapa periode jangka panjang. Namun, kenaikan tersebut tidak terjadi secara lurus dan tidak selalu berlangsung setiap tahun.</p>
 
-        <p>Kenapa emas banyak diminati?</p>
+        <p>Harga emas juga bisa mengalami penurunan yang cukup besar dalam periode tertentu.</p>
 
-        <p>Karena emas bukan sekadar logam untuk perhiasan. Emas juga dikenal sebagai salah satu aset penyimpan nilai dan sering disebut <strong>Safe Haven</strong>.</p>
+        <div class="material-highlight">
+          <strong>Penting:</strong>
+          <p>Harga emas memiliki kecenderungan naik dalam beberapa periode jangka panjang, tetapi tidak ada jaminan bahwa harga emas akan selalu naik pada masa depan.</p>
+        </div>
 
-        <p><strong>Safe Haven</strong> artinya aset yang sering dicari oleh investor ketika terjadi ketidakpastian ekonomi, politik, atau keuangan.</p>
+        <h2>2. FUNGSI</h2>
 
-        <p>Saat dunia menghadapi krisis, perang, ketidakpastian ekonomi, atau melemahnya mata uang, sebagian investor dan lembaga keuangan memilih membeli emas. Mereka menganggap emas dapat membantu menjaga nilai kekayaan dalam kondisi tertentu.</p>
-
-        <p>Namun, perlu dipahami bahwa emas bukan aset yang selalu naik dan tidak selalu menjadi pilihan terbaik dalam setiap kondisi. Harganya tetap dipengaruhi oleh permintaan, penawaran, suku bunga, Dollar Amerika, dan kondisi ekonomi dunia.</p>
-
-        <p>Di materi ini, kamu akan memahami alasan mengapa emas memiliki daya tarik dalam jangka panjang dan mengapa XAUUSD mempunyai karakter pergerakan yang menarik untuk dipelajari.</p>
-
-        <h2>2. Fungsi</h2>
-
-        <p>Kenapa materi ini penting banget buat kamu?</p>
-
-        <p>Karena ada 3 alasan utama:</p>
+        <p>Kenapa trader XAUUSD perlu memahami alasan harga emas bisa mengalami kenaikan dalam jangka panjang?</p>
 
         <ol>
-          <li>
-            <strong>Supaya kamu tidak langsung panik saat harga emas turun.</strong>
-            <p>Banyak pemula panik saat XAUUSD turun 20 Dolar, lalu langsung mengambil keputusan tanpa melihat kondisi market secara keseluruhan.</p>
-            <p>Dengan memahami faktor fundamental emas, kamu bisa melihat gambaran yang lebih luas. Namun, jangan menganggap setiap penurunan pasti hanya koreksi. Bisa saja penurunan tersebut merupakan awal perubahan tren.</p>
-          </li>
-
-          <li>
-            <strong>Supaya kamu memahami alasan memilih XAUUSD.</strong>
-            <p>XAUUSD merupakan instrumen yang memiliki aktivitas perdagangan besar dan dipengaruhi banyak faktor ekonomi dunia. Pergerakannya bisa memberikan banyak kesempatan, tetapi juga memiliki risiko yang tinggi.</p>
-            <p>Dengan memahami karakter emas, kamu tidak hanya melihat pergerakan harga, tetapi juga mulai memahami faktor yang bisa memengaruhinya.</p>
-          </li>
-
-          <li>
-            <strong>Supaya kamu tidak mengambil keputusan hanya berdasarkan emosi.</strong>
-            <p>Saat harga turun, jangan langsung panik. Saat harga naik, jangan langsung FOMO. Biasakan melihat kondisi fundamental dan teknikal sebelum mengambil keputusan.</p>
-          </li>
+          <li>Memahami faktor fundamental yang memengaruhi emas.</li>
+          <li>Mengetahui kenapa emas sering diperhatikan ketika kondisi ekonomi tidak menentu.</li>
+          <li>Memahami bahwa harga emas tidak hanya bergerak karena analisis teknikal.</li>
+          <li>Membantu membangun wawasan sebelum mempelajari analisis fundamental lebih dalam.</li>
         </ol>
 
-        <h2>3. Cara Kerja</h2>
+        <h2>3. CARA KERJA</h2>
 
-        <p>Pergerakan harga emas dalam jangka panjang bisa dipengaruhi oleh beberapa faktor utama.</p>
-
-        <p>Ada 4 faktor yang perlu kamu pahami:</p>
+        <p>Harga emas dipengaruhi oleh banyak faktor. Beberapa faktor penting yang sering memengaruhi pergerakannya adalah:</p>
 
         <ul>
-          <li>Inflasi dan daya beli uang.</li>
-          <li>Jumlah uang beredar dan kebijakan moneter.</li>
-          <li>Permintaan emas dari bank sentral dan investor.</li>
-          <li>Ketidakpastian dunia dan kebutuhan aset Safe Haven.</li>
+          <li>Inflasi.</li>
+          <li>Suku bunga.</li>
+          <li>Kekuatan US Dollar.</li>
+          <li>Permintaan dan penawaran emas.</li>
+          <li>Pembelian emas oleh bank sentral.</li>
+          <li>Ketidakpastian ekonomi dan geopolitik.</li>
         </ul>
 
-        <p><strong>Cara kerjanya secara sederhana:</strong></p>
+        <p>Faktor-faktor tersebut dapat saling memengaruhi. Karena itu, harga emas tidak bisa dijelaskan hanya dengan satu alasan.</p>
 
-        <p><strong>Langkah 1: Daya Beli Uang Bisa Menurun</strong><br>
-        Ketika terjadi inflasi, harga barang dan jasa secara umum mengalami kenaikan. Artinya, dengan jumlah uang yang sama, seseorang bisa membeli barang lebih sedikit dibandingkan sebelumnya.</p>
+        <h2>4. PENJELASAN MENDALAM</h2>
 
-        <p><strong>Langkah 2: Investor Mencari Aset Penyimpan Nilai</strong><br>
-        Sebagian investor memilih menyimpan sebagian kekayaannya dalam bentuk emas karena emas memiliki jumlah yang terbatas dan diterima secara luas di pasar dunia.</p>
+        <h3>A. Inflasi</h3>
 
-        <p><strong>Langkah 3: Permintaan Emas Bisa Meningkat</strong><br>
-        Ketika permintaan emas meningkat sementara penawaran tidak bertambah dengan kecepatan yang sama, harga emas bisa terdorong naik.</p>
+        <p>Inflasi adalah kenaikan harga barang dan jasa secara umum dalam suatu perekonomian.</p>
 
-        <p><strong>Langkah 4: Faktor Ekonomi Tetap Memengaruhi Harga</strong><br>
-        Harga emas juga dipengaruhi oleh suku bunga, kekuatan Dollar Amerika, kondisi ekonomi, dan aktivitas jual beli investor. Karena itu, meskipun permintaan emas meningkat, harganya tetap bisa turun jika faktor lain memberikan tekanan yang lebih besar.</p>
+        <p>Ketika daya beli uang menurun, sebagian investor mempertimbangkan emas sebagai salah satu aset untuk menjaga nilai kekayaan.</p>
 
-        <p><strong>Contoh cara berpikir Choky Pinky:</strong><br>
-        Saya melihat harga XAUUSD turun dari 3.700 ke 3.650. Saya tidak langsung panik dan juga tidak langsung BUY. Saya akan melihat terlebih dahulu apakah tren besarnya masih naik, apakah ada perubahan struktur market, dan apakah sudah ada alasan teknikal yang mendukung entry.</p>
+        <p>Permintaan emas dapat meningkat dalam kondisi tertentu dan berpotensi mendukung harganya.</p>
 
-        <p>Penurunan harga adalah kondisi yang perlu dianalisis, bukan otomatis kesempatan BUY.</p>
+        <p>Namun, inflasi tinggi tidak selalu membuat harga emas naik. Reaksi emas juga dipengaruhi suku bunga, Dollar, dan ekspektasi pasar.</p>
 
-        <h2>4. Penjelasan Mendalam</h2>
+        <h3>B. Suku Bunga</h3>
 
-        <h3>A. Alasan 1: Emas Tidak Bisa Dicetak Seperti Uang Kertas</h3>
+        <p>Suku bunga merupakan salah satu faktor penting yang diperhatikan pasar emas.</p>
 
-        <p>Ini merupakan salah satu alasan mengapa emas memiliki daya tarik sebagai aset penyimpan nilai.</p>
+        <p>Emas tidak memberikan bunga seperti deposito atau obligasi. Karena itu, ketika imbal hasil aset berbunga meningkat, sebagian investor bisa lebih tertarik pada aset tersebut dibandingkan emas.</p>
 
-        <p>Uang kertas modern dapat diterbitkan oleh otoritas moneter sesuai kebijakan yang berlaku. Sementara itu, emas harus diperoleh melalui proses pertambangan dan jumlahnya di alam terbatas.</p>
+        <p>Sebaliknya, ketika suku bunga atau imbal hasil riil menurun, emas dapat menjadi lebih menarik bagi sebagian investor.</p>
 
-        <p>Untuk mendapatkan emas, diperlukan proses pencarian, penggalian, pengolahan, waktu, dan biaya yang tidak sedikit.</p>
+        <p>Namun, hubungan tersebut bukan aturan mutlak karena harga emas juga dipengaruhi faktor lainnya.</p>
 
-        <p>Karena proses penambahan pasokan emas membutuhkan waktu dan biaya, jumlah emas tidak bisa ditambah begitu saja seperti menerbitkan uang.</p>
+        <h3>C. Kekuatan US Dollar</h3>
 
-        <p><strong>Contoh sederhana:</strong></p>
+        <p>Harga XAUUSD dinyatakan dalam US Dollar.</p>
 
-        <p>Bayangkan ada 10 keping emas dan 100 lembar uang dalam sebuah sistem sederhana.</p>
+        <p>Ketika Dollar menguat, harga emas dapat mengalami tekanan karena emas menjadi lebih mahal bagi pemegang mata uang lain.</p>
 
+        <p>Ketika Dollar melemah, emas dapat memperoleh dukungan.</p>
+
+        <p>Namun, Dollar dan emas tidak selalu bergerak berlawanan. Dalam kondisi tertentu keduanya dapat naik atau turun secara bersamaan.</p>
+
+        <h3>D. Permintaan dan Penawaran</h3>
+
+        <p>Seperti komoditas lainnya, harga emas juga dipengaruhi oleh permintaan dan penawaran.</p>
+
+        <p>Permintaan emas berasal dari berbagai kebutuhan, seperti:</p>
         <ul>
-          <li>Jumlah emas: 10 keping.</li>
-          <li>Jumlah uang: 100 lembar.</li>
-          <li>Nilai 1 keping emas: 10 lembar uang.</li>
+          <li>Perhiasan.</li>
+          <li>Investasi emas batangan dan koin.</li>
+          <li>Kebutuhan industri.</li>
+          <li>Pembelian oleh bank sentral.</li>
         </ul>
 
-        <p>Kemudian jumlah uang bertambah menjadi 200 lembar, sementara jumlah emas tetap 10 keping.</p>
+        <p>Penawaran emas dipengaruhi oleh produksi tambang, daur ulang emas, dan aktivitas penjualan dari pemilik emas.</p>
 
-        <p>Dalam contoh sederhana ini, nilai emas yang diukur dengan uang bisa meningkat karena jumlah uang bertambah sementara jumlah emas tidak berubah.</p>
+        <p>Ketika permintaan meningkat relatif terhadap penawaran, harga dapat memperoleh tekanan naik. Namun, harga di pasar tetap dipengaruhi oleh ekspektasi dan transaksi yang terjadi.</p>
 
-        <p>Namun, ini hanya ilustrasi untuk memahami konsep daya beli uang. Dalam dunia nyata, harga emas tidak ditentukan oleh jumlah uang saja. Ada banyak faktor lain yang ikut memengaruhinya.</p>
+        <h3>E. Pembelian Emas oleh Bank Sentral</h3>
 
-        <h3>B. Alasan 2: Inflasi dan Daya Beli Uang</h3>
+        <p>Bank sentral di berbagai negara dapat menyimpan emas sebagai bagian dari cadangan devisa.</p>
 
-        <p>Inflasi adalah kenaikan harga barang dan jasa secara umum dalam suatu periode.</p>
+        <p>Pembelian emas oleh bank sentral dapat menjadi salah satu sumber permintaan di pasar global.</p>
 
-        <p>Contohnya, harga makanan, bensin, biaya tempat tinggal, dan biaya pendidikan bisa meningkat dari tahun ke tahun.</p>
+        <p>Jika pembelian meningkat, hal tersebut dapat mendukung harga emas. Namun, pengaruhnya tetap bergantung pada kondisi pasar secara keseluruhan.</p>
 
-        <p>Akibatnya, daya beli uang dapat menurun. Uang 1 juta rupiah pada tahun 2016 tidak selalu memiliki kemampuan membeli barang yang sama dengan uang 1 juta rupiah pada tahun 2026.</p>
+        <h3>F. Ketidakpastian Ekonomi dan Geopolitik</h3>
 
-        <p>Emas sering digunakan sebagian orang sebagai salah satu cara untuk menjaga nilai kekayaan dalam jangka panjang.</p>
+        <p>Ketika terjadi ketegangan geopolitik, krisis ekonomi, atau ketidakpastian keuangan, sebagian investor dapat mencari aset yang dianggap mampu menjaga nilai kekayaan.</p>
 
-        <p>Namun, ada hal penting yang perlu kamu pahami: <strong>emas tidak selalu naik ketika inflasi meningkat.</strong></p>
+        <p>Emas sering disebut sebagai aset safe haven karena perannya dalam kondisi tertentu.</p>
 
-        <p>Dalam jangka pendek, harga emas bisa turun meskipun inflasi sedang tinggi. Hal ini bisa terjadi karena suku bunga meningkat, Dollar Amerika menguat, atau investor lebih memilih aset lain.</p>
+        <p>Namun, emas bukan aset yang selalu naik saat krisis. Dalam kondisi tertentu, investor bisa menjual emas untuk mendapatkan uang tunai atau memenuhi kebutuhan likuiditas.</p>
 
-        <p>Jadi, inflasi merupakan salah satu faktor yang dapat memengaruhi emas, bukan satu-satunya penentu harga.</p>
+        <h2>5. CONTOH NYATA</h2>
 
-        <h3>C. Alasan 3: Bank Sentral Dunia Memiliki Cadangan Emas</h3>
+        <div class="material-highlight">
+          Contoh berikut merupakan ilustrasi untuk memahami hubungan faktor ekonomi dengan harga emas, bukan prediksi arah harga.
+        </div>
 
-        <p>Bank sentral merupakan lembaga yang memiliki peran penting dalam kebijakan moneter dan pengelolaan cadangan devisa suatu negara.</p>
+        <h3>Contoh 1 - Inflasi Meningkat</h3>
 
-        <p>Banyak bank sentral di dunia menyimpan emas sebagai bagian dari cadangan aset mereka.</p>
+        <p>Inflasi meningkat dan sebagian investor khawatir daya beli uang akan menurun.</p>
 
-        <p><strong>Kenapa mereka menyimpan emas?</strong></p>
+        <p>Sebagian investor mungkin meningkatkan permintaan emas sebagai salah satu penyimpan nilai. Kondisi tersebut dapat mendukung harga emas.</p>
 
-        <ul>
-          <li>Untuk melakukan diversifikasi cadangan aset.</li>
-          <li>Untuk mengurangi ketergantungan pada satu jenis aset atau mata uang.</li>
-          <li>Karena emas diakui dan diperdagangkan secara internasional.</li>
-          <li>Untuk menjaga fleksibilitas cadangan negara dalam jangka panjang.</li>
-        </ul>
+        <h3>Contoh 2 - Suku Bunga Riil Meningkat</h3>
 
-        <p>Ketika bank sentral melakukan pembelian emas dalam jumlah besar, permintaan pasar dapat meningkat dan berpotensi memberikan dukungan terhadap harga emas.</p>
+        <p>Imbal hasil riil aset berbunga meningkat. Sebagian investor mungkin lebih tertarik pada aset yang memberikan imbal hasil dibandingkan emas.</p>
 
-        <p>Namun, tidak semua bank sentral selalu membeli emas. Ada juga periode ketika pembelian melambat atau sebagian cadangan emas dijual.</p>
+        <p>Kondisi tersebut dapat memberikan tekanan pada harga emas.</p>
 
-        <p>Jadi, yang perlu kamu pahami adalah aktivitas bank sentral merupakan salah satu faktor penting yang perlu diperhatikan dalam analisis fundamental emas.</p>
+        <h3>Contoh 3 - Ketidakpastian Geopolitik</h3>
 
-        <h3>D. Alasan 4: Emas Sebagai Safe Haven Saat Krisis</h3>
+        <p>Terjadi ketegangan geopolitik dan pasar menjadi lebih berhati-hati.</p>
 
-        <p>Saat terjadi perang, krisis ekonomi, ketidakpastian politik, atau masalah keuangan, sebagian investor mencari aset yang dianggap dapat membantu melindungi nilai kekayaan mereka.</p>
+        <p>Permintaan terhadap emas bisa meningkat karena sebagian investor mencari aset yang dianggap sebagai safe haven.</p>
 
-        <p>Emas sering menjadi salah satu pilihan karena:</p>
+        <p>Namun, reaksi pasar tidak selalu sama pada setiap peristiwa.</p>
 
-        <ul>
-          <li>Diakui dan diperdagangkan secara internasional.</li>
-          <li>Tidak bergantung pada kemampuan membayar suatu perusahaan.</li>
-          <li>Memiliki sejarah panjang sebagai aset penyimpan nilai.</li>
-          <li>Dapat membantu diversifikasi portofolio investasi.</li>
-        </ul>
+        <h2>6. PENERAPAN</h2>
 
-        <p><strong>Contoh peristiwa dunia:</strong></p>
-
-        <ul>
-          <li><strong>Pandemi Covid-19 tahun 2020:</strong> Ketidakpastian ekonomi global meningkatkan perhatian investor terhadap emas. Namun, pada awal gejolak pandemi, emas juga sempat mengalami tekanan jual sebelum kembali menguat.</li>
-          <li><strong>Perang Rusia - Ukraina tahun 2022:</strong> Ketegangan geopolitik meningkatkan permintaan terhadap aset Safe Haven. Namun, pergerakan emas selanjutnya tetap dipengaruhi oleh Dollar Amerika dan kebijakan suku bunga.</li>
-          <li><strong>Krisis perbankan Amerika tahun 2023:</strong> Kekhawatiran terhadap stabilitas perbankan turut meningkatkan minat investor terhadap emas.</li>
-        </ul>
-
-        <p>Hal penting yang perlu diingat: ketika dunia sedang takut, emas bisa mendapatkan dukungan permintaan. Tetapi tidak ada jaminan bahwa setiap berita buruk akan membuat harga emas naik.</p>
-
-        <h3>E. Faktor yang Bisa Membuat Harga Emas Turun</h3>
-
-        <p>Kalau emas memiliki daya tarik jangka panjang, kenapa XAUUSD tetap bisa turun puluhan Dolar dalam sehari?</p>
-
-        <p>Karena harga emas tidak hanya dipengaruhi oleh permintaan Safe Haven dan inflasi.</p>
-
-        <p>Beberapa faktor yang bisa menekan harga emas adalah:</p>
+        <p>Sebagai trader XAUUSD, kamu dapat mulai membiasakan diri memperhatikan beberapa hal berikut:</p>
 
         <ol>
-          <li>
-            <strong>Dollar Amerika menguat.</strong>
-            <p>Emas diperdagangkan secara internasional menggunakan Dollar Amerika. Ketika Dollar menguat, emas bisa menjadi lebih mahal bagi pembeli yang menggunakan mata uang lain dan hal ini dapat memberikan tekanan pada permintaan.</p>
-          </li>
-          <li>
-            <strong>Suku bunga meningkat.</strong>
-            <p>Ketika suku bunga dan imbal hasil aset berbunga meningkat, sebagian investor bisa lebih tertarik pada aset tersebut dibandingkan emas yang tidak memberikan bunga.</p>
-          </li>
-          <li>
-            <strong>Investor melakukan aksi jual.</strong>
-            <p>Ketika investor membutuhkan uang tunai atau ingin mengamankan keuntungan, mereka bisa menjual emas. Tekanan jual yang besar dapat membuat harga turun.</p>
-          </li>
-          <li>
-            <strong>Permintaan emas melemah.</strong>
-            <p>Ketika permintaan dari investor, industri, atau bank sentral melemah, harga emas bisa kehilangan sebagian dukungannya.</p>
-          </li>
+          <li>Perhatikan perkembangan suku bunga Amerika.</li>
+          <li>Perhatikan data inflasi Amerika.</li>
+          <li>Amati kekuatan US Dollar.</li>
+          <li>Pelajari berita ekonomi dan geopolitik yang relevan.</li>
+          <li>Perhatikan permintaan emas global, termasuk pembelian bank sentral.</li>
         </ol>
 
-        <p><strong>Ingat:</strong> Tren jangka panjang dan pergerakan jangka pendek adalah dua hal yang berbeda.</p>
+        <p>Jangan langsung membuka posisi hanya karena membaca berita bahwa inflasi meningkat atau Dollar melemah.</p>
 
-        <p>Emas bisa memiliki tren naik dalam periode panjang, tetapi tetap mengalami penurunan besar di tengah perjalanan. Bahkan, tren jangka panjang juga bisa berubah.</p>
+        <p>Gunakan informasi fundamental sebagai konteks untuk memahami pasar. Keputusan entry tetap harus mengikuti strategi, rencana risiko, dan kondisi harga.</p>
 
-        <p>Nanti di Level 3, kamu akan belajar cara membaca tren, Support, Resistance, dan membedakan koreksi dengan perubahan tren.</p>
+        <h2>7. KESALAHAN UMUM</h2>
 
-        <h2>5. Contoh Nyata</h2>
+        <h3>1. Menganggap Emas Selalu Naik</h3>
+        <p>Harga emas dapat naik dan turun. Dalam beberapa periode, penurunan harga dapat berlangsung cukup lama.</p>
 
-        <p><strong>Semua angka berikut merupakan ilustrasi untuk belajar, bukan prediksi harga atau jaminan keuntungan.</strong></p>
+        <h3>2. Menganggap Inflasi Pasti Membuat Emas Naik</h3>
+        <p>Inflasi hanya salah satu faktor. Suku bunga, Dollar, dan ekspektasi pasar juga berpengaruh.</p>
 
-        <h3>Contoh 1 - Emas Fisik vs Uang Kertas</h3>
+        <h3>3. Menganggap Emas Selalu Menjadi Safe Haven</h3>
+        <p>Emas dapat mengalami penurunan meskipun kondisi ekonomi sedang tidak menentu.</p>
 
-        <p>Tahun 2015, Saya memiliki uang 5.000.000.</p>
+        <h3>4. Menganggap Harga Emas Fisik dan XAUUSD Sama Persis</h3>
+        <p>Harga emas fisik dapat memiliki tambahan biaya, seperti premi, biaya cetak, penyimpanan, dan selisih harga beli-jual.</p>
 
-        <ul>
-          <li><strong>Pilihan A:</strong> Saya menyimpan uang tersebut di laci.</li>
-          <li><strong>Pilihan B:</strong> Saya membeli emas menggunakan uang tersebut.</li>
-        </ul>
+        <p>XAUUSD pada broker retail umumnya merupakan instrumen derivatif atau CFD. Hasil transaksi mengikuti ketentuan kontrak dan biaya broker, bukan kepemilikan emas fisik.</p>
 
-        <p>Sepuluh tahun kemudian, yaitu tahun 2025:</p>
+        <h3>5. Menganggap Kenaikan Masa Lalu Menjamin Kenaikan Masa Depan</h3>
+        <p>Riwayat harga tidak menjamin hasil yang sama pada masa mendatang.</p>
 
-        <p><strong>Pilihan A:</strong> Uang 5.000.000 tetap berjumlah 5.000.000. Namun, daya belinya bisa berkurang karena inflasi.</p>
+        <h2>8. TIPS CHOKY PINKY</h2>
 
-        <p><strong>Pilihan B:</strong> Nilai emas bisa meningkat atau menurun tergantung harga pasar. Jika harga emas naik cukup besar, nilai emas yang dimiliki juga bisa meningkat.</p>
+        <h3>Prinsip 1: Pelajari Faktor yang Menggerakkan Emas</h3>
+        <p>Jangan hanya melihat chart. Pelajari juga faktor ekonomi yang dapat memengaruhi harga emas.</p>
 
-        <p>Namun, hasil akhirnya tetap harus memperhitungkan harga beli, harga jual, selisih harga, biaya penyimpanan, dan biaya transaksi jika ada.</p>
+        <h3>Prinsip 2: Jangan Mengandalkan Satu Berita</h3>
+        <p>Berita ekonomi harus dipahami bersama ekspektasi pasar dan kondisi yang sedang berlangsung.</p>
 
-        <p>Contoh ini menunjukkan mengapa sebagian orang menggunakan emas sebagai salah satu aset untuk menjaga nilai kekayaan.</p>
+        <h3>Prinsip 3: Tetap Gunakan Manajemen Risiko</h3>
+        <p>Walaupun kamu memiliki analisis fundamental yang kuat, harga tetap bisa bergerak berlawanan dengan perkiraan.</p>
 
-        <h3>Contoh 2 - Melihat Pergerakan XAUUSD Dalam Jangka Panjang</h3>
-
-        <p>Jika kamu membuka chart XAUUSD dengan timeframe bulanan atau tahunan, kamu bisa melihat bahwa harga emas mengalami kenaikan besar dalam beberapa dekade terakhir.</p>
-
-        <p>Namun, perjalanan tersebut tidak selalu mulus. Ada periode ketika emas naik, ada periode ketika emas turun, dan ada juga periode ketika harga bergerak mendatar dalam waktu lama.</p>
-
-        <p>Contohnya, pada tahun 2020 emas sempat mencapai area harga sekitar 2.000 Dolar per troy ounce. Setelah itu, harga mengalami fase naik turun sebelum kembali mencetak level yang lebih tinggi pada tahun-tahun berikutnya.</p>
-
-        <p>Pelajaran yang bisa diambil adalah: jangan hanya melihat harga tertinggi. Perhatikan juga penurunan terdalam, durasi koreksi, dan perubahan struktur tren.</p>
-
-        <h3>Contoh 3 - Reaksi Saat Ada Berita Perang</h3>
-
-        <p>Bayangkan terjadi berita konflik geopolitik besar.</p>
-
-        <p>Sebagian investor merasa khawatir terhadap kondisi ekonomi dan pasar keuangan. Mereka kemudian meningkatkan pembelian emas sebagai salah satu aset pelindung nilai.</p>
-
-        <p>Jika permintaan meningkat, harga emas bisa terdorong naik.</p>
-
-        <p>Namun, setelah berita tersebut muncul, harga tidak selalu naik terus. Investor bisa mengambil keuntungan, Dollar Amerika bisa menguat, atau muncul berita baru yang mengubah sentimen pasar.</p>
-
-        <p>Karena itu, jangan pernah menganggap berita perang sebagai sinyal BUY otomatis.</p>
-
-        <h2>6. Penerapan</h2>
-
-        <p>Bagaimana cara kamu menerapkan ilmu ini dalam trading XAUUSD?</p>
-
-        <h3>1. Pahami Tren Besar Sebelum Entry</h3>
-
-        <p>Jangan hanya melihat chart dalam timeframe kecil.</p>
-
-        <p>Coba lihat juga timeframe yang lebih besar seperti H4, Daily, atau Weekly untuk memahami arah pergerakan harga secara keseluruhan.</p>
-
-        <p>Jika tren besar sedang naik, kamu bisa memprioritaskan pencarian peluang BUY. Namun, jangan memaksakan BUY jika struktur market sudah menunjukkan perubahan arah.</p>
-
-        <h3>2. Jangan Menganggap Semua Penurunan Sebagai Diskon</h3>
-
-        <p>Saat XAUUSD turun 20-30 Dolar, jangan langsung menganggap itu kesempatan BUY.</p>
-
-        <p>Periksa terlebih dahulu:</p>
+        <h2>9. RANGKUMAN</h2>
 
         <ul>
-          <li>Apakah struktur tren masih naik?</li>
-          <li>Apakah harga sedang mengalami koreksi?</li>
-          <li>Apakah Support penting masih bertahan?</li>
-          <li>Apakah ada konfirmasi dari pergerakan harga?</li>
-          <li>Apakah risiko entry masih sesuai dengan aturan trading kamu?</li>
-        </ul>
-
-        <p>Nanti di Level 3, kamu akan belajar cara membaca struktur market, Support, dan Resistance.</p>
-
-        <h3>3. Pahami Perbedaan Emas Fisik dan Trading XAUUSD</h3>
-
-        <p>Emas fisik adalah emas yang benar-benar dimiliki, seperti emas batangan atau perhiasan.</p>
-
-        <p>Sementara itu, XAUUSD pada platform trading umumnya merupakan instrumen kontrak yang mengikuti pergerakan harga emas terhadap Dollar Amerika. Bentuk kontraknya bergantung pada produk dan broker yang digunakan.</p>
-
-        <p>Trading XAUUSD bukan berarti kamu otomatis memiliki emas fisik.</p>
-
-        <p>Karena menggunakan sistem trading dengan risiko leverage pada banyak broker, pergerakan harga yang kecil sekalipun bisa berdampak besar pada saldo akun jika ukuran posisi tidak dikendalikan.</p>
-
-        <p>Oleh karena itu, manajemen risiko tetap menjadi hal utama.</p>
-
-        <h2>7. Kesalahan Umum</h2>
-
-        <ol>
-          <li>
-            <strong>Mengira Emas Akan Naik Terus Setiap Hari.</strong>
-            <p>Banyak pemula berpikir bahwa karena emas memiliki kinerja jangka panjang yang kuat, maka setiap hari pasti naik. Padahal harga emas bisa turun tajam dalam waktu singkat. Tanpa Stop Loss dan manajemen risiko, akun bisa mengalami kerugian besar.</p>
-          </li>
-
-          <li>
-            <strong>Menganggap Setiap Penurunan Sebagai Peluang BUY.</strong>
-            <p>Harga turun sedikit, langsung BUY karena menganggap emas sedang diskon. Padahal penurunan tersebut bisa menjadi awal perubahan tren. Selalu tunggu alasan teknikal yang jelas.</p>
-          </li>
-
-          <li>
-            <strong>Membeli Saat Harga Sudah Tinggi Karena FOMO.</strong>
-            <p>Harga sudah naik jauh, lalu ikut-ikutan BUY karena takut ketinggalan. Padahal harga bisa mengalami koreksi setelah kenaikan besar. Jangan mengejar harga tanpa rencana.</p>
-          </li>
-
-          <li>
-            <strong>Menganggap Emas Tidak Bisa Mengalami Penurunan Panjang.</strong>
-            <p>Emas memang memiliki sejarah kinerja jangka panjang yang kuat, tetapi bukan berarti harganya kebal terhadap penurunan. Selalu siapkan skenario jika analisis kamu ternyata salah.</p>
-          </li>
-
-          <li>
-            <strong>Tidak Membedakan Jangka Panjang dan Jangka Pendek.</strong>
-            <p>Dalam jangka panjang, emas bisa menunjukkan tren naik. Namun, dalam hitungan jam atau hari, harganya bisa turun dengan sangat cepat. Jangan menggunakan alasan jangka panjang untuk membenarkan entry jangka pendek yang tidak memiliki dasar.</p>
-          </li>
-        </ol>
-
-        <h2>8. Tips Mentor</h2>
-
-        <h3>Prinsip 1: Jangan Melawan Arah Tren Tanpa Alasan</h3>
-
-        <p>Tren besar bisa diibaratkan seperti sungai yang mengalir. Jika kamu memahami arah arusnya, kamu akan lebih mudah menentukan strategi.</p>
-
-        <p>Namun, jangan hanya berasumsi bahwa arusnya selalu naik. Amati pergerakan harga dan pastikan struktur market masih mendukung analisis kamu.</p>
-
-        <h3>Prinsip 2: Turun Bukan Berarti Diskon</h3>
-
-        <p>Harga yang turun belum tentu murah. Bisa jadi harga sedang mengalami koreksi sehat, tetapi bisa juga sedang mengalami perubahan tren.</p>
-
-        <p>Tugas kamu bukan menebak harga paling bawah. Tugas kamu adalah menunggu kondisi yang sesuai dengan strategi dan hasil backtesting kamu.</p>
-
-        <h3>Prinsip 3: Fundamental Membantu Memahami, Teknikal Membantu Menentukan</h3>
-
-        <p>Dengan memahami fundamental, kamu bisa mengetahui faktor ekonomi yang sedang memengaruhi emas.</p>
-
-        <p>Dengan memahami teknikal, kamu bisa menentukan area entry, Stop Loss, dan target berdasarkan pergerakan harga.</p>
-
-        <p>Jangan hanya mengandalkan satu sisi. Pelajari keduanya agar keputusan trading kamu memiliki alasan yang lebih kuat.</p>
-
-        <h3>Prinsip 4: Risiko Tetap Nomor Satu</h3>
-
-        <p>Walaupun kamu yakin tren besar sedang naik, jangan pernah mengabaikan risiko.</p>
-
-        <p>Tidak ada analisis yang selalu benar. Karena itu, gunakan ukuran lot yang sesuai, tentukan batas kerugian, dan jangan mempertaruhkan uang yang tidak sanggup kamu kehilangan.</p>
-
-        <h2>9. Rangkuman</h2>
-
-        <ul>
-          <li>Emas memiliki sejarah kenaikan harga yang kuat dalam jangka panjang, tetapi tidak dijamin selalu naik.</li>
-          <li>Emas dikenal sebagai salah satu aset Safe Haven dan penyimpan nilai.</li>
-          <li>Ada beberapa faktor utama yang memengaruhi harga emas: inflasi, kebijakan moneter, suku bunga, Dollar Amerika, pembelian bank sentral, serta kondisi geopolitik.</li>
-          <li>Jumlah emas di alam terbatas dan proses penambangannya membutuhkan waktu serta biaya.</li>
-          <li>Bank sentral dan investor merupakan bagian penting dari permintaan emas dunia.</li>
-          <li>Emas bisa mengalami kenaikan maupun penurunan meskipun terjadi krisis atau inflasi.</li>
-          <li>Jangan menganggap setiap penurunan sebagai peluang BUY. Periksa struktur market dan konfirmasi terlebih dahulu.</li>
-          <li>Bedakan investasi emas fisik dengan trading XAUUSD karena keduanya memiliki karakter dan risiko yang berbeda.</li>
-          <li>Fundamental membantu memahami alasan pergerakan harga, sedangkan teknikal membantu menentukan keputusan entry dan exit.</li>
-          <li>Manajemen risiko tetap lebih penting daripada sekadar menebak arah harga.</li>
+          <li>Emas sering digunakan sebagai penyimpan nilai dan aset investasi.</li>
+          <li>Harga emas dipengaruhi inflasi, suku bunga, Dollar, permintaan, penawaran, dan kondisi geopolitik.</li>
+          <li>Emas sering dianggap safe haven, tetapi tidak selalu naik ketika terjadi krisis.</li>
+          <li>Hubungan emas dengan Dollar dan suku bunga tidak selalu mutlak.</li>
+          <li>XAUUSD pada banyak broker retail merupakan instrumen derivatif, bukan kepemilikan emas fisik.</li>
+          <li>Kenaikan harga emas pada masa lalu tidak menjamin kenaikan pada masa depan.</li>
+          <li>Informasi fundamental sebaiknya digunakan sebagai konteks, bukan sinyal entry otomatis.</li>
         </ul>
       `
     },
-    
+
     {
       title: "Mindset Trader Pemula vs Trader Profesional",
       content: `
         <h2>1. PENGERTIAN</h2>
 
-        <p>Mindset adalah cara berpikir. Cara berpikir inilah yang memengaruhi cara kamu mengambil keputusan saat trading.</p>
+        <p>Mindset adalah pola pikir yang memengaruhi cara seseorang mengambil keputusan, menghadapi risiko, dan mengevaluasi hasil trading.</p>
 
-        <p>Banyak orang mengira yang membedakan trader pemula dan trader profesional itu adalah indikatornya. Padahal bukan hanya itu. Indikatornya bisa sama. Chart-nya bisa sama. Bahkan modalnya bisa sama. Tapi cara mengambil keputusannya bisa sangat berbeda.</p>
+        <p>Dalam trading, pola pikir yang baik sangat penting karena harga tidak selalu bergerak sesuai harapan.</p>
 
-        <p>Kenapa? Karena mindset dan kedisiplinannya berbeda.</p>
+        <p>Trader yang masih belajar mungkin lebih mudah terbawa emosi atau belum memiliki sistem yang jelas. Sementara trader yang sudah berpengalaman umumnya memiliki proses pengambilan keputusan yang lebih terstruktur.</p>
 
-        <p><strong>Trader pemula berpikir:</strong> Bagaimana caranya cepat kaya dari trading?</p>
-        <p><strong>Trader yang berpengalaman berpikir:</strong> Bagaimana caranya mengelola risiko, menjaga modal, dan bertahan lama di market?</p>
+        <p>Namun, tidak semua pemula memiliki kebiasaan yang buruk dan tidak semua trader berpengalaman selalu disiplin. Setiap orang tetap perlu belajar dan mengevaluasi diri.</p>
 
-        <p>Perbedaan cara berpikir ini bisa memberikan pengaruh besar terhadap perjalanan trading dalam jangka panjang.</p>
-
-        <p>Di materi ini, kamu akan belajar 7 perbedaan mindset yang penting untuk dipahami. Tujuannya bukan membuat kamu langsung menjadi trader profesional, tetapi membantu kamu membangun cara berpikir yang lebih disiplin sejak awal.</p>
+        <div class="material-highlight">
+          Tujuan kita bukan sekadar terlihat seperti trader profesional, tetapi membangun kebiasaan mengambil keputusan yang terukur dan bertanggung jawab.
+        </div>
 
         <h2>2. FUNGSI</h2>
 
-        <p>Kenapa materi mindset ini penting banget buat kamu?</p>
+        <p>Kenapa mindset penting dalam trading?</p>
 
-        <p>Karena ada 3 alasan ini:</p>
-
-        <p><strong>1. Supaya kamu tidak mudah kecewa di awal.</strong></p>
-        <p>Banyak pemula berhenti trading karena ekspektasinya terlalu tinggi. Mereka mengira trading bisa memberikan keuntungan besar dalam waktu singkat. Saat kenyataannya tidak seperti itu, mereka kecewa dan menyerah.</p>
-
-        <p>Kalau kamu memahami sejak awal bahwa trading membutuhkan proses, kamu akan lebih siap menghadapi keuntungan maupun kerugian.</p>
-
-        <p><strong>2. Supaya kamu tidak mengulang kesalahan yang sama.</strong></p>
-        <p>Banyak kesalahan trading dipengaruhi oleh emosi dan kurangnya disiplin. Contohnya Overtrading, Revenge Trading, dan FOMO.</p>
-
-        <p>Kalau kamu mulai memperbaiki cara berpikir dan kebiasaan mengambil keputusan, kamu bisa mengurangi kesalahan-kesalahan tersebut.</p>
-
-        <p><strong>3. Supaya kamu punya fondasi yang kuat sebelum belajar teknik.</strong></p>
-        <p>Teknik tanpa pengelolaan risiko dan disiplin bisa menjadi berbahaya. Ibarat mobil kencang tanpa rem. Bisa berjalan cepat, tetapi sulit dikendalikan.</p>
-
-        <p>Mindset dan disiplin adalah bagian penting dari fondasi trading. Setelah itu, kamu bisa belajar teknik, analisa, dan strategi secara bertahap.</p>
+        <ol>
+          <li>Membantu mengendalikan keputusan yang dipengaruhi emosi.</li>
+          <li>Membiasakan diri mengikuti rencana trading.</li>
+          <li>Membantu menerima kerugian sebagai bagian dari risiko.</li>
+          <li>Mengurangi kebiasaan memaksakan entry.</li>
+          <li>Mendorong evaluasi berdasarkan data, bukan perasaan semata.</li>
+        </ol>
 
         <h2>3. CARA KERJA</h2>
 
-        <p>Cara kerja mindset itu bisa diibaratkan seperti sistem operasi di HP.</p>
+        <p>Mindset yang baik dibangun melalui kebiasaan yang dilakukan berulang kali.</p>
 
-        <p>HP yang sama, jika digunakan dengan pengaturan dan kebiasaan yang berbeda, hasil penggunaannya juga bisa berbeda.</p>
+        <p>Contohnya:</p>
+        <ol>
+          <li>Membuat rencana sebelum entry.</li>
+          <li>Menentukan batas risiko.</li>
+          <li>Menunggu setup sesuai strategi.</li>
+          <li>Menerima hasil transaksi tanpa mengubah aturan karena emosi.</li>
+          <li>Mencatat dan mengevaluasi hasil trading.</li>
+        </ol>
 
-        <p>Begitu juga cara berpikir kamu saat trading.</p>
-
-        <p>Cara kerjanya seperti ini:</p>
-
-        <p><strong>Langkah 1: Ada Kejadian di Market</strong></p>
-        <p>Contoh: XAUUSD tiba-tiba turun 20 Dolar dalam waktu 10 menit.</p>
-
-        <p><strong>Langkah 2: Otak Kamu Memberi Arti</strong></p>
-        <ul>
-          <li><strong>Cara berpikir yang panik:</strong> Wah, gawat! Saya akan loss besar! Harus cepat mengambil keputusan dan segera balas dendam!</li>
-          <li><strong>Cara berpikir yang disiplin:</strong> Saya periksa dulu. Apakah pergerakan ini masih sesuai dengan rencana saya? Apakah alasan entry saya masih berlaku? Jika tidak, saya ikuti aturan cut loss yang sudah dibuat.</li>
-        </ul>
-
-        <p><strong>Langkah 3: Tindakan Kamu Mengikuti Cara Berpikir Itu</strong></p>
-        <p>Karena cara berpikirnya berbeda, tindakannya juga bisa berbeda. Orang yang panik mungkin mengambil keputusan secara terburu-buru. Sementara orang yang disiplin akan memeriksa kondisi market dan mengikuti rencananya.</p>
-
-        <p>Jadi, untuk memperbaiki hasil trading, kamu tidak perlu mencoba mengendalikan market. Market tidak bisa kamu kendalikan. Yang bisa kamu kendalikan adalah cara kamu merespons pergerakan market.</p>
-
-        <p><strong>Contoh cara berpikir Choky Pinky:</strong></p>
-        <p>Saya loss 2 kali berturut-turut.</p>
-
-        <p><strong>Cara berpikir lama:</strong> Saya gagal. Saya tidak berbakat trading. Saya harus langsung entry lagi untuk mengembalikan loss saya.</p>
-
-        <p><strong>Cara berpikir baru:</strong> Loss 2 kali itu bisa terjadi dalam trading. Saya berhenti dulu, saya cek journal, dan saya evaluasi. Saya akan trading lagi ketika kondisi sudah lebih siap dan sesuai dengan aturan yang saya buat.</p>
+        <p>Kebiasaan tersebut tidak menjamin profit. Strategi tetap harus memiliki hasil pengujian yang memadai dan memperhitungkan biaya transaksi.</p>
 
         <h2>4. PENJELASAN MENDALAM</h2>
 
-        <p>Ini 7 perbedaan mindset yang penting untuk kamu pahami. Baca pelan-pelan, dan jujur ke diri sendiri, kamu sekarang lebih sering berpikir seperti kolom yang mana?</p>
+        <h3>A. Mengutamakan Proses, Bukan Hanya Profit</h3>
 
-        <p><strong>Perbedaan 1: Tujuan</strong></p>
+        <p>Trader yang hanya berfokus pada profit dapat tergoda untuk membuka posisi tanpa alasan yang jelas.</p>
 
-        <p><strong>Pemula:</strong> Tujuan saya adalah mendapatkan profit besar secepat mungkin.</p>
-        <p><strong>Trader yang disiplin:</strong> Tujuan saya adalah menjaga modal, mengelola risiko, dan menjalankan sistem trading yang memiliki hasil positif dalam jangka panjang.</p>
+        <p>Trader yang berorientasi pada proses akan memperhatikan apakah keputusan sudah sesuai rencana.</p>
 
-        <p>Pemula sering ingin modal 100 Dolar menjadi 10.000 Dolar dalam sebulan. Padahal, target keuntungan yang terlalu tinggi bisa membuat seseorang mengambil risiko yang berlebihan.</p>
+        <p>Contohnya:</p>
+        <ul>
+          <li>Apakah entry sesuai setup?</li>
+          <li>Apakah Stop Loss sudah ditentukan?</li>
+          <li>Apakah ukuran posisi sesuai risiko?</li>
+          <li>Apakah keputusan dibuat tanpa terburu-buru?</li>
+        </ul>
 
-        <p>Trader yang berpengalaman memahami bahwa keuntungan tidak bisa dipaksakan. Mereka lebih memperhatikan kualitas keputusan, besarnya risiko, dan hasil trading dalam banyak transaksi, bukan hanya satu atau dua kali entry.</p>
+        <p>Transaksi yang berakhir profit belum tentu dilakukan dengan proses yang baik. Sebaliknya, transaksi yang berakhir loss belum tentu merupakan keputusan yang buruk jika seluruh aturan sudah dijalankan.</p>
 
-        <p><strong>Perbedaan 2: Cara Melihat Loss</strong></p>
+        <h3>B. Tidak Memaksakan Entry</h3>
 
-        <p><strong>Pemula:</strong> Loss itu kegagalan. Loss itu memalukan. Saya harus menghindari loss dengan cara apa pun.</p>
-        <p><strong>Trader yang disiplin:</strong> Loss adalah bagian dari risiko trading yang harus dikelola dan dievaluasi.</p>
+        <p>Market tidak selalu memberikan peluang yang sesuai dengan strategi.</p>
 
-        <p>Trading tidak mungkin selalu profit. Bahkan strategi yang sudah diuji pun tetap bisa mengalami kerugian.</p>
+        <p>Trader tidak harus membuka posisi setiap hari. Menunggu juga merupakan bagian dari proses trading.</p>
 
-        <p>Trader yang berpengalaman tidak berharap tidak pernah loss. Mereka memahami bahwa yang penting adalah apakah hasil keseluruhan trading masih positif setelah memperhitungkan kerugian dan biaya transaksi.</p>
+        <p>Jika tidak ada setup yang jelas, tidak membuka posisi bisa menjadi keputusan yang tepat.</p>
 
-        <p>Contoh: Dalam 10 kali trading, seseorang mengalami 4 kali loss dan 6 kali profit. Apakah hasilnya pasti untung? Belum tentu. Semuanya tergantung pada besarnya profit, loss, dan biaya transaksi dari setiap posisi.</p>
+        <h3>C. Tidak Terbawa FOMO</h3>
 
-        <p><strong>Perbedaan 3: Cara Melihat Market</strong></p>
+        <p>FOMO adalah singkatan dari Fear of Missing Out, yaitu rasa takut ketinggalan peluang.</p>
 
-        <p><strong>Pemula:</strong> Market adalah sesuatu yang harus saya kalahkan. Saya harus menebak market mau ke mana.</p>
-        <p><strong>Trader yang disiplin:</strong> Saya tidak bisa mengendalikan market. Saya hanya bisa membaca kondisi, menunggu peluang, dan mengikuti rencana yang sudah dibuat.</p>
+        <p>Contohnya, kamu melihat harga emas naik dengan cepat. Karena takut kehilangan kesempatan, kamu langsung membuka BUY tanpa menunggu setup.</p>
 
-        <p>Pemula sering berkata: Saya yakin harga akan naik! Saya harus BUY sekarang!</p>
+        <p>Jika harga kemudian berbalik, posisi bisa mengalami kerugian.</p>
 
-        <p>Trader yang disiplin akan berpikir: Apakah ada alasan yang sesuai dengan strategi saya untuk BUY? Di mana batas risiko saya? Kalau kondisi tidak lagi sesuai, saya harus siap keluar.</p>
+        <p>Solusinya adalah mengikuti aturan entry yang sudah dibuat dan tidak mengejar harga hanya karena takut ketinggalan.</p>
 
-        <p>Jangan memaksa market mengikuti keinginan kamu. Justru kamu yang harus menyesuaikan keputusan dengan kondisi market.</p>
+        <h3>D. Menerima Kerugian</h3>
 
-        <p><strong>Perbedaan 4: Jumlah Entry</strong></p>
+        <p>Loss merupakan bagian dari risiko trading.</p>
 
-        <p><strong>Pemula:</strong> Semakin banyak entry, semakin banyak peluang profit. Kalau sehari tidak entry, rasanya rugi.</p>
-        <p><strong>Trader yang disiplin:</strong> Saya hanya entry ketika ada peluang yang sesuai dengan strategi dan aturan risiko saya.</p>
+        <p>Trader perlu memahami bahwa tidak semua analisis akan benar. Karena itu, Stop Loss dan ukuran posisi harus ditentukan sebelum transaksi.</p>
 
-        <p>Trading bukan tentang seberapa sering kamu membuka posisi. Trading adalah tentang kualitas keputusan yang kamu ambil.</p>
+        <p>Jangan memperbesar risiko hanya untuk membalas kerugian sebelumnya.</p>
 
-        <p>Ibarat seorang pemancing, dia tidak harus melempar kail setiap detik. Dia bisa menunggu sampai ada peluang yang tepat.</p>
+        <h3>E. Tidak Terlalu Percaya Diri Setelah Profit</h3>
 
-        <p>Kalau sehari tidak ada peluang yang jelas, tidak entry juga merupakan keputusan yang benar.</p>
+        <p>Beberapa kali profit tidak berarti kamu sudah memahami seluruh kondisi market.</p>
 
-        <p><strong>Perbedaan 5: Setelah Loss</strong></p>
+        <p>Jangan langsung menaikkan lot atau mengubah strategi hanya karena beberapa transaksi menghasilkan keuntungan.</p>
 
-        <p><strong>Pemula:</strong> Setelah loss, langsung entry lagi dengan lot lebih besar untuk balas dendam. Ini disebut Revenge Trading.</p>
-        <p><strong>Trader yang disiplin:</strong> Setelah loss, saya periksa kondisi emosi dan aturan trading saya. Jika sudah tidak tenang atau batas kerugian harian tercapai, saya berhenti.</p>
+        <p>Evaluasi strategi berdasarkan sampel transaksi yang memadai, bukan hanya beberapa hasil terakhir.</p>
 
-        <p>Revenge Trading adalah kebiasaan mengambil posisi baru karena ingin segera mengembalikan kerugian sebelumnya. Kebiasaan ini bisa membuat seseorang mengambil risiko yang semakin besar dan memperparah kerugian.</p>
+        <h3>F. Tidak Mengubah Strategi karena Satu atau Dua Loss</h3>
 
-        <p>Ingat, tujuan trading bukan mengembalikan loss secepat mungkin. Tujuannya adalah mengambil keputusan yang benar sesuai rencana.</p>
+        <p>Strategi yang sedang mengalami kerugian belum tentu langsung tidak layak digunakan.</p>
 
-        <p><strong>Perbedaan 6: Cara Melihat Trader Lain</strong></p>
+        <p>Namun, kerugian yang berulang juga tidak boleh diabaikan. Periksa apakah aturan dijalankan, apakah biaya sudah dihitung, dan apakah hasil pengujian masih mendukung strategi tersebut.</p>
 
-        <p><strong>Pemula:</strong> Melihat orang lain profit besar di Instagram, lalu iri dan ikut-ikutan entry tanpa memahami alasannya.</p>
-        <p><strong>Trader yang disiplin:</strong> Melihat orang lain profit bisa menjadi motivasi untuk belajar. Tapi saya tidak langsung mengikuti entry-nya karena strategi dan kondisi setiap trader belum tentu sama.</p>
-
-        <p>Ingat, di media sosial orang bisa saja hanya menunjukkan hasil profitnya. Kamu belum tentu melihat seluruh proses, kerugian, risiko, dan kesalahan yang mereka alami.</p>
-
-        <p>Jangan membandingkan proses belajar kamu dengan hasil yang ditampilkan orang lain.</p>
-
-        <p><strong>Perbedaan 7: Cara Melihat Belajar</strong></p>
-
-        <p><strong>Pemula:</strong> Belajar cukup satu minggu, setelah itu langsung trading dengan modal besar.</p>
-        <p><strong>Trader yang disiplin:</strong> Belajar adalah proses yang terus berjalan. Saya tetap melakukan backtesting, mencatat hasil trading, dan mengevaluasi strategi.</p>
-
-        <p>Trading bukan lomba siapa yang paling cepat kaya. Trading adalah proses panjang yang membutuhkan pengetahuan, pengalaman, dan pengelolaan risiko.</p>
-
-        <p>Yang penting bukan seberapa cepat kamu mulai trading dengan modal besar, tetapi seberapa baik kamu memahami apa yang sedang kamu lakukan.</p>
+        <p>Perubahan strategi sebaiknya didasarkan pada evaluasi yang terukur, bukan keputusan emosional.</p>
 
         <h2>5. CONTOH NYATA</h2>
 
-        <p><strong>Semua angka di bawah ini adalah SIMULASI UNTUK BELAJAR, bukan prediksi harga atau rekomendasi ukuran lot.</strong></p>
+        <div class="material-highlight">
+          Contoh berikut adalah simulasi perilaku, bukan hasil trading yang dijanjikan.
+        </div>
 
-        <p><strong>Contoh 1 - Pemula vs Trader Disiplin Saat Loss</strong></p>
+        <h3>Contoh 1 - Keputusan karena Emosi</h3>
 
-        <p>Modal awal: 100 Dolar.</p>
+        <p>Harga emas naik cukup jauh. Kamu takut ketinggalan dan langsung membuka BUY.</p>
 
-        <p><strong>Pemula:</strong></p>
-        <ul>
-          <li>Saya loss 10 Dolar.</li>
-          <li>Saya panik, lalu langsung entry lagi dengan ukuran posisi 2 kali lebih besar agar cepat balik modal.</li>
-          <li>Hasilnya, saya loss lagi 20 Dolar.</li>
-          <li>Total loss menjadi 30 Dolar dalam waktu singkat.</li>
-          <li>Saya semakin panik dan terus entry tanpa rencana.</li>
-        </ul>
+        <p>Ternyata harga turun dan posisi mengalami loss.</p>
 
-        <p><strong>Trader yang disiplin:</strong></p>
-        <ul>
-          <li>Saya loss 10 Dolar.</li>
-          <li>Saya berhenti dan memeriksa apakah loss ini terjadi karena saya melanggar rencana atau karena kondisi market memang tidak sesuai dengan perkiraan.</li>
-          <li>Kalau saya melanggar aturan, saya catat di journal agar tidak mengulanginya.</li>
-          <li>Kalau saya sudah mengikuti rencana, saya evaluasi apakah strategi masih berjalan sesuai hasil pengujian.</li>
-          <li>Jika batas kerugian sudah tercapai atau emosi belum stabil, saya berhenti trading.</li>
-        </ul>
+        <p>Masalah utamanya bukan karena harga turun, melainkan karena keputusan entry tidak mengikuti rencana.</p>
 
-        <p>Catatan: Kerugian 10 Dolar dari modal 100 Dolar berarti 10% dari modal. Ini hanya angka simulasi dan bukan contoh risiko yang disarankan untuk setiap transaksi.</p>
+        <h3>Contoh 2 - Keputusan Berdasarkan Rencana</h3>
 
-        <p><strong>Contoh 2 - Pemula vs Trader Disiplin Saat Profit</strong></p>
+        <p>Kamu melihat harga sedang bergerak naik, tetapi belum menyentuh area yang sudah ditentukan.</p>
 
-        <p><strong>Pemula:</strong></p>
-        <ul>
-          <li>Saya profit 20 Dolar.</li>
-          <li>Saya merasa sudah jago.</li>
-          <li>Saya langsung menaikkan lot 5 kali lipat.</li>
-          <li>Hasilnya, saya loss 50 Dolar. Profit sebelumnya hilang dan modal ikut berkurang.</li>
-        </ul>
+        <p>Kamu memilih menunggu sampai setup muncul. Jika tidak muncul, kamu tidak melakukan transaksi.</p>
 
-        <p><strong>Trader yang disiplin:</strong></p>
-        <ul>
-          <li>Saya profit 20 Dolar.</li>
-          <li>Saya catat di journal apa yang sudah saya lakukan dengan benar.</li>
-          <li>Saya tidak menaikkan ukuran posisi secara tiba-tiba hanya karena baru mendapatkan profit.</li>
-          <li>Saya tetap mengikuti aturan risiko yang sudah dibuat.</li>
-        </ul>
+        <p>Keputusan tersebut menunjukkan disiplin terhadap rencana, meskipun tidak menghasilkan profit pada hari itu.</p>
 
-        <p>Karena profit hari ini bukan jaminan bahwa transaksi berikutnya juga akan profit.</p>
+        <h3>Contoh 3 - Setelah Mengalami Loss</h3>
 
-        <p><strong>Contoh 3 - Pemula vs Trader Disiplin Saat Tidak Ada Peluang</strong></p>
+        <p>Kamu mengalami satu transaksi loss yang masih sesuai dengan aturan sistem.</p>
 
-        <p><strong>Pemula:</strong></p>
-        <ul>
-          <li>Saya buka chart jam 19.00, tetapi tidak ada peluang yang jelas.</li>
-          <li>Saya bosan dan memaksakan entry karena merasa sudah membuka laptop, masa tidak trading?</li>
-          <li>Hasilnya, saya mengalami loss karena entry tanpa alasan yang sesuai strategi.</li>
-        </ul>
+        <p>Kamu mencatat hasilnya dan tidak langsung membuka posisi baru untuk membalas kerugian.</p>
 
-        <p><strong>Trader yang disiplin:</strong></p>
-        <ul>
-          <li>Saya buka chart jam 19.00, tetapi tidak ada peluang yang jelas.</li>
-          <li>Saya tidak memaksakan entry.</li>
-          <li>Saya menggunakan waktu untuk backtesting, mengevaluasi chart, atau beristirahat.</li>
-        </ul>
-
-        <p><strong>Tidak ada peluang = Tidak ada entry.</strong> Itu juga merupakan keputusan yang benar.</p>
+        <p>Kamu mengevaluasi hasilnya sesuai jadwal yang telah ditentukan.</p>
 
         <h2>6. PENERAPAN</h2>
 
-        <p>Bagaimana cara kamu menerapkan mindset yang lebih disiplin mulai hari ini?</p>
+        <p>Mulai biasakan beberapa hal berikut:</p>
 
-        <p><strong>1. Ganti Target Harian Kamu</strong></p>
-
-        <p>Jangan hanya memasang target: Saya harus profit 100 Dolar hari ini.</p>
-
-        <p>Ganti menjadi: Saya harus mengikuti rencana trading saya hari ini tanpa melanggar aturan yang sudah dibuat.</p>
-
-        <p>Fokuslah pada hal yang bisa kamu kendalikan, seperti kualitas entry, ukuran risiko, dan kedisiplinan. Mengikuti rencana tidak menjamin profit, tetapi membantu kamu menghindari keputusan sembarangan.</p>
-
-        <p><strong>2. Buat Aturan Berhenti Setelah Loss</strong></p>
-
-        <p>Contoh aturan pribadi yang bisa kamu pertimbangkan:</p>
-        <ul>
-          <li>Kalau saya loss 2 kali berturut-turut dalam sehari, saya berhenti trading hari itu dan melakukan evaluasi.</li>
-          <li>Saya menentukan batas kerugian harian dan mingguan berdasarkan kemampuan serta toleransi risiko saya sebelum mulai trading.</li>
-          <li>Jika batas tersebut tercapai, saya berhenti dan tidak memaksakan entry baru.</li>
-        </ul>
-
-        <p>Angka batas kerugian setiap trader bisa berbeda. Jangan langsung meniru persentase milik orang lain. Sesuaikan dengan modal, strategi, dan kemampuan menanggung risiko.</p>
-
-        <p>Aturan ini membantu kamu mengurangi risiko Revenge Trading dan kerugian yang tidak terkendali.</p>
-
-        <p><strong>3. Buat Journal Setiap Hari</strong></p>
-
-        <p>Setiap selesai trading, catat 3 hal ini:</p>
-        <ul>
-          <li>Apa yang saya lakukan dengan benar hari ini?</li>
-          <li>Apa yang saya lakukan dengan salah hari ini?</li>
-          <li>Apa yang akan saya perbaiki pada sesi berikutnya?</li>
-        </ul>
-
-        <p>Journal membantu kamu melihat kebiasaan, kesalahan, dan perkembangan strategi. Di Level 8, kamu akan belajar cara membuat journal yang lebih lengkap.</p>
-
-        <p><strong>4. Jangan Bandingkan Diri Kamu dengan Orang Lain</strong></p>
-
-        <p>Fokus pada perkembangan kamu sendiri. Bandingkan kemampuan kamu hari ini dengan minggu lalu.</p>
-
-        <p>Apakah kamu lebih disiplin? Apakah kamu lebih sabar? Apakah kamu mulai bisa menahan diri untuk tidak entry sembarangan?</p>
-
-        <p>Hal-hal seperti itulah yang perlu kamu perhatikan selama proses belajar.</p>
+        <ol>
+          <li>Buat rencana sebelum membuka posisi.</li>
+          <li>Tentukan risiko yang sanggup kamu terima.</li>
+          <li>Jangan mengejar harga karena FOMO.</li>
+          <li>Jangan membalas loss dengan memperbesar lot.</li>
+          <li>Jangan menganggap beberapa kali profit sebagai bukti strategi sudah berhasil.</li>
+          <li>Catat setiap transaksi dan evaluasi secara berkala.</li>
+          <li>Berhenti sejenak jika emosi mengganggu kemampuan mengambil keputusan.</li>
+        </ol>
 
         <h2>7. KESALAHAN UMUM</h2>
 
-        <p><strong>1. Mengira Trading Itu Jalan Pintas untuk Kaya</strong></p>
-        <p>Trading membutuhkan proses belajar, latihan, modal yang dikelola dengan baik, dan kesabaran. Trading bukan jalan pintas untuk menjadi kaya.</p>
+        <h3>1. Menganggap Trader Profesional Tidak Pernah Loss</h3>
+        <p>Trader berpengalaman pun bisa mengalami kerugian. Perbedaannya terletak pada bagaimana risiko direncanakan dan dikelola.</p>
 
-        <p>Kalau ada yang menjanjikan profit tetap 100% per hari tanpa risiko, kamu harus sangat waspada. Tidak ada keuntungan trading yang bisa dijamin tanpa risiko.</p>
+        <h3>2. Menganggap Disiplin Pasti Menghasilkan Profit</h3>
+        <p>Disiplin penting, tetapi strategi yang belum memiliki keunggulan juga bisa menghasilkan kerugian meskipun dijalankan secara konsisten.</p>
 
-        <p><strong>2. Revenge Trading</strong></p>
-        <p>Setelah loss, langsung entry lagi dengan lot lebih besar untuk balas dendam. Kebiasaan ini bisa membuat kerugian semakin besar karena keputusan tidak lagi berdasarkan rencana.</p>
+        <h3>3. Terlalu Sering Membuka Posisi</h3>
+        <p>Banyaknya transaksi tidak otomatis meningkatkan kualitas keputusan.</p>
 
-        <p><strong>3. Overtrading</strong></p>
-        <p>Trading berkali-kali dalam sehari karena bosan atau merasa harus selalu memiliki posisi. Padahal, semakin sering bertransaksi tanpa alasan yang jelas, semakin besar pula biaya transaksi yang harus ditanggung.</p>
+        <h3>4. Menganggap Sedikit Transaksi Selalu Lebih Baik</h3>
+        <p>Jumlah transaksi yang sesuai bergantung pada strategi yang digunakan dan hasil pengujiannya.</p>
 
-        <p><strong>4. FOMO / Takut Ketinggalan</strong></p>
-        <p>Melihat harga naik cepat, lalu ikut-ikutan BUY karena takut kehilangan peluang.</p>
+        <h3>5. Mengubah Strategi karena Emosi</h3>
+        <p>Perubahan tanpa evaluasi dapat membuat hasil pengujian sebelumnya tidak lagi relevan.</p>
 
-        <p>Padahal, setelah pergerakan besar, harga bisa saja melanjutkan arah yang sama atau justru berbalik. Jangan mengambil keputusan hanya karena takut ketinggalan. Periksa dulu apakah peluangnya sesuai strategi kamu.</p>
+        <h2>8. TIPS CHOKY PINKY</h2>
 
-        <p><strong>5. Tidak Mau Menerima Loss</strong></p>
-        <p>Posisi yang sudah salah dibiarkan floating terlalu lama karena tidak mau mengakui bahwa analisa bisa saja keliru.</p>
+        <h3>Prinsip 1: Tidak Harus Entry Setiap Hari</h3>
+        <p>Jangan merasa wajib melakukan transaksi. Peluang yang tidak sesuai strategi lebih baik dilewatkan.</p>
 
-        <p>Trader yang disiplin harus siap menerima kemungkinan salah. Karena itu, sebelum entry, tentukan batas kerugian dan aturan keluar yang jelas. Stop Loss bisa membantu membatasi risiko, meskipun pada kondisi tertentu harga eksekusi dapat berbeda dari harga yang diminta.</p>
+        <h3>Prinsip 2: Jaga Risiko Sebelum Memikirkan Profit</h3>
+        <p>Fokus pada ukuran posisi dan batas kerugian yang sudah direncanakan.</p>
 
-        <h2>8. TIPS MENTOR</h2>
-
-        <p><strong>Prinsip 1: Trading Itu Maraton, Bukan Sprint</strong></p>
-
-        <p>Jangan hanya mengejar profit besar dalam satu hari. Fokuslah membangun kebiasaan yang baik dalam jangka panjang.</p>
-
-        <p>Jangan terburu-buru menaikkan modal atau ukuran posisi hanya karena beberapa kali mendapatkan profit. Berikan waktu untuk menguji dan mengevaluasi strategi kamu.</p>
-
-        <p><strong>Prinsip 2: Kendalikan yang Bisa Kamu Kendalikan</strong></p>
-
-        <p>Kamu tidak bisa mengendalikan market mau naik atau turun. Tapi kamu bisa mengendalikan:</p>
-        <ul>
-          <li>Berapa besar risiko yang kamu ambil.</li>
-          <li>Kapan kamu entry berdasarkan strategi.</li>
-          <li>Kapan kamu cut loss.</li>
-          <li>Kapan kamu mengambil profit sesuai rencana.</li>
-          <li>Kapan kamu harus berhenti trading.</li>
-        </ul>
-
-        <p>Fokus pada hal-hal yang memang bisa kamu kendalikan.</p>
-
-        <p><strong>Prinsip 3: Disiplin Lebih Penting dari Sekadar Pintar</strong></p>
-
-        <p>Trader yang memiliki strategi sederhana tetapi disiplin menjalankannya bisa memiliki hasil yang lebih baik dibandingkan trader yang memiliki banyak pengetahuan tetapi sering melanggar aturannya sendiri.</p>
-
-        <p>Namun, disiplin saja tidak cukup. Strategi juga harus diuji dan dievaluasi. Karena disiplin menjalankan strategi yang belum terbukti menguntungkan tidak otomatis membuat trading menjadi profit.</p>
+        <h3>Prinsip 3: Evaluasi Diri Secara Objektif</h3>
+        <p>Jangan hanya mengingat transaksi yang profit. Pelajari juga transaksi yang loss dan keputusan yang tidak sesuai aturan.</p>
 
         <h2>9. RANGKUMAN</h2>
 
         <ul>
-          <li>Yang membedakan cara trading seseorang bukan hanya indikator, tetapi juga mindset, strategi, dan kedisiplinannya.</li>
-          <li>Pemula sering ingin cepat kaya, sedangkan trader yang disiplin lebih memperhatikan pengelolaan risiko dan keberlangsungan trading.</li>
-          <li>Loss adalah bagian dari risiko trading yang harus dikelola dan dievaluasi.</li>
-          <li>Market tidak bisa dikendalikan. Kita hanya bisa membaca kondisi dan merespons sesuai rencana.</li>
-          <li>Jumlah entry bukan ukuran keberhasilan. Kualitas peluang dan keputusan jauh lebih penting.</li>
-          <li>Setelah loss, jangan terburu-buru membalas kerugian. Berhenti dan evaluasi jika diperlukan.</li>
-          <li>Revenge Trading, Overtrading, dan FOMO adalah kebiasaan yang perlu dihindari.</li>
-          <li>Jangan membandingkan hasil trading kamu dengan orang lain. Fokus pada proses belajar sendiri.</li>
-          <li>Ganti target harian dari harus profit menjadi disiplin mengikuti rencana.</li>
-          <li>Buat aturan risiko dan journal agar setiap keputusan bisa dievaluasi.</li>
+          <li>Mindset memengaruhi cara mengambil keputusan dalam trading.</li>
+          <li>Fokus pada proses, bukan hanya hasil profit atau loss.</li>
+          <li>Jangan memaksakan entry ketika tidak ada setup.</li>
+          <li>Hindari FOMO dan kebiasaan membalas kerugian.</li>
+          <li>Beberapa kali profit tidak membuktikan strategi sudah berhasil.</li>
+          <li>Disiplin tidak menjamin profit jika strategi belum memiliki keunggulan.</li>
+          <li>Evaluasi berdasarkan data dan jalankan perubahan dengan alasan yang jelas.</li>
         </ul>
-
-        <div class="material-highlight">
-          <strong>Pesan penting dari Choky Pinky:</strong>
-          <p>Jangan hanya belajar bagaimana cara mendapatkan profit. Belajarlah juga bagaimana cara menjaga modal, menerima kerugian, mengendalikan emosi, dan mengetahui kapan harus berhenti.</p>
-          <p>Karena dalam trading, kemampuan untuk tidak mengambil keputusan yang salah juga merupakan bagian dari kemampuan seorang trader.</p>
-        </div>
       `
     },
-    
+
     {
       title: "Istilah Penting yang Wajib Hafal Sebelum Trading",
       content: `
         <h2>1. PENGERTIAN</h2>
 
-        <p>Istilah trading itu seperti bahasa baru. Kalau kamu tidak memahami bahasanya, kamu akan bingung saat melihat MT4 / MT5, saat membaca grup trading, atau saat mendengar orang menjelaskan analisa.</p>
+        <p>Sebelum melakukan trading XAUUSD, ada banyak istilah yang perlu kamu pahami.</p>
 
-        <p>Bayangkan kamu pergi ke negara baru dan tidak tahu bahasanya sama sekali. Semua orang berbicara, tetapi kamu tidak paham. Akhirnya kamu bisa salah mengerti dan salah jalan.</p>
+        <p>Istilah tersebut sering muncul di platform MT5, informasi broker, dan materi analisis trading.</p>
 
-        <p>Begitu juga di trading. Kalau kamu tidak paham apa itu BUY, SELL, Lot, Pip, Spread, Margin, Stop Loss, dan Take Profit, kamu bisa bingung saat membaca informasi atau menggunakan platform trading.</p>
-
-        <p>Di materi ini, kamu akan belajar 15 istilah yang sering muncul dan penting untuk dipahami sebelum mulai trading.</p>
-
-        <p>Tidak perlu dihafal seperti menghafal kamus. Cukup pahami artinya melalui contoh sederhana. Nanti istilah-istilah ini akan semakin mudah diingat saat kamu mulai praktek.</p>
+        <p>Jika kamu belum memahami istilah dasarnya, kamu bisa salah membaca informasi atau salah mengatur transaksi.</p>
 
         <h2>2. FUNGSI</h2>
 
-        <p>Kenapa materi istilah ini penting banget buat kamu?</p>
+        <p>Materi ini bertujuan membantu kamu:</p>
 
-        <p>Karena ada 3 alasan ini:</p>
+        <ol>
+          <li>Mengenali istilah yang sering digunakan dalam trading.</li>
+          <li>Memahami fungsi setiap istilah.</li>
+          <li>Mengurangi kesalahan saat menggunakan MT5.</li>
+          <li>Memahami risiko dan biaya transaksi.</li>
+        </ol>
 
-        <p><strong>1. Supaya kamu tidak salah memilih transaksi.</strong></p>
-        <p>Banyak pemula bisa melakukan kesalahan karena belum memahami perbedaan BUY dan SELL, atau salah memasukkan ukuran Lot. Kesalahan seperti ini bisa membuat risiko transaksi jauh lebih besar dari yang direncanakan.</p>
+        <h2>3. ISTILAH DASAR TRADING</h2>
 
-        <p>Kalau kamu memahami istilahnya, kamu akan lebih teliti sebelum membuka posisi.</p>
+        <h3>1. BUY</h3>
+        <p>BUY adalah posisi yang dibuka dengan harapan harga naik.</p>
 
-        <p><strong>2. Supaya kamu paham saat membaca analisa orang lain.</strong></p>
-        <p>Saat seseorang berkata: Saya BUY di area Support dengan Stop Loss 20 Pip, kamu perlu memahami maksudnya.</p>
+        <h3>2. SELL</h3>
+        <p>SELL adalah posisi yang dibuka dengan harapan harga turun.</p>
 
-        <p>Dengan memahami istilah trading, kamu tidak mudah bingung saat membaca analisa atau materi belajar.</p>
+        <h3>3. LOT</h3>
+        <p>Lot adalah satuan ukuran transaksi.</p>
+        <p>Semakin besar volume transaksi, semakin besar pula pengaruh perubahan harga terhadap hasil uang, dengan asumsi spesifikasi kontrak yang sama.</p>
 
-        <p><strong>3. Supaya kamu bisa berkomunikasi dengan benar.</strong></p>
-        <p>Saat bertanya di grup atau membuat journal, kamu bisa menggunakan istilah yang tepat.</p>
+        <p>Ukuran kontrak 1 Lot dapat berbeda antarbroker dan instrumen.</p>
 
-        <p>Bukan hanya bilang: Saya tadi pencet tombol yang warna biru itu.</p>
-        <p>Tetapi bisa menjelaskan: Saya membuka posisi BUY 0.01 Lot di harga 3,658.0.</p>
+        <h3>4. SPREAD</h3>
+        <p>Spread adalah selisih antara harga Bid dan Ask.</p>
+        <p>Spread merupakan salah satu komponen biaya transaksi.</p>
 
-        <h2>3. CARA KERJA</h2>
+        <h3>5. LEVERAGE</h3>
+        <p>Leverage adalah fasilitas yang memungkinkan trader membuka posisi dengan kebutuhan margin lebih kecil dibandingkan nilai nominal eksposurnya.</p>
+        <p>Leverage tidak otomatis memperbesar profit atau loss untuk ukuran posisi yang sama. Namun, leverage lebih tinggi dapat memungkinkan pembukaan posisi lebih besar dengan margin yang lebih kecil sehingga risiko dapat meningkat jika tidak dikendalikan.</p>
 
-        <p>Cara memahami istilah ini bisa menggunakan satu cerita sederhana: Cerita Warung Bakso.</p>
+        <h3>6. MARGIN</h3>
+        <p>Margin adalah dana jaminan yang diperlukan untuk mempertahankan posisi trading.</p>
+        <p>Margin bukan biaya transaksi biasa, tetapi sebagian dana akun digunakan sebagai jaminan selama posisi terbuka.</p>
 
-        <p>Bayangkan kamu mau membuka usaha jualan bakso.</p>
+        <h3>7. STOP LOSS (SL)</h3>
+        <p>Stop Loss adalah pengaturan untuk menutup posisi ketika harga mencapai tingkat kerugian yang sudah ditentukan.</p>
+        <p>SL bertujuan membatasi kerugian, tetapi tidak menjamin eksekusi tepat pada harga tersebut. Gap dan slippage dapat membuat hasil aktual lebih buruk.</p>
 
-        <ul>
-          <li>Kamu harus punya <strong>MODAL</strong> untuk membeli gerobak dan bahan. Dalam trading, Balance adalah saldo akun yang tercatat setelah transaksi ditutup dan penyesuaian lainnya.</li>
-          <li>Kamu harus menentukan berapa banyak bakso yang mau dijual. Dalam trading, <strong>LOT</strong> menunjukkan ukuran transaksi.</li>
-          <li>Kamu harus tahu harga jual dan harga beli. Dalam trading, selisih harga jual dan beli disebut <strong>SPREAD</strong>.</li>
-          <li>Kamu harus menentukan batas kerugian. Dalam trading, salah satu alat untuk membantu membatasi kerugian adalah <strong>STOP LOSS</strong>.</li>
-          <li>Kamu juga bisa menentukan target keuntungan. Dalam trading, itu disebut <strong>TAKE PROFIT</strong>.</li>
-        </ul>
+        <h3>8. TAKE PROFIT (TP)</h3>
+        <p>Take Profit adalah pengaturan untuk menutup posisi ketika harga mencapai tingkat keuntungan yang sudah ditentukan.</p>
+        <p>Hasil bersih tetap dapat dipengaruhi spread, komisi, swap, dan slippage.</p>
 
-        <p>Jadi, istilah trading sebenarnya adalah istilah yang digunakan untuk menjelaskan berbagai hal dalam aktivitas jual beli instrumen keuangan. Tidak semuanya sama persis dengan istilah dalam bisnis biasa, tetapi bisa dipahami melalui contoh sederhana.</p>
+        <h3>9. PENDING ORDER</h3>
+        <p>Pending Order adalah instruksi kepada broker untuk membuka posisi ketika kondisi harga tertentu terpenuhi.</p>
+        <p>Jenis utamanya adalah Buy Limit, Sell Limit, Buy Stop, dan Sell Stop.</p>
 
-        <p><strong>Contoh cara kerja Choky Pinky:</strong></p>
+        <h3>10. MARKET EXECUTION</h3>
+        <p>Market Execution adalah metode pengiriman order untuk dieksekusi pada harga yang tersedia sesuai ketentuan broker. Harga eksekusi dapat berbeda dari harga yang terlihat saat order dikirim.</p>
 
-        <p>Saya membuka MT5.</p>
-        <p>Saya melihat harga XAUUSD di 3,658.0.</p>
-        <p>Saya memutuskan BUY 0.01 Lot.</p>
-        <p>Saya memasang Stop Loss di 3,648.0 dan Take Profit di 3,678.0.</p>
+        <h2>4. ISTILAH TAMBAHAN</h2>
 
-        <p>Artinya: Saya membuka posisi BUY dengan ukuran 0.01 Lot. Jika harga bergerak berlawanan hingga mencapai area Stop Loss, posisi saya akan ditutup sesuai mekanisme eksekusi broker. Jika harga bergerak sesuai arah hingga mencapai Take Profit, posisi akan ditutup untuk merealisasikan keuntungan.</p>
+        <h3>11. PIP</h3>
+        <p>Pip adalah satuan perubahan harga yang digunakan dalam beberapa instrumen trading.</p>
+        <p>Pada XAUUSD, pengertian pip dapat berbeda antarbroker atau platform. Periksa jumlah digit dan spesifikasi simbol sebelum menghitung jarak harga.</p>
 
-        <p>Catatan: Contoh harga di atas menggunakan selisih harga 10 Dolar untuk Stop Loss dan 20 Dolar untuk Take Profit. Jangan langsung menyebutnya 10 Pip dan 20 Pip sebelum memahami spesifikasi XAUUSD di broker yang kamu gunakan.</p>
+        <h3>12. POINT</h3>
+        <p>Point adalah satuan perubahan terkecil yang ditampilkan berdasarkan digit harga pada platform.</p>
+        <p>Jumlah point untuk satu perubahan harga tertentu bergantung pada jumlah digit kuotasi broker.</p>
 
-        <h2>4. PENJELASAN MENDALAM</h2>
+        <h3>13. SWAP</h3>
+        <p>Swap adalah penyesuaian biaya atau kredit ketika posisi melewati waktu rollover sesuai ketentuan broker.</p>
+        <p>Swap dapat bernilai positif atau negatif dan dapat berbeda antara posisi BUY dan SELL.</p>
+        <p>Besarnya bergantung pada instrumen, ukuran posisi, broker, dan hari perdagangan. Periksa nilai Swap Long dan Swap Short pada spesifikasi simbol.</p>
 
-        <p>Ini 15 istilah penting yang perlu kamu pahami. Baca satu per satu, pelan-pelan.</p>
+        <h3>14. EQUITY</h3>
+        <p>Equity adalah nilai akun saat ini setelah memperhitungkan profit atau loss berjalan dari posisi yang masih terbuka.</p>
 
-        <p><strong>1. BUY / LONG</strong></p>
-        <p>Artinya: Membeli atau membuka posisi dengan harapan harga NAIK.</p>
+        <h3>15. BALANCE</h3>
+        <p>Balance adalah saldo akun setelah transaksi yang sudah ditutup dan penyesuaian saldo tercatat. Balance umumnya tidak berubah hanya karena profit atau loss yang masih berjalan.</p>
 
-        <p>Contoh:</p>
-        <ul>
-          <li>Harga XAUUSD sekarang 3,658.0.</li>
-          <li>Kamu membuka posisi BUY.</li>
-          <li>Jika harga naik menjadi 3,668.0, posisi kamu berpotensi profit.</li>
-        </ul>
+        <h3>16. FREE MARGIN</h3>
+        <p>Free Margin adalah dana akun yang masih tersedia setelah memperhitungkan margin yang sedang digunakan.</p>
 
-        <p><strong>2. SELL / SHORT</strong></p>
-        <p>Artinya: Menjual atau membuka posisi dengan harapan harga TURUN.</p>
+        <h3>17. MARGIN LEVEL</h3>
+        <p>Margin Level adalah perbandingan antara Equity dan Used Margin, biasanya ditampilkan dalam persentase.</p>
 
-        <p>Contoh:</p>
-        <ul>
-          <li>Harga XAUUSD sekarang 3,658.0.</li>
-          <li>Kamu membuka posisi SELL.</li>
-          <li>Jika harga turun menjadi 3,648.0, posisi kamu berpotensi profit.</li>
-        </ul>
+        <h3>18. SLIPPAGE</h3>
+        <p>Slippage adalah perbedaan antara harga yang diminta dan harga eksekusi yang sebenarnya.</p>
+        <p>Slippage dapat terjadi ketika pasar bergerak cepat atau likuiditas berubah.</p>
 
-        <p><strong>Penting:</strong> Dalam trading XAUUSD berbasis CFD atau kontrak derivatif, kamu bisa memperoleh keuntungan dari pergerakan naik maupun turun. Namun, membuka posisi BUY atau SELL tidak berarti kamu memiliki atau menjual emas fisik.</p>
+        <h3>19. VOLATILITY</h3>
+        <p>Volatility adalah tingkat besar-kecilnya perubahan harga dalam periode tertentu.</p>
+        <p>Volatilitas tinggi berarti harga dapat bergerak lebih besar atau lebih cepat, tetapi arah pergerakannya tidak otomatis lebih jelas.</p>
 
-        <p><strong>3. LOT</strong></p>
-        <p>Artinya: Ukuran atau volume transaksi kamu.</p>
-
-        <p>Semakin besar Lot, semakin besar pula nilai transaksi dan potensi keuntungan maupun kerugiannya untuk pergerakan harga yang sama.</p>
-
-        <p>Contoh ukuran Lot:</p>
-        <ul>
-          <li>0.01 Lot = Ukuran transaksi lebih kecil.</li>
-          <li>0.10 Lot = 10 kali ukuran 0.01 Lot.</li>
-          <li>1.00 Lot = 100 kali ukuran 0.01 Lot.</li>
-        </ul>
-
-        <p>Namun, ukuran kontrak 1 Lot dan volume minimum bisa berbeda untuk setiap broker atau jenis akun.</p>
-
-        <p><strong>Catatan untuk pemula:</strong> Jangan menganggap 0.01 Lot pasti aman. Risiko tetap bergantung pada nilai kontrak, jarak Stop Loss, dan pergerakan harga. Gunakan ukuran posisi berdasarkan perhitungan risiko, bukan sekadar memilih Lot paling kecil.</p>
-
-        <p><strong>4. PIP / POINT</strong></p>
-        <p>Artinya: Satuan untuk mengukur pergerakan harga.</p>
-
-        <p>Dalam trading forex, Pip sering digunakan untuk menyebut satuan perubahan harga. Sementara Point di MT4 / MT5 adalah satuan perubahan terkecil sesuai jumlah digit harga yang ditampilkan.</p>
-
-        <p>Untuk XAUUSD, jangan langsung menganggap 1 Pip selalu sama dengan 0.1 Dolar. Cara broker menampilkan digit harga, Point, dan ukuran Pip bisa berbeda.</p>
-
-        <p>Contoh sederhana menggunakan perubahan harga:</p>
-        <ul>
-          <li>Harga bergerak dari 3,658.0 ke 3,659.0 = Naik 1 Dolar.</li>
-          <li>Harga bergerak dari 3,658.0 ke 3,648.0 = Turun 10 Dolar.</li>
-          <li>Harga bergerak dari 3,658.0 ke 3,678.0 = Naik 20 Dolar.</li>
-        </ul>
-
-        <p>Untuk mengetahui berapa Pip atau Point dari pergerakan tersebut, periksa spesifikasi simbol XAUUSD di platform atau broker kamu.</p>
-
-        <p><strong>5. SPREAD</strong></p>
-        <p>Artinya: Selisih antara harga Ask dan harga Bid.</p>
-
-        <ul>
-          <li><strong>Ask:</strong> Harga yang digunakan untuk membuka posisi BUY.</li>
-          <li><strong>Bid:</strong> Harga yang digunakan untuk membuka posisi SELL.</li>
-        </ul>
-
-        <p>Contoh:</p>
-        <ul>
-          <li>Harga Ask: 3,658.5.</li>
-          <li>Harga Bid: 3,658.0.</li>
-          <li>Spread: 0.5 Dolar.</li>
-        </ul>
-
-        <p>Artinya, terdapat selisih 0.5 Dolar antara harga Ask dan Bid.</p>
-
-        <p>Ketika kamu membuka posisi, perbedaan harga ini menjadi salah satu biaya transaksi yang memengaruhi hasil awal posisi. Spread bisa berubah mengikuti kondisi market dan ketentuan broker.</p>
-
-        <p><strong>6. BALANCE</strong></p>
-        <p>Artinya: Saldo akun setelah transaksi yang sudah ditutup dan penyesuaian akun lainnya diperhitungkan. Balance tidak memasukkan Floating Profit atau Floating Loss dari posisi yang masih terbuka.</p>
-
-        <p>Contoh sederhana:</p>
-        <ul>
-          <li>Kamu deposit 100 Dolar, Balance menjadi 100 Dolar.</li>
-          <li>Kamu menutup posisi dengan profit 10 Dolar, Balance menjadi 110 Dolar sebelum biaya atau penyesuaian lainnya.</li>
-          <li>Kamu menutup posisi dengan loss 10 Dolar, Balance menjadi 90 Dolar sebelum biaya atau penyesuaian lainnya.</li>
-        </ul>
-
-        <p><strong>7. EQUITY</strong></p>
-        <p>Artinya: Nilai akun saat ini yang memperhitungkan Balance dan hasil posisi yang masih terbuka.</p>
-
-        <p>Rumus sederhana:</p>
-        <p><strong>Equity = Balance + Floating Profit / Loss</strong></p>
-
-        <p>Dalam kondisi tertentu, kredit, komisi, dan penyesuaian akun lainnya juga ikut diperhitungkan.</p>
-
-        <p>Contoh:</p>
-        <ul>
-          <li>Balance: 100 Dolar.</li>
-          <li>Floating Profit: 5 Dolar.</li>
-          <li>Equity: 105 Dolar.</li>
-        </ul>
-
-        <p>Jika posisi sedang Floating Loss 5 Dolar, Equity menjadi 95 Dolar.</p>
-
-        <p><strong>8. MARGIN</strong></p>
-        <p>Artinya: Dana jaminan yang diperlukan broker untuk mempertahankan posisi trading yang sedang terbuka.</p>
-
-        <p>Bayangkan kamu menyewa mobil dan harus memberikan uang jaminan. Gambaran ini bisa membantu memahami Margin, meskipun dalam trading Margin bukan uang sewa atau biaya transaksi.</p>
-
-        <p>Besarnya Margin dipengaruhi oleh ukuran transaksi, harga, leverage, jenis instrumen, dan ketentuan broker.</p>
-
-        <p>Semakin besar ukuran posisi, biasanya semakin besar pula Margin yang dibutuhkan.</p>
-
-        <p><strong>9. FREE MARGIN</strong></p>
-        <p>Artinya: Dana akun yang masih tersedia setelah dikurangi Margin yang sedang digunakan.</p>
-
-        <p>Rumus sederhana:</p>
-        <p><strong>Free Margin = Equity - Used Margin</strong></p>
-
-        <p>Contoh:</p>
-        <ul>
-          <li>Equity: 100 Dolar.</li>
-          <li>Used Margin: 20 Dolar.</li>
-          <li>Free Margin: 80 Dolar.</li>
-        </ul>
-
-        <p>Free Margin menunjukkan dana yang masih tersedia untuk membuka posisi baru atau menahan perubahan nilai posisi yang sedang berjalan. Ketersediaan untuk membuka posisi baru tetap mengikuti persyaratan broker.</p>
-
-        <p><strong>10. MARGIN CALL / MC</strong></p>
-        <p>Artinya: Kondisi ketika Margin Level akun mencapai batas tertentu yang ditetapkan broker.</p>
-
-        <p>Margin Call tidak selalu berarti akun langsung habis atau semua posisi otomatis ditutup. Pada sebagian broker, Margin Call merupakan peringatan bahwa kondisi Margin akun sudah terlalu rendah.</p>
-
-        <p>Ada juga kondisi yang disebut <strong>Stop Out</strong>, yaitu ketika Margin Level mencapai batas yang membuat broker mulai menutup posisi secara otomatis.</p>
-
-        <p>Contoh sederhana:</p>
-        <ul>
-          <li>Margin Call Level: 100%.</li>
-          <li>Stop Out Level: 50%.</li>
-        </ul>
-
-        <p>Angka tersebut hanya contoh. Setiap broker dan jenis akun bisa memiliki aturan yang berbeda.</p>
-
-        <p>Jadi, jangan hanya menghafal istilah Margin Call. Kamu juga harus memahami Margin Level dan Stop Out sesuai ketentuan broker yang kamu gunakan.</p>
-
-        <p>Nanti di level berikutnya, kamu akan belajar lebih dalam tentang Margin, Leverage, dan cara mengelola risiko akun.</p>
-
-        <p><strong>11. STOP LOSS (SL)</strong></p>
-        <p>Artinya: Batas harga yang kamu tentukan untuk membatasi kerugian ketika market bergerak berlawanan dengan posisi kamu.</p>
-
-        <p>Contoh:</p>
-        <ul>
-          <li>Saya BUY di harga 3,658.0.</li>
-          <li>Saya memasang Stop Loss di 3,648.0.</li>
-          <li>Jika harga mencapai level Stop Loss, posisi akan dikirim untuk ditutup sesuai mekanisme eksekusi broker.</li>
-        </ul>
-
-        <p>Stop Loss membantu membatasi risiko, tetapi tidak selalu menjamin posisi ditutup tepat pada harga yang kamu tentukan. Saat market bergerak sangat cepat atau terjadi gap, harga eksekusi bisa berbeda.</p>
-
-        <p><strong>12. TAKE PROFIT (TP)</strong></p>
-        <p>Artinya: Batas harga yang kamu tentukan untuk menutup posisi ketika market bergerak sesuai arah yang diharapkan.</p>
-
-        <p>Contoh:</p>
-        <ul>
-          <li>Saya BUY di harga 3,658.0.</li>
-          <li>Saya memasang Take Profit di 3,678.0.</li>
-          <li>Jika harga mencapai level Take Profit, posisi akan dikirim untuk ditutup sesuai mekanisme eksekusi broker.</li>
-        </ul>
-
-        <p>Take Profit membantu menjalankan target keuntungan yang sudah direncanakan. Namun, hasil akhirnya tetap dapat dipengaruhi oleh spread dan kondisi eksekusi.</p>
-
-        <p><strong>13. FLOATING</strong></p>
-        <p>Artinya: Keuntungan atau kerugian yang sedang berjalan dari posisi yang masih terbuka dan belum ditutup.</p>
-
-        <p>Contoh:</p>
-        <ul>
-          <li>Saya membuka posisi BUY.</li>
-          <li>Harga bergerak naik dan posisi menunjukkan Floating Profit.</li>
-          <li>Jika harga berbalik turun, Floating Profit bisa berkurang bahkan berubah menjadi Floating Loss.</li>
-        </ul>
-
-        <p>Selama posisi belum ditutup, hasilnya masih bisa berubah mengikuti pergerakan harga.</p>
-
-        <p><strong>14. CLOSE / CUT LOSS</strong></p>
-        <p>Artinya: Menutup posisi trading yang sedang terbuka.</p>
-
-        <ul>
-          <li><strong>CLOSE PROFIT:</strong> Menutup posisi ketika hasilnya sedang untung.</li>
-          <li><strong>CUT LOSS:</strong> Menutup posisi ketika mengalami kerugian untuk membatasi risiko lebih lanjut.</li>
-        </ul>
-
-        <p>Contoh: Saya membuka posisi BUY, tetapi kondisi market sudah tidak sesuai dengan rencana. Saya memutuskan melakukan Cut Loss untuk membatasi kerugian.</p>
-
-        <p>Ingat, menutup posisi saat loss bukan berarti kamu gagal. Itu bisa menjadi bagian dari pengelolaan risiko yang sudah direncanakan.</p>
-
-        <p><strong>15. LEVERAGE</strong></p>
-        <p>Artinya: Fasilitas daya ungkit yang memungkinkan trader membuka posisi dengan nilai transaksi lebih besar dibandingkan dana jaminan yang dibutuhkan.</p>
-
-        <p>Contoh sederhana:</p>
-        <p>Leverage 1:500 berarti secara perhitungan umum, kebutuhan Margin bisa setara dengan 1 bagian dari setiap 500 bagian nilai transaksi yang memenuhi ketentuan perhitungan Margin tersebut.</p>
-
-        <p>Namun, perhitungan Margin XAUUSD tidak selalu sesederhana membagi nilai transaksi dengan angka leverage. Ukuran kontrak, harga emas, jenis akun, dan aturan broker juga berpengaruh.</p>
-
-        <p>Leverage seperti pedang bermata dua. Leverage memungkinkan kamu membuka posisi lebih besar dengan Margin yang lebih kecil, tetapi jika kamu menggunakan ukuran posisi terlalu besar, kerugian juga bisa meningkat dengan cepat.</p>
-
-        <p><strong>Penting:</strong> Leverage besar tidak otomatis membuat kerugian per pergerakan harga menjadi lebih besar jika ukuran posisi tetap sama. Risiko meningkat ketika leverage digunakan untuk membuka posisi yang lebih besar dari kemampuan modal.</p>
+        <h3>20. LIQUIDITY</h3>
+        <p>Liquidity adalah kondisi ketersediaan transaksi pada pasar atau instrumen.</p>
+        <p>Likuiditas yang baik umumnya membantu transaksi berlangsung lebih mudah, tetapi kondisi likuiditas dapat berubah sewaktu-waktu.</p>
 
         <h2>5. CONTOH NYATA</h2>
 
-        <p><strong>Semua angka di bawah ini adalah SIMULASI UNTUK BELAJAR, bukan prediksi harga hari ini atau rekomendasi ukuran Lot.</strong></p>
+        <div class="material-highlight">
+          Contoh berikut hanya ilustrasi. Angka uang sebenarnya harus dihitung berdasarkan spesifikasi simbol broker.
+        </div>
 
-        <p><strong>Contoh Lengkap 1 Transaksi:</strong></p>
+        <h3>Contoh 1 - Memahami Spread</h3>
 
-        <p>Saya memiliki Balance 100 Dolar.</p>
-        <p>Saya melihat harga XAUUSD di 3,658.0.</p>
-        <p>Saya memutuskan BUY 0.01 Lot.</p>
-        <p>Saya memasang Stop Loss di 3,648.0.</p>
-        <p>Saya memasang Take Profit di 3,678.0.</p>
-        <p>Spread saat itu 0.5 Dolar.</p>
+        <ul>
+          <li>Bid = 3.658,00.</li>
+          <li>Ask = 3.658,30.</li>
+          <li>Spread = 0,30.</li>
+        </ul>
 
-        <p><strong>Skenario A - Profit:</strong></p>
-        <p>Harga bergerak naik hingga mencapai area Take Profit. Posisi ditutup sesuai mekanisme eksekusi broker. Jika hasil akhirnya positif setelah memperhitungkan spread, komisi, swap, dan biaya lain yang berlaku, Balance akan bertambah.</p>
+        <p>Spread dihitung dari selisih Ask dan Bid. Nilai biaya uangnya bergantung pada ukuran posisi dan spesifikasi kontrak.</p>
 
-        <p><strong>Skenario B - Loss:</strong></p>
-        <p>Harga bergerak turun hingga mencapai area Stop Loss. Posisi ditutup sesuai mekanisme eksekusi broker. Jika terjadi kerugian, hasilnya akan mengurangi Balance setelah posisi benar-benar ditutup.</p>
+        <h3>Contoh 2 - Memahami Leverage</h3>
 
-        <p>Catatan: Jarak dari 3,658.0 ke 3,648.0 adalah 10 Dolar pergerakan harga. Besarnya kerugian dalam Dolar tidak bisa ditentukan hanya dari jarak harga tersebut. Kamu juga perlu mengetahui ukuran kontrak, Lot, dan spesifikasi XAUUSD dari broker.</p>
+        <p>Misalnya dua trader membuka posisi dengan volume dan harga yang sama, tetapi menggunakan leverage akun yang berbeda.</p>
 
-        <p><strong>Contoh Kesalahan Pemula:</strong></p>
+        <p>Kebutuhan margin keduanya dapat berbeda, tetapi perubahan harga yang sama akan menghasilkan perubahan P/L kotor yang sama selama spesifikasi kontrak dan volume sama.</p>
 
-        <p>Saya tidak memahami ukuran Lot. Maksud saya memasukkan 0.01 Lot, tetapi ternyata saya memasukkan 1.00 Lot.</p>
+        <h3>Contoh 3 - Memahami Equity</h3>
 
-        <p>Ukuran posisi yang terbuka menjadi 100 kali lebih besar dibandingkan 0.01 Lot, jika spesifikasi kontraknya sama.</p>
+        <ul>
+          <li>Balance = $100.</li>
+          <li>Floating Profit = $5.</li>
+          <li>Equity = sekitar $105 sebelum penyesuaian biaya lainnya.</li>
+        </ul>
 
-        <p>Akibatnya, perubahan harga yang sama bisa menghasilkan keuntungan atau kerugian yang jauh lebih besar. Margin yang dibutuhkan juga bisa jauh lebih besar.</p>
+        <p>Jika floating berubah menjadi loss $5, Equity menjadi sekitar $95 sebelum biaya lainnya.</p>
 
-        <p>Karena itu, selalu periksa ukuran Lot sebelum membuka posisi.</p>
+        <h3>Contoh 4 - Memahami Stop Loss</h3>
+
+        <p>Kamu membuka BUY dan menentukan SL di bawah harga entry.</p>
+
+        <p>Jika harga turun hingga level tersebut, sistem akan mencoba menutup posisi sesuai ketentuan eksekusi broker. Namun, harga penutupan tidak selalu persis sama dengan level SL jika terjadi gap atau slippage.</p>
 
         <h2>6. PENERAPAN</h2>
 
-        <p>Bagaimana cara kamu memahami istilah ini dengan lebih cepat?</p>
+        <p>Biasakan melakukan pemeriksaan berikut sebelum trading:</p>
 
-        <p><strong>1. Pahami 5 Istilah Inti Dulu</strong></p>
+        <ol>
+          <li>Periksa contract size XAUUSD pada broker.</li>
+          <li>Periksa tick size dan tick value.</li>
+          <li>Periksa volume minimum dan kelipatan volume.</li>
+          <li>Periksa spread dan komisi.</li>
+          <li>Periksa swap untuk BUY dan SELL.</li>
+          <li>Pastikan memahami margin dan leverage akun.</li>
+          <li>Hitung risiko berdasarkan jarak SL dan spesifikasi kontrak.</li>
+        </ol>
 
-        <p>Jangan langsung menghafal semuanya. Pahami 5 istilah ini terlebih dahulu:</p>
-        <ul>
-          <li>BUY = Membuka posisi dengan harapan harga naik.</li>
-          <li>SELL = Membuka posisi dengan harapan harga turun.</li>
-          <li>LOT = Ukuran transaksi.</li>
-          <li>STOP LOSS = Batas harga untuk membatasi kerugian.</li>
-          <li>TAKE PROFIT = Batas harga untuk mengambil keuntungan.</li>
-        </ul>
+        <div class="material-highlight">
+          <strong>Catatan penting:</strong>
+          <p>Jangan menganggap 0.01 Lot XAUUSD selalu bernilai $1 untuk setiap perubahan harga $1. Nilainya bergantung pada contract size, tick value, mata uang akun, dan spesifikasi broker.</p>
+        </div>
 
-        <p>Kalau 5 istilah ini sudah kamu pahami, istilah lainnya akan lebih mudah dipelajari.</p>
-
-        <p><strong>2. Praktekkan di Akun Demo</strong></p>
-
-        <p>Buka MT4 / MT5 menggunakan akun Demo. Pelajari cara membuka posisi, mengatur ukuran Lot, memasang Stop Loss dan Take Profit, serta melihat Balance, Equity, Margin, dan Free Margin.</p>
-
-        <p>Gunakan akun Demo terlebih dahulu agar kamu bisa memahami cara kerja platform tanpa mempertaruhkan uang sungguhan.</p>
-
-        <p>Nanti di Level 1, kamu akan belajar cara download dan setting MT5 dari awal.</p>
-
-        <p><strong>3. Buat Catatan Kecil di HP</strong></p>
-
-        <p>Buat catatan sederhana di HP kamu dengan format seperti ini:</p>
-        <ul>
-          <li>BUY = ...</li>
-          <li>SELL = ...</li>
-          <li>LOT = ...</li>
-          <li>SPREAD = ...</li>
-          <li>MARGIN = ...</li>
-          <li>STOP LOSS = ...</li>
-          <li>TAKE PROFIT = ...</li>
-        </ul>
-
-        <p>Setiap kali lupa, buka kembali catatan tersebut. Lama-lama kamu akan terbiasa menggunakan istilah trading.</p>
+        <p>Di MT5, kamu dapat membuka informasi simbol atau Symbol Specification untuk memeriksa detail tersebut. Nama menu dapat sedikit berbeda menurut versi platform.</p>
 
         <h2>7. KESALAHAN UMUM</h2>
 
-        <p><strong>1. Salah Memilih BUY dan SELL</strong></p>
-        <p>Sudah melakukan analisa ingin SELL, tetapi justru membuka posisi BUY karena terburu-buru.</p>
+        <h3>1. Menganggap Lot Sama di Semua Broker</h3>
+        <p>Contract size dapat berbeda, termasuk pada akun Cent dan Standard.</p>
 
-        <p>Solusinya: Periksa kembali arah transaksi sebelum mengonfirmasi order. Pastikan kamu memahami posisi yang sedang dibuka.</p>
+        <h3>2. Menganggap Leverage Tinggi Otomatis Menghasilkan Profit Lebih Besar</h3>
+        <p>Leverage memengaruhi kebutuhan margin. Profit dan loss untuk volume yang sama tetap bergantung pada pergerakan harga dan spesifikasi kontrak.</p>
 
-        <p><strong>2. Salah Memasukkan Lot</strong></p>
-        <p>Maksudnya memasukkan 0.01, tetapi yang terisi 0.10 atau 1.00. Akibatnya, ukuran posisi jauh lebih besar dari rencana.</p>
+        <h3>3. Menganggap Spread Selalu Tetap</h3>
+        <p>Spread dapat berubah mengikuti kondisi pasar dan kebijakan broker.</p>
 
-        <p>Solusinya: Selalu periksa ukuran Lot sebelum membuka posisi. Jangan hanya melihat angka, tetapi pahami juga nilai transaksi dan risiko yang ditimbulkan.</p>
+        <h3>4. Menganggap SL Menjamin Harga Penutupan</h3>
+        <p>SL tidak menjamin harga eksekusi yang tepat saat terjadi gap atau slippage.</p>
 
-        <p><strong>3. Tidak Memahami Stop Loss</strong></p>
-        <p>Banyak pemula tidak menggunakan Stop Loss karena takut kerugiannya menjadi nyata.</p>
+        <h3>5. Menganggap Pip dan Point Selalu Sama</h3>
+        <p>Jumlah digit harga dan definisi pip dapat berbeda antarbroker.</p>
 
-        <p>Padahal, tanpa batas kerugian yang jelas, posisi bisa mengalami kerugian lebih besar dari yang direncanakan.</p>
+        <h2>8. TIPS CHOKY PINKY</h2>
 
-        <p>Stop Loss dapat membantu membatasi risiko, meskipun tidak menjamin harga eksekusi selalu tepat sama dengan level yang dipasang.</p>
+        <h3>Prinsip 1: Hafalkan Istilah Dasar</h3>
+        <p>Pahami BUY, SELL, Lot, Spread, Leverage, Margin, SL, dan TP terlebih dahulu.</p>
 
-        <p><strong>4. Tidak Memahami Spread</strong></p>
-        <p>Baru membuka posisi sudah melihat Floating Loss, lalu panik dan langsung menutup posisi.</p>
+        <h3>Prinsip 2: Jangan Menebak Nilai Uang</h3>
+        <p>Gunakan spesifikasi simbol broker untuk menghitung potensi profit, loss, dan margin.</p>
 
-        <p>Hal ini bisa terjadi karena adanya selisih harga Bid dan Ask. Selain itu, komisi atau biaya lain juga bisa memengaruhi hasil awal transaksi.</p>
-
-        <p>Solusinya: Pahami Spread dan biaya transaksi sebelum mulai trading. Perhatikan juga bahwa Spread bisa melebar pada kondisi market tertentu.</p>
-
-        <p><strong>5. Mengira Leverage Besar Pasti Lebih Bagus</strong></p>
-        <p>Leverage 1:1000 terlihat menarik karena kebutuhan Margin bisa lebih kecil untuk nilai transaksi yang sama.</p>
-
-        <p>Namun, jika kamu menggunakan fasilitas tersebut untuk membuka posisi terlalu besar, risiko kerugian juga bisa meningkat.</p>
-
-        <p>Solusinya: Jangan memilih ukuran posisi berdasarkan seberapa besar leverage yang tersedia. Tentukan ukuran posisi berdasarkan modal dan risiko yang sanggup kamu tanggung.</p>
-
-        <h2>8. TIPS MENTOR</h2>
-
-        <p><strong>Prinsip 1: Pahami dengan Praktek, Bukan Sekadar Menghafal</strong></p>
-
-        <p>Kamu tidak perlu menghafal 15 istilah ini seperti sedang menghadapi ujian. Cukup pahami artinya, lalu lihat langsung bagaimana istilah tersebut digunakan di akun Demo.</p>
-
-        <p>Dengan praktek, kamu akan lebih mudah memahami hubungan antara istilah satu dengan yang lainnya.</p>
-
-        <p><strong>Prinsip 2: Kalau Tidak Paham, Jangan Pencet</strong></p>
-
-        <p>Di trading, ada satu aturan penting: Kalau kamu tidak memahami tombol atau fungsi yang akan digunakan, jangan terburu-buru menekannya.</p>
-
-        <p>Lebih baik bertanya atau membaca kembali petunjuknya daripada melakukan kesalahan yang bisa merugikan akun kamu.</p>
-
-        <p><strong>Prinsip 3: Biasakan Menggunakan Istilah Trading dengan Benar</strong></p>
-
-        <p>Jangan takut dengan istilah bahasa Inggris. Pelajari artinya satu per satu. BUY berarti membuka posisi beli, SELL berarti membuka posisi jual, dan LOT menunjukkan ukuran transaksi.</p>
-
-        <p>Semakin sering kamu membaca, memahami, dan mempraktekkannya, semakin terbiasa kamu menggunakan bahasa trading.</p>
+        <h3>Prinsip 3: Pahami Risiko Sebelum Entry</h3>
+        <p>Jangan membuka posisi hanya karena merasa ukuran Lot terlihat kecil. Hitung dahulu risiko uang yang sebenarnya.</p>
 
         <h2>9. RANGKUMAN</h2>
 
         <ul>
-          <li>BUY / LONG = Membuka posisi dengan harapan harga naik.</li>
-          <li>SELL / SHORT = Membuka posisi dengan harapan harga turun.</li>
-          <li>LOT = Ukuran transaksi. Ukuran kontrak dan volume minimum bisa berbeda di setiap broker.</li>
-          <li>PIP / POINT = Satuan untuk mengukur pergerakan harga. Pada XAUUSD, periksa spesifikasi simbol broker sebelum menghitungnya.</li>
-          <li>SPREAD = Selisih antara harga Ask dan Bid.</li>
-          <li>BALANCE = Saldo akun yang tidak memasukkan Floating Profit atau Loss.</li>
-          <li>EQUITY = Nilai akun saat ini setelah memperhitungkan hasil posisi yang masih terbuka dan penyesuaian lainnya.</li>
-          <li>MARGIN = Dana jaminan yang dibutuhkan untuk mempertahankan posisi.</li>
-          <li>FREE MARGIN = Equity dikurangi Margin yang sedang digunakan.</li>
-          <li>MARGIN CALL = Kondisi ketika Margin Level mencapai batas tertentu sesuai aturan broker.</li>
-          <li>STOP OUT = Kondisi ketika broker mulai menutup posisi secara otomatis sesuai aturan Margin.</li>
-          <li>STOP LOSS = Batas harga untuk membantu membatasi kerugian.</li>
-          <li>TAKE PROFIT = Batas harga untuk mengambil keuntungan.</li>
-          <li>FLOATING = Keuntungan atau kerugian yang masih berjalan dari posisi terbuka.</li>
-          <li>CLOSE = Menutup posisi. CUT LOSS = Menutup posisi dalam kondisi rugi.</li>
-          <li>LEVERAGE = Fasilitas daya ungkit yang memengaruhi kebutuhan Margin dan kemampuan membuka posisi.</li>
+          <li>BUY dan SELL menunjukkan arah posisi.</li>
+          <li>Lot adalah ukuran transaksi.</li>
+          <li>Spread adalah selisih Bid dan Ask.</li>
+          <li>Leverage memengaruhi kebutuhan margin, bukan otomatis P/L untuk volume yang sama.</li>
+          <li>Margin adalah dana jaminan untuk mempertahankan posisi.</li>
+          <li>SL bertujuan membatasi kerugian, tetapi tidak menjamin harga eksekusi tepat.</li>
+          <li>TP adalah target penutupan posisi pada tingkat keuntungan tertentu.</li>
+          <li>Swap dapat positif atau negatif.</li>
+          <li>Balance berbeda dengan Equity.</li>
+          <li>Pip dan Point pada XAUUSD perlu disesuaikan dengan spesifikasi broker.</li>
+          <li>Selalu periksa Symbol Specification sebelum menghitung risiko transaksi.</li>
         </ul>
-
-        <div class="material-highlight">
-          <strong>Pesan penting dari Choky Pinky:</strong>
-          <p>Jangan hanya menghafal istilah trading. Pastikan kamu benar-benar memahami apa artinya dan bagaimana pengaruhnya terhadap akun kamu.</p>
-          <p>Karena sebelum belajar bagaimana cara mendapatkan profit, kamu harus memahami terlebih dahulu bagaimana cara kerja transaksi dan risiko yang ada di dalamnya.</p>
-        </div>
       `
     },
-    
+
     {
-      title: "Kenapa Banyak Trader Pemula Loss - dan Cara Menghindarinya",
+      title: "Kenapa Banyak Trader Pemula Mengalami Loss — dan Cara Menghindarinya",
       content: `
         <h2>1. PENGERTIAN</h2>
 
-        <p>Ada data yang sering dibahas di dunia trading: banyak trader pemula mengalami kerugian. Bahkan, beberapa penelitian dan laporan regulator menunjukkan bahwa sebagian besar akun trader ritel mengalami loss.</p>
+        <p>Loss adalah kondisi ketika hasil transaksi mengalami kerugian.</p>
 
-        <p>Contohnya, ASIC Australia melaporkan bahwa 68% investor ritel CFD mengalami kerugian pada tahun keuangan 2023–2024. CFTC Amerika Serikat juga menyebut sekitar dua dari tiga nasabah forex OTC mengalami kerugian dalam data yang mereka tinjau.</p>
+        <p>Dalam trading XAUUSD, loss merupakan salah satu kemungkinan yang harus dipahami sejak awal.</p>
 
-        <p>Namun, angka tersebut tidak berarti bahwa 90% seluruh trader pemula pasti loss dan berhenti pada tahun pertama. Hasilnya bisa berbeda tergantung jenis instrumen, broker, negara, dan periode pengamatan.</p>
+        <p>Tidak semua transaksi akan menghasilkan profit. Bahkan strategi yang sudah diuji pun tetap dapat mengalami rangkaian kerugian.</p>
 
-        <p>Pertanyaannya: Kenapa banyak trader pemula mengalami loss? Apakah mereka tidak pintar? Apakah mereka tidak berbakat?</p>
+        <p>Masalahnya bukan hanya ketika trader mengalami loss, tetapi ketika kerugian terjadi karena tidak memiliki rencana, tidak memahami risiko, atau tidak mau mengevaluasi kesalahan.</p>
 
-        <p>Jawabannya bukan sesederhana itu. Banyak trader mengalami kerugian karena melakukan kesalahan yang sebenarnya bisa dikurangi jika mereka memahami dasar trading sejak awal.</p>
-
-        <p>Bayangkan ada 100 orang yang baru belajar naik motor. Sebagian langsung ngebut tanpa belajar rem, tanpa memakai helm, dan tanpa memahami cara mengendalikan motor.</p>
-
-        <p>Begitu juga di trading. Banyak pemula langsung menggunakan modal besar, tanpa memahami dasar, tanpa manajemen risiko, dan tanpa mengendalikan emosi.</p>
-
-        <p>Di materi ini, kamu akan belajar 7 penyebab umum kenapa trader pemula mengalami loss, serta cara menghindarinya.</p>
+        <div class="material-highlight">
+          Tujuan belajar trading bukan membuat semua transaksi menjadi profit. Tujuannya adalah membangun proses pengambilan keputusan yang terukur dan mengelola risiko agar kerugian tidak berkembang tanpa kendali.
+        </div>
 
         <h2>2. FUNGSI</h2>
 
-        <p>Kenapa materi ini penting banget buat kamu?</p>
+        <p>Materi ini penting agar kamu memahami penyebab umum kerugian dan mulai membangun kebiasaan yang lebih baik.</p>
 
-        <p>Karena ada 3 alasan ini:</p>
+        <p>Setelah mempelajari materi ini, kamu diharapkan mampu:</p>
 
-        <p><strong>1. Supaya kamu tidak mengulang kesalahan yang sama.</strong></p>
-
-        <p>Kesalahan dalam trading sering memiliki pola yang sama. Kalau kamu memahami kesalahan tersebut sejak awal, kamu bisa belajar dari pengalaman orang lain tanpa harus mengalami semua kerugiannya sendiri.</p>
-
-        <p><strong>2. Supaya kamu punya peta jalan yang jelas.</strong></p>
-
-        <p>Banyak pemula mengalami kebingungan karena tidak tahu apa yang harus dipelajari terlebih dahulu. Akhirnya mereka mencoba banyak hal secara acak.</p>
-
-        <p>Materi ini membantu kamu memahami apa yang perlu dihindari dan apa yang perlu dibangun sebelum menggunakan modal sungguhan.</p>
-
-        <p><strong>3. Supaya kamu tidak mudah menyerah di tengah jalan.</strong></p>
-
-        <p>Banyak orang masuk trading dengan ekspektasi terlalu tinggi. Mereka mengira trading itu mudah, ternyata membutuhkan proses belajar dan latihan.</p>
-
-        <p>Kalau kamu memahami sejak awal bahwa trading memiliki risiko dan membutuhkan proses, kamu akan lebih siap menghadapi keuntungan maupun kerugian.</p>
+        <ol>
+          <li>Mengenali kesalahan yang sering dilakukan trader pemula.</li>
+          <li>Memahami pentingnya manajemen risiko.</li>
+          <li>Menghindari keputusan yang dipengaruhi emosi.</li>
+          <li>Membiasakan diri menggunakan akun Demo untuk belajar.</li>
+          <li>Mengevaluasi transaksi berdasarkan data dan rencana.</li>
+        </ol>
 
         <h2>3. CARA KERJA</h2>
 
-        <p>Kenapa banyak trader pemula mengalami loss bisa dipahami melalui satu lingkaran kesalahan.</p>
+        <p>Kerugian dalam trading dapat muncul dari berbagai sumber.</p>
 
-        <p><strong>Lingkaran kesalahan itu seperti ini:</strong></p>
+        <p>Contohnya:</p>
+        <ul>
+          <li>Analisis yang tidak tepat.</li>
+          <li>Strategi yang belum teruji.</li>
+          <li>Ukuran posisi terlalu besar.</li>
+          <li>Tidak menggunakan batas kerugian yang jelas.</li>
+          <li>Biaya transaksi yang tidak diperhitungkan.</li>
+          <li>Keputusan yang dipengaruhi emosi.</li>
+          <li>Masalah eksekusi dan perubahan kondisi pasar.</li>
+        </ul>
 
-        <p><strong>Langkah 1: Ekspektasi Salah</strong></p>
-        <p>Kamu masuk trading dengan harapan cepat kaya. Kamu melihat orang lain mendapatkan profit besar di Instagram, lalu ingin mendapatkan hasil yang sama dalam waktu singkat.</p>
+        <p>Kerugian tidak selalu berarti trader melakukan kesalahan. Sebuah transaksi bisa mengalami loss meskipun sudah dijalankan sesuai rencana.</p>
 
-        <p><strong>Langkah 2: Trading Tanpa Rencana</strong></p>
-        <p>Karena ingin cepat mendapatkan profit, kamu langsung entry tanpa rencana. Kamu BUY karena merasa harga akan naik, atau SELL karena merasa harga akan turun. Tidak ada alasan entry yang jelas dan tidak ada batas risiko.</p>
-
-        <p><strong>Langkah 3: Loss</strong></p>
-        <p>Karena tidak memiliki rencana yang jelas, kamu kesulitan mengendalikan posisi ketika market bergerak berlawanan. Akhirnya kamu mengalami kerugian.</p>
-
-        <p><strong>Langkah 4: Emosi Muncul</strong></p>
-        <p>Karena loss, kamu panik dan kecewa. Kamu ingin segera mengembalikan kerugian tersebut.</p>
-
-        <p><strong>Langkah 5: Balas Dendam</strong></p>
-        <p>Kamu membuka posisi lagi dengan Lot yang lebih besar. Kamu berharap satu kali entry bisa mengembalikan semua kerugian sebelumnya.</p>
-
-        <p><strong>Langkah 6: Loss Lebih Besar</strong></p>
-        <p>Karena mengambil keputusan berdasarkan emosi dan menggunakan risiko yang lebih besar, kerugian bisa semakin bertambah.</p>
-
-        <p><strong>Langkah 7: Menyerah atau Deposit Lagi</strong></p>
-        <p>Akhirnya kamu menyerah dan menganggap trading tidak bisa dipelajari. Atau kamu melakukan deposit lagi tanpa memperbaiki kesalahan sebelumnya, lalu mengulangi lingkaran yang sama.</p>
-
-        <p><strong>Bagaimana cara memutus lingkaran tersebut?</strong></p>
-
-        <p>Mulai dari langkah pertama dan kedua. Perbaiki ekspektasi, pelajari dasar trading, dan buat rencana sebelum membuka posisi.</p>
-
-        <p><strong>Contoh cara kerja Choky Pinky:</strong></p>
-
-        <p>Dulu saya pernah masuk ke lingkaran kesalahan tersebut. Saya loss, saya ingin balas dendam, lalu mengalami loss lagi.</p>
-
-        <p>Sekarang, salah satu cara saya mengendalikan kebiasaan tersebut adalah membuat aturan berhenti. Jika saya sudah loss 2 kali dalam sehari, saya berhenti trading dan melakukan evaluasi.</p>
-
-        <p>Saya tutup laptop. Saya tidak membiarkan emosi mengambil keputusan. Saya akan trading kembali ketika kondisi sudah lebih siap dan sesuai rencana.</p>
+        <p>Namun, jika kesalahan yang sama terus berulang, trader perlu mengevaluasi proses dan sistemnya.</p>
 
         <h2>4. PENJELASAN MENDALAM</h2>
 
-        <p>Ini 7 penyebab umum kenapa trader pemula mengalami loss. Baca dan periksa, mana yang pernah kamu lakukan.</p>
+        <h3>A. Tidak Memiliki Trading Plan</h3>
 
-        <p><strong>Penyebab 1: Tidak Punya Manajemen Risiko</strong></p>
+        <p>Trading tanpa rencana membuat keputusan mudah berubah mengikuti pergerakan harga.</p>
 
-        <p>Ini salah satu kesalahan paling berbahaya dalam trading.</p>
-
-        <p>Manajemen risiko artinya: Kamu sudah menentukan dari awal, berapa maksimal kerugian yang siap kamu terima dalam satu kali trading.</p>
-
-        <p><strong>Pemula:</strong> Trading tanpa Stop Loss, atau memasang Stop Loss terlalu jauh tanpa menghitung risikonya. Bahkan ada yang mempertaruhkan sebagian besar modal hanya dalam satu transaksi.</p>
-
-        <p><strong>Trader yang disiplin:</strong> Menentukan batas risiko sebelum entry dan menyesuaikan ukuran Lot dengan jarak Stop Loss serta kemampuan modal.</p>
-
-        <p>Contoh pendekatan risiko 1% - 2%:</p>
-
+        <p>Sebelum membuka posisi, sebaiknya kamu sudah mengetahui:</p>
         <ul>
-          <li>Modal: 100 Dolar.</li>
-          <li>Risiko 1%: 1 Dolar.</li>
-          <li>Risiko 2%: 2 Dolar.</li>
+          <li>Alasan entry.</li>
+          <li>Area entry.</li>
+          <li>Level Stop Loss.</li>
+          <li>Target atau rencana keluar.</li>
+          <li>Ukuran posisi dan risiko uang.</li>
         </ul>
 
-        <p>Artinya, jika kamu menggunakan pendekatan risiko 1% - 2%, kerugian yang direncanakan untuk satu transaksi adalah sekitar 1 - 2 Dolar, sebelum memperhitungkan biaya dan kemungkinan selisih eksekusi.</p>
+        <h3>B. Menggunakan Lot Terlalu Besar</h3>
 
-        <p>Namun, angka 1% - 2% bukan aturan yang menjamin aman. Setiap trader memiliki kondisi modal dan toleransi risiko yang berbeda.</p>
+        <p>Ukuran posisi yang terlalu besar dapat membuat perubahan harga kecil saja menghasilkan kerugian uang yang besar.</p>
 
-        <p>Perlu diingat, kerugian berturut-turut juga bisa mengurangi modal secara bertahap. Jadi, jangan menganggap risiko 2% berarti modal baru habis setelah 50 kali loss. Perhitungannya bergantung pada apakah risiko dihitung dari modal awal atau saldo yang terus berubah, serta biaya transaksi.</p>
+        <p>Karena itu, ukuran posisi harus dihitung berdasarkan:</p>
+        <ul>
+          <li>Saldo atau Equity yang menjadi dasar perhitungan.</li>
+          <li>Persentase risiko yang direncanakan.</li>
+          <li>Jarak Stop Loss.</li>
+          <li>Contract Size dan Tick Value.</li>
+          <li>Mata uang akun dan biaya transaksi.</li>
+        </ul>
 
-        <p>Nanti di Level 2, kamu akan belajar cara menghitung risiko dan ukuran Lot dengan lebih detail.</p>
+        <p>Jangan menganggap 0.01 Lot selalu aman. Risiko sebenarnya bergantung pada spesifikasi kontrak dan jarak Stop Loss.</p>
 
-        <p><strong>Penyebab 2: Overtrading</strong></p>
+        <h3>C. Tidak Menggunakan Stop Loss atau Rencana Keluar</h3>
 
-        <p>Overtrading artinya: Trading terlalu sering tanpa alasan yang sesuai dengan strategi.</p>
+        <p>Tanpa batas kerugian yang jelas, trader dapat terus menahan posisi yang sudah bergerak jauh berlawanan dengan analisis.</p>
 
-        <p><strong>Pemula:</strong> Trading berkali-kali dalam sehari karena bosan, ingin selalu punya posisi, atau merasa kalau tidak trading berarti kehilangan peluang.</p>
+        <p>Stop Loss membantu membatasi risiko, tetapi tidak menjamin posisi ditutup tepat pada harga yang ditentukan. Gap dan slippage dapat menyebabkan kerugian lebih besar dari perkiraan.</p>
 
-        <p><strong>Trader yang disiplin:</strong> Hanya membuka posisi ketika ada peluang yang sesuai dengan sistemnya. Jika tidak ada peluang, mereka tidak memaksakan entry.</p>
+        <h3>D. Trading karena Emosi</h3>
 
-        <p>Semakin sering kamu bertransaksi tanpa alasan yang jelas, semakin banyak biaya seperti Spread dan Komisi yang bisa terkumpul. Selain itu, keputusan yang terlalu sering diambil juga bisa dipengaruhi oleh emosi.</p>
+        <p>Beberapa emosi yang sering memengaruhi keputusan trader adalah:</p>
 
-        <p>Tidak ada aturan bahwa trader harus entry hanya 1 - 2 kali sehari. Jumlah transaksi yang tepat bergantung pada strategi masing-masing.</p>
+        <ul>
+          <li><strong>FOMO</strong> = Takut ketinggalan peluang.</li>
+          <li><strong>Revenge Trading</strong> = Membuka posisi untuk membalas kerugian.</li>
+          <li><strong>Overconfidence</strong> = Terlalu percaya diri setelah beberapa kali profit.</li>
+          <li><strong>Fear</strong> = Rasa takut yang membuat keputusan tidak sesuai rencana.</li>
+        </ul>
 
-        <p><strong>Penyebab 3: Revenge Trading / Balas Dendam</strong></p>
+        <p>Jika emosi mulai mengganggu pengambilan keputusan, lebih baik berhenti sejenak daripada memaksakan transaksi.</p>
 
-        <p>Ini sudah dibahas di Materi 6, tetapi sangat penting untuk diingat kembali.</p>
+        <h3>E. Tidak Memahami Biaya Transaksi</h3>
 
-        <p>Revenge Trading artinya: Membuka posisi baru karena ingin segera mengembalikan kerugian sebelumnya, sering kali dengan Lot lebih besar dan tanpa mengikuti rencana.</p>
+        <p>Hasil trading tidak hanya dipengaruhi perubahan harga.</p>
 
-        <p>Ini seperti orang yang mengalami kerugian, lalu mengambil risiko yang lebih besar hanya untuk mencoba mengembalikan uangnya secepat mungkin.</p>
+        <p>Spread, komisi, swap, dan slippage dapat memengaruhi hasil bersih.</p>
 
-        <p>Cara menghindarinya: Buat aturan berhenti. Misalnya, kalau sudah loss 2 kali berturut-turut dalam sehari, berhenti trading dan lakukan evaluasi.</p>
+        <p>Strategi yang terlihat menguntungkan sebelum biaya belum tentu tetap menguntungkan setelah seluruh biaya diperhitungkan.</p>
 
-        <p><strong>Penyebab 4: Tidak Punya Sistem / Rencana Trading</strong></p>
+        <h3>F. Tidak Melakukan Evaluasi</h3>
 
-        <p><strong>Pemula:</strong> Hari ini menggunakan indikator A, besok indikator B, lusa hanya menggunakan feeling. Tidak ada aturan yang jelas kapan harus BUY, kapan harus SELL, dan kapan harus berhenti.</p>
+        <p>Jika kamu tidak mencatat transaksi, akan sulit mengetahui penyebab hasil trading.</p>
 
-        <p><strong>Trader yang disiplin:</strong> Memiliki sistem yang jelas, mulai dari alasan entry, kondisi yang membatalkan analisa, batas risiko, hingga aturan keluar dari posisi.</p>
+        <p>Jurnal trading dapat membantu kamu mengevaluasi:</p>
+        <ul>
+          <li>Apakah entry sesuai aturan?</li>
+          <li>Apakah ukuran posisi sudah sesuai risiko?</li>
+          <li>Apakah transaksi dilakukan pada kondisi yang sesuai strategi?</li>
+          <li>Apakah hasil setelah biaya masih mendukung sistem?</li>
+          <li>Apakah ada kesalahan yang terus berulang?</li>
+        </ul>
 
-        <p>Sistem trading perlu diuji melalui Backtesting dan dicatat hasilnya. Jangan langsung mengganti sistem hanya karena mengalami beberapa kali loss.</p>
+        <h3>G. Menganggap Profit Beberapa Kali Berarti Strategi Sudah Bagus</h3>
 
-        <p>Namun, 100 kali trading bukan angka ajaib yang otomatis membuktikan suatu sistem pasti berhasil. Jumlah pengujian harus disesuaikan dengan strategi, kondisi market, dan kualitas data.</p>
+        <p>Beberapa transaksi profit belum cukup untuk membuktikan strategi memiliki keunggulan.</p>
 
-        <p>Di Level 1 sampai Level 8, kamu akan belajar membangun pemahaman dan sistem trading secara bertahap, bukan mengumpulkan banyak strategi tanpa benar-benar memahaminya.</p>
+        <p>Strategi perlu diuji melalui sampel yang memadai, kondisi pasar yang berbeda, dan perhitungan biaya transaksi.</p>
 
-        <p><strong>Penyebab 5: FOMO dan Ikut-Ikutan</strong></p>
-
-        <p>FOMO adalah singkatan dari Fear Of Missing Out, artinya takut ketinggalan peluang.</p>
-
-        <p><strong>Pemula:</strong> Melihat harga naik cepat, langsung ikut BUY karena takut ketinggalan. Melihat orang lain profit di grup, langsung mengikuti sinyal tanpa memahami alasannya.</p>
-
-        <p><strong>Trader yang disiplin:</strong> Tidak memaksakan entry hanya karena harga bergerak cepat. Mereka menunggu peluang yang sesuai dengan strategi.</p>
-
-        <p>Jika peluang sudah terlewat, tidak perlu mengejarnya. Masih akan ada kesempatan lain selama market terus bergerak.</p>
-
-        <p>Ingat: Peluang itu seperti bus. Kalau satu bus sudah berangkat, kamu tidak harus mengejarnya. Tunggu bus berikutnya.</p>
-
-        <p><strong>Penyebab 6: Terlalu Cepat Menggunakan Modal Besar / Akun Real</strong></p>
-
-        <p><strong>Pemula:</strong> Baru belajar satu minggu, langsung deposit dengan modal besar. Belum memahami cara kerja platform, ukuran Lot, Margin, dan Stop Loss.</p>
-
-        <p><strong>Trader yang lebih siap:</strong> Belajar terlebih dahulu menggunakan akun Demo. Mereka memahami cara membuka dan menutup posisi, memasang Stop Loss, menghitung risiko, dan menguji strategi.</p>
-
-        <p>Setelah memahami dasar-dasarnya, mereka mempertimbangkan apakah sudah siap menggunakan akun Real dengan risiko yang benar-benar mampu ditanggung.</p>
-
-        <p>Akun Demo sangat berguna untuk belajar teknis dan menguji strategi. Namun, Demo tidak sepenuhnya menggambarkan tekanan emosi ketika menggunakan uang sungguhan.</p>
-
-        <p>Tidak ada kewajiban bahwa setiap orang harus belajar Demo tepat 1 - 2 bulan. Yang lebih penting adalah kemampuan dan kesiapan kamu, bukan sekadar lamanya waktu belajar.</p>
-
-        <p>Jika suatu saat menggunakan akun Real, jangan memaksakan deposit dengan nominal tertentu. Perhatikan juga minimum deposit, ukuran kontrak, dan risiko dari broker yang digunakan.</p>
-
-        <p><strong>Penyebab 7: Tidak Membuat Journal dan Tidak Evaluasi</strong></p>
-
-        <p><strong>Pemula:</strong> Trading, loss, lupa, trading lagi, loss lagi, dan lupa lagi. Tidak pernah mencatat apa yang salah. Akhirnya mengulang kesalahan yang sama.</p>
-
-        <p><strong>Trader yang disiplin:</strong> Setelah selesai trading, mencatat alasan entry, kondisi market, hasil transaksi, dan apa yang perlu diperbaiki.</p>
-
-        <p>Journal itu seperti kaca. Tanpa journal, kamu akan kesulitan melihat kebiasaan dan kesalahan trading kamu sendiri.</p>
-
-        <p>Dengan journal, kamu bisa mengetahui apakah masalahnya ada pada strategi, pengelolaan risiko, atau kedisiplinan.</p>
+        <p>Evaluasi juga perlu memperhatikan rata-rata profit, rata-rata loss, expectancy, drawdown, dan konsistensi menjalankan aturan.</p>
 
         <h2>5. CONTOH NYATA</h2>
 
-        <p><strong>Semua angka di bawah ini adalah SIMULASI UNTUK BELAJAR, bukan prediksi harga hari ini atau rekomendasi ukuran Lot.</strong></p>
+        <div class="material-highlight">
+          Contoh berikut merupakan simulasi sederhana. Angka bukan jaminan hasil trading.
+        </div>
 
-        <p><strong>Contoh 1 - Trader yang Mengambil Risiko Terlalu Besar</strong></p>
+        <h3>Contoh 1 - Risiko Terlalu Besar</h3>
 
-        <p>Modal awal: 100 Dolar.</p>
+        <p>Misalnya seorang trader memiliki saldo $100 dan mengambil risiko $20 dalam satu transaksi.</p>
 
-        <ul>
-          <li><strong>Transaksi pertama:</strong> Saya membuka posisi BUY 0.10 Lot tanpa menghitung risiko. Harga bergerak berlawanan dan saya mengalami kerugian 30 Dolar. Sisa Balance menjadi 70 Dolar.</li>
-          <li><strong>Transaksi kedua:</strong> Saya ingin balas dendam. Saya membuka posisi lagi dengan 0.20 Lot. Saya kembali mengalami kerugian 40 Dolar. Sisa Balance menjadi 30 Dolar.</li>
-          <li><strong>Transaksi ketiga:</strong> Saya panik dan membuka posisi 0.30 Lot agar cepat mengembalikan kerugian. Jika kerugian terus berlanjut, akun bisa mengalami Margin Call atau Stop Out sesuai aturan broker.</li>
-        </ul>
+        <p>Artinya, risiko yang direncanakan adalah 20% dari saldo.</p>
 
-        <p>Hasil: Modal bisa habis atau berkurang sangat besar karena ukuran posisi dan risiko tidak dikendalikan.</p>
+        <p>Jika mengalami beberapa kerugian beruntun, saldo dapat turun dengan sangat cepat.</p>
 
-        <p>Catatan: Angka kerugian di atas hanya simulasi. Kerugian sebenarnya tidak bisa ditentukan dari Lot saja. Harus diketahui juga spesifikasi kontrak XAUUSD, perubahan harga, biaya, dan ketentuan akun broker.</p>
+        <p>Contoh ini menunjukkan mengapa ukuran risiko perlu dipertimbangkan dengan serius. Risiko 1–2% sering digunakan sebagai aturan praktis oleh sebagian trader, tetapi bukan jaminan aman dan bukan aturan yang wajib untuk semua orang.</p>
 
-        <p><strong>Contoh 2 - Trader yang Mengutamakan Pengelolaan Risiko</strong></p>
+        <h3>Contoh 2 - Menggunakan Risiko 5%</h3>
 
-        <p>Modal awal: 100 Dolar.</p>
+        <p>Misalnya saldo awal $100 dan risiko setiap transaksi sebesar 5% dari saldo saat itu.</p>
 
         <ul>
-          <li><strong>Hari 1:</strong> Saya membuka posisi dengan risiko yang sudah dihitung. Hasilnya loss 1 Dolar. Sisa Balance menjadi 99 Dolar.</li>
-          <li><strong>Hari 2:</strong> Saya menemukan peluang sesuai sistem dan mendapatkan profit 2 Dolar. Balance menjadi 101 Dolar.</li>
-          <li><strong>Hari 3:</strong> Saya tidak menemukan peluang yang sesuai. Saya memilih tidak trading. Balance tetap 101 Dolar.</li>
-          <li><strong>Hari 4:</strong> Saya membuka posisi sesuai rencana dan mengalami loss 1 Dolar. Balance menjadi 100 Dolar.</li>
+          <li>Setelah satu loss, saldo menjadi sekitar $95.</li>
+          <li>Setelah dua loss beruntun, saldo menjadi sekitar $90,25.</li>
+          <li>Setelah lima loss beruntun, saldo menjadi sekitar $77,38.</li>
         </ul>
 
-        <p>Hasil: Setelah empat hari, Balance kembali ke 100 Dolar sebelum biaya lainnya. Saya tidak memaksakan entry dan tetap bisa mengevaluasi setiap transaksi.</p>
+        <p>Perhitungan ini mengasumsikan risiko selalu dihitung dari saldo terbaru dan belum memasukkan biaya tambahan atau slippage.</p>
 
-        <p>Perhatikan perbedaannya: Yang pertama mengambil risiko besar karena ingin cepat mengembalikan kerugian. Yang kedua mengutamakan pengelolaan risiko dan proses belajar.</p>
+        <p>Risiko 5% per transaksi tergolong agresif bagi banyak trader retail. Jangan menganggapnya sebagai batas risiko yang otomatis aman.</p>
 
-        <p>Contoh kedua bukan berarti pasti akan selalu berhasil. Trader yang disiplin pun tetap bisa mengalami kerugian. Perbedaannya adalah mereka berusaha menjaga agar setiap kerugian tetap sesuai dengan batas risiko yang direncanakan.</p>
+        <h3>Contoh 3 - Trading Tanpa Rencana</h3>
 
-        <p><strong>Contoh 3 - Contoh Journal Sederhana</strong></p>
+        <p>Trader melihat harga naik dengan cepat lalu langsung membuka BUY.</p>
 
-        <p>Hari ini saya mengalami loss 2 kali.</p>
+        <p>Ketika harga turun, trader tidak memiliki batas kerugian dan terus berharap harga kembali naik.</p>
 
-        <p><strong>Loss 1:</strong> Saya entry karena FOMO, bukan karena ada peluang yang sesuai strategi.</p>
-        <p><strong>Kesalahan saya:</strong> Tidak mengikuti rencana.</p>
+        <p>Kerugian akhirnya menjadi lebih besar daripada yang sebenarnya sanggup diterima.</p>
 
-        <p><strong>Loss 2:</strong> Saya entry karena bosan dan tidak menunggu konfirmasi yang dibutuhkan strategi.</p>
-        <p><strong>Kesalahan saya:</strong> Memaksakan entry.</p>
+        <h3>Contoh 4 - Trading dengan Rencana</h3>
 
-        <p><strong>Perbaikan berikutnya:</strong> Saya hanya akan entry jika ada alasan yang sesuai sistem. Saya juga akan mengevaluasi jam trading berdasarkan hasil Backtesting, bukan hanya karena menganggap jam tertentu pasti lebih bagus.</p>
+        <p>Trader menunggu setup yang sesuai, menentukan Stop Loss, menghitung volume berdasarkan risiko, lalu membuka posisi.</p>
 
-        <p>Journal sederhana seperti ini bisa membantu kamu mengenali kesalahan dan memperbaiki proses trading secara bertahap.</p>
+        <p>Jika posisi terkena Stop Loss, kerugian tetap mungkin terjadi. Namun, kerugian tersebut sudah direncanakan dan dapat dievaluasi.</p>
 
         <h2>6. PENERAPAN</h2>
 
-        <p>Bagaimana cara kamu mengurangi kesalahan trading mulai hari ini?</p>
+        <p>Mulai bangun kebiasaan berikut:</p>
 
-        <p><strong>1. Terapkan Batas Risiko</strong></p>
+        <ol>
+          <li>Belajar menggunakan akun Demo sebelum mempertaruhkan uang sungguhan.</li>
+          <li>Pahami spesifikasi XAUUSD pada broker.</li>
+          <li>Hitung risiko sebelum membuka posisi.</li>
+          <li>Gunakan Stop Loss atau rencana keluar yang jelas.</li>
+          <li>Hindari entry karena FOMO dan keinginan membalas loss.</li>
+          <li>Catat hasil transaksi dalam jurnal.</li>
+          <li>Evaluasi strategi berdasarkan sampel yang cukup dan hasil setelah biaya.</li>
+        </ol>
 
-        <p>Salah satu pendekatan yang sering digunakan trader adalah membatasi risiko sekitar 1% - 2% dari modal dalam satu transaksi.</p>
-
-        <p>Contoh:</p>
-        <ul>
-          <li>Modal: 100 Dolar.</li>
-          <li>Risiko 1%: 1 Dolar.</li>
-          <li>Risiko 2%: 2 Dolar.</li>
-        </ul>
-
-        <p>Jika perhitungan risiko dari Stop Loss melebihi batas yang sudah kamu tentukan, kamu bisa memperkecil ukuran Lot atau tidak mengambil transaksi tersebut.</p>
-
-        <p>Ingat, angka tersebut hanya contoh pendekatan. Sesuaikan dengan kemampuan dan toleransi risiko kamu. Tidak ada persentase yang menjamin kamu tidak akan mengalami kerugian.</p>
-
-        <p><strong>2. Terapkan Aturan Berhenti Setelah Loss</strong></p>
-
-        <p>Contoh aturan pribadi:</p>
-        <ul>
-          <li>Kalau saya sudah loss 2 kali berturut-turut dalam sehari, saya berhenti dan melakukan evaluasi.</li>
-          <li>Kalau batas kerugian harian sudah tercapai, saya tidak membuka posisi baru.</li>
-          <li>Kalau emosi sedang tidak stabil, saya memilih tidak trading.</li>
-        </ul>
-
-        <p>Aturan ini membantu kamu mengurangi risiko Revenge Trading.</p>
-
-        <p><strong>3. Belajar di Demo Terlebih Dahulu</strong></p>
-
-        <p>Jangan terburu-buru menggunakan modal besar. Kamu bisa mengikuti urutan belajar seperti ini:</p>
-
-        <ul>
-          <li><strong>Tahap 1:</strong> Gunakan akun Demo untuk memahami platform, cara membuka posisi, memasang Stop Loss, dan menghitung risiko.</li>
-          <li><strong>Tahap 2:</strong> Lakukan Backtesting untuk menguji strategi pada data historis.</li>
-          <li><strong>Tahap 3:</strong> Evaluasi hasil Demo dan Backtesting. Periksa apakah strategi memiliki aturan yang jelas dan hasil yang layak untuk dipelajari lebih lanjut.</li>
-          <li><strong>Tahap 4:</strong> Jika sudah siap dan mampu menerima risikonya, pertimbangkan akun Real dengan ukuran posisi sekecil yang diizinkan broker dan risiko yang terkendali.</li>
-        </ul>
-
-        <p>Jangan menjadikan lamanya waktu belajar sebagai satu-satunya ukuran kesiapan. Pastikan kamu benar-benar memahami apa yang sedang dilakukan.</p>
-
-        <p><strong>4. Buat Sistem, Jangan Gonta-Ganti</strong></p>
-
-        <p>Di Level 1 sampai Level 8, kamu akan belajar membangun pemahaman dan sistem trading secara bertahap.</p>
-
-        <p>Jangan mengganti strategi setiap kali mengalami beberapa kali loss. Pelajari terlebih dahulu hasil Backtesting dan Journal kamu.</p>
-
-        <p>Sistem yang sederhana tetapi dipahami dan diuji dengan baik lebih berguna daripada banyak sistem yang hanya digunakan berdasarkan feeling.</p>
-
-        <p><strong>5. Buat Journal Setiap Hari</strong></p>
-
-        <p>Setiap selesai trading, catat 3 hal:</p>
-
-        <ul>
-          <li>Apa yang saya lakukan dengan benar?</li>
-          <li>Apa yang saya lakukan dengan salah?</li>
-          <li>Apa yang akan saya perbaiki pada transaksi berikutnya?</li>
-        </ul>
-
-        <p>Journal membantu kamu belajar dari setiap keputusan, bukan hanya mengingat jumlah profit dan loss.</p>
+        <p>Jika suatu saat menggunakan akun real, gunakan hanya dana yang benar-benar sanggup kamu tanggung jika hilang. Jangan menggunakan uang kebutuhan hidup atau dana pinjaman untuk trading.</p>
 
         <h2>7. KESALAHAN UMUM</h2>
 
-        <p><strong>1. Mengira Trading Itu Sama dengan Judi</strong></p>
+        <h3>1. Menganggap Loss Berarti Strategi Pasti Buruk</h3>
+        <p>Satu transaksi loss tidak cukup untuk menilai kualitas strategi. Periksa aturan dan hasil pengujian secara keseluruhan.</p>
 
-        <p>Trading dan judi tidak bisa disamakan begitu saja. Trading merupakan aktivitas mengambil posisi pada instrumen keuangan yang memiliki risiko pasar, biaya, dan ketidakpastian.</p>
+        <h3>2. Menganggap Profit Berarti Keputusan Pasti Benar</h3>
+        <p>Profit bisa terjadi karena kondisi yang menguntungkan meskipun proses entry tidak sesuai rencana.</p>
 
-        <p>Memiliki sistem dan manajemen risiko membantu membuat keputusan lebih terukur. Namun, hal tersebut tidak otomatis menjamin trading selalu menguntungkan atau menghilangkan unsur spekulasi.</p>
+        <h3>3. Menggunakan Lot Berdasarkan Perasaan</h3>
+        <p>Ukuran posisi perlu dihitung berdasarkan risiko dan spesifikasi kontrak.</p>
 
-        <p>Jika seseorang membuka posisi hanya berdasarkan tebakan, tanpa memahami risiko dan tanpa rencana, aktivitas tersebut menjadi sangat spekulatif.</p>
+        <h3>4. Menambah Posisi untuk Membalas Kerugian</h3>
+        <p>Menambah posisi tanpa rencana dapat memperbesar risiko.</p>
 
-        <p><strong>2. Mencari Holy Grail / Indikator Ajaib</strong></p>
+        <h3>5. Menggunakan Uang Kebutuhan Sehari-hari</h3>
+        <p>Trading memiliki risiko kehilangan modal. Dana untuk kebutuhan pokok, cicilan, dan kewajiban penting sebaiknya tidak digunakan untuk trading.</p>
 
-        <p>Banyak pemula mengira ada satu indikator ajaib yang bisa membuat mereka selalu profit.</p>
+        <h3>6. Menganggap Akun Demo Membuktikan Pasti Bisa Profit di Akun Real</h3>
+        <p>Akun Demo membantu belajar dan menguji strategi, tetapi kondisi eksekusi dan tekanan emosional akun real dapat berbeda.</p>
 
-        <p>Padahal tidak ada indikator yang bisa menjamin hasil setiap transaksi. Indikator hanyalah alat bantu untuk membaca kondisi market.</p>
+        <h2>8. TIPS CHOKY PINKY</h2>
 
-        <p>Yang perlu kamu pelajari adalah bagaimana menguji strategi, mengelola risiko, dan menjalankan aturan dengan disiplin.</p>
+        <h3>Prinsip 1: Utamakan Perlindungan Modal</h3>
+        <p>Jangan hanya mengejar profit. Pahami terlebih dahulu berapa besar risiko yang sedang kamu ambil.</p>
 
-        <p><strong>3. Membeli Sinyal atau Robot yang Menjanjikan Profit Pasti</strong></p>
+        <h3>Prinsip 2: Tidak Perlu Membalas Loss</h3>
+        <p>Kerugian tidak harus langsung diganti pada hari yang sama. Berhenti sejenak dan evaluasi jika keputusan mulai dipengaruhi emosi.</p>
 
-        <p>Kalau ada yang menjual sinyal atau robot dan menjanjikan profit tetap tanpa risiko, kamu harus sangat waspada.</p>
+        <h3>Prinsip 3: Gunakan Jurnal Trading</h3>
+        <p>Catat transaksi agar kamu memiliki data untuk menilai proses dan sistem yang digunakan.</p>
 
-        <p>Tidak ada sistem trading yang bisa menjamin profit setiap hari. Selalu periksa rekam jejak, risiko, biaya, dan cara kerja sistem sebelum mempercayakan uang kepada pihak lain.</p>
-
-        <p><strong>4. Meminjam Uang untuk Trading</strong></p>
-
-        <p>Jangan menggunakan uang pinjaman, apalagi pinjaman online, untuk trading.</p>
-
-        <p>Trading sebaiknya menggunakan dana yang memang mampu kamu tanggung risikonya tanpa mengganggu kebutuhan hidup, tagihan, dan kewajiban lainnya.</p>
-
-        <p>Jika kamu trading menggunakan uang pinjaman, tekanan untuk mendapatkan profit bisa membuat keputusan semakin tidak objektif.</p>
-
-        <p><strong>5. Selalu Menyalahkan Market, Broker, atau Orang Lain Saat Loss</strong></p>
-
-        <p>Market memang tidak bisa dikendalikan, dan loss bisa terjadi meskipun kamu sudah mengikuti rencana.</p>
-
-        <p>Namun, bukan berarti semua kerugian harus langsung dianggap sebagai kesalahan diri sendiri atau selalu dianggap sebagai kesalahan broker.</p>
-
-        <p>Trader perlu mengevaluasi prosesnya secara objektif: apakah entry sudah sesuai strategi, apakah risiko sudah dihitung, apakah ada biaya atau masalah eksekusi, dan apakah ada ketentuan broker yang perlu diperiksa.</p>
-
-        <p>Jangan mencari kambing hitam, tetapi jangan juga mengabaikan kemungkinan adanya masalah pada layanan broker.</p>
-
-        <h2>8. TIPS MENTOR</h2>
-
-        <p><strong>Prinsip 1: Bertahan Dulu, Baru Memikirkan Pertumbuhan Profit</strong></p>
-
-        <p>Target pertama kamu bukan mendapatkan profit besar. Target pertama adalah memahami cara kerja trading, menjaga risiko, dan membangun kebiasaan yang baik.</p>
-
-        <p>Semakin lama kamu belajar dan mengevaluasi strategi, semakin banyak pengalaman yang bisa kamu gunakan untuk memperbaiki keputusan.</p>
-
-        <p>Namun, bertahan selama 6 bulan bukan jaminan bahwa seseorang sudah menjadi trader yang konsisten atau pasti lebih baik daripada trader lainnya.</p>
-
-        <p><strong>Prinsip 2: Kecil dengan Risiko Terkendali Lebih Baik daripada Besar Tanpa Perhitungan</strong></p>
-
-        <p>Jangan hanya mengejar profit besar dalam satu hari, lalu mengambil risiko yang tidak sanggup kamu tanggung pada hari berikutnya.</p>
-
-        <p>Lebih baik fokus pada keputusan yang terukur, memahami risiko, dan mengevaluasi hasil trading dalam jangka panjang.</p>
-
-        <p>Konsistensi bukan berarti harus selalu profit setiap hari. Konsistensi berarti menjalankan proses dan aturan dengan disiplin, termasuk ketika mengalami loss.</p>
-
-        <p><strong>Prinsip 3: Jangan Bandingkan Bab 1 Kamu dengan Bab 20 Orang Lain</strong></p>
-
-        <p>Kamu baru berada di Level 0. Orang yang kamu lihat mendapatkan profit besar di Instagram mungkin sudah memiliki pengalaman bertahun-tahun. Kamu juga tidak selalu mengetahui kerugian dan risiko yang mereka alami.</p>
-
-        <p>Jangan membandingkan awal perjalanan kamu dengan hasil yang ditampilkan orang lain.</p>
-
-        <p>Fokus pada perjalanan kamu sendiri, satu materi demi satu materi.</p>
+        <h3>Prinsip 4: Jangan Terburu-buru Menggunakan Modal Besar</h3>
+        <p>Pastikan kamu memahami risiko, biaya, dan mekanisme transaksi sebelum menggunakan uang sungguhan.</p>
 
         <h2>9. RANGKUMAN</h2>
 
         <ul>
-          <li>Banyak trader pemula mengalami loss karena berbagai faktor, seperti kurangnya pengetahuan, pengelolaan risiko, dan kedisiplinan.</li>
-          <li>Angka 90% trader loss dan berhenti di tahun pertama bukan fakta universal. Data kerugian berbeda berdasarkan instrumen, broker, negara, dan periode pengamatan.</li>
-          <li>7 penyebab umum trader pemula mengalami loss: Tidak punya manajemen risiko, Overtrading, Revenge Trading, tidak punya sistem, FOMO, terlalu cepat menggunakan modal besar, serta tidak membuat Journal.</li>
-          <li>Manajemen risiko membantu membatasi kerugian, tetapi tidak menjamin kamu tidak akan mengalami loss.</li>
-          <li>Risiko 1% - 2% adalah salah satu pendekatan yang bisa dipelajari, bukan aturan yang wajib cocok untuk semua trader.</li>
-          <li>Lingkaran kesalahan pemula: Ekspektasi salah → Trading tanpa rencana → Loss → Emosi muncul → Balas dendam → Loss lebih besar → Menyerah atau deposit lagi.</li>
-          <li>Cara memutus lingkaran tersebut adalah memperbaiki ekspektasi, membuat rencana, dan memiliki aturan berhenti.</li>
-          <li>Jangan terburu-buru menggunakan modal besar. Pelajari platform, uji strategi, dan pahami risiko terlebih dahulu.</li>
-          <li>Jangan pernah menggunakan uang pinjaman untuk trading.</li>
-          <li>Buat Journal agar kamu bisa mengevaluasi keputusan dan memperbaiki kesalahan.</li>
+          <li>Loss merupakan salah satu kemungkinan dalam trading.</li>
+          <li>Kerugian dapat disebabkan analisis, strategi, ukuran posisi, biaya, emosi, dan eksekusi.</li>
+          <li>Ukuran posisi harus dihitung berdasarkan risiko dan spesifikasi kontrak.</li>
+          <li>0.01 Lot tidak otomatis berarti risiko kecil.</li>
+          <li>Stop Loss membantu membatasi kerugian, tetapi tidak menjamin harga eksekusi tepat.</li>
+          <li>Risiko 1–2% adalah aturan praktis yang digunakan sebagian trader, bukan jaminan aman.</li>
+          <li>Risiko 5% per transaksi tergolong agresif bagi banyak trader retail.</li>
+          <li>Gunakan akun Demo untuk belajar dan menguji strategi.</li>
+          <li>Evaluasi transaksi berdasarkan data, bukan hanya profit atau loss.</li>
+          <li>Jangan menggunakan dana kebutuhan hidup atau uang pinjaman untuk trading.</li>
         </ul>
-
-        <div class="material-highlight">
-          <strong>Pesan penting dari Choky Pinky:</strong>
-          <p>Jangan terburu-buru mengejar profit sebelum kamu memahami risiko yang ada di dalam trading.</p>
-          <p>Belajarlah dari kesalahan orang lain, lakukan Backtesting, buat Journal, dan bangun sistem yang benar-benar kamu pahami.</p>
-          <p>Ingat, tujuan belajar bukan membuat kamu tidak pernah loss. Tujuannya adalah membantu kamu memahami risiko, mengurangi kesalahan yang bisa dihindari, dan mengambil keputusan dengan lebih baik.</p>
-        </div>
-
-        <div class="material-highlight">
-          <h2>LEVEL 0 SELESAI SAMPAI DI SINI.</h2>
-          <p><strong>KAMU SUDAH MENYELESAIKAN SEMUA MATERI LEVEL 0.</strong></p>
-
-          <h3>LEVEL 0 - REKAP MATERI</h3>
-          <ol>
-            <li>Pengertian Trading dan Cara Kerja Trading XAUUSD.</li>
-            <li>Apa Itu Forex dan Bagaimana Cara Kerja Pasar Forex?</li>
-            <li>Cara Kerja Pasar Forex, Broker, Liquidity Provider, dan Market Maker.</li>
-            <li>Jam Perdagangan Dunia dan Sesi Market XAUUSD.</li>
-            <li>Kenapa Harga Emas Cenderung Naik dalam Jangka Panjang?</li>
-            <li>Mindset Trader Pemula vs Trader Profesional.</li>
-            <li>Istilah Penting yang Wajib Hafal Sebelum Trading.</li>
-            <li>Kenapa Banyak Trader Pemula Loss - dan Cara Menghindarinya.</li>
-          </ol>
-
-          <p><strong>Choky Pinky.</strong></p>
-          <p>Fondasi dasar kamu sudah selesai. Selanjutnya, kita akan masuk ke materi yang lebih praktis dan mulai mempelajari cara menggunakan platform trading serta memahami hal-hal teknis secara bertahap.</p>
-        </div>
       `
     }
-
   ]
 };
