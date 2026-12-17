@@ -1052,6 +1052,363 @@ export default {
           <li>Istirahat itu bagian dari trading. Kepala yang jernih menghasilkan keputusan yang lebih baik.</li>
         </ul>
       `
+    },
+    {
+      title: "Kenapa Harga Emas Cenderung Naik dalam Jangka Panjang?",
+      content: `
+        <h2>1. Pengertian</h2>
+
+        <p>Harga emas memiliki kecenderungan menguat dalam jangka panjang. Bukan berarti setiap hari naik terus, bukan juga berarti setiap tahun pasti naik.</p>
+
+        <p>Kalau kamu melihat pergerakan harga emas selama puluhan tahun, secara historis arahnya menunjukkan kenaikan yang kuat. Namun, di tengah perjalanan, emas juga pernah mengalami penurunan dan masa pergerakan yang panjang.</p>
+
+        <p>Kenapa emas banyak diminati?</p>
+
+        <p>Karena emas bukan sekadar logam untuk perhiasan. Emas juga dikenal sebagai salah satu aset penyimpan nilai dan sering disebut <strong>Safe Haven</strong>.</p>
+
+        <p><strong>Safe Haven</strong> artinya aset yang sering dicari oleh investor ketika terjadi ketidakpastian ekonomi, politik, atau keuangan.</p>
+
+        <p>Saat dunia menghadapi krisis, perang, ketidakpastian ekonomi, atau melemahnya mata uang, sebagian investor dan lembaga keuangan memilih membeli emas. Mereka menganggap emas dapat membantu menjaga nilai kekayaan dalam kondisi tertentu.</p>
+
+        <p>Namun, perlu dipahami bahwa emas bukan aset yang selalu naik dan tidak selalu menjadi pilihan terbaik dalam setiap kondisi. Harganya tetap dipengaruhi oleh permintaan, penawaran, suku bunga, Dollar Amerika, dan kondisi ekonomi dunia.</p>
+
+        <p>Di materi ini, kamu akan memahami alasan mengapa emas memiliki daya tarik dalam jangka panjang dan mengapa XAUUSD mempunyai karakter pergerakan yang menarik untuk dipelajari.</p>
+
+        <h2>2. Fungsi</h2>
+
+        <p>Kenapa materi ini penting banget buat kamu?</p>
+
+        <p>Karena ada 3 alasan utama:</p>
+
+        <ol>
+          <li>
+            <strong>Supaya kamu tidak langsung panik saat harga emas turun.</strong>
+            <p>Banyak pemula panik saat XAUUSD turun 20 Dolar, lalu langsung mengambil keputusan tanpa melihat kondisi market secara keseluruhan.</p>
+            <p>Dengan memahami faktor fundamental emas, kamu bisa melihat gambaran yang lebih luas. Namun, jangan menganggap setiap penurunan pasti hanya koreksi. Bisa saja penurunan tersebut merupakan awal perubahan tren.</p>
+          </li>
+
+          <li>
+            <strong>Supaya kamu memahami alasan memilih XAUUSD.</strong>
+            <p>XAUUSD merupakan instrumen yang memiliki aktivitas perdagangan besar dan dipengaruhi banyak faktor ekonomi dunia. Pergerakannya bisa memberikan banyak kesempatan, tetapi juga memiliki risiko yang tinggi.</p>
+            <p>Dengan memahami karakter emas, kamu tidak hanya melihat pergerakan harga, tetapi juga mulai memahami faktor yang bisa memengaruhinya.</p>
+          </li>
+
+          <li>
+            <strong>Supaya kamu tidak mengambil keputusan hanya berdasarkan emosi.</strong>
+            <p>Saat harga turun, jangan langsung panik. Saat harga naik, jangan langsung FOMO. Biasakan melihat kondisi fundamental dan teknikal sebelum mengambil keputusan.</p>
+          </li>
+        </ol>
+
+        <h2>3. Cara Kerja</h2>
+
+        <p>Pergerakan harga emas dalam jangka panjang bisa dipengaruhi oleh beberapa faktor utama.</p>
+
+        <p>Ada 4 faktor yang perlu kamu pahami:</p>
+
+        <ul>
+          <li>Inflasi dan daya beli uang.</li>
+          <li>Jumlah uang beredar dan kebijakan moneter.</li>
+          <li>Permintaan emas dari bank sentral dan investor.</li>
+          <li>Ketidakpastian dunia dan kebutuhan aset Safe Haven.</li>
+        </ul>
+
+        <p><strong>Cara kerjanya secara sederhana:</strong></p>
+
+        <p><strong>Langkah 1: Daya Beli Uang Bisa Menurun</strong><br>
+        Ketika terjadi inflasi, harga barang dan jasa secara umum mengalami kenaikan. Artinya, dengan jumlah uang yang sama, seseorang bisa membeli barang lebih sedikit dibandingkan sebelumnya.</p>
+
+        <p><strong>Langkah 2: Investor Mencari Aset Penyimpan Nilai</strong><br>
+        Sebagian investor memilih menyimpan sebagian kekayaannya dalam bentuk emas karena emas memiliki jumlah yang terbatas dan diterima secara luas di pasar dunia.</p>
+
+        <p><strong>Langkah 3: Permintaan Emas Bisa Meningkat</strong><br>
+        Ketika permintaan emas meningkat sementara penawaran tidak bertambah dengan kecepatan yang sama, harga emas bisa terdorong naik.</p>
+
+        <p><strong>Langkah 4: Faktor Ekonomi Tetap Memengaruhi Harga</strong><br>
+        Harga emas juga dipengaruhi oleh suku bunga, kekuatan Dollar Amerika, kondisi ekonomi, dan aktivitas jual beli investor. Karena itu, meskipun permintaan emas meningkat, harganya tetap bisa turun jika faktor lain memberikan tekanan yang lebih besar.</p>
+
+        <p><strong>Contoh cara berpikir Choky Pinky:</strong><br>
+        Saya melihat harga XAUUSD turun dari 3.700 ke 3.650. Saya tidak langsung panik dan juga tidak langsung BUY. Saya akan melihat terlebih dahulu apakah tren besarnya masih naik, apakah ada perubahan struktur market, dan apakah sudah ada alasan teknikal yang mendukung entry.</p>
+
+        <p>Penurunan harga adalah kondisi yang perlu dianalisis, bukan otomatis kesempatan BUY.</p>
+
+        <h2>4. Penjelasan Mendalam</h2>
+
+        <h3>A. Alasan 1: Emas Tidak Bisa Dicetak Seperti Uang Kertas</h3>
+
+        <p>Ini merupakan salah satu alasan mengapa emas memiliki daya tarik sebagai aset penyimpan nilai.</p>
+
+        <p>Uang kertas modern dapat diterbitkan oleh otoritas moneter sesuai kebijakan yang berlaku. Sementara itu, emas harus diperoleh melalui proses pertambangan dan jumlahnya di alam terbatas.</p>
+
+        <p>Untuk mendapatkan emas, diperlukan proses pencarian, penggalian, pengolahan, waktu, dan biaya yang tidak sedikit.</p>
+
+        <p>Karena proses penambahan pasokan emas membutuhkan waktu dan biaya, jumlah emas tidak bisa ditambah begitu saja seperti menerbitkan uang.</p>
+
+        <p><strong>Contoh sederhana:</strong></p>
+
+        <p>Bayangkan ada 10 keping emas dan 100 lembar uang dalam sebuah sistem sederhana.</p>
+
+        <ul>
+          <li>Jumlah emas: 10 keping.</li>
+          <li>Jumlah uang: 100 lembar.</li>
+          <li>Nilai 1 keping emas: 10 lembar uang.</li>
+        </ul>
+
+        <p>Kemudian jumlah uang bertambah menjadi 200 lembar, sementara jumlah emas tetap 10 keping.</p>
+
+        <p>Dalam contoh sederhana ini, nilai emas yang diukur dengan uang bisa meningkat karena jumlah uang bertambah sementara jumlah emas tidak berubah.</p>
+
+        <p>Namun, ini hanya ilustrasi untuk memahami konsep daya beli uang. Dalam dunia nyata, harga emas tidak ditentukan oleh jumlah uang saja. Ada banyak faktor lain yang ikut memengaruhinya.</p>
+
+        <h3>B. Alasan 2: Inflasi dan Daya Beli Uang</h3>
+
+        <p>Inflasi adalah kenaikan harga barang dan jasa secara umum dalam suatu periode.</p>
+
+        <p>Contohnya, harga makanan, bensin, biaya tempat tinggal, dan biaya pendidikan bisa meningkat dari tahun ke tahun.</p>
+
+        <p>Akibatnya, daya beli uang dapat menurun. Uang 1 juta rupiah pada tahun 2016 tidak selalu memiliki kemampuan membeli barang yang sama dengan uang 1 juta rupiah pada tahun 2026.</p>
+
+        <p>Emas sering digunakan sebagian orang sebagai salah satu cara untuk menjaga nilai kekayaan dalam jangka panjang.</p>
+
+        <p>Namun, ada hal penting yang perlu kamu pahami: <strong>emas tidak selalu naik ketika inflasi meningkat.</strong></p>
+
+        <p>Dalam jangka pendek, harga emas bisa turun meskipun inflasi sedang tinggi. Hal ini bisa terjadi karena suku bunga meningkat, Dollar Amerika menguat, atau investor lebih memilih aset lain.</p>
+
+        <p>Jadi, inflasi merupakan salah satu faktor yang dapat memengaruhi emas, bukan satu-satunya penentu harga.</p>
+
+        <h3>C. Alasan 3: Bank Sentral Dunia Memiliki Cadangan Emas</h3>
+
+        <p>Bank sentral merupakan lembaga yang memiliki peran penting dalam kebijakan moneter dan pengelolaan cadangan devisa suatu negara.</p>
+
+        <p>Banyak bank sentral di dunia menyimpan emas sebagai bagian dari cadangan aset mereka.</p>
+
+        <p><strong>Kenapa mereka menyimpan emas?</strong></p>
+
+        <ul>
+          <li>Untuk melakukan diversifikasi cadangan aset.</li>
+          <li>Untuk mengurangi ketergantungan pada satu jenis aset atau mata uang.</li>
+          <li>Karena emas diakui dan diperdagangkan secara internasional.</li>
+          <li>Untuk menjaga fleksibilitas cadangan negara dalam jangka panjang.</li>
+        </ul>
+
+        <p>Ketika bank sentral melakukan pembelian emas dalam jumlah besar, permintaan pasar dapat meningkat dan berpotensi memberikan dukungan terhadap harga emas.</p>
+
+        <p>Namun, tidak semua bank sentral selalu membeli emas. Ada juga periode ketika pembelian melambat atau sebagian cadangan emas dijual.</p>
+
+        <p>Jadi, yang perlu kamu pahami adalah aktivitas bank sentral merupakan salah satu faktor penting yang perlu diperhatikan dalam analisis fundamental emas.</p>
+
+        <h3>D. Alasan 4: Emas Sebagai Safe Haven Saat Krisis</h3>
+
+        <p>Saat terjadi perang, krisis ekonomi, ketidakpastian politik, atau masalah keuangan, sebagian investor mencari aset yang dianggap dapat membantu melindungi nilai kekayaan mereka.</p>
+
+        <p>Emas sering menjadi salah satu pilihan karena:</p>
+
+        <ul>
+          <li>Diakui dan diperdagangkan secara internasional.</li>
+          <li>Tidak bergantung pada kemampuan membayar suatu perusahaan.</li>
+          <li>Memiliki sejarah panjang sebagai aset penyimpan nilai.</li>
+          <li>Dapat membantu diversifikasi portofolio investasi.</li>
+        </ul>
+
+        <p><strong>Contoh peristiwa dunia:</strong></p>
+
+        <ul>
+          <li><strong>Pandemi Covid-19 tahun 2020:</strong> Ketidakpastian ekonomi global meningkatkan perhatian investor terhadap emas. Namun, pada awal gejolak pandemi, emas juga sempat mengalami tekanan jual sebelum kembali menguat.</li>
+          <li><strong>Perang Rusia - Ukraina tahun 2022:</strong> Ketegangan geopolitik meningkatkan permintaan terhadap aset Safe Haven. Namun, pergerakan emas selanjutnya tetap dipengaruhi oleh Dollar Amerika dan kebijakan suku bunga.</li>
+          <li><strong>Krisis perbankan Amerika tahun 2023:</strong> Kekhawatiran terhadap stabilitas perbankan turut meningkatkan minat investor terhadap emas.</li>
+        </ul>
+
+        <p>Hal penting yang perlu diingat: ketika dunia sedang takut, emas bisa mendapatkan dukungan permintaan. Tetapi tidak ada jaminan bahwa setiap berita buruk akan membuat harga emas naik.</p>
+
+        <h3>E. Faktor yang Bisa Membuat Harga Emas Turun</h3>
+
+        <p>Kalau emas memiliki daya tarik jangka panjang, kenapa XAUUSD tetap bisa turun puluhan Dolar dalam sehari?</p>
+
+        <p>Karena harga emas tidak hanya dipengaruhi oleh permintaan Safe Haven dan inflasi.</p>
+
+        <p>Beberapa faktor yang bisa menekan harga emas adalah:</p>
+
+        <ol>
+          <li>
+            <strong>Dollar Amerika menguat.</strong>
+            <p>Emas diperdagangkan secara internasional menggunakan Dollar Amerika. Ketika Dollar menguat, emas bisa menjadi lebih mahal bagi pembeli yang menggunakan mata uang lain dan hal ini dapat memberikan tekanan pada permintaan.</p>
+          </li>
+          <li>
+            <strong>Suku bunga meningkat.</strong>
+            <p>Ketika suku bunga dan imbal hasil aset berbunga meningkat, sebagian investor bisa lebih tertarik pada aset tersebut dibandingkan emas yang tidak memberikan bunga.</p>
+          </li>
+          <li>
+            <strong>Investor melakukan aksi jual.</strong>
+            <p>Ketika investor membutuhkan uang tunai atau ingin mengamankan keuntungan, mereka bisa menjual emas. Tekanan jual yang besar dapat membuat harga turun.</p>
+          </li>
+          <li>
+            <strong>Permintaan emas melemah.</strong>
+            <p>Ketika permintaan dari investor, industri, atau bank sentral melemah, harga emas bisa kehilangan sebagian dukungannya.</p>
+          </li>
+        </ol>
+
+        <p><strong>Ingat:</strong> Tren jangka panjang dan pergerakan jangka pendek adalah dua hal yang berbeda.</p>
+
+        <p>Emas bisa memiliki tren naik dalam periode panjang, tetapi tetap mengalami penurunan besar di tengah perjalanan. Bahkan, tren jangka panjang juga bisa berubah.</p>
+
+        <p>Nanti di Level 3, kamu akan belajar cara membaca tren, Support, Resistance, dan membedakan koreksi dengan perubahan tren.</p>
+
+        <h2>5. Contoh Nyata</h2>
+
+        <p><strong>Semua angka berikut merupakan ilustrasi untuk belajar, bukan prediksi harga atau jaminan keuntungan.</strong></p>
+
+        <h3>Contoh 1 - Emas Fisik vs Uang Kertas</h3>
+
+        <p>Tahun 2015, Saya memiliki uang 5.000.000.</p>
+
+        <ul>
+          <li><strong>Pilihan A:</strong> Saya menyimpan uang tersebut di laci.</li>
+          <li><strong>Pilihan B:</strong> Saya membeli emas menggunakan uang tersebut.</li>
+        </ul>
+
+        <p>Sepuluh tahun kemudian, yaitu tahun 2025:</p>
+
+        <p><strong>Pilihan A:</strong> Uang 5.000.000 tetap berjumlah 5.000.000. Namun, daya belinya bisa berkurang karena inflasi.</p>
+
+        <p><strong>Pilihan B:</strong> Nilai emas bisa meningkat atau menurun tergantung harga pasar. Jika harga emas naik cukup besar, nilai emas yang dimiliki juga bisa meningkat.</p>
+
+        <p>Namun, hasil akhirnya tetap harus memperhitungkan harga beli, harga jual, selisih harga, biaya penyimpanan, dan biaya transaksi jika ada.</p>
+
+        <p>Contoh ini menunjukkan mengapa sebagian orang menggunakan emas sebagai salah satu aset untuk menjaga nilai kekayaan.</p>
+
+        <h3>Contoh 2 - Melihat Pergerakan XAUUSD Dalam Jangka Panjang</h3>
+
+        <p>Jika kamu membuka chart XAUUSD dengan timeframe bulanan atau tahunan, kamu bisa melihat bahwa harga emas mengalami kenaikan besar dalam beberapa dekade terakhir.</p>
+
+        <p>Namun, perjalanan tersebut tidak selalu mulus. Ada periode ketika emas naik, ada periode ketika emas turun, dan ada juga periode ketika harga bergerak mendatar dalam waktu lama.</p>
+
+        <p>Contohnya, pada tahun 2020 emas sempat mencapai area harga sekitar 2.000 Dolar per troy ounce. Setelah itu, harga mengalami fase naik turun sebelum kembali mencetak level yang lebih tinggi pada tahun-tahun berikutnya.</p>
+
+        <p>Pelajaran yang bisa diambil adalah: jangan hanya melihat harga tertinggi. Perhatikan juga penurunan terdalam, durasi koreksi, dan perubahan struktur tren.</p>
+
+        <h3>Contoh 3 - Reaksi Saat Ada Berita Perang</h3>
+
+        <p>Bayangkan terjadi berita konflik geopolitik besar.</p>
+
+        <p>Sebagian investor merasa khawatir terhadap kondisi ekonomi dan pasar keuangan. Mereka kemudian meningkatkan pembelian emas sebagai salah satu aset pelindung nilai.</p>
+
+        <p>Jika permintaan meningkat, harga emas bisa terdorong naik.</p>
+
+        <p>Namun, setelah berita tersebut muncul, harga tidak selalu naik terus. Investor bisa mengambil keuntungan, Dollar Amerika bisa menguat, atau muncul berita baru yang mengubah sentimen pasar.</p>
+
+        <p>Karena itu, jangan pernah menganggap berita perang sebagai sinyal BUY otomatis.</p>
+
+        <h2>6. Penerapan</h2>
+
+        <p>Bagaimana cara kamu menerapkan ilmu ini dalam trading XAUUSD?</p>
+
+        <h3>1. Pahami Tren Besar Sebelum Entry</h3>
+
+        <p>Jangan hanya melihat chart dalam timeframe kecil.</p>
+
+        <p>Coba lihat juga timeframe yang lebih besar seperti H4, Daily, atau Weekly untuk memahami arah pergerakan harga secara keseluruhan.</p>
+
+        <p>Jika tren besar sedang naik, kamu bisa memprioritaskan pencarian peluang BUY. Namun, jangan memaksakan BUY jika struktur market sudah menunjukkan perubahan arah.</p>
+
+        <h3>2. Jangan Menganggap Semua Penurunan Sebagai Diskon</h3>
+
+        <p>Saat XAUUSD turun 20-30 Dolar, jangan langsung menganggap itu kesempatan BUY.</p>
+
+        <p>Periksa terlebih dahulu:</p>
+
+        <ul>
+          <li>Apakah struktur tren masih naik?</li>
+          <li>Apakah harga sedang mengalami koreksi?</li>
+          <li>Apakah Support penting masih bertahan?</li>
+          <li>Apakah ada konfirmasi dari pergerakan harga?</li>
+          <li>Apakah risiko entry masih sesuai dengan aturan trading kamu?</li>
+        </ul>
+
+        <p>Nanti di Level 3, kamu akan belajar cara membaca struktur market, Support, dan Resistance.</p>
+
+        <h3>3. Pahami Perbedaan Emas Fisik dan Trading XAUUSD</h3>
+
+        <p>Emas fisik adalah emas yang benar-benar dimiliki, seperti emas batangan atau perhiasan.</p>
+
+        <p>Sementara itu, XAUUSD pada platform trading umumnya merupakan instrumen kontrak yang mengikuti pergerakan harga emas terhadap Dollar Amerika. Bentuk kontraknya bergantung pada produk dan broker yang digunakan.</p>
+
+        <p>Trading XAUUSD bukan berarti kamu otomatis memiliki emas fisik.</p>
+
+        <p>Karena menggunakan sistem trading dengan risiko leverage pada banyak broker, pergerakan harga yang kecil sekalipun bisa berdampak besar pada saldo akun jika ukuran posisi tidak dikendalikan.</p>
+
+        <p>Oleh karena itu, manajemen risiko tetap menjadi hal utama.</p>
+
+        <h2>7. Kesalahan Umum</h2>
+
+        <ol>
+          <li>
+            <strong>Mengira Emas Akan Naik Terus Setiap Hari.</strong>
+            <p>Banyak pemula berpikir bahwa karena emas memiliki kinerja jangka panjang yang kuat, maka setiap hari pasti naik. Padahal harga emas bisa turun tajam dalam waktu singkat. Tanpa Stop Loss dan manajemen risiko, akun bisa mengalami kerugian besar.</p>
+          </li>
+
+          <li>
+            <strong>Menganggap Setiap Penurunan Sebagai Peluang BUY.</strong>
+            <p>Harga turun sedikit, langsung BUY karena menganggap emas sedang diskon. Padahal penurunan tersebut bisa menjadi awal perubahan tren. Selalu tunggu alasan teknikal yang jelas.</p>
+          </li>
+
+          <li>
+            <strong>Membeli Saat Harga Sudah Tinggi Karena FOMO.</strong>
+            <p>Harga sudah naik jauh, lalu ikut-ikutan BUY karena takut ketinggalan. Padahal harga bisa mengalami koreksi setelah kenaikan besar. Jangan mengejar harga tanpa rencana.</p>
+          </li>
+
+          <li>
+            <strong>Menganggap Emas Tidak Bisa Mengalami Penurunan Panjang.</strong>
+            <p>Emas memang memiliki sejarah kinerja jangka panjang yang kuat, tetapi bukan berarti harganya kebal terhadap penurunan. Selalu siapkan skenario jika analisis kamu ternyata salah.</p>
+          </li>
+
+          <li>
+            <strong>Tidak Membedakan Jangka Panjang dan Jangka Pendek.</strong>
+            <p>Dalam jangka panjang, emas bisa menunjukkan tren naik. Namun, dalam hitungan jam atau hari, harganya bisa turun dengan sangat cepat. Jangan menggunakan alasan jangka panjang untuk membenarkan entry jangka pendek yang tidak memiliki dasar.</p>
+          </li>
+        </ol>
+
+        <h2>8. Tips Mentor</h2>
+
+        <h3>Prinsip 1: Jangan Melawan Arah Tren Tanpa Alasan</h3>
+
+        <p>Tren besar bisa diibaratkan seperti sungai yang mengalir. Jika kamu memahami arah arusnya, kamu akan lebih mudah menentukan strategi.</p>
+
+        <p>Namun, jangan hanya berasumsi bahwa arusnya selalu naik. Amati pergerakan harga dan pastikan struktur market masih mendukung analisis kamu.</p>
+
+        <h3>Prinsip 2: Turun Bukan Berarti Diskon</h3>
+
+        <p>Harga yang turun belum tentu murah. Bisa jadi harga sedang mengalami koreksi sehat, tetapi bisa juga sedang mengalami perubahan tren.</p>
+
+        <p>Tugas kamu bukan menebak harga paling bawah. Tugas kamu adalah menunggu kondisi yang sesuai dengan strategi dan hasil backtesting kamu.</p>
+
+        <h3>Prinsip 3: Fundamental Membantu Memahami, Teknikal Membantu Menentukan</h3>
+
+        <p>Dengan memahami fundamental, kamu bisa mengetahui faktor ekonomi yang sedang memengaruhi emas.</p>
+
+        <p>Dengan memahami teknikal, kamu bisa menentukan area entry, Stop Loss, dan target berdasarkan pergerakan harga.</p>
+
+        <p>Jangan hanya mengandalkan satu sisi. Pelajari keduanya agar keputusan trading kamu memiliki alasan yang lebih kuat.</p>
+
+        <h3>Prinsip 4: Risiko Tetap Nomor Satu</h3>
+
+        <p>Walaupun kamu yakin tren besar sedang naik, jangan pernah mengabaikan risiko.</p>
+
+        <p>Tidak ada analisis yang selalu benar. Karena itu, gunakan ukuran lot yang sesuai, tentukan batas kerugian, dan jangan mempertaruhkan uang yang tidak sanggup kamu kehilangan.</p>
+
+        <h2>9. Rangkuman</h2>
+
+        <ul>
+          <li>Emas memiliki sejarah kenaikan harga yang kuat dalam jangka panjang, tetapi tidak dijamin selalu naik.</li>
+          <li>Emas dikenal sebagai salah satu aset Safe Haven dan penyimpan nilai.</li>
+          <li>Ada beberapa faktor utama yang memengaruhi harga emas: inflasi, kebijakan moneter, suku bunga, Dollar Amerika, pembelian bank sentral, serta kondisi geopolitik.</li>
+          <li>Jumlah emas di alam terbatas dan proses penambangannya membutuhkan waktu serta biaya.</li>
+          <li>Bank sentral dan investor merupakan bagian penting dari permintaan emas dunia.</li>
+          <li>Emas bisa mengalami kenaikan maupun penurunan meskipun terjadi krisis atau inflasi.</li>
+          <li>Jangan menganggap setiap penurunan sebagai peluang BUY. Periksa struktur market dan konfirmasi terlebih dahulu.</li>
+          <li>Bedakan investasi emas fisik dengan trading XAUUSD karena keduanya memiliki karakter dan risiko yang berbeda.</li>
+          <li>Fundamental membantu memahami alasan pergerakan harga, sedangkan teknikal membantu menentukan keputusan entry dan exit.</li>
+          <li>Manajemen risiko tetap lebih penting daripada sekadar menebak arah harga.</li>
+        </ul>
+      `
     }
   ]
 };
