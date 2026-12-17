@@ -4,294 +4,198 @@
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <meta name="theme-color" content="#101010">
-  <meta name="description" content="Website pembelajaran trading XAUUSD Choky Pinky. Belajar dari dasar, memahami market, dan membangun sistem trading sendiri.">
+  <meta name="theme-color" content="#0b0d12">
+  <meta name="description" content="Belajar trading XAUUSD secara mandiri bersama Choky Pinky.">
   <title>Choky Pinky | XAUUSD Learning</title>
   <link rel="stylesheet" href="./style.css">
-  <script src="./script.js" defer></script>
+  <script type="module" src="./js/script.js"></script>
 </head>
 
 <body>
-  <div class="app-shell">
+  <div class="app">
 
     <aside class="sidebar" id="sidebar">
-      <a href="#home" class="brand" data-nav>
+      <div class="brand">
         <div class="brand-logo">CP</div>
-        <div class="brand-text">
-          <strong>CHOKY PINKY</strong>
+        <div>
+          <h2>CHOKY PINKY</h2>
           <span>XAUUSD LEARNING</span>
         </div>
-      </a>
+      </div>
 
       <div class="sidebar-label">MENU UTAMA</div>
 
-      <nav class="navigation">
-        <a href="#home" class="nav-link active" data-nav>
-          <span class="nav-icon">⌂</span>
-          <span>Beranda</span>
-        </a>
-        <a href="#roadmapSection" class="nav-link" data-nav>
-          <span class="nav-icon">▤</span>
-          <span>Roadmap Belajar</span>
-        </a>
-        <a href="#progressSection" class="nav-link" data-nav>
-          <span class="nav-icon">◷</span>
-          <span>Progress Belajar</span>
-        </a>
-        <a href="#profile" class="nav-link" data-nav>
-          <span class="nav-icon">♙</span>
-          <span>Profil Trader</span>
-        </a>
-        <a href="#disclaimer" class="nav-link" data-nav>
-          <span class="nav-icon">ⓘ</span>
-          <span>Disclaimer</span>
-        </a>
+      <nav>
+        <button class="nav-item active" data-page="home">
+          <span>⌂</span> Dashboard
+        </button>
+        <button class="nav-item" data-page="roadmap">
+          <span>▤</span> Roadmap Belajar
+        </button>
+        <button class="nav-item" data-page="profile">
+          <span>◉</span> Profil Trader
+        </button>
       </nav>
 
-      <div class="sidebar-bottom">
-        <div class="sidebar-note">
-          <span class="note-icon">✦</span>
-          <strong>Belajar dengan mandiri</strong>
-          <p>Pahami alasan di balik setiap keputusan trading.</p>
+      <div class="sidebar-label">PROGRES BELAJAR</div>
+      <div class="sidebar-progress">
+        <div class="progress-info">
+          <span>Materi selesai</span>
+          <strong id="sidebarProgress">0%</strong>
         </div>
-        <div class="sidebar-footer">© 2026 CHOKY PINKY</div>
+        <div class="progress-track">
+          <div class="progress-fill" id="sidebarProgressBar"></div>
+        </div>
+      </div>
+
+      <div class="sidebar-bottom">
+        <p>Belajar dengan proses.</p>
+        <strong>Trade with knowledge.</strong>
       </div>
     </aside>
 
-    <main class="main-content">
+    <main class="main">
 
       <header class="topbar">
-        <button class="menu-toggle" id="mobileMenu" aria-label="Buka menu">
-          ☰
-        </button>
-        <div class="topbar-label">XAUUSD LEARNING PLATFORM</div>
-        <div class="topbar-status">
-          <span class="status-dot"></span>
-          SELF LEARNING
+        <button class="menu-toggle" id="menuToggle">☰</button>
+        <div>
+          <span class="topbar-small">XAUUSD LEARNING PLATFORM</span>
+          <h3>Ruang Belajar Choky Pinky</h3>
         </div>
+        <div class="topbar-badge">RETAIL TRADER</div>
       </header>
 
-      <section class="hero section" id="home">
-        <div class="hero-content">
-          <div class="eyebrow">
-            <span class="eyebrow-line"></span>
-            INDEPENDENT TRADER LEARNING
-          </div>
-
-          <h1>
-            Belajar Trading<br>
-            <span>XAUUSD</span> dari Dasar.
-          </h1>
-
-          <p class="hero-description">
-            Perjalanan memahami market, membaca pergerakan harga,
-            membangun strategi, dan mengembangkan sistem trading
-            berdasarkan proses belajar serta pengujian mandiri.
-          </p>
-
-          <div class="hero-actions">
-            <a href="#roadmapSection" class="btn btn-primary" data-nav>
+      <section class="page active" id="homePage">
+        <div class="hero">
+          <div class="hero-content">
+            <span class="eyebrow">WELCOME TO YOUR LEARNING JOURNEY</span>
+            <h1>Belajar Trading<br><span>XAUUSD Dari Dasar.</span></h1>
+            <p>
+              Bangun pemahaman, latih kemampuan analisis,
+              dan bentuk pendirian trading melalui proses belajar
+              serta backtesting mandiri.
+            </p>
+            <button class="primary-btn" id="startLearning">
               Mulai Belajar <span>→</span>
-            </a>
-            <a href="#profile" class="btn btn-outline" data-nav>
-              Tentang Choky
-            </a>
+            </button>
           </div>
-
-          <div class="hero-meta">
-            <div>
-              <strong>11</strong>
-              <span>LEVEL BELAJAR</span>
-            </div>
-            <div>
-              <strong>3+</strong>
-              <span>TAHUN PROSES BELAJAR</span>
-            </div>
-            <div>
-              <strong>100%</strong>
-              <span>SELF LEARNING</span>
-            </div>
+          <div class="hero-decoration">
+            <div class="gold-circle">XAU<br><small>USD</small></div>
           </div>
         </div>
 
-        <div class="hero-visual">
-          <div class="visual-glow"></div>
-          <div class="chart-card">
-            <div class="chart-card-top">
-              <span>XAUUSD</span>
-              <span class="chart-live">MARKET STUDY</span>
-            </div>
-
-            <div class="chart-symbol">GOLD / USD</div>
-            <div class="chart-caption">LEARN THE MARKET</div>
-
-            <svg class="chart-art" viewBox="0 0 500 230" role="img" aria-label="Ilustrasi grafik pergerakan harga">
-              <defs>
-                <linearGradient id="chartFill" x1="0" y1="0" x2="0" y2="1">
-                  <stop offset="0%" stop-color="#d8b66a" stop-opacity=".3"/>
-                  <stop offset="100%" stop-color="#d8b66a" stop-opacity="0"/>
-                </linearGradient>
-              </defs>
-              <g class="chart-grid">
-                <path d="M0 35 H500 M0 85 H500 M0 135 H500 M0 185 H500"/>
-                <path d="M60 0 V230 M160 0 V230 M260 0 V230 M360 0 V230 M460 0 V230"/>
-              </g>
-              <path class="chart-area" d="M0 180 L35 160 L65 175 L100 120 L135 140 L170 100 L205 125 L240 80 L275 105 L310 65 L345 90 L380 42 L415 70 L450 25 L500 42 V230 H0 Z"/>
-              <path class="chart-line" d="M0 180 L35 160 L65 175 L100 120 L135 140 L170 100 L205 125 L240 80 L275 105 L310 65 L345 90 L380 42 L415 70 L450 25 L500 42"/>
-            </svg>
-
-            <div class="chart-card-bottom">
-              <span>ANALYZE</span>
-              <span>BACKTEST</span>
-              <span>DEVELOP</span>
-            </div>
-          </div>
-          <div class="visual-caption">UNDERSTAND BEFORE YOU TRADE.</div>
-        </div>
-      </section>
-
-      <section class="stats-grid">
-        <article class="stat-card">
-          <span class="stat-label">PROGRAM BELAJAR</span>
-          <strong>LEVEL 00 — 10</strong>
-          <p>Disusun secara bertahap dari pemula.</p>
-        </article>
-        <article class="stat-card">
-          <span class="stat-label">FOKUS UTAMA</span>
-          <strong>XAUUSD / GOLD</strong>
-          <p>Memahami karakteristik market emas.</p>
-        </article>
-        <article class="stat-card">
-          <span class="stat-label">PRINSIP BELAJAR</span>
-          <strong>TEST YOUR SYSTEM</strong>
-          <p>Bangun keyakinan melalui backtesting.</p>
-        </article>
-      </section>
-
-      <section class="section roadmap-section" id="roadmapSection">
         <div class="section-heading">
           <div>
-            <div class="eyebrow">LEARNING ROADMAP</div>
-            <h2>Roadmap Pembelajaran</h2>
-            <p>Ikuti tahapan belajar secara berurutan dan pahami setiap materi.</p>
+            <span class="eyebrow">YOUR PROGRESS</span>
+            <h2>Perjalanan Belajar</h2>
           </div>
-          <span class="section-counter">11 LEVEL</span>
         </div>
 
-        <div class="roadmap-grid" id="roadmap"></div>
-      </section>
+        <div class="stats-grid">
+          <div class="stat-card">
+            <span>Total Level</span>
+            <strong>11</strong>
+            <small>Level pembelajaran</small>
+          </div>
+          <div class="stat-card">
+            <span>Total Materi</span>
+            <strong id="totalLessons">0</strong>
+            <small>Materi tersedia</small>
+          </div>
+          <div class="stat-card">
+            <span>Materi Selesai</span>
+            <strong id="completedCount">0</strong>
+            <small>Sudah dipelajari</small>
+          </div>
+          <div class="stat-card">
+            <span>Progres</span>
+            <strong id="overallProgress">0%</strong>
+            <small>Perkembangan belajar</small>
+          </div>
+        </div>
 
-      <section class="section progress-section" id="progressSection">
         <div class="section-heading">
           <div>
-            <div class="eyebrow">YOUR JOURNEY</div>
-            <h2>Progress Belajar</h2>
-            <p>Pantau perkembangan pembelajaran yang sudah kamu selesaikan.</p>
+            <span class="eyebrow">LEARNING ROADMAP</span>
+            <h2>Mulai dari Level</h2>
           </div>
         </div>
 
-        <div class="progress-card">
-          <div class="progress-info">
-            <div>
-              <span class="progress-label">TOTAL PENYELESAIAN MATERI</span>
-              <strong id="progressCount">0 dari 33 materi</strong>
+        <div class="level-grid" id="homeLevels"></div>
+      </section>
+
+      <section class="page" id="roadmapPage">
+        <div class="page-heading">
+          <span class="eyebrow">YOUR LEARNING PATH</span>
+          <h1>Roadmap Belajar</h1>
+          <p>Pelajari materi secara bertahap. Pahami setiap dasar sebelum melanjutkan.</p>
+        </div>
+        <div class="level-grid" id="roadmapLevels"></div>
+      </section>
+
+      <section class="page" id="lessonPage">
+        <div class="lesson-header">
+          <button class="back-btn" id="backToRoadmap">← Kembali ke Roadmap</button>
+          <span class="eyebrow" id="lessonLevelLabel">LEVEL 0</span>
+          <h1 id="lessonLevelTitle">Materi Pembelajaran</h1>
+          <p id="lessonLevelDesc"></p>
+        </div>
+
+        <div class="lesson-layout">
+          <aside class="lesson-sidebar">
+            <h3>DAFTAR MATERI</h3>
+            <div id="lessonList"></div>
+          </aside>
+
+          <article class="lesson-content">
+            <div class="lesson-topline">
+              <span id="lessonNumber">MATERI 1</span>
+              <span class="reading-label">LEARNING MATERIAL</span>
             </div>
-            <strong class="progress-percent" id="progressText">0%</strong>
-          </div>
-
-          <div class="progress-track">
-            <div class="progress-bar" id="progressBar"></div>
-          </div>
-
-          <p class="progress-note">
-            Progress tersimpan otomatis di browser perangkat ini.
-          </p>
+            <h2 id="lessonTitle">Judul Materi</h2>
+            <div class="lesson-body" id="lessonBody"></div>
+            <div class="lesson-actions">
+              <button class="secondary-btn" id="previousLesson">← Sebelumnya</button>
+              <button class="primary-btn" id="completeLesson">Tandai Selesai ✓</button>
+              <button class="secondary-btn" id="nextLesson">Selanjutnya →</button>
+            </div>
+          </article>
         </div>
       </section>
 
-      <section class="section profile-section" id="profile">
-        <div class="section-heading">
-          <div>
-            <div class="eyebrow">ABOUT THE TRADER</div>
-            <h2>Profil Trader</h2>
-          </div>
+      <section class="page" id="profilePage">
+        <div class="page-heading">
+          <span class="eyebrow">ABOUT THE CREATOR</span>
+          <h1>Profil Trader</h1>
+          <p>Mengenal perjalanan di balik website pembelajaran ini.</p>
         </div>
 
         <div class="profile-card">
-          <div class="profile-monogram">CP</div>
-
-          <div class="profile-content">
-            <span class="profile-tag">INDEPENDENT RETAIL TRADER</span>
-            <h3>Choky Pinky</h3>
-            <p class="profile-subtitle">Independent Trader | XAUUSD Enthusiast</p>
-
-            <p>
-              Saya bukan mentor, bukan guru trading, dan bukan penyedia signal.
-              Saya hanyalah seorang trader retail yang masih terus belajar,
-              berkembang, dan memahami bagaimana market bekerja.
-            </p>
-
-            <p>
-              Website ini merupakan rangkuman perjalanan belajar dan pemahaman
-              saya mengenai trading, khususnya XAUUSD, selama lebih dari tiga
-              tahun. Materi dibagikan secara gratis agar bisa menjadi teman
-              belajar bagi siapa pun yang ingin memahami market dari dasar.
-            </p>
-
-            <div class="profile-principles">
-              <div>
-                <strong>01</strong>
-                <span>Independent Learning</span>
-              </div>
-              <div>
-                <strong>02</strong>
-                <span>Backtesting</span>
-              </div>
-              <div>
-                <strong>03</strong>
-                <span>Risk Management</span>
-              </div>
-              <div>
-                <strong>04</strong>
-                <span>Continuous Development</span>
-              </div>
-            </div>
-
-            <blockquote>
-              “Saya tidak mengajarkan bahwa saya paling benar. Saya hanya
-              membagikan apa yang sudah saya pelajari, agar kita bisa
-              berkembang dan belajar bersama.”
-            </blockquote>
+          <div class="profile-avatar">CP</div>
+          <span class="eyebrow">INDEPENDENT TRADER</span>
+          <h2>Choky Pinky</h2>
+          <h4>Independent Trader | XAUUSD Enthusiast</h4>
+          <p>
+            Saya bukan mentor, bukan guru trading, dan bukan penyedia signal.
+            Saya hanyalah seorang trader retail yang masih terus belajar,
+            berkembang, dan memahami bagaimana market bekerja.
+          </p>
+          <p>
+            Selama lebih dari 3 tahun mempelajari trading, khususnya XAUUSD,
+            saya memahami bahwa proses belajar, backtesting, manajemen risiko,
+            dan evaluasi merupakan bagian penting dari perjalanan seorang trader.
+          </p>
+          <div class="profile-quote">
+            “Saya tidak mengajarkan bahwa saya paling benar.
+            Saya hanya membagikan apa yang sudah saya pelajari,
+            agar kita bisa berkembang dan belajar bersama.”
           </div>
         </div>
       </section>
 
-      <section class="section disclaimer-section" id="disclaimer">
-        <div class="disclaimer-card">
-          <div class="eyebrow">IMPORTANT NOTICE</div>
-          <h2>Disclaimer</h2>
-          <p>
-            Seluruh materi dalam website ini disediakan untuk tujuan edukasi
-            dan pembelajaran. Konten bukan merupakan ajakan untuk membeli atau
-            menjual instrumen keuangan, bukan nasihat investasi, dan bukan
-            rekomendasi transaksi.
-          </p>
-          <p>
-            Trading XAUUSD memiliki risiko tinggi dan dapat menyebabkan
-            kehilangan sebagian atau seluruh modal. Setiap keputusan dan
-            tanggung jawab transaksi berada pada masing-masing individu.
-          </p>
-          <p>
-            Selalu pelajari risiko, pahami ketentuan broker, dan lakukan
-            pengujian strategi sebelum mempertimbangkan penggunaan akun riil.
-          </p>
-        </div>
-      </section>
-
-      <footer class="site-footer">
-        <a href="#home" class="footer-brand" data-nav>CHOKY PINKY</a>
-        <p>Learn the market. Understand the risk. Build your own system.</p>
-        <span>© 2026 CHOKY PINKY — ALL RIGHTS RESERVED.</span>
+      <footer class="footer">
+        <p>© 2026 Choky Pinky — XAUUSD Learning Platform</p>
+        <p>Belajar mandiri • Backtesting • Risk Management</p>
       </footer>
 
     </main>
