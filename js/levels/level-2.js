@@ -1,7 +1,7 @@
 
 export default {
-  title: "Market Structure",
-  description: "Template materi untuk memahami struktur pergerakan market.",
+  title: "DASAR ANALISIS DAN PENGAMBILAN KEPUTUSAN",
+  description: "Memahami Arah Market, Membaca Pergerakan Harga, dan Mengelola Risiko",
   lessons: [
     
 {
