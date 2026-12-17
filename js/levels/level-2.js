@@ -1,9 +1,8 @@
-
 export default {
   title: "DASAR ANALISIS DAN PENGAMBILAN KEPUTUSAN",
   description: "Memahami Arah Market, Membaca Pergerakan Harga, dan Mengelola Risiko",
   lessons: [
-    
+
 {
   title: "Support dan Resistance, Lantai dan Atapnya Harga",
   content: `
@@ -197,7 +196,6 @@ export default {
 
     <p><strong>6. Amati Selama Satu Minggu.</strong></p>
     <p>Latihan ini dilakukan untuk membiasakan mata mengenali zona Support dan Resistance. Perhatikan apakah harga memantul, menembus, atau bergerak mendatar ketika mendekati zona tersebut.</p>
-
     <p>Ingat, tujuan latihan ini bukan membuktikan bahwa setiap garis yang kamu gambar pasti benar. Tujuannya adalah belajar membaca chart secara objektif.</p>
 
     <h2>7. KESALAHAN UMUM</h2>
@@ -398,7 +396,7 @@ export default {
 
     <p>Contohnya:</p>
     <ul>
-      <li>Trend naik, harga mendekati Support, lalu muncul reaksi naik. Area tersebut layak diamati untuk kemungkinan BUY.</li>
+          <li>Trend naik, harga mendekati Support, lalu muncul reaksi naik. Area tersebut layak diamati untuk kemungkinan BUY.</li>
       <li>Trend turun, harga mendekati Resistance, lalu muncul reaksi turun. Area tersebut layak diamati untuk kemungkinan SELL.</li>
       <li>Harga berada di tengah rentang dan tidak menunjukkan arah yang jelas. Tidak perlu memaksakan entry.</li>
     </ul>
@@ -407,154 +405,128 @@ export default {
 
     <h2>5. CONTOH NYATA</h2>
 
-    <p>Semua angka di bawah ini adalah <strong>SIMULASI UNTUK BELAJAR</strong>, bukan prediksi atau jaminan arah harga XAUUSD.</p>
+    <p>Semua angka dan kondisi di bawah ini adalah <strong>SIMULASI UNTUK BELAJAR</strong>, bukan prediksi harga atau jaminan profit.</p>
 
-    <p><strong>Contoh 1 - Trend Naik yang Jelas:</strong></p>
-    <p>Perhatikan pergerakan harga berikut:</p>
-    <ul>
-      <li>Harga mulai dari 2630.</li>
-      <li>Naik ke 2650.</li>
-      <li>Turun ke 2641.</li>
-      <li>Naik ke 2655.</li>
-      <li>Turun ke 2645.</li>
-      <li>Naik ke 2660.</li>
-    </ul>
-    <p>Puncaknya semakin tinggi: 2650, 2655, 2660.</p>
-    <p>Lembahnya juga semakin tinggi: 2641, 2645.</p>
-    <p>Ini menunjukkan struktur Higher High dan Higher Low. Artinya, harga sedang membentuk Trend Naik.</p>
+    <p><strong>Contoh 1 - Trend Naik:</strong></p>
+    <p>Harga XAUUSD bergerak dari 2630.00 menuju 2640.00. Setelah itu, harga turun ke 2635.00, kemudian naik kembali sampai 2645.00.</p>
+    <p>Selanjutnya, harga turun lagi tetapi hanya sampai 2640.00, lalu kembali naik.</p>
+    <p>Jika rangkaian puncak dan lembah tersebut terus membentuk Higher High dan Higher Low, struktur ini menunjukkan kecenderungan Uptrend.</p>
+    <p>Dalam kondisi seperti ini, kita bisa lebih fokus mengamati peluang BUY ketika harga melakukan koreksi ke area yang relevan.</p>
 
-    <p><strong>Contoh 2 - Trend Turun yang Jelas:</strong></p>
-    <p>Perhatikan pergerakan harga berikut:</p>
-    <ul>
-      <li>Harga mulai dari 2660.</li>
-      <li>Turun ke 2640.</li>
-      <li>Naik ke 2650.</li>
-      <li>Turun ke 2635.</li>
-      <li>Naik ke 2645.</li>
-      <li>Turun ke 2630.</li>
-    </ul>
-    <p>Puncaknya semakin rendah: 2660, 2650, 2645.</p>
-    <p>Lembahnya juga semakin rendah: 2640, 2635, 2630.</p>
-    <p>Ini menunjukkan struktur Lower High dan Lower Low. Artinya, harga sedang membentuk Trend Turun.</p>
+    <p><strong>Contoh 2 - Trend Turun:</strong></p>
+    <p>Harga bergerak dari 2650.00 menuju 2640.00. Setelah itu, harga naik kembali sampai 2645.00, kemudian turun ke 2635.00.</p>
+    <p>Selanjutnya, harga naik lagi tetapi hanya sampai 2640.00, lalu kembali turun.</p>
+    <p>Jika rangkaian puncak dan lembah tersebut membentuk Lower High dan Lower Low, struktur ini menunjukkan kecenderungan Downtrend.</p>
+    <p>Dalam kondisi seperti ini, kita bisa lebih fokus mengamati peluang SELL ketika harga melakukan koreksi ke area Resistance yang relevan.</p>
 
     <p><strong>Contoh 3 - Trend Sideways:</strong></p>
-    <p>Harga bergerak bolak-balik di antara 2640 sampai 2650.</p>
-    <ul>
-      <li>Naik ke sekitar 2650.</li>
-      <li>Turun ke sekitar 2640.</li>
-      <li>Naik lagi ke sekitar 2650.</li>
-      <li>Turun lagi ke sekitar 2640.</li>
-    </ul>
-    <p>Harga belum menunjukkan kemajuan arah yang jelas. Ini merupakan contoh Sideways atau Ranging Market.</p>
-    <p>Jika strategi yang sedang dipelajari membutuhkan trend yang jelas, lebih baik menunggu.</p>
+    <p>Harga bergerak naik turun di antara 2640.00 sampai 2650.00 selama beberapa waktu.</p>
+    <p>Harga beberapa kali naik mendekati 2650.00, lalu turun kembali mendekati 2640.00.</p>
+    <p>Karena belum terlihat rangkaian Higher High dan Higher Low atau Lower High dan Lower Low yang jelas, kondisi ini bisa dikategorikan sebagai Sideways.</p>
+    <p>Dalam kondisi seperti ini, kita perlu lebih berhati-hati. Jangan memaksakan strategi mengikuti trend jika arah market belum terlihat jelas.</p>
 
     <p><strong>Contoh 4 - Melawan Trend:</strong></p>
-    <p>H1 sedang membentuk struktur Higher High dan Higher Low. Artinya, kecenderungan harga sedang naik.</p>
-    <p>Kamu melihat harga sudah naik cukup tinggi, lalu memutuskan SELL hanya karena merasa harga sudah mahal.</p>
-    <p>Namun, harga ternyata masih melanjutkan kenaikan.</p>
-    <p>Kesalahannya adalah mengambil posisi hanya berdasarkan perasaan bahwa harga sudah terlalu tinggi, tanpa alasan analisis yang cukup.</p>
-    <p>Dalam metode latihan Choky Pinky, lebih baik menunggu harga mengalami koreksi ke area yang relevan dan mengamati kemungkinan BUY sesuai strategi.</p>
+    <p>Struktur H1 menunjukkan Uptrend dengan Higher High dan Higher Low. Namun, kamu melihat satu Candle bearish yang cukup besar dan langsung mengambil posisi SELL.</p>
+    <p>Padahal, satu Candle bearish belum cukup untuk menyimpulkan bahwa trend sudah berubah.</p>
+    <p>Harga bisa saja hanya sedang melakukan koreksi sebelum melanjutkan kenaikan. Namun, jika struktur H1 benar-benar berubah, analisis juga perlu dievaluasi.</p>
+    <p>Jangan mengambil keputusan hanya berdasarkan satu Candle. Perhatikan struktur harga secara keseluruhan.</p>
 
     <h2>6. PENERAPAN</h2>
 
-    <p>Praktik hari ini:</p>
+    <p>Sekarang waktunya latihan membaca trend secara langsung. Untuk latihan ini, belum perlu melakukan entry.</p>
 
-    <p><strong>1. Buka XAUUSD di H1.</strong></p>
-    <p>Gunakan Timeframe H1 untuk latihan membaca struktur harga.</p>
+    <p><strong>1. Buka Chart XAUUSD.</strong></p>
+    <p>Pilih Timeframe H1 sebagai titik awal latihan.</p>
 
-    <p><strong>2. Lihat Puncak dan Lembah.</strong></p>
-    <p>Amati beberapa puncak dan lembah yang sudah terbentuk. Jangan hanya melihat Candle terakhir.</p>
+    <p><strong>2. Amati Puncak dan Lembah Harga.</strong></p>
+    <p>Perhatikan beberapa puncak dan lembah yang sudah terbentuk. Jangan hanya melihat Candle terakhir.</p>
 
-    <p><strong>3. Tentukan Jenis Trend.</strong></p>
-    <p>Tulis di buku apakah kondisi harga sedang menunjukkan:</p>
+    <p><strong>3. Tentukan Kondisi Trend.</strong></p>
     <ul>
-      <li>Trend Naik.</li>
-      <li>Trend Turun.</li>
-      <li>Sideways.</li>
-      <li>Belum Jelas atau Sedang Bertransisi.</li>
+      <li>Apakah harga membentuk Higher High dan Higher Low?</li>
+      <li>Apakah harga membentuk Lower High dan Lower Low?</li>
+      <li>Apakah harga bergerak mendatar dalam suatu rentang?</li>
     </ul>
 
-    <p><strong>4. Tulis Alasannya.</strong></p>
+    <p><strong>4. Bandingkan dengan Timeframe M15.</strong></p>
+    <p>Setelah memahami struktur H1, buka M15. Perhatikan apakah arah pergerakannya sama atau berbeda.</p>
+    <p>Jika berbeda, coba amati apakah M15 sedang mengalami koreksi terhadap struktur H1 atau justru mulai menunjukkan perubahan struktur yang perlu diperhatikan.</p>
+
+    <p><strong>5. Gabungkan dengan Support dan Resistance.</strong></p>
+    <p>Tandai area Support dan Resistance yang relevan. Perhatikan posisi harga terhadap zona tersebut dan bagaimana reaksinya.</p>
+
+    <p><strong>6. Catat Hasil Pengamatan.</strong></p>
     <ul>
-      <li>Apakah puncaknya semakin tinggi?</li>
-      <li>Apakah lembahnya semakin tinggi?</li>
-      <li>Apakah puncaknya semakin rendah?</li>
-      <li>Apakah lembahnya semakin rendah?</li>
-      <li>Atau harga masih bergerak dalam rentang yang sama?</li>
+      <li>Trend H1 saat ini: Naik, Turun, atau Sideways?</li>
+      <li>Trend M15 saat ini: Naik, Turun, atau Sideways?</li>
+      <li>Apakah kedua Timeframe menunjukkan arah yang sama?</li>
+      <li>Di mana zona Support dan Resistance terdekat?</li>
+      <li>Apakah ada alasan yang jelas untuk mengamati peluang BUY atau SELL?</li>
     </ul>
 
-    <p><strong>5. Bandingkan dengan M15.</strong></p>
-    <p>Setelah membaca H1, buka M15. Perhatikan apakah M15 sedang searah dengan H1 atau sedang bergerak berlawanan sebagai koreksi.</p>
-
-    <p><strong>6. Gabungkan dengan Support dan Resistance.</strong></p>
-    <p>Perhatikan apakah harga sedang mendekati zona Support atau Resistance yang sudah kamu pelajari pada Materi 1.</p>
-
-    <p><strong>7. Hari Ini Tidak Perlu Entry.</strong></p>
-    <p>Fokus pada latihan membaca arah harga. Jangan terburu-buru menggunakan analisis yang baru dipelajari untuk membuka posisi.</p>
-
-    <p>Lakukan latihan ini setiap hari selama satu minggu. Tujuannya agar kamu terbiasa membaca struktur harga, bukan sekadar menebak arah dari warna Candle.</p>
+    <p>Lakukan latihan ini selama beberapa hari. Tujuannya agar kamu terbiasa membaca arah market sebelum memikirkan entry.</p>
 
     <h2>7. KESALAHAN UMUM</h2>
 
-    <p><strong>1. Menentukan Trend Hanya dari Dua Candle.</strong></p>
-    <p>Trend adalah gambaran struktur harga yang lebih luas. Dua Candle terakhir belum cukup untuk memastikan arah trend.</p>
+    <p><strong>1. Menganggap Satu Candle Sudah Mengubah Trend.</strong></p>
+    <p>Satu Candle besar yang berlawanan arah belum tentu menunjukkan perubahan trend. Perhatikan struktur puncak dan lembah harga.</p>
 
-    <p><strong>2. Sering Berganti Pendapat.</strong></p>
-    <p>Baru melihat satu Candle turun, langsung menganggap trend berubah menjadi turun. Padahal, bisa saja itu hanya koreksi sementara.</p>
+    <p><strong>2. Selalu Memaksakan BUY atau SELL.</strong></p>
+    <p>Ketika trend naik, bukan berarti kamu wajib BUY setiap saat. Ketika trend turun, bukan berarti kamu wajib SELL setiap saat. Tetap tunggu kondisi yang sesuai dengan strategi.</p>
 
-    <p><strong>3. Menganggap Setiap Koreksi Tidak Mengubah Trend.</strong></p>
-    <p>Dalam trend naik memang bisa terjadi penurunan sementara. Namun, jika struktur Higher Low rusak dan harga mulai membentuk struktur turun, analisis perlu dievaluasi.</p>
+    <p><strong>3. Menganggap Harga yang Sudah Naik Tinggi Pasti Akan Turun.</strong></p>
+    <p>Harga yang sudah naik jauh tidak otomatis harus berbalik turun. Trend bisa berlanjut lebih lama dari perkiraan. Jangan melakukan SELL hanya karena merasa harga sudah terlalu tinggi.</p>
 
-    <p><strong>4. Memaksakan Entry Saat Sideways.</strong></p>
-    <p>Harga sedang bergerak mendatar, tetapi tetap dipaksakan entry karena bosan menunggu. Jika strategi tidak cocok untuk kondisi Sideways, lebih baik tidak entry.</p>
+    <p><strong>4. Menganggap Harga yang Sudah Turun Jauh Pasti Akan Naik.</strong></p>
+    <p>Harga yang sudah turun jauh tidak otomatis harus berbalik naik. Jangan melakukan BUY hanya karena merasa harga sudah terlalu murah.</p>
 
-    <p><strong>5. Melawan Trend karena Merasa Harga Terlalu Tinggi atau Terlalu Rendah.</strong></p>
-    <p>Harga yang sudah naik tinggi masih bisa naik lebih tinggi. Harga yang sudah turun dalam juga masih bisa turun lebih dalam. Jangan menebak puncak dan lembah hanya berdasarkan perasaan.</p>
+    <p><strong>5. Bingung Ketika H1 dan M15 Berbeda Arah.</strong></p>
+    <p>Setiap Timeframe menunjukkan periode pengamatan yang berbeda. Perbedaan arah bisa terjadi karena koreksi atau perubahan struktur. Pelajari hubungan keduanya sebelum mengambil keputusan.</p>
 
-    <p><strong>6. Memakai Terlalu Banyak Indikator.</strong></p>
-    <p>Untuk tahap awal, kamu bisa belajar membaca puncak dan lembah secara langsung. Jangan menambahkan indikator yang belum kamu pahami.</p>
+    <p><strong>6. Memaksakan Trend Ketika Market Sideways.</strong></p>
+    <p>Tidak semua kondisi market memiliki trend yang jelas. Jika harga bergerak dalam rentang, akui bahwa market sedang Sideways daripada memaksakan arah.</p>
 
-    <p><strong>7. Menganggap Trend H1 Tidak Bisa Berubah.</strong></p>
-    <p>Trend H1 bisa berubah. Jika struktur harga mulai rusak, jangan memaksakan analisis lama hanya karena sebelumnya H1 sedang naik atau turun.</p>
+    <p><strong>7. Menganggap Jumlah Candle Tertentu Menentukan Trend.</strong></p>
+    <p>Mengamati 20 sampai 30 Candle bisa menjadi latihan awal, tetapi bukan aturan wajib. Trend ditentukan dari struktur harga, bukan sekadar jumlah Candle yang dilihat.</p>
 
-    <p><strong>8. Menganggap Semua Timeframe Harus Sejalan.</strong></p>
-    <p>Trend di H1 dan M15 bisa berbeda karena masing-masing menunjukkan periode pergerakan yang berbeda. Pahami konteksnya sebelum mengambil keputusan.</p>
+    <p><strong>8. Menganggap Trend Pasti Berlanjut.</strong></p>
+    <p>Trend bisa melemah, berubah arah, atau masuk ke kondisi Sideways. Selalu evaluasi struktur terbaru dan siapkan rencana jika analisis tidak lagi sesuai.</p>
 
     <h2>8. TIPS CHOKY PINKY</h2>
 
-    <p><strong>Prinsip 1: Ikuti Arah yang Lebih Jelas.</strong></p>
-    <p>Kalau struktur H1 sedang naik, fokus mengamati peluang BUY. Kalau struktur H1 sedang turun, fokus mengamati peluang SELL. Namun, jangan menganggap arah tersebut pasti bertahan selamanya.</p>
+    <p><strong>Prinsip 1: Kenali Arah Sebelum Mencari Entry.</strong></p>
+    <p>Jangan terburu-buru mencari posisi BUY atau SELL sebelum memahami kondisi market. Luangkan waktu untuk membaca struktur harga terlebih dahulu.</p>
 
-    <p><strong>Prinsip 2: Kalau Belum Jelas, Jangan Memaksakan.</strong></p>
-    <p>Jika kamu belum bisa menentukan apakah harga sedang naik, turun, atau Sideways, tidak perlu memaksakan entry. Tunggu sampai struktur harga lebih mudah dibaca.</p>
+    <p><strong>Prinsip 2: Utamakan Struktur, Bukan Perasaan.</strong></p>
+    <p>Jangan mengatakan trend sedang naik hanya karena kamu ingin BUY. Begitu juga sebaliknya. Biarkan puncak dan lembah harga memberikan gambaran yang lebih objektif.</p>
 
-    <p><strong>Prinsip 3: Jangan Mengejar Harga yang Sudah Bergerak Jauh.</strong></p>
-    <p>Kalau harga sudah naik jauh dari area Support, jangan langsung mengejar BUY. Tunggu kemungkinan koreksi dan amati apakah ada peluang yang sesuai dengan strategi.</p>
+    <p><strong>Prinsip 3: Jangan Melawan Arah Tanpa Alasan yang Teruji.</strong></p>
+    <p>Untuk latihan awal, fokus mengamati peluang yang searah dengan struktur trend. Jika ingin mengembangkan strategi melawan trend, pelajari dan uji secara terpisah.</p>
 
-    <p><strong>Prinsip 4: Trend Bisa Berubah.</strong></p>
-    <p>Jangan terlalu yakin dengan satu arah. Selalu amati puncak dan lembah terbaru. Jika struktur berubah, analisis juga harus diperbarui.</p>
+    <p><strong>Prinsip 4: Tidak Semua Market Harus Ditradingkan.</strong></p>
+    <p>Jika arah market tidak jelas atau kondisi tidak sesuai dengan strategi, menunggu adalah keputusan yang lebih baik daripada memaksakan entry.</p>
 
-    <p><strong>Prinsip 5: Baca Struktur, Bukan Menebak.</strong></p>
-    <p>Jangan menentukan trend hanya karena Candle terakhir berwarna hijau atau merah. Perhatikan rangkaian puncak dan lembah yang sudah terbentuk.</p>
+    <p><strong>Prinsip 5: Trend Bukan Sinyal Entry.</strong></p>
+    <p>Mengetahui trend hanya membantu menentukan arah analisis. Kamu tetap membutuhkan area yang relevan, aturan konfirmasi, rencana Stop Loss, dan perhitungan risiko.</p>
 
     <h2>9. RANGKUMAN</h2>
 
     <ul>
       <li>Trend adalah arah umum pergerakan harga dalam periode tertentu.</li>
-      <li>Trend Naik ditandai Higher High (HH) dan Higher Low (HL).</li>
-      <li>Trend Turun ditandai Lower High (LH) dan Lower Low (LL).</li>
-      <li>Sideways adalah kondisi harga bergerak dalam rentang tanpa arah yang jelas.</li>
-      <li>Trend dibaca dari rangkaian puncak dan lembah, bukan hanya satu atau dua Candle.</li>
-      <li>Trend pada H1 dan M15 bisa berbeda karena masing-masing menunjukkan periode pergerakan yang berbeda.</li>
-      <li>Di metode latihan Choky Pinky, H1 menjadi patokan utama dan M15 digunakan untuk mengamati detail pergerakan.</li>
-      <li>Jika trend naik, fokus mengamati Support untuk kemungkinan BUY.</li>
-      <li>Jika trend turun, fokus mengamati Resistance untuk kemungkinan SELL.</li>
-      <li>Jika harga Sideways atau arah belum jelas, tidak perlu memaksakan entry.</li>
-      <li>Trend bisa melemah dan berubah. Selalu evaluasi struktur harga terbaru.</li>
+      <li>Uptrend ditandai dengan Higher High dan Higher Low.</li>
+      <li>Downtrend ditandai dengan Lower High dan Lower Low.</li>
+      <li>Sideways terjadi ketika harga bergerak dalam rentang tanpa arah trend yang jelas.</li>
+      <li>Trend membantu menentukan fokus analisis, tetapi bukan sinyal entry otomatis.</li>
+      <li>Trend di H1 dan M15 bisa berbeda karena masing-masing menunjukkan periode yang berbeda.</li>
+      <li>Perbedaan arah Timeframe bisa berupa koreksi atau perubahan struktur yang perlu dievaluasi.</li>
+      <li>Gunakan Support dan Resistance untuk membantu mengenali area penting.</li>
+      <li>Jangan menyimpulkan perubahan trend hanya dari satu Candle.</li>
+      <li>Jangan memaksakan entry ketika market sedang Sideways atau kondisi belum jelas.</li>
+      <li>Selalu siapkan rencana risiko karena trend tidak menjamin harga akan terus bergerak ke arah yang sama.</li>
     </ul>
 
     <p><strong>Pesan Choky Pinky:</strong></p>
-    <p>Jangan hanya melihat harga sedang naik atau turun. Belajarlah memahami bagaimana puncak dan lembahnya terbentuk. Karena dari situlah kamu mulai memahami arah pergerakan market.</p>
+    <p>Jangan hanya melihat harga sedang naik atau turun. Belajarlah memahami struktur di balik pergerakan tersebut. Trader yang baik tidak harus selalu berada di market. Ia juga harus tahu kapan peluang belum cukup jelas dan kapan lebih baik menunggu.</p>
   `
 },
 {
@@ -562,255 +534,270 @@ export default {
   content: `
     <h2>1. PENGERTIAN</h2>
 
-    <p>Di Materi 1 kamu belajar lantai dan atap. Di Materi 2 kamu belajar arah. Di Materi 3 ini kamu belajar tanda.</p>
+    <p>Setelah mempelajari Support, Resistance, dan Trend, sekarang kita masuk ke salah satu materi penting dalam membaca pergerakan harga, yaitu Candle Konfirmasi.</p>
 
-    <p>Candle konfirmasi adalah pola atau bentuk candle yang memberikan petunjuk bahwa harga sedang menunjukkan reaksi di area Support atau Resistance.</p>
+    <p>Candle Konfirmasi adalah Candle yang memberikan petunjuk bahwa harga mungkin akan melanjutkan pergerakan atau mengalami perubahan arah.</p>
 
-    <p>Perlu diingat, candle konfirmasi bukan berarti harga pasti akan berbalik. Candle hanya memberikan petunjuk berdasarkan pergerakan harga yang sudah terjadi.</p>
+    <p>Dalam materi ini, kita akan mengenal beberapa pola Candle yang sering digunakan trader untuk membaca kemungkinan reaksi harga, yaitu:</p>
 
-    <p>Bayangkan kamu sedang menunggu teman di depan rumah. Kamu melihat dari jendela, ada orang yang mirip temanmu datang. Kamu belum yakin. Kamu menunggu sampai orang itu benar-benar mengetuk pintu. Ketukan itu adalah konfirmasi.</p>
+    <ul>
+      <li>Engulfing Candle</li>
+      <li>Pin Bar</li>
+      <li>Hammer</li>
+      <li>Shooting Star</li>
+    </ul>
 
-    <p>Support dan Resistance itu seperti rumahnya. Candle konfirmasi itu seperti ketukan pintunya.</p>
+    <p>Namun, ada satu hal yang harus kamu pahami sejak awal: pola Candle tidak bisa memastikan harga akan berbalik arah.</p>
 
-    <p>Tanpa ketukan, kamu belum yakin apakah itu benar-benar temanmu atau hanya orang yang lewat.</p>
+    <p>Candle hanya menggambarkan pergerakan harga selama periode tertentu, termasuk harga pembukaan, tertinggi, terendah, dan penutupan. Candle tidak secara langsung menunjukkan siapa yang membeli atau menjual dalam jumlah tertentu.</p>
 
-    <p>Menurut Choky Pinky, banyak pemula yang mengalami loss bukan hanya karena Support atau Resistance-nya salah, tetapi juga karena terlalu cepat entry tanpa menunggu reaksi harga yang lebih jelas.</p>
+    <p>Menurut Choky Pinky, jangan hanya menghafal bentuk Candle. Belajarlah memahami di mana pola tersebut muncul dan bagaimana reaksi harga setelahnya.</p>
 
     <h2>2. FUNGSI</h2>
 
-    <p>Kenapa kita harus menunggu candle konfirmasi?</p>
+    <p>Kenapa Candle Konfirmasi perlu dipelajari?</p>
 
-    <p>Karena Support dan Resistance bisa ditembus. Harga bisa sampai ke Support, menyentuh sebentar, lalu lanjut turun menembusnya.</p>
+    <p><strong>1. Membantu Membaca Reaksi Harga</strong></p>
+    <p>Candle dapat memberikan gambaran apakah harga mengalami penolakan di suatu area atau justru berhasil bergerak melewati area tersebut.</p>
 
-    <p>Kalau kamu langsung BUY begitu harga sampai ke Support, kamu berisiko masuk ketika harga ternyata masih ingin turun.</p>
+    <p><strong>2. Membantu Menyaring Peluang Entry</strong></p>
+    <p>Jika harga mendekati Support dalam kondisi trend naik, pola Candle tertentu bisa menjadi salah satu petunjuk tambahan untuk mengamati peluang BUY.</p>
+    <p>Jika harga mendekati Resistance dalam kondisi trend turun, pola Candle tertentu bisa menjadi salah satu petunjuk tambahan untuk mengamati peluang SELL.</p>
 
-    <p>Candle konfirmasi membantu kamu melihat bagaimana harga bereaksi ketika berada di area penting.</p>
+    <p><strong>3. Membantu Menentukan Waktu Pengambilan Keputusan</strong></p>
+    <p>Dengan menunggu Candle selesai terbentuk, kamu dapat melihat bentuk akhir Candle tersebut sebelum membuat keputusan berdasarkan pola yang sedang diamati.</p>
 
-    <p>Candle konfirmasi juga membantu kamu menghindari entry hanya berdasarkan tebakan. Namun, pola candle tetap bisa gagal dan tidak menjamin hasil trading.</p>
+    <p><strong>4. Mengurangi Keputusan Berdasarkan Tebakan</strong></p>
+    <p>Daripada langsung entry hanya karena harga menyentuh suatu area, kamu bisa menunggu reaksi harga yang sesuai dengan aturan strategi.</p>
+
+    <p>Ingat, Candle Konfirmasi hanya salah satu bagian dari analisis. Tetap perhatikan struktur trend, Support dan Resistance, kondisi market, serta risiko transaksi.</p>
 
     <h2>3. CARA KERJA</h2>
 
-    <p>Cara kerjanya begini.</p>
+    <p>Ada beberapa pola Candle yang perlu kamu kenali.</p>
 
-    <p>Harga mendekati Support. Kamu tidak langsung BUY. Kamu menunggu candle H1 selesai terlebih dahulu.</p>
+    <h3>A. Engulfing Candle</h3>
 
-    <p>Kalau candle tersebut membentuk pola bullish yang menunjukkan adanya penolakan harga ke bawah, misalnya Bullish Engulfing atau Hammer, berarti ada reaksi beli yang terlihat pada candle tersebut.</p>
+    <p>Engulfing adalah pola yang terdiri dari dua Candle. Body Candle kedua lebih besar dan menutupi body Candle pertama.</p>
 
-    <p>Itu bisa menjadi petunjuk bahwa Support sedang mendapat reaksi. Tetapi, belum tentu harga akan langsung naik atau membentuk pembalikan trend.</p>
+    <p><strong>Bullish Engulfing:</strong></p>
+    <ul>
+      <li>Candle pertama bearish.</li>
+      <li>Candle kedua bullish.</li>
+      <li>Body Candle bullish kedua menutupi body Candle bearish pertama.</li>
+    </ul>
+    <p>Pola ini menunjukkan bahwa harga bergerak naik dengan kuat dibandingkan rentang body Candle sebelumnya. Dalam konteks tertentu, pola ini dapat menjadi petunjuk potensi perubahan arah ke atas.</p>
 
-    <p>Kalau candle justru menutup dengan kuat di bawah area Support, berarti area tersebut belum berhasil menahan tekanan jual pada saat itu. Jangan memaksakan BUY hanya karena harga sudah menyentuh Support.</p>
+    <p><strong>Bearish Engulfing:</strong></p>
+    <ul>
+      <li>Candle pertama bullish.</li>
+      <li>Candle kedua bearish.</li>
+      <li>Body Candle bearish kedua menutupi body Candle bullish pertama.</li>
+    </ul>
+    <p>Pola ini dapat menjadi petunjuk potensi perubahan arah ke bawah, terutama jika muncul di area Resistance atau setelah kenaikan harga.</p>
 
-    <p>Hal yang sama berlaku untuk Resistance. Harga mendekati Resistance, kamu menunggu candle selesai. Kalau muncul pola bearish seperti Bearish Engulfing atau Shooting Star, itu bisa menjadi petunjuk adanya penolakan harga ke atas.</p>
+    <p>Catatan: Dalam definisi Body Engulfing, yang dibandingkan adalah body kedua Candle. Wick tidak harus ikut tertutup seluruhnya.</p>
 
-    <p>Kuncinya adalah: tunggu candle menutup. Jangan mengambil keputusan hanya berdasarkan bentuk candle yang masih berjalan, karena bentuknya masih bisa berubah sampai periode tersebut selesai.</p>
+    <h3>B. Pin Bar</h3>
 
-    <p>Dalam materi ini kita menggunakan H1 sebagai latihan. Artinya, kita menunggu candle satu jam selesai sebelum menilai bentuk akhirnya. Ini adalah metode latihan Choky Pinky, bukan aturan wajib untuk semua strategi.</p>
+    <p>Pin Bar adalah istilah umum untuk Candle yang memiliki salah satu sumbu relatif panjang dibandingkan body-nya. Pola ini dapat menunjukkan adanya penolakan harga di salah satu sisi.</p>
+
+    <p><strong>Bullish Pin Bar:</strong></p>
+    <p>Memiliki sumbu bawah yang relatif panjang dan body berada di bagian atas Candle. Pola ini dapat menunjukkan bahwa harga sempat bergerak turun, tetapi kemudian kembali naik sebelum Candle ditutup.</p>
+
+    <p><strong>Bearish Pin Bar:</strong></p>
+    <p>Memiliki sumbu atas yang relatif panjang dan body berada di bagian bawah Candle. Pola ini dapat menunjukkan bahwa harga sempat bergerak naik, tetapi kemudian kembali turun sebelum Candle ditutup.</p>
+
+    <p>Pin Bar tidak otomatis berarti pembalikan arah. Perhatikan lokasi kemunculannya dan kondisi market saat itu.</p>
+
+    <h3>C. Hammer</h3>
+
+    <p>Hammer merupakan pola Candle yang biasanya muncul setelah pergerakan turun.</p>
+
+    <p>Ciri-cirinya:</p>
+    <ul>
+      <li>Body relatif kecil.</li>
+      <li>Sumbu bawah panjang, umumnya sekitar dua kali atau lebih dari panjang body.</li>
+      <li>Sumbu atas pendek atau hampir tidak terlihat.</li>
+    </ul>
+
+    <p>Hammer dapat menunjukkan bahwa harga sempat turun, tetapi kemudian mendapat reaksi beli sehingga penutupan berada lebih tinggi daripada titik terendahnya.</p>
+
+    <p>Hammer lebih bermakna jika muncul setelah penurunan dan berada di area yang relevan, misalnya Support. Jika bentuk serupa muncul setelah kenaikan, pola tersebut tidak tepat langsung disebut Hammer dalam penggunaan candlestick klasik.</p>
+
+    <h3>D. Shooting Star</h3>
+
+    <p>Shooting Star merupakan pola Candle yang biasanya muncul setelah pergerakan naik.</p>
+
+    <p>Ciri-cirinya:</p>
+    <ul>
+      <li>Body relatif kecil.</li>
+      <li>Sumbu atas panjang, umumnya sekitar dua kali atau lebih dari panjang body.</li>
+      <li>Sumbu bawah pendek atau hampir tidak terlihat.</li>
+    </ul>
+
+    <p>Pola ini menunjukkan bahwa harga sempat naik, tetapi kemudian mengalami tekanan turun sebelum Candle ditutup.</p>
+
+    <p>Shooting Star lebih bermakna jika muncul setelah kenaikan harga dan berada di area yang relevan, misalnya Resistance.</p>
+
+    <p>Ingat, bentuk Candle yang mirip belum tentu memiliki makna yang sama jika muncul dalam kondisi market yang berbeda.</p>
 
     <h2>4. PENJELASAN MENDALAM</h2>
 
-    <h3>Bagian A: Tiga Pola yang Paling Sering Dipakai</h3>
+    <h3>Bagian A: Kenapa Lokasi Candle Sangat Penting?</h3>
 
-    <p>Kita tidak perlu menghafal puluhan pola. Cukup tiga jenis ini saja dulu.</p>
+    <p>Kesalahan pemula adalah menganggap setiap pola Candle memiliki kekuatan yang sama di semua tempat.</p>
 
-    <p><strong>1. Bullish Engulfing</strong></p>
+    <p>Padahal, lokasi kemunculan pola sangat penting untuk membantu kita memahami konteks pergerakan harga.</p>
 
-    <p>Pola ini sering diperhatikan untuk mencari peluang BUY di area Support.</p>
+    <p><strong>Contoh 1: Bullish Engulfing di Support</strong></p>
+    <p>Harga sedang berada dalam kecenderungan naik, kemudian turun melakukan koreksi ke zona Support. Di area tersebut muncul Bullish Engulfing.</p>
+    <p>Kondisi ini dapat menjadi petunjuk tambahan bahwa harga berpotensi melanjutkan kenaikan. Namun, tetap tidak ada jaminan bahwa harga akan naik.</p>
 
-    <p>Ciri-cirinya:</p>
-    <ul>
-      <li>Candle pertama bearish atau merah.</li>
-      <li>Candle kedua bullish atau hijau.</li>
-      <li>Body candle kedua menutupi seluruh body candle pertama.</li>
-    </ul>
+    <p><strong>Contoh 2: Bearish Engulfing di Resistance</strong></p>
+    <p>Harga sedang berada dalam kecenderungan turun, kemudian naik melakukan koreksi ke zona Resistance. Di area tersebut muncul Bearish Engulfing.</p>
+    <p>Kondisi ini dapat menjadi petunjuk tambahan bahwa harga berpotensi melanjutkan penurunan.</p>
 
-    <p>Pola ini menunjukkan bahwa candle kedua berhasil bergerak dari pembukaan hingga penutupan dengan tekanan beli yang lebih kuat dibandingkan candle sebelumnya.</p>
+    <p><strong>Contoh 3: Hammer di Tengah Chart</strong></p>
+    <p>Hammer muncul di tengah pergerakan harga tanpa berada di area Support atau struktur penting.</p>
+    <p>Pola tersebut tetap merupakan bentuk Candle yang bisa diamati, tetapi konteksnya mungkin tidak sekuat pola yang muncul di area penting.</p>
 
-    <p>Namun, pola ini bukan bukti bahwa pembeli sudah sepenuhnya mengambil alih market atau harga pasti akan naik.</p>
+    <p>Jadi, jangan hanya mencari bentuk Candle. Perhatikan juga lokasi dan kondisi market ketika pola tersebut terbentuk.</p>
 
-    <p><strong>2. Bearish Engulfing</strong></p>
+    <h3>Bagian B: Tunggu Candle Selesai Terbentuk</h3>
 
-    <p>Pola ini sering diperhatikan untuk mencari peluang SELL di area Resistance.</p>
+    <p>Candle yang masih berjalan dapat berubah bentuk sebelum periode Timeframe berakhir.</p>
 
-    <p>Ciri-cirinya:</p>
-    <ul>
-      <li>Candle pertama bullish atau hijau.</li>
-      <li>Candle kedua bearish atau merah.</li>
-      <li>Body candle kedua menutupi seluruh body candle pertama.</li>
-    </ul>
+    <p>Contohnya, sebuah Candle terlihat seperti Hammer ketika masih berjalan. Namun, beberapa menit kemudian harga turun kembali sehingga bentuk akhirnya tidak lagi memenuhi karakteristik Hammer.</p>
 
-    <p>Pola ini menunjukkan bahwa candle kedua berhasil bergerak dengan tekanan jual yang lebih kuat dibandingkan candle sebelumnya.</p>
+    <p>Karena itu, jika strategi kamu menggunakan konfirmasi penutupan Candle, tunggulah sampai Candle selesai terbentuk.</p>
 
-    <p>Namun, pola ini juga bukan jaminan harga akan terus turun.</p>
+    <p>Namun, perlu diingat bahwa Candle yang sudah ditutup hanya memastikan bentuk akhirnya. Penutupan Candle tidak menjamin harga berikutnya akan bergerak sesuai arah pola.</p>
 
-    <p><strong>3. Pin Bar / Hammer</strong></p>
+    <h3>Bagian C: Gabungkan dengan Trend dan Support Resistance</h3>
 
-    <p>Pin Bar adalah candle yang memiliki satu sumbu atau wick lebih panjang dibandingkan body-nya. Bentuk ini bisa menunjukkan bahwa harga sempat bergerak ke satu arah, tetapi kemudian kembali sebelum candle ditutup.</p>
+    <p>Untuk latihan awal, gunakan urutan pengamatan berikut:</p>
 
-    <p>Perhatikan dua bentuk yang sering digunakan:</p>
-    <ul>
-      <li><strong>Hammer:</strong> memiliki sumbu bawah yang panjang dan body relatif kecil di bagian atas. Jika muncul setelah harga turun dan berada di Support, pola ini bisa menunjukkan penolakan harga ke bawah.</li>
-      <li><strong>Shooting Star:</strong> memiliki sumbu atas yang panjang dan body relatif kecil di bagian bawah. Jika muncul setelah harga naik dan berada di Resistance, pola ini bisa menunjukkan penolakan harga ke atas.</li>
-    </ul>
-
-    <p>Jadi, jangan hanya melihat sumbunya panjang. Perhatikan juga posisi candle, bentuk body, arah pergerakan sebelumnya, dan area tempat pola tersebut muncul.</p>
-
-    <p>Tiga pola ini sudah cukup untuk Level 2. Jangan menambah pola lain dulu sebelum tiga pola ini benar-benar kamu pahami.</p>
-
-    <h3>Bagian B: Di Mana Pola Itu Muncul Lebih Penting daripada Polanya</h3>
-
-    <p>Ini salah satu bagian yang paling penting.</p>
-
-    <p>Bullish Engulfing yang muncul di tengah jalan, jauh dari area penting, belum tentu memberikan alasan yang kuat untuk BUY.</p>
-
-    <p>Bullish Engulfing yang muncul di area Support yang jelas lebih menarik untuk diperhatikan karena ada konteks area yang sedang diuji harga.</p>
-
-    <p>Hal yang sama berlaku untuk Bearish Engulfing. Pola yang muncul di tengah jalan belum tentu berarti harga akan turun. Pola yang muncul di area Resistance lebih layak diperhatikan karena ada konteks penolakan harga yang sedang diamati.</p>
-
-    <p>Jadi, urutannya seperti ini:</p>
     <ol>
-      <li>Pertama, lihat trend dan struktur market.</li>
-      <li>Kedua, tandai area Support atau Resistance.</li>
-      <li>Ketiga, tunggu harga mendekati area tersebut.</li>
-      <li>Keempat, amati apakah muncul candle konfirmasi.</li>
-      <li>Terakhir, tentukan apakah rencana entry masih masuk akal dan di mana batas risiko jika analisis salah.</li>
+      <li>Tentukan terlebih dahulu apakah market sedang Uptrend, Downtrend, atau Sideways.</li>
+      <li>Tandai zona Support dan Resistance yang relevan.</li>
+      <li>Tunggu harga mendekati zona yang sudah ditandai.</li>
+      <li>Amati apakah muncul pola Candle yang sesuai dengan strategi.</li>
+      <li>Tentukan apakah kondisi tersebut memenuhi aturan entry dan risiko yang sudah direncanakan.</li>
     </ol>
 
-    <p>Jangan dibalik. Jangan mencari pola dulu, baru mencari Support atau Resistance sebagai alasan untuk entry.</p>
+    <p>Urutan ini membantu kamu menghindari kebiasaan mencari pola Candle secara acak di seluruh chart.</p>
 
-    <p>Cari area penting terlebih dahulu, baru tunggu reaksinya.</p>
-
-    <h3>Bagian C: Kapan Harus Tidak Entry Walaupun Ada Pola</h3>
-
-    <p>Ada beberapa kondisi di mana kamu sebaiknya tidak terburu-buru entry walaupun melihat pola candle.</p>
-
-    <p><strong>Pertama, kalau pola muncul melawan trend utama.</strong></p>
-
-    <p>Contohnya, trend H1 masih naik, tetapi muncul Bearish Engulfing di Resistance. Pola tersebut bisa menjadi tanda pullback atau awal perubahan arah, tetapi belum cukup untuk memastikan trend akan berbalik.</p>
-
-    <p>Untuk tahap belajar ini, prioritaskan pola yang searah dengan trend utama. Jangan terburu-buru mengambil posisi melawan trend hanya karena melihat satu pola.</p>
-
-    <p><strong>Kedua, kalau polanya muncul di tengah jalan.</strong></p>
-
-    <p>Jika tidak ada area Support atau Resistance yang jelas di sekitarnya, jangan memaksakan pola tersebut menjadi alasan entry.</p>
-
-    <p><strong>Ketiga, kalau candle belum menutup.</strong></p>
-
-    <p>Jangan menilai pola yang masih terbentuk seolah-olah sudah selesai. Tunggu candle ditutup agar bentuk akhirnya bisa dilihat.</p>
-
-    <p><strong>Keempat, kalau bentuk polanya tidak jelas.</strong></p>
-
-    <p>Kalau kamu harus memaksakan bentuk candle agar terlihat seperti Engulfing atau Pin Bar, lebih baik abaikan. Tidak ada kewajiban untuk mengambil setiap peluang yang terlihat.</p>
+    <p>Jangan menganggap semakin banyak pola Candle yang terlihat berarti semakin banyak peluang bagus. Kualitas konteks dan aturan strategi tetap lebih penting daripada jumlah pola.</p>
 
     <h2>5. CONTOH NYATA</h2>
 
-    <p><strong>Contoh 1 - BUY yang Layak Diperhatikan:</strong></p>
+    <p>Semua angka dan kondisi berikut adalah <strong>SIMULASI UNTUK BELAJAR</strong>, bukan prediksi harga atau jaminan profit.</p>
 
-    <p>Trend naik. Harga mengalami penurunan sementara menuju Support. Setelah sampai di area tersebut, muncul Bullish Engulfing dan candle sudah menutup.</p>
+    <p><strong>Contoh 1 - Bullish Engulfing:</strong></p>
+    <p>Harga XAUUSD sedang turun mendekati zona Support sekitar 2640.00.</p>
+    <p>Muncul Candle bearish dengan body kecil, kemudian disusul Candle bullish yang body-nya menutupi body Candle sebelumnya.</p>
+    <p>Pola tersebut dapat menjadi petunjuk tambahan bahwa tekanan beli mulai terlihat. Namun, kamu tetap perlu memperhatikan struktur harga dan aturan strategi sebelum mengambil keputusan.</p>
 
-    <p>Ini menjadi kondisi yang layak diamati karena ada tiga hal yang saling mendukung: trend naik, lokasi di Support, dan reaksi bullish.</p>
+    <p><strong>Contoh 2 - Bearish Engulfing:</strong></p>
+    <p>Harga sedang naik menuju zona Resistance sekitar 2650.00.</p>
+    <p>Muncul Candle bullish, kemudian disusul Candle bearish dengan body yang menutupi body Candle bullish sebelumnya.</p>
+    <p>Pola ini dapat menjadi petunjuk tambahan adanya tekanan jual di area tersebut.</p>
 
-    <p>Tetap periksa rencana Stop Loss, potensi risiko, dan kemungkinan pola gagal sebelum mengambil keputusan.</p>
+    <p><strong>Contoh 3 - Hammer:</strong></p>
+    <p>Harga bergerak turun dan mendekati zona Support. Kemudian muncul Candle dengan body kecil dan sumbu bawah yang panjang.</p>
+    <p>Harga sempat turun lebih jauh, tetapi kembali naik sebelum Candle ditutup.</p>
+    <p>Pola ini dapat menunjukkan adanya penolakan harga di sisi bawah. Namun, tetap tunggu apakah kondisi tersebut sesuai dengan aturan strategi.</p>
 
-    <p><strong>Contoh 2 - SELL yang Layak Diperhatikan:</strong></p>
-
-    <p>Trend turun. Harga mengalami kenaikan sementara menuju Resistance. Setelah sampai di area tersebut, muncul Bearish Engulfing dan candle sudah menutup.</p>
-
-    <p>Ini menjadi kondisi yang layak diamati karena ada tiga hal yang saling mendukung: trend turun, lokasi di Resistance, dan reaksi bearish.</p>
-
-    <p><strong>Contoh 3 - Pola yang Salah Tempat:</strong></p>
-
-    <p>Trend naik. Harga sedang berada di tengah jalan, jauh dari Support. Muncul Bullish Engulfing. Kamu langsung entry karena melihat pola tersebut.</p>
-
-    <p>Ternyata harga masih turun menuju Support. Kamu panik karena posisi sedang rugi.</p>
-
-    <p>Padahal pola candle-nya memang terbentuk, tetapi lokasinya tidak memberikan konteks yang cukup kuat untuk dijadikan alasan entry.</p>
-
-    <p><strong>Contoh 4 - Terlalu Cepat Entry:</strong></p>
-
-    <p>Harga mendekati Support. Candle H1 masih berjalan dan belum menutup. Kamu sudah entry karena melihat bentuk Hammer yang terlihat bagus.</p>
-
-    <p>Ternyata sebelum candle selesai, harga bergerak turun dan akhirnya candle ditutup di bawah Support.</p>
-
-    <p>Ini menunjukkan kenapa kita perlu menunggu candle selesai. Bentuk candle yang masih berjalan belum tentu sama dengan bentuk akhirnya.</p>
-
-    <p><strong>Contoh 5 - Pola yang Melawan Trend:</strong></p>
-
-    <p>Trend turun. Harga turun ke area Support dan muncul Bullish Engulfing. Kamu langsung BUY karena melihat pola tersebut.</p>
-
-    <p>Namun, trend utama masih turun dan belum ada tanda perubahan struktur yang jelas. Harga ternyata melanjutkan penurunan.</p>
-
-    <p>Pelajarannya: Bullish Engulfing di Support bisa menunjukkan reaksi beli, tetapi tidak otomatis mengubah trend turun menjadi trend naik. Tunggu bukti tambahan sebelum menyimpulkan arah market berubah.</p>
+    <p><strong>Contoh 4 - Shooting Star:</strong></p>
+    <p>Harga bergerak naik dan mendekati zona Resistance. Kemudian muncul Candle dengan body kecil dan sumbu atas yang panjang.</p>
+    <p>Harga sempat naik lebih tinggi, tetapi kemudian turun kembali sebelum Candle ditutup.</p>
+    <p>Pola ini dapat menunjukkan adanya penolakan harga di sisi atas.</p>
 
     <h2>6. PENERAPAN</h2>
 
-    <p>Praktik hari ini:</p>
+    <p>Sekarang waktunya latihan mengenali pola Candle di chart XAUUSD.</p>
 
-    <ol>
-      <li>Buka chart XAUUSD di timeframe H1.</li>
-      <li>Identifikasi trend dan struktur market terlebih dahulu.</li>
-      <li>Cari area Support dan Resistance terdekat.</li>
-      <li>Tunggu harga mendekati salah satu area tersebut.</li>
-      <li>Amati apakah muncul Bullish Engulfing, Bearish Engulfing, Hammer, atau Shooting Star.</li>
-      <li>Tunggu candle selesai sebelum mencatat bentuk akhirnya.</li>
-      <li>Tulis di buku: pola apa yang muncul, di area mana pola itu terbentuk, dan apakah searah dengan trend utama?</li>
-    </ol>
+    <p><strong>1. Buka Chart XAUUSD.</strong></p>
+    <p>Gunakan Timeframe H1 untuk latihan awal.</p>
 
-    <p>Hari ini tidak perlu entry. Hari ini hanya latihan mengamati dan mengenali pola.</p>
+    <p><strong>2. Tentukan Kondisi Trend.</strong></p>
+    <p>Amati apakah harga sedang naik, turun, atau bergerak Sideways.</p>
 
-    <p>Kalau dalam seminggu kamu berhasil mengumpulkan lima contoh pola yang memenuhi kriteria latihan, coba evaluasi kembali satu per satu. Jangan hanya menghitung jumlah pola, tetapi perhatikan juga apakah analisismu konsisten dan apakah pola tersebut benar-benar memenuhi aturan yang sudah ditentukan.</p>
+    <p><strong>3. Tandai Support dan Resistance.</strong></p>
+    <p>Gunakan zona yang sudah kamu pelajari pada materi sebelumnya.</p>
+
+    <p><strong>4. Cari Pola Candle.</strong></p>
+    <p>Amati apakah ada Engulfing, Pin Bar, Hammer, atau Shooting Star di sekitar zona yang sudah ditandai.</p>
+
+    <p><strong>5. Tunggu Candle Ditutup.</strong></p>
+    <p>Jika strategi kamu menggunakan konfirmasi penutupan Candle, jangan mengambil keputusan dari bentuk Candle yang masih berjalan.</p>
+
+    <p><strong>6. Catat Hasil Pengamatan.</strong></p>
+    <ul>
+      <li>Pola Candle apa yang kamu temukan?</li>
+      <li>Di mana lokasi pola tersebut muncul?</li>
+      <li>Bagaimana kondisi trend saat itu?</li>
+      <li>Apakah pola muncul di dekat Support atau Resistance?</li>
+      <li>Apa yang terjadi setelah Candle selesai terbentuk?</li>
+    </ul>
+
+    <p>Untuk tahap ini, fokuslah pada pengamatan dan pencatatan. Tidak perlu memaksakan entry hanya karena menemukan salah satu pola.</p>
 
     <h2>7. KESALAHAN UMUM</h2>
 
-    <p><strong>1. Entry sebelum candle menutup.</strong></p>
-    <p>Tidak sabar menunggu, lalu entry saat candle masih berjalan. Akhirnya bentuk candle berubah sebelum penutupan.</p>
+    <p><strong>1. Entry Sebelum Candle Ditutup.</strong></p>
+    <p>Bentuk Candle yang masih berjalan bisa berubah. Jika strategi membutuhkan konfirmasi penutupan, tunggulah sampai periode Candle selesai.</p>
 
-    <p><strong>2. Mencari pola di tengah jalan.</strong></p>
-    <p>Melihat pola dulu, baru mencari alasan. Padahal seharusnya cari area Support atau Resistance terlebih dahulu, baru tunggu reaksinya.</p>
+    <p><strong>2. Menganggap Semua Hammer Pasti Naik.</strong></p>
+    <p>Hammer bukan jaminan harga akan naik. Perhatikan trend, lokasi, dan reaksi harga berikutnya.</p>
 
-    <p><strong>3. Menghafal terlalu banyak pola.</strong></p>
-    <p>Baru belajar, tetapi sudah menghafal puluhan pola. Akhirnya bingung sendiri. Cukup pahami tiga pola utama terlebih dahulu.</p>
+    <p><strong>3. Menganggap Semua Shooting Star Pasti Turun.</strong></p>
+    <p>Shooting Star hanya menunjukkan kemungkinan penolakan harga di sisi atas. Harga masih bisa melanjutkan kenaikan.</p>
 
-    <p><strong>4. Entry melawan trend hanya karena ada pola.</strong></p>
-    <p>Pola bukan jaminan pembalikan. Satu candle tidak cukup untuk memastikan trend utama sudah berubah.</p>
+    <p><strong>4. Menghafal Bentuk Tanpa Memahami Lokasi.</strong></p>
+    <p>Pola Candle yang muncul di tengah pergerakan mungkin memiliki konteks berbeda dibandingkan pola yang muncul di zona Support atau Resistance.</p>
 
-    <p><strong>5. Memaksakan pola yang tidak jelas.</strong></p>
-    <p>Candle-nya tidak terlalu jelas bentuknya, tetapi dipaksakan dianggap Engulfing atau Pin Bar. Kalau ragu, lebih baik tidak menganggapnya sebagai pola yang valid.</p>
+    <p><strong>5. Menganggap Candle Menunjukkan Siapa yang Menguasai Seluruh Market.</strong></p>
+    <p>Candle hanya merangkum pergerakan harga pada chart dan sumber data yang digunakan broker. Candle tidak secara langsung memperlihatkan seluruh transaksi atau jumlah pembeli dan penjual di pasar global.</p>
 
-    <p><strong>6. Menganggap setiap pola pasti berhasil.</strong></p>
-    <p>Pola yang bagus pun bisa gagal. Karena itu, setiap rencana entry tetap harus memiliki batas risiko dan alasan untuk membatalkan analisis.</p>
+    <p><strong>6. Menggunakan Terlalu Banyak Pola.</strong></p>
+    <p>Jangan menghafal puluhan pola sekaligus. Kuasai beberapa pola dasar dan pelajari bagaimana pola tersebut bekerja dalam strategi yang bisa diuji.</p>
+
+    <p><strong>7. Menganggap Pola yang Sama Selalu Memberikan Hasil yang Sama.</strong></p>
+    <p>Pola yang sama dapat menghasilkan pergerakan berbeda karena kondisi market, volatilitas, waktu, dan lokasi kemunculannya tidak selalu sama.</p>
 
     <h2>8. TIPS CHOKY PINKY</h2>
 
-    <p><strong>Prinsip 1: Tunggu Ketukannya.</strong></p>
+    <p><strong>Prinsip 1: Jangan Entry Hanya karena Melihat Bentuk Candle.</strong></p>
+    <p>Pastikan pola muncul di area yang relevan dan sesuai dengan aturan strategi yang kamu gunakan.</p>
 
-    <p>Jangan membuka pintu sebelum ada yang mengetuk. Tunggu candle menutup dulu agar kamu bisa melihat bentuk akhirnya.</p>
+    <p><strong>Prinsip 2: Perhatikan Struktur Sebelum Konfirmasi.</strong></p>
+    <p>Trend dan Support Resistance membantu memberikan konteks. Candle Konfirmasi menjadi salah satu petunjuk tambahan, bukan pengganti analisis.</p>
 
-    <p><strong>Prinsip 2: Tempat Lebih Penting daripada Bentuk.</strong></p>
+    <p><strong>Prinsip 3: Tunggu Sesuai Aturan Strategi.</strong></p>
+    <p>Jika strategi membutuhkan Candle yang sudah ditutup, jangan terburu-buru mengambil keputusan saat Candle masih berjalan.</p>
 
-    <p>Pola yang terlihat bagus di tempat yang tidak tepat belum tentu memberikan peluang yang baik. Pola sederhana di area penting justru lebih layak diperhatikan.</p>
-
-    <p><strong>Prinsip 3: Jangan Hanya Mengandalkan Satu Alasan.</strong></p>
-
-    <p>Perhatikan trend, Support dan Resistance, serta reaksi candle secara bersamaan. Ketiganya membantu menyusun rencana yang lebih terarah, tetapi tidak menjamin hasilnya benar.</p>
-
-    <p><strong>Prinsip 4: Tidak Entry Juga Merupakan Keputusan.</strong></p>
-
-    <p>Kalau bentuk candle tidak jelas, lokasi tidak tepat, atau risikonya tidak masuk akal, tidak perlu memaksakan entry. Kesempatan lain masih bisa datang.</p>
+    <p><strong>Prinsip 4: Terima Bahwa Konfirmasi Bisa Gagal.</strong></p>
+    <p>Walaupun semua kondisi terlihat sesuai, harga tetap bisa bergerak berlawanan. Karena itu, rencana Stop Loss dan pengelolaan risiko tetap diperlukan.</p>
 
     <h2>9. RANGKUMAN</h2>
 
     <ul>
-      <li>Candle konfirmasi adalah petunjuk adanya reaksi harga, bukan bukti bahwa harga pasti berbalik.</li>
-      <li>Tiga pola utama yang dipelajari adalah Bullish Engulfing, Bearish Engulfing, dan Pin Bar beserta bentuk Hammer atau Shooting Star.</li>
-      <li>Bullish Engulfing dan Hammer dapat menjadi petunjuk reaksi bullish di Support.</li>
-      <li>Bearish Engulfing dan Shooting Star dapat menjadi petunjuk reaksi bearish di Resistance.</li>
-      <li>Tunggu candle H1 menutup sebelum menilai bentuk akhirnya dalam metode latihan ini.</li>
-      <li>Urutannya: Trend, Support dan Resistance, lalu Candle Konfirmasi.</li>
-      <li>Pola yang muncul di tengah jalan atau melawan trend utama perlu lebih berhati-hati dalam menilainya.</li>
-      <li>Setiap pola tetap bisa gagal. Selalu siapkan rencana risiko sebelum entry.</li>
+      <li>Candle Konfirmasi membantu membaca kemungkinan reaksi harga, bukan memastikan arah berikutnya.</li>
+      <li>Engulfing terdiri dari dua Candle dengan body kedua menutupi body pertama.</li>
+      <li>Pin Bar memiliki salah satu sumbu yang relatif panjang dibandingkan body.</li>
+      <li>Hammer biasanya muncul setelah penurunan dan memiliki sumbu bawah panjang.</li>
+      <li>Shooting Star biasanya muncul setelah kenaikan dan memiliki sumbu atas panjang.</li>
+      <li>Lokasi kemunculan pola sangat penting untuk memahami konteksnya.</li>
+      <li>Candle yang masih berjalan dapat berubah bentuk sebelum ditutup.</li>
+      <li>Penutupan Candle memastikan bentuk akhirnya, bukan menjamin arah harga berikutnya.</li>
+      <li>Candle tidak secara langsung menunjukkan seluruh aktivitas transaksi pasar global.</li>
+      <li>Gabungkan pola Candle dengan Trend, Support, Resistance, dan aturan risiko.</li>
     </ul>
 
-    <p><strong>Ingat:</strong> Jangan hanya melihat bentuk candle. Belajarlah memahami di mana candle itu terbentuk, bagaimana harga sampai ke sana, dan apa yang terjadi setelah candle tersebut selesai.</p>
+    <p><strong>Pesan Choky Pinky:</strong></p>
+    <p>Jangan menjadi trader yang hanya hafal bentuk Candle. Jadilah trader yang memahami konteks. Candle yang bagus di lokasi yang tidak tepat belum tentu menjadi peluang yang layak. Belajarlah membaca keseluruhan kondisi market sebelum mengambil keputusan.</p>
   `
 },
     {
@@ -818,1315 +805,1335 @@ export default {
   content: `
     <h2>1. PENGERTIAN</h2>
 
-    <p>Pending Order adalah perintah untuk membuka posisi trading pada harga tertentu ketika kondisi harga yang sudah ditentukan terpenuhi.</p>
+    <p>Pernahkah kamu menemukan area entry yang menarik, tetapi tidak bisa terus-menerus melihat chart karena harus bekerja, beraktivitas, atau beristirahat?</p>
 
-    <p>Dengan Pending Order, kamu tidak harus terus menatap chart menunggu harga sampai ke area entry.</p>
+    <p>Nah, salah satu fitur yang bisa membantu adalah <strong>Pending Order</strong>.</p>
 
-    <p>Bayangkan kamu memesan makanan lewat aplikasi. Kamu pesan dulu, lalu melakukan hal lain. Ketika pesanan siap, prosesnya akan berjalan sesuai sistem. Kamu tidak perlu berdiri di depan dapur menunggu.</p>
+    <p>Pending Order adalah perintah untuk membuka posisi secara otomatis ketika harga mencapai kondisi atau level yang sudah ditentukan sebelumnya.</p>
 
-    <p>Pending Order juga begitu. Kamu menentukan harga entry terlebih dahulu. Jika harga memenuhi kondisi yang ditentukan, order akan diproses oleh server broker, meskipun aplikasi MT5 di HP kamu sedang ditutup.</p>
+    <p>Berbeda dengan Market Order yang digunakan untuk membuka posisi berdasarkan harga yang tersedia saat itu, Pending Order menunggu sampai kondisi pemicu yang ditentukan terpenuhi.</p>
 
-    <p>Namun, eksekusi tetap bergantung pada kondisi pasar, harga Bid dan Ask, serta aturan eksekusi broker. Jadi, tidak selalu berarti harga akan terisi persis pada angka yang kamu pasang.</p>
+    <p>Di MT5 terdapat empat jenis Pending Order utama:</p>
 
-    <p>Di materi ini kita fokus mempelajari dua jenis Pending Order terlebih dahulu.</p>
+    <ul>
+      <li><strong>Buy Limit:</strong> Perintah BUY pada harga yang ditentukan di bawah harga Ask saat ini.</li>
+      <li><strong>Sell Limit:</strong> Perintah SELL pada harga yang ditentukan di atas harga Bid saat ini.</li>
+      <li><strong>Buy Stop:</strong> Perintah BUY pada harga yang ditentukan di atas harga Ask saat ini.</li>
+      <li><strong>Sell Stop:</strong> Perintah SELL pada harga yang ditentukan di bawah harga Bid saat ini.</li>
+    </ul>
 
-    <p><strong>Buy Limit:</strong> Perintah BUY pada harga yang lebih rendah dari harga Ask saat ini. Biasanya digunakan ketika trader menunggu harga turun ke area tertentu, misalnya Support.</p>
+    <p>Pending Order bukan alat untuk memastikan entry mendapatkan harga terbaik. Fungsinya adalah membantu menjalankan rencana entry ketika kondisi harga yang ditentukan tercapai.</p>
 
-    <p><strong>Sell Limit:</strong> Perintah SELL pada harga yang lebih tinggi dari harga Bid saat ini. Biasanya digunakan ketika trader menunggu harga naik ke area tertentu, misalnya Resistance.</p>
-
-    <p>Sebenarnya MT5 juga memiliki Buy Stop dan Sell Stop. Kita akan mengenal jenis tersebut di materi berikutnya atau ketika sudah memahami dasar Pending Order.</p>
-
-    <p>Menurut Choky Pinky, Pending Order bisa membantu orang yang memiliki kesibukan sekolah, bekerja, atau tidak bisa terus memegang HP. Tetapi, order tetap harus direncanakan dan diawasi sesuai kondisi market.</p>
+    <p>Menurut Choky Pinky, kita tidak harus terus-menerus menatap chart. Lebih baik membuat rencana yang jelas, memasang order sesuai kebutuhan, dan tetap memahami risiko yang mungkin terjadi.</p>
 
     <h2>2. FUNGSI</h2>
 
-    <p>Kenapa Pending Order bisa membantu?</p>
+    <p>Kenapa Pending Order perlu dipelajari?</p>
 
-    <p><strong>Pertama, supaya kamu tidak harus menunggu di depan chart.</strong></p>
+    <p><strong>1. Membantu Menjalankan Rencana Entry</strong></p>
+    <p>Jika kamu sudah menentukan area entry berdasarkan analisis, Pending Order dapat membantu mengeksekusi rencana tersebut ketika harga mencapai level yang ditentukan.</p>
 
-    <p>Harga sudah mendekati Support atau Resistance yang kamu tentukan, tetapi kamu sedang tidak memegang HP. Dengan Pending Order, kamu bisa menyiapkan rencana entry terlebih dahulu.</p>
+    <p><strong>2. Mengurangi Kebutuhan Menunggu di Depan Chart</strong></p>
+    <p>Kamu tidak perlu terus-menerus menunggu harga menyentuh area entry. Order dapat dipasang terlebih dahulu sesuai aturan strategi.</p>
 
-    <p><strong>Kedua, membantu mengurangi keputusan karena emosi.</strong></p>
+    <p><strong>3. Membantu Mengurangi Keputusan Spontan</strong></p>
+    <p>Dengan menentukan level entry sebelum harga sampai ke area tersebut, kamu bisa mengurangi kebiasaan mengejar harga karena takut ketinggalan peluang.</p>
 
-    <p>Kalau kamu menatap chart terlalu lama, kamu bisa mudah bosan, FOMO, atau tidak sabar. Dengan membuat rencana terlebih dahulu, kamu punya batas harga yang jelas untuk diperhatikan.</p>
+    <p><strong>4. Membantu Menyiapkan SL dan TP</strong></p>
+    <p>Ketika memasang Pending Order, kamu juga dapat menentukan Stop Loss dan Take Profit sesuai rencana transaksi, jika fitur tersebut tersedia pada jenis order yang digunakan.</p>
 
-    <p>Namun, Pending Order tidak otomatis menghilangkan emosi. Kamu tetap bisa tergoda mengubah atau menghapus order tanpa alasan yang jelas.</p>
-
-    <p><strong>Ketiga, membantu melatih disiplin.</strong></p>
-
-    <p>Kamu hanya menyiapkan entry pada area yang sudah dianalisis. Kalau harga tidak sampai ke area tersebut, tidak ada posisi yang terbuka dari order itu.</p>
-
-    <p>Tidak perlu mengejar harga. Kesempatan trading tidak harus selalu diambil.</p>
+    <p>Namun, Pending Order bukan jaminan bahwa transaksi akan tereksekusi tepat pada harga yang kamu inginkan. Kondisi market, gap harga, likuiditas, dan aturan broker dapat memengaruhi hasil eksekusi.</p>
 
     <h2>3. CARA KERJA</h2>
 
-    <p><strong>Cara kerja Buy Limit:</strong></p>
+    <h3>A. Buy Limit</h3>
 
-    <p>Kamu melihat trend naik. Kamu menemukan area Support di bawah harga sekarang. Harga masih berada di atas area tersebut.</p>
+    <p>Buy Limit digunakan ketika kamu ingin membeli pada harga yang lebih rendah daripada harga Ask saat ini.</p>
 
-    <p>Kamu kemudian memasang Buy Limit pada harga yang sudah direncanakan. Setelah order berhasil ditempatkan, kamu tidak perlu terus membuka aplikasi.</p>
+    <p>Contoh:</p>
+    <ul>
+      <li>Harga Ask XAUUSD saat ini: 2650.00</li>
+      <li>Kamu ingin BUY jika harga turun ke: 2645.00</li>
+      <li>Kamu memasang Buy Limit di: 2645.00</li>
+    </ul>
 
-    <p>Jika harga Ask turun sampai ke harga pemicu atau melewatinya sesuai ketentuan eksekusi, Buy Limit dapat terpicu dan membuka posisi BUY.</p>
+    <p>Jika harga Ask mencapai level pemicu sesuai ketentuan broker, order dapat dieksekusi menjadi posisi BUY.</p>
 
-    <p>Jika harga tidak pernah mencapai area tersebut, order tetap menunggu sampai terpicu, dihapus, atau kedaluwarsa sesuai pengaturan masa berlaku.</p>
+    <h3>B. Sell Limit</h3>
 
-    <p><strong>Cara kerja Sell Limit:</strong></p>
+    <p>Sell Limit digunakan ketika kamu ingin menjual pada harga yang lebih tinggi daripada harga Bid saat ini.</p>
 
-    <p>Kamu melihat trend turun. Kamu menemukan area Resistance di atas harga sekarang. Harga masih berada di bawah area tersebut.</p>
+    <p>Contoh:</p>
+    <ul>
+      <li>Harga Bid XAUUSD saat ini: 2650.00</li>
+      <li>Kamu ingin SELL jika harga naik ke: 2655.00</li>
+      <li>Kamu memasang Sell Limit di: 2655.00</li>
+    </ul>
 
-    <p>Kamu memasang Sell Limit pada harga yang sudah direncanakan. Jika harga Bid naik sampai ke harga pemicu atau melewatinya sesuai ketentuan eksekusi, Sell Limit dapat terpicu dan membuka posisi SELL.</p>
+    <p>Jika harga Bid mencapai level pemicu sesuai ketentuan broker, order dapat dieksekusi menjadi posisi SELL.</p>
 
-    <p>Jika harga tidak sampai ke area tersebut, order tetap menunggu sampai terpicu, dihapus, atau kedaluwarsa.</p>
+    <h3>C. Buy Stop</h3>
 
-    <p>Perlu diingat, chart sering menampilkan harga Bid secara default. Sementara itu, BUY menggunakan harga Ask dan SELL menggunakan harga Bid. Karena ada spread, harga yang terlihat di chart belum tentu sama dengan harga pemicu order.</p>
+    <p>Buy Stop digunakan ketika kamu ingin membeli jika harga bergerak naik melewati level tertentu di atas harga Ask saat ini.</p>
 
-    <p>Intinya, Pending Order membantu menjalankan rencana entry tanpa harus selalu berada di depan chart. Tetapi, bukan berarti kamu boleh memasangnya lalu melupakan risiko dan kondisi market.</p>
+    <p>Contoh:</p>
+    <ul>
+      <li>Harga Ask XAUUSD saat ini: 2650.00</li>
+      <li>Kamu ingin BUY jika harga naik ke: 2655.00</li>
+      <li>Kamu memasang Buy Stop di: 2655.00</li>
+    </ul>
+
+    <p>Jika harga Ask mencapai level pemicu sesuai ketentuan broker, order dapat dieksekusi menjadi posisi BUY.</p>
+
+    <h3>D. Sell Stop</h3>
+
+    <p>Sell Stop digunakan ketika kamu ingin menjual jika harga bergerak turun melewati level tertentu di bawah harga Bid saat ini.</p>
+
+    <p>Contoh:</p>
+    <ul>
+      <li>Harga Bid XAUUSD saat ini: 2650.00</li>
+      <li>Kamu ingin SELL jika harga turun ke: 2645.00</li>
+      <li>Kamu memasang Sell Stop di: 2645.00</li>
+    </ul>
+
+    <p>Jika harga Bid mencapai level pemicu sesuai ketentuan broker, order dapat dieksekusi menjadi posisi SELL.</p>
+
+    <p><strong>Catatan penting:</strong> BUY umumnya dibuka pada harga Ask dan ditutup pada harga Bid. SELL umumnya dibuka pada harga Bid dan ditutup pada harga Ask. Karena itu, perhatikan Spread ketika menentukan level Pending Order.</p>
 
     <h2>4. PENJELASAN MENDALAM</h2>
 
-    <h3>Bagian A: Cara Pasang di HP</h3>
+    <h3>Bagian A: Cara Menentukan Jenis Pending Order</h3>
 
-    <p>Langkah memasang Pending Order di MT5 HP secara umum seperti ini:</p>
+    <p>Jangan memilih Pending Order hanya karena ingin menggunakan fitur tersebut. Tentukan jenis order berdasarkan rencana dan kondisi harga.</p>
+
+    <p><strong>Gunakan Buy Limit jika:</strong></p>
+    <ul>
+      <li>Harga sedang bergerak turun menuju area yang ingin kamu amati.</li>
+      <li>Kamu memiliki rencana BUY pada harga yang lebih rendah.</li>
+      <li>Area tersebut sesuai dengan aturan strategi yang sudah diuji.</li>
+    </ul>
+
+    <p><strong>Gunakan Sell Limit jika:</strong></p>
+    <ul>
+      <li>Harga sedang bergerak naik menuju area yang ingin kamu amati.</li>
+      <li>Kamu memiliki rencana SELL pada harga yang lebih tinggi.</li>
+      <li>Area tersebut sesuai dengan aturan strategi yang sudah diuji.</li>
+    </ul>
+
+    <p><strong>Gunakan Buy Stop jika:</strong></p>
+    <ul>
+      <li>Kamu ingin mengamati peluang BUY setelah harga menembus level tertentu ke atas.</li>
+      <li>Level tersebut sudah ditentukan berdasarkan strategi.</li>
+      <li>Kamu memahami risiko penembusan palsu dan kemungkinan slippage.</li>
+    </ul>
+
+    <p><strong>Gunakan Sell Stop jika:</strong></p>
+    <ul>
+      <li>Kamu ingin mengamati peluang SELL setelah harga menembus level tertentu ke bawah.</li>
+      <li>Level tersebut sudah ditentukan berdasarkan strategi.</li>
+      <li>Kamu memahami risiko penembusan palsu dan kemungkinan slippage.</li>
+    </ul>
+
+    <h3>Bagian B: Cara Memasang Pending Order di MT5</h3>
+
+    <p>Berikut langkah umum untuk memasang Pending Order melalui MT5. Nama menu dan tampilan dapat berbeda tergantung perangkat serta versi aplikasi.</p>
 
     <ol>
-      <li>Buka aplikasi MT5 dan pilih simbol XAUUSD dari daftar Quotes.</li>
-      <li>Pilih New Order.</li>
-      <li>Di bagian jenis order, ganti dari Market Execution menjadi Pending Order.</li>
-      <li>Pilih Buy Limit atau Sell Limit.</li>
-      <li>Isi harga entry yang sudah kamu rencanakan.</li>
-      <li>Isi Stop Loss (SL) dan Take Profit (TP) jika sudah dihitung.</li>
-      <li>Isi volume atau Lot sesuai perhitungan risiko. Jangan otomatis menganggap 0.01 lot aman untuk semua akun.</li>
-      <li>Periksa kembali simbol, jenis order, harga entry, volume, SL, TP, dan masa berlaku order.</li>
-      <li>Tekan Place untuk mengirim pesanan.</li>
+      <li>Buka aplikasi MT5.</li>
+      <li>Pilih simbol XAUUSD pada akun yang digunakan.</li>
+      <li>Buka menu New Order atau Order Baru.</li>
+      <li>Pada pilihan Type, pilih Pending Order.</li>
+      <li>Pilih jenis order: Buy Limit, Sell Limit, Buy Stop, atau Sell Stop.</li>
+      <li>Masukkan harga entry yang sudah direncanakan.</li>
+      <li>Masukkan volume atau lot sesuai perhitungan risiko.</li>
+      <li>Atur Stop Loss dan Take Profit jika sudah ditentukan dalam rencana.</li>
+      <li>Atur waktu kedaluwarsa jika fitur tersebut tersedia dan diperlukan.</li>
+      <li>Periksa kembali semua detail sebelum menekan Place atau tombol konfirmasi.</li>
     </ol>
 
-    <p>Setelah itu, buka bagian Trade dan periksa bagian Orders. Pastikan order muncul dengan status yang sesuai, misalnya Placed.</p>
+    <p>Perhatikan bahwa broker dapat menetapkan jarak minimum antara harga saat ini dengan level Pending Order. Broker juga dapat memiliki ketentuan volume minimum, perubahan order, dan waktu kedaluwarsa.</p>
 
-    <p>Jika order tidak muncul atau ditolak, periksa pesan dari broker. Bisa saja harga, jarak minimum, volume, atau parameter lain tidak memenuhi ketentuan akun.</p>
+    <p>Jangan memasang order jika kamu belum memahami nilai risiko yang mungkin terjadi ketika order aktif.</p>
 
-    <p>Nama menu dan tampilan dapat sedikit berbeda tergantung versi MT5 dan pengaturan broker.</p>
+    <h3>Bagian C: Pending Order Tetap Aktif Walaupun Aplikasi Ditutup</h3>
 
-    <h3>Bagian B: Kapan Pakai Buy Limit dan Kapan Pakai Sell Limit?</h3>
+    <p>Ini hal yang sangat penting untuk dipahami.</p>
 
-    <p>Untuk metode latihan Choky Pinky, kita menggunakan aturan sederhana berikut:</p>
+    <p>Setelah Pending Order berhasil dikirim dan tercatat di server broker, order tersebut umumnya tetap aktif walaupun aplikasi MT5 di HP atau komputer ditutup.</p>
 
-    <p><strong>Pakai Buy Limit:</strong></p>
+    <p>Artinya:</p>
     <ul>
-      <li>Trend utama sedang naik.</li>
-      <li>Harga berada di atas area Support yang sudah ditentukan.</li>
-      <li>Kamu menunggu harga turun ke area tersebut.</li>
-      <li>Ada alasan yang jelas mengapa area tersebut layak diperhatikan.</li>
+      <li>Order masih bisa terpicu ketika harga mencapai level yang ditentukan.</li>
+      <li>Posisi dapat terbuka meskipun kamu sedang tidak melihat chart.</li>
+      <li>Stop Loss dan Take Profit yang sudah terpasang dapat tetap dikelola oleh server broker sesuai ketentuannya.</li>
     </ul>
 
-    <p><strong>Pakai Sell Limit:</strong></p>
+    <p>Karena itu, jangan menganggap menutup aplikasi berarti membatalkan order atau menghentikan risiko.</p>
+
+    <p>Gunakan notifikasi, periksa status order secara berkala, dan pahami bagaimana cara membatalkan Pending Order jika rencana sudah tidak berlaku.</p>
+
+    <p>Jika kamu tidak bisa memantau atau mengelola posisi yang mungkin terbuka, pertimbangkan kembali apakah memasang order tersebut sesuai dengan kondisi dan kemampuanmu.</p>
+
+    <h3>Bagian D: Kapan Pending Order Harus Dibatalkan?</h3>
+
+    <p>Pending Order tidak harus dibiarkan aktif selamanya.</p>
+
+    <p>Order sebaiknya dievaluasi atau dibatalkan ketika:</p>
     <ul>
-      <li>Trend utama sedang turun.</li>
-      <li>Harga berada di bawah area Resistance yang sudah ditentukan.</li>
-      <li>Kamu menunggu harga naik ke area tersebut.</li>
-      <li>Ada alasan yang jelas mengapa area tersebut layak diperhatikan.</li>
+      <li>Struktur market berubah sehingga alasan entry sudah tidak berlaku.</li>
+      <li>Zona Support atau Resistance yang menjadi dasar analisis sudah ditembus dan tidak lagi sesuai dengan rencana.</li>
+      <li>Kondisi market berubah sehingga risiko tidak lagi sesuai dengan strategi.</li>
+      <li>Jadwal berita atau kondisi volatilitas membuat rencana awal tidak lagi layak dijalankan.</li>
+      <li>Waktu kedaluwarsa yang sudah ditentukan telah tercapai.</li>
     </ul>
 
-    <p>Aturan ini adalah metode latihan kita, bukan aturan universal. Dalam strategi lain, trader juga bisa menggunakan Limit Order untuk strategi yang berbeda.</p>
+    <p>Menurut metode latihan Choky Pinky, Pending Order yang belum terpicu dapat dievaluasi kembali pada akhir sesi trading. Salah satu aturan pribadi yang bisa digunakan adalah memeriksa dan membatalkan order yang tidak lagi relevan sebelum pukul 22.00 WIB.</p>
 
-    <p>Ingat, harga yang menyentuh Support atau Resistance tidak otomatis berarti harus entry. Tetap perhatikan struktur market, candle konfirmasi, dan rencana risiko.</p>
+    <p>Jam tersebut adalah contoh aturan pribadi, bukan batas waktu universal. Ingat juga bahwa waktu server broker belum tentu sama dengan WIB.</p>
 
-    <p>Untuk tahap latihan ini, Choky Pinky menggunakan aturan maksimal satu Pending Order dalam satu hari. Tujuannya agar pemula belajar fokus pada satu rencana yang paling jelas.</p>
+    <h3>Bagian E: Pending Order Tidak Selalu Lebih Baik daripada Market Order</h3>
 
-    <p>Jangan memasang Buy Limit dan Sell Limit sekaligus hanya karena takut kehilangan kesempatan. Dua order yang aktif bisa sama-sama terpicu dalam kondisi market tertentu dan menimbulkan risiko yang tidak kamu rencanakan.</p>
+    <p>Setiap jenis order memiliki kegunaan dan risikonya masing-masing.</p>
 
-    <h3>Bagian C: Cara Menghapus Pending Order</h3>
+    <p>Pending Order membantu menjalankan rencana pada level tertentu, tetapi harga bisa bergerak tanpa menyentuh level tersebut.</p>
 
-    <p>Pending Order yang sudah tidak sesuai dengan analisis sebaiknya dibatalkan.</p>
+    <p>Market Order memungkinkan transaksi dibuka berdasarkan harga yang tersedia saat itu, tetapi harga eksekusi dapat berbeda dari harga yang terlihat ketika tombol ditekan.</p>
 
-    <p>Untuk metode latihan ini, kita menggunakan aturan bahwa Pending Order tidak dibiarkan menginap tanpa evaluasi.</p>
-
-    <p><strong>Hapus order jika:</strong></p>
-
-    <ul>
-      <li>Sampai batas waktu yang sudah ditentukan, misalnya pukul 22.00 waktu Indonesia, order belum terpicu.</li>
-      <li>Struktur trend berubah sehingga alasan awal memasang order sudah tidak berlaku.</li>
-      <li>Area Support atau Resistance yang menjadi dasar analisis sudah ditembus dan tidak lagi sesuai dengan rencana.</li>
-      <li>Harga sudah bergerak jauh dan kondisi market berubah sehingga order tidak lagi relevan.</li>
-      <li>Ada kondisi pasar atau berita penting yang membuat risiko aktivasi order tidak lagi sesuai rencana.</li>
-    </ul>
-
-    <p>Contohnya, pagi kamu memasang Buy Limit karena trend masih naik. Siang hari struktur market berubah dan Support yang menjadi dasar analisis sudah ditembus dengan kuat. Kamu perlu mengevaluasi dan membatalkan order jika alasan awalnya sudah tidak berlaku.</p>
-
-    <p>Jangan mempertahankan order hanya karena kamu sudah terlanjur memasangnya.</p>
-
-    <p><strong>Cara menghapus di MT5 HP:</strong></p>
-    <ol>
-      <li>Buka tab Trade.</li>
-      <li>Cari Pending Order di bagian Orders.</li>
-      <li>Pilih atau tahan order tersebut untuk membuka menu.</li>
-      <li>Pilih Delete Order.</li>
-      <li>Periksa kembali apakah order sudah hilang dari daftar Orders.</li>
-    </ol>
-
-    <p>Di laptop atau komputer, buka bagian Trade, klik kanan Pending Order, lalu pilih Delete atau Delete Order.</p>
-
-    <p>MT5 juga menyediakan pengaturan Expiration. Kamu bisa memilih masa berlaku seperti Good Till Canceled (GTC), Today, atau tanggal dan waktu tertentu jika pilihan tersebut tersedia di akun broker.</p>
-
-    <p>GTC berarti order tetap aktif sampai dibatalkan atau ada ketentuan lain dari broker. Today berarti order berlaku sampai akhir hari perdagangan sesuai waktu server broker.</p>
-
-    <p>Jadi, jangan menganggap pukul 22.00 WIB selalu menjadi waktu kedaluwarsa otomatis. Waktu server broker bisa berbeda dengan waktu Indonesia.</p>
-
-    <h3>Bagian D: Tentang SL dan TP di Pending Order</h3>
-
-    <p>Di MT5, kamu bisa memasukkan Stop Loss dan Take Profit ketika membuat Pending Order.</p>
-
-    <p>Ketika Pending Order terpicu dan posisi terbuka, level SL dan TP yang sudah ditentukan akan diterapkan pada posisi tersebut, sesuai ketentuan eksekusi broker.</p>
-
-    <p>Namun, perlu dipahami bahwa SL dan TP bukan berarti posisi sudah terbuka sejak Pending Order dipasang. Selama order masih menunggu, belum ada posisi aktif dari order tersebut.</p>
-
-    <p>Dalam metode latihan Choky Pinky, kita menggunakan contoh perencanaan:</p>
-
-    <ul>
-      <li>SL: 50 pips.</li>
-      <li>TP1: 50 pips.</li>
-      <li>TP2: 100 pips.</li>
-      <li>TP3: 150 pips.</li>
-    </ul>
-
-    <p>Angka tersebut adalah contoh jarak pergerakan harga dalam metode latihan, bukan jumlah uang yang pasti akan hilang atau diperoleh.</p>
-
-    <p><strong>Penting:</strong> Jangan langsung menganggap 50 pips pada semua broker XAUUSD sama dengan jarak harga $5. Jumlah digit, ukuran pip, tick size, dan tick value dapat berbeda sesuai spesifikasi simbol dari broker.</p>
-
-    <p>Untuk mengetahui jarak dan nilai uang yang sebenarnya, buka Specification pada simbol XAUUSD di MT5. Periksa contract size, tick size, tick value, dan ketentuan volume.</p>
-
-    <p>Nilai uang dari SL atau TP juga dipengaruhi oleh volume, mata uang akun, spread, komisi, swap, dan kemungkinan slippage.</p>
-
-    <p>Kamu tidak bisa memasang tiga level TP sekaligus pada satu posisi biasa hanya dengan satu kolom TP. Untuk pemula, kamu bisa menggunakan TP1 sebagai target latihan. TP2 dan TP3 hanya menjadi skenario lanjutan jika strategi dan pengelolaan posisi memang sudah dipelajari.</p>
-
-    <p>Yang paling penting, setiap Pending Order harus memiliki rencana risiko sejak awal. Jangan memasang order tanpa tahu di mana analisis dianggap salah dan berapa potensi kerugiannya.</p>
+    <p>Jadi, jangan memilih jenis order hanya karena ingin terlihat lebih profesional. Pilih berdasarkan aturan strategi dan kondisi yang sedang terjadi.</p>
 
     <h2>5. CONTOH NYATA</h2>
 
-    <p><strong>Contoh 1 - Buy Limit yang Berjalan Sesuai Rencana:</strong></p>
+    <p>Semua angka berikut adalah <strong>SIMULASI UNTUK BELAJAR</strong>, bukan rekomendasi entry atau prediksi harga XAUUSD.</p>
 
-    <p>Trend naik. Kamu menemukan area Support di sekitar 2641. Harga sekarang berada di 2650.</p>
+    <p><strong>Contoh 1 - Buy Limit:</strong></p>
+    <p>Harga XAUUSD sedang berada di 2650.00. Kamu menemukan zona Support yang relevan di sekitar 2645.00.</p>
+    <p>Kamu membuat rencana BUY pada 2645.00 dan memasang Buy Limit di level tersebut.</p>
+    <p>Jika harga mencapai level pemicu dan order berhasil dieksekusi, posisi BUY akan terbuka sesuai ketentuan broker.</p>
 
-    <p>Kamu membuat rencana Buy Limit di sekitar area 2641. Setelah order berhasil dipasang, kamu melakukan aktivitas lain.</p>
+    <p><strong>Contoh 2 - Sell Limit:</strong></p>
+    <p>Harga XAUUSD sedang berada di 2640.00. Kamu menemukan zona Resistance yang relevan di sekitar 2645.00.</p>
+    <p>Kamu membuat rencana SELL pada 2645.00 dan memasang Sell Limit di level tersebut.</p>
+    <p>Jika harga mencapai level pemicu dan order berhasil dieksekusi, posisi SELL akan terbuka sesuai ketentuan broker.</p>
 
-    <p>Beberapa jam kemudian, harga turun ke area tersebut dan order terpicu. Posisi BUY terbuka. Setelah itu, harga bergerak naik dan mencapai TP.</p>
+    <p><strong>Contoh 3 - Buy Stop:</strong></p>
+    <p>Harga XAUUSD sedang berada di 2640.00. Kamu ingin mengamati kemungkinan BUY jika harga berhasil menembus level 2645.00.</p>
+    <p>Kamu memasang Buy Stop di 2645.00 sesuai aturan strategi.</p>
+    <p>Jika harga mencapai level pemicu, order dapat dieksekusi. Namun, penembusan tersebut bisa saja gagal dan harga kembali turun.</p>
 
-    <p>Ini contoh ketika harga bergerak sesuai skenario. Namun, hasil seperti ini tidak selalu terjadi dan bukan jaminan bahwa setiap Buy Limit akan menghasilkan profit.</p>
+    <p><strong>Contoh 4 - Sell Stop:</strong></p>
+    <p>Harga XAUUSD sedang berada di 2650.00. Kamu ingin mengamati kemungkinan SELL jika harga berhasil menembus level 2645.00 ke bawah.</p>
+    <p>Kamu memasang Sell Stop di 2645.00 sesuai aturan strategi.</p>
+    <p>Jika harga mencapai level pemicu, order dapat dieksekusi. Namun, harga tetap bisa berbalik naik setelah penembusan.</p>
 
-    <p><strong>Contoh 2 - Sell Limit yang Berjalan Sesuai Rencana:</strong></p>
-
-    <p>Trend turun. Kamu menemukan area Resistance di sekitar 2651. Harga sekarang berada di 2640.</p>
-
-    <p>Kamu membuat rencana Sell Limit di sekitar area 2651. Setelah order berhasil dipasang, kamu tidak perlu terus menunggu di depan chart.</p>
-
-    <p>Beberapa jam kemudian, harga naik ke area tersebut dan order terpicu. Posisi SELL terbuka. Setelah itu, harga bergerak turun dan mencapai TP.</p>
-
-    <p>Ini juga hanya contoh skenario yang berhasil, bukan hasil yang bisa dipastikan sebelumnya.</p>
-
-    <p><strong>Contoh 3 - Pending Order Tidak Terpicu:</strong></p>
-
-    <p>Trend naik. Support berada di sekitar 2641. Harga sekarang 2650.</p>
-
-    <p>Kamu memasang Buy Limit di 2641. Sepanjang hari, harga hanya bergerak di antara 2648 sampai 2652 dan tidak mencapai harga pemicu order.</p>
-
-    <p>Malam hari kamu mengevaluasi dan menghapus order karena sudah melewati batas waktu latihan.</p>
-
-    <p>Tidak ada posisi yang terbuka dari order tersebut, sehingga tidak ada untung atau rugi trading dari order itu. Ini adalah keputusan yang sesuai dengan rencana.</p>
-
-    <p><strong>Contoh 4 - Pending Order Terpicu tetapi Kena SL:</strong></p>
-
-    <p>Trend naik. Support berada di sekitar 2641. Kamu memasang Buy Limit di area tersebut dengan SL yang sudah ditentukan.</p>
-
-    <p>Harga turun dan order terpicu. Namun, harga terus turun hingga posisi terkena SL.</p>
-
-    <p>Ini adalah salah satu kemungkinan hasil trading. Jika risiko sudah dihitung dan kerugian masih berada dalam batas yang direncanakan, kamu bisa mengevaluasi hasilnya tanpa perlu membalas market dengan entry emosional.</p>
-
-    <p>Ingat, kerugian yang direncanakan tetap merupakan kerugian. Tujuan pengelolaan risiko adalah membatasi dampaknya, bukan membuat loss menjadi sesuatu yang pasti bisa dihindari.</p>
-
-    <p><strong>Contoh 5 - Menggeser Pending Order karena Tidak Sabar:</strong></p>
-
-    <p>Kamu memasang Buy Limit di 2641, tetapi harga tidak turun ke sana.</p>
-
-    <p>Kamu mulai tidak sabar, lalu menggeser Buy Limit ke 2648 agar lebih cepat terpicu.</p>
-
-    <p>Jika perubahan tersebut tidak didukung analisis baru, kamu hanya sedang mengejar harga. Akhirnya rencana awal berubah dan entry bisa terjadi di area yang tidak lagi sesuai dengan alasan awal.</p>
-
-    <p>Kalau harga tidak sampai ke area yang kamu rencanakan, biarkan order tidak terpicu. Jangan mengubah harga hanya karena tidak sabar.</p>
+    <p><strong>Contoh 5 - Pending Order Tidak Terpicu:</strong></p>
+    <p>Kamu memasang Buy Limit di 2645.00. Namun, harga hanya turun sampai 2646.00 lalu kembali naik.</p>
+    <p>Karena level pemicu tidak tercapai, order tidak terbuka. Tidak ada transaksi yang terjadi dari order tersebut.</p>
+    <p>Jangan mengejar harga dengan mengubah level entry secara spontan hanya karena takut kehilangan peluang.</p>
 
     <h2>6. PENERAPAN</h2>
 
-    <p>Praktik hari ini:</p>
+    <p>Sekarang waktunya latihan memasang Pending Order di akun Demo.</p>
 
-    <ol>
-      <li>Buka chart XAUUSD di timeframe H1.</li>
-      <li>Tentukan trend dan tandai area Support atau Resistance yang relevan.</li>
-      <li>Tunggu harga berada dalam posisi yang sesuai dengan rencana Buy Limit atau Sell Limit.</li>
-      <li>Hitung terlebih dahulu di buku: jenis order, harga entry, SL, TP, volume, dan potensi risiko uang.</li>
-      <li>Periksa spesifikasi simbol XAUUSD agar kamu tidak salah menghitung jarak harga dan nilai uang.</li>
-      <li>Latihan memasang satu Pending Order di akun Demo. Gunakan volume sesuai latihan dan pahami bahwa 0.01 lot bukan ukuran risiko yang otomatis aman.</li>
-      <li>Setelah dipasang, periksa apakah order berhasil ditempatkan. Kamu boleh menutup aplikasi karena order yang sudah diterima server broker dapat tetap aktif meskipun MT5 ditutup.</li>
-      <li>Periksa kembali beberapa waktu kemudian untuk memastikan status order dan kondisi market masih sesuai dengan rencana.</li>
-      <li>Jika sampai batas waktu latihan pukul 22.00 WIB belum terpicu, evaluasi lalu hapus order secara manual jika masih aktif.</li>
-    </ol>
+    <p><strong>1. Buka Akun Demo.</strong></p>
+    <p>Gunakan akun Demo agar kamu dapat mempelajari fitur tanpa mempertaruhkan uang sungguhan.</p>
 
-    <p>Tulis aturan latihan ini di buku dan tempel di dinding:</p>
+    <p><strong>2. Buka Chart XAUUSD.</strong></p>
+    <p>Amati struktur trend dan zona Support serta Resistance yang sudah dipelajari.</p>
 
-    <div class="material-highlight">
-      <p><strong>BUY LIMIT</strong> = TREND NAIK + AREA SUPPORT + HARGA MASIH DI ATAS.</p>
-      <p><strong>SELL LIMIT</strong> = TREND TURUN + AREA RESISTANCE + HARGA MASIH DI BAWAH.</p>
-      <p><strong>1 HARI = MAKSIMAL 1 PENDING ORDER</strong> dalam metode latihan ini.</p>
-      <p><strong>KALAU TIDAK TERPICU = EVALUASI DAN HAPUS</strong> sesuai batas waktu yang sudah ditentukan.</p>
-    </div>
+    <p><strong>3. Tentukan Rencana Entry.</strong></p>
+    <p>Tentukan apakah kondisi yang kamu amati lebih sesuai dengan Buy Limit, Sell Limit, Buy Stop, atau Sell Stop.</p>
 
-    <p>Tujuan latihan ini bukan mencari sebanyak mungkin entry. Tujuannya adalah belajar membuat rencana, menunggu harga, dan menerima ketika kesempatan tidak datang.</p>
+    <p><strong>4. Hitung Risiko Sebelum Memasang Order.</strong></p>
+    <p>Tentukan volume berdasarkan jarak Stop Loss, spesifikasi kontrak, tick value, mata uang akun, dan biaya transaksi. Jangan menganggap lot 0.01 otomatis memiliki risiko kecil.</p>
+
+    <p><strong>5. Pasang Pending Order.</strong></p>
+    <p>Masukkan harga entry, volume, Stop Loss, dan Take Profit sesuai rencana. Periksa semua detail sebelum mengonfirmasi.</p>
+
+    <p><strong>6. Periksa Status Order.</strong></p>
+    <p>Pastikan order muncul di bagian Trade atau tab yang menampilkan order aktif. Pelajari cara mengubah dan membatalkan order.</p>
+
+    <p><strong>7. Catat Hasil Latihan.</strong></p>
+    <ul>
+      <li>Jenis Pending Order yang digunakan.</li>
+      <li>Alasan memilih level entry.</li>
+      <li>Harga entry yang direncanakan.</li>
+      <li>Harga Stop Loss dan Take Profit.</li>
+      <li>Perkiraan risiko berdasarkan spesifikasi akun.</li>
+      <li>Apakah order terpicu, kedaluwarsa, atau dibatalkan.</li>
+    </ul>
+
+    <p>Latihan ini bertujuan agar kamu memahami cara kerja Pending Order, bukan mengejar jumlah transaksi.</p>
 
     <h2>7. KESALAHAN UMUM</h2>
 
-    <p><strong>1. Salah memilih jenis Pending Order.</strong></p>
-    <p>Buy Limit digunakan untuk menunggu harga lebih rendah dari harga Ask saat ini. Sell Limit digunakan untuk menunggu harga lebih tinggi dari harga Bid saat ini. Jangan tertukar dengan Buy Stop dan Sell Stop.</p>
+    <p><strong>1. Memasang Pending Order Tanpa Analisis.</strong></p>
+    <p>Jangan memasang order hanya karena ingin memiliki posisi. Tentukan area dan alasan entry terlebih dahulu.</p>
 
-    <p><strong>2. Memasang Buy Limit atau Sell Limit tanpa memahami trend dan lokasi.</strong></p>
-    <p>Jangan hanya memasang Buy Limit karena harga berada di bawah atau Sell Limit karena harga berada di atas. Perhatikan struktur market dan area yang menjadi dasar analisis.</p>
+    <p><strong>2. Menganggap Pending Order Pasti Dieksekusi di Harga yang Sama.</strong></p>
+    <p>Dalam kondisi tertentu, gap harga, volatilitas, dan aturan eksekusi broker dapat menyebabkan harga eksekusi berbeda dari level pemicu.</p>
 
-    <p><strong>3. Memasang terlalu banyak Pending Order.</strong></p>
-    <p>Untuk tahap latihan ini, cukup fokus pada satu order yang paling jelas. Terlalu banyak order bisa membuat risiko total sulit dipantau.</p>
+    <p><strong>3. Lupa Membatalkan Order yang Tidak Relevan.</strong></p>
+    <p>Order yang masih aktif dapat terpicu walaupun alasan analisis awal sudah tidak berlaku. Periksa order dan batalkan jika rencana sudah berubah.</p>
 
-    <p><strong>4. Tidak menghapus Pending Order yang sudah tidak relevan.</strong></p>
-    <p>Membiarkan order aktif berhari-hari tanpa evaluasi bisa membuat order terpicu ketika alasan awal memasangnya sudah tidak berlaku.</p>
+    <p><strong>4. Menganggap Menutup Aplikasi Berarti Order Berhenti.</strong></p>
+    <p>Pending Order yang sudah tercatat di server broker umumnya tetap aktif walaupun aplikasi ditutup. Menutup aplikasi bukan cara membatalkan order.</p>
 
-    <p><strong>5. Menggeser Pending Order karena tidak sabar.</strong></p>
-    <p>Menggeser order semakin dekat ke harga sekarang tanpa alasan analisis yang baru berarti mengejar harga, bukan mengikuti rencana.</p>
+    <p><strong>5. Tidak Memasang Stop Loss Tanpa Rencana Risiko.</strong></p>
+    <p>Jika strategi membutuhkan batas kerugian melalui Stop Loss, tentukan sebelum memasang order. Ingat, Stop Loss tidak menjamin harga eksekusi persis pada level yang ditentukan.</p>
 
-    <p><strong>6. Memasang Pending Order tanpa SL dan rencana risiko.</strong></p>
-    <p>Jangan beralasan akan memasang SL nanti setelah order terpicu. Tentukan batas risiko sebelum mengirim order.</p>
+    <p><strong>6. Mengubah Level Entry karena Tidak Sabar.</strong></p>
+    <p>Jangan terus menggeser Pending Order hanya karena harga belum menyentuh level yang direncanakan. Perubahan harus berdasarkan alasan analisis, bukan emosi.</p>
 
-    <p><strong>7. Menganggap aplikasi harus terus terbuka.</strong></p>
-    <p>Pending Order yang sudah berhasil diterima server broker umumnya tetap aktif meskipun aplikasi ditutup. Namun, pastikan order benar-benar sudah ditempatkan dan bukan masih dalam proses atau ditolak.</p>
+    <p><strong>7. Menganggap Satu Pending Order Bisa Memiliki Banyak Target Secara Otomatis.</strong></p>
+    <p>Pada posisi standar, satu posisi biasanya memiliki satu level Take Profit yang berlaku untuk volume posisi tersebut. Jika ingin membagi target, diperlukan pengaturan posisi atau beberapa order sesuai fitur dan ketentuan broker.</p>
 
-    <p><strong>8. Menganggap harga yang terlihat pasti sama dengan harga pemicu.</strong></p>
-    <p>BUY menggunakan harga Ask dan SELL menggunakan harga Bid. Spread dapat membuat harga pemicu berbeda dari angka yang terlihat pada chart.</p>
+    <p><strong>8. Mengabaikan Spread dan Perbedaan Bid-Ask.</strong></p>
+    <p>Harga pemicu BUY dan SELL dapat menggunakan sisi harga yang berbeda. Pahami perbedaan Bid dan Ask sebelum memasang level Pending Order.</p>
 
     <h2>8. TIPS CHOKY PINKY</h2>
 
-    <p><strong>Prinsip 1: Rencanakan Dulu, Baru Biarkan Rencana yang Bekerja.</strong></p>
+    <p><strong>Prinsip 1: Rencanakan Sebelum Memasang.</strong></p>
+    <p>Jangan memasang Pending Order hanya karena chart sedang bergerak cepat. Tentukan alasan, level, dan risiko terlebih dahulu.</p>
 
-    <p>Pending Order adalah bagian dari rencana trading. Tentukan alasan entry, batas risiko, dan kondisi pembatalannya terlebih dahulu. Jangan mengubah rencana di tengah jalan hanya karena emosi.</p>
+    <p><strong>Prinsip 2: Satu Rencana Lebih Baik daripada Banyak Order Tanpa Alasan.</strong></p>
+    <p>Untuk latihan awal, kamu bisa membatasi diri pada satu rencana Pending Order yang benar-benar dipahami. Ini adalah aturan latihan pribadi, bukan batas universal.</p>
 
-    <p><strong>Prinsip 2: Pending Order Bisa Membantu Mengatur Waktu.</strong></p>
+    <p><strong>Prinsip 3: Periksa Order yang Masih Aktif.</strong></p>
+    <p>Jangan lupa bahwa order dapat terpicu ketika kamu sedang tidak membuka aplikasi. Gunakan notifikasi dan periksa statusnya sesuai rencana.</p>
 
-    <p>Waktumu juga penting. Kamu tidak harus menatap chart berjam-jam. Gunakan Pending Order untuk membantu menjalankan rencana yang sudah dibuat, lalu tetap lakukan pemeriksaan sesuai jadwal dan kondisi market.</p>
+    <p><strong>Prinsip 4: Tidak Terpicu Bukan Berarti Gagal.</strong></p>
+    <p>Jika harga tidak mencapai level entry, tidak ada transaksi dari order tersebut. Jangan mengejar harga hanya karena peluang yang direncanakan tidak terjadi.</p>
 
-    <p><strong>Prinsip 3: Tidak Terpicu Bukan Berarti Gagal.</strong></p>
-
-    <p>Kalau harga tidak sampai ke area yang kamu tentukan, berarti tidak ada entry dari order tersebut. Kamu tidak perlu mengejar harga hanya karena ingin memiliki posisi.</p>
-
-    <p><strong>Prinsip 4: Order Bisa Aktif, Tetapi Analisis Tetap Harus Dievaluasi.</strong></p>
-
-    <p>Pending Order tidak memahami apakah trend sudah berubah atau berita penting sedang berlangsung. Kamu tetap bertanggung jawab memastikan order masih sesuai dengan rencana.</p>
+    <p><strong>Prinsip 5: Pahami Risiko Sebelum Meninggalkan Chart.</strong></p>
+    <p>Jika order terpicu saat kamu tidak memantau market, posisi tetap memiliki risiko. Pastikan kamu memahami rencana pengelolaan posisi dan memiliki cara untuk memantau kondisi penting.</p>
 
     <h2>9. RANGKUMAN</h2>
 
     <ul>
-      <li>Pending Order adalah perintah untuk membuka posisi ketika harga memenuhi kondisi yang sudah ditentukan.</li>
-      <li>Buy Limit digunakan untuk menunggu harga lebih rendah dari harga Ask saat ini.</li>
-      <li>Sell Limit digunakan untuk menunggu harga lebih tinggi dari harga Bid saat ini.</li>
-      <li>MT5 juga memiliki Buy Stop dan Sell Stop, tetapi kita fokus mempelajari Buy Limit dan Sell Limit terlebih dahulu.</li>
-      <li>Pending Order yang sudah berhasil ditempatkan dapat tetap aktif meskipun aplikasi MT5 ditutup.</li>
-      <li>Cara memasang: New Order, pilih Pending Order, tentukan jenis order, harga, SL, TP, volume, dan masa berlaku, lalu Place.</li>
-      <li>Satu hari satu Pending Order adalah aturan latihan Choky Pinky, bukan aturan wajib untuk semua trader.</li>
-      <li>Order yang belum terpicu perlu dievaluasi dan dibatalkan jika sudah tidak sesuai dengan rencana.</li>
-      <li>Perhatikan harga Bid dan Ask, spesifikasi simbol, serta aturan broker.</li>
-      <li>Selalu hitung potensi risiko sebelum memasang Pending Order.</li>
+      <li>Pending Order adalah perintah transaksi yang menunggu kondisi harga tertentu.</li>
+      <li>Buy Limit dipasang di bawah harga Ask saat ini.</li>
+      <li>Sell Limit dipasang di atas harga Bid saat ini.</li>
+      <li>Buy Stop dipasang di atas harga Ask saat ini.</li>
+      <li>Sell Stop dipasang di bawah harga Bid saat ini.</li>
+      <li>Pending Order membantu menjalankan rencana, tetapi tidak menjamin harga eksekusi tepat sesuai level.</li>
+      <li>Order yang sudah tercatat di server broker umumnya tetap aktif meskipun aplikasi ditutup.</li>
+      <li>Periksa dan batalkan order jika alasan analisis sudah tidak berlaku.</li>
+      <li>Perhatikan Spread, Bid-Ask, volatilitas, dan aturan broker.</li>
+      <li>Hitung risiko sebelum memasang order dan jangan menganggap lot 0.01 otomatis aman.</li>
+      <li>Jika order tidak terpicu, jangan mengejar harga secara spontan.</li>
     </ul>
 
-    <p><strong>Ingat:</strong> Pending Order bukan alat untuk memastikan profit. Pending Order adalah alat untuk menjalankan rencana entry dengan lebih teratur. Yang paling penting bukan seberapa sering order terpicu, tetapi seberapa baik kamu merencanakan dan mengelola risikonya.</p>
+    <p><strong>Pesan Choky Pinky:</strong></p>
+    <p>Pending Order bukan alat untuk mencari entry sebanyak-banyaknya. Gunakan fitur ini untuk menjalankan rencana yang sudah dibuat. Ingat, tidak semua area harus dipasang order dan tidak semua peluang harus diambil. Menunggu juga merupakan bagian dari trading.</p>
   `
 },
-    
-{
+    {
   title: "Manajemen Risiko, Cara Hitung Lot, dan Aturan 1 Entry 1 Hari",
   content: `
     <h2>1. PENGERTIAN</h2>
 
-    <p>Di Materi 1 sampai 4, kamu sudah belajar cara melihat lantai, atap, arah, tanda, dan cara memesan entry. Di Materi 5 ini, kamu belajar cara menjaga modalmu supaya tidak habis.</p>
+    <p>Dalam trading, ada satu hal yang jauh lebih penting daripada sekadar mencari profit, yaitu bagaimana cara mengelola risiko.</p>
 
-    <p>Manajemen Risiko itu seperti sabuk pengaman di mobil. Sabuk pengaman tidak membuatmu sampai lebih cepat. Tapi sabuk pengaman membantu mengurangi risiko cedera kalau terjadi kecelakaan. Manajemen Risiko juga begitu. Tidak membuatmu profit lebih cepat, tetapi membantu membatasi kerugian ketika kamu terkena SL.</p>
+    <p>Banyak trader pemula terlalu fokus mencari entry yang bagus. Mereka ingin tahu kapan harus BUY, kapan harus SELL, dan berapa besar target profit yang bisa didapatkan.</p>
 
-    <p>Ada tiga kata yang harus kamu hafal.</p>
+    <p>Padahal, sebelum memikirkan keuntungan, kamu harus memahami berapa besar kerugian yang mungkin terjadi jika analisis ternyata salah.</p>
 
-    <p><strong>Risiko:</strong> Berapa banyak uang yang bersedia kamu tanggung jika posisi terkena SL. Di wadah belajar ini, kita menggunakan contoh risiko maksimal sebesar 5 Dolar per entry. Namun, angka ini adalah aturan latihan, bukan ukuran risiko yang pasti aman untuk semua modal.</p>
+    <p>Inilah yang disebut <strong>Risk Management</strong> atau Manajemen Risiko.</p>
 
-    <p><strong>Lot:</strong> Ukuran posisi yang kamu gunakan. Semakin besar Lot, semakin besar potensi profit dan semakin besar pula potensi loss untuk pergerakan harga yang sama. Untuk pemula di Level 2, kita berlatih menggunakan Lot 0.01 terlebih dahulu.</p>
+    <p>Manajemen Risiko adalah cara mengatur modal, ukuran posisi, batas kerugian, dan eksposur transaksi agar risiko trading tetap berada dalam batas yang sudah direncanakan.</p>
 
-    <p><strong>Compound:</strong> Profit yang tidak ditarik, tetapi dibiarkan menambah saldo akun untuk aktivitas trading berikutnya. Compound dapat membantu pertumbuhan modal jika hasil trading bersih positif. Namun, jika mengalami kerugian, modal juga bisa berkurang.</p>
+    <p>Dalam trading XAUUSD, Manajemen Risiko sangat penting karena harga emas dapat bergerak cepat. Perubahan harga yang terlihat kecil sekalipun dapat menghasilkan keuntungan atau kerugian yang berbeda tergantung ukuran posisi dan spesifikasi kontrak.</p>
 
-    <p>Menurut Choky Pinky, trader yang bertahan lama bukan hanya trader yang pintar membaca chart, tetapi juga trader yang disiplin menjaga risiko. Membaca chart bisa terus dipelajari, sedangkan disiplin menjaga risiko membutuhkan latihan dan evaluasi secara berkelanjutan.</p>
+    <p>Menurut Choky Pinky, jangan hanya belajar bagaimana cara mendapatkan profit. Belajarlah juga bagaimana cara menjaga modal ketika market tidak berjalan sesuai harapan.</p>
 
     <h2>2. FUNGSI</h2>
 
-    <p>Kenapa Manajemen Risiko itu penting?</p>
+    <p>Kenapa Manajemen Risiko wajib dipelajari?</p>
 
-    <p><strong>Pertama, supaya satu SL tidak menghabiskan modalmu.</strong></p>
-    <p>Banyak pemula mengalami kerugian besar karena menggunakan Lot terlalu besar atau tidak memiliki batas kerugian yang jelas. Contohnya, modal 100 Dolar dengan risiko 50 Dolar dalam satu entry berarti kamu mempertaruhkan setengah modal hanya dalam satu posisi.</p>
+    <p><strong>1. Membatasi Kerugian yang Direncanakan</strong></p>
+    <p>Dengan menentukan batas risiko sebelum entry, kamu bisa mengetahui perkiraan kerugian yang bersedia kamu tanggung jika Stop Loss tercapai.</p>
 
-    <p>Dengan menentukan risiko sebelum entry dan memasang SL, kamu bisa memperkirakan kerugian yang mungkin terjadi. Namun, ingat bahwa SL tidak selalu menjamin posisi ditutup tepat di harga yang ditentukan. Slippage dan kondisi market dapat membuat hasil aktual berbeda.</p>
+    <p><strong>2. Membantu Menentukan Ukuran Lot</strong></p>
+    <p>Ukuran lot tidak boleh dipilih hanya berdasarkan besar modal. Lot harus disesuaikan dengan jarak Stop Loss, nilai tick, spesifikasi kontrak, mata uang akun, dan biaya transaksi.</p>
 
-    <p><strong>Kedua, supaya kamu tidak balas dendam setelah loss.</strong></p>
-    <p>Banyak pemula setelah kena SL langsung entry lagi dengan Lot lebih besar untuk mengembalikan kerugian. Ini disebut revenge trading atau trading balas dendam.</p>
+    <p><strong>3. Menghindari Penggunaan Modal Secara Berlebihan</strong></p>
+    <p>Tanpa perhitungan risiko, trader bisa membuka posisi terlalu besar sehingga pergerakan harga yang kecil saja dapat menghasilkan kerugian yang besar.</p>
 
-    <p>Dengan aturan 1 entry 1 hari, kamu melatih diri untuk berhenti setelah posisi selesai. Kalau sudah kena SL, evaluasi dan lanjutkan latihan pada hari berikutnya.</p>
+    <p><strong>4. Membantu Menjaga Konsistensi</strong></p>
+    <p>Dengan aturan risiko yang jelas, kamu tidak perlu mengubah ukuran posisi hanya karena sedang menang atau sedang mengalami kerugian.</p>
 
-    <p><strong>Ketiga, supaya compound bisa berjalan dengan terukur.</strong></p>
-    <p>Compound membutuhkan pengelolaan modal dan hasil trading yang konsisten. Jika modal habis karena risiko terlalu besar, proses tersebut tidak bisa dilanjutkan. Karena itu, menjaga modal dan mengevaluasi hasil lebih penting daripada mengejar profit besar dalam waktu singkat.</p>
+    <p><strong>5. Membantu Menghadapi Rangkaian Kerugian</strong></p>
+    <p>Kerugian beruntun bisa terjadi dalam trading. Manajemen Risiko membantu mengendalikan dampaknya, walaupun tidak dapat menghilangkan risiko kehilangan modal.</p>
 
     <h2>3. CARA KERJA</h2>
 
-    <p>Cara kerja Manajemen Risiko di wadah belajar ini seperti berikut.</p>
+    <h3>A. Tentukan Batas Risiko Sebelum Entry</h3>
 
-    <ol>
-      <li>Kamu tentukan modal akun. Contohnya 100 Dolar.</li>
-      <li>Kamu tentukan batas risiko per entry. Contohnya 5 Dolar atau 5% dari modal 100 Dolar.</li>
-      <li>Kamu berlatih menggunakan Lot 0.01. Namun, Lot 0.01 tidak otomatis menghasilkan risiko 5 Dolar. Kamu tetap harus menghitung berdasarkan spesifikasi kontrak XAUUSD dan jarak SL.</li>
-      <li>Kamu menentukan SL sebelum entry agar batas kerugian sudah direncanakan.</li>
-      <li>Kamu melakukan maksimal satu entry sesuai aturan latihan harian.</li>
-      <li>Kalau posisi mencapai TP, kamu mencatat hasilnya. Kalau terkena SL, kamu mencatat kerugiannya. Kalau pending order tidak terpicu, tidak ada hasil profit atau loss dari posisi tersebut.</li>
-      <li>Setelah aktivitas hari itu selesai, kamu berhenti dan melakukan evaluasi.</li>
-    </ol>
+    <p>Sebelum membuka posisi, tentukan terlebih dahulu berapa besar kerugian yang sanggup kamu terima jika transaksi mengalami kerugian.</p>
 
-    <p>Sederhana bukan berarti asal-asalan. Justru sebelum entry, kamu harus tahu berapa risiko yang sedang kamu ambil.</p>
+    <p>Sebagai contoh, seorang trader memiliki saldo akun sebesar USD 100.</p>
+
+    <p>Jika ia menggunakan batas risiko ilustratif sebesar 1%, maka perhitungannya:</p>
+
+    <p><strong>USD 100 × 1% = USD 1</strong></p>
+
+    <p>Artinya, ia merencanakan risiko sekitar USD 1 untuk transaksi tersebut, sebelum memperhitungkan kemungkinan biaya tambahan atau slippage.</p>
+
+    <p>Persentase 1% di atas hanya contoh perhitungan edukasi, bukan rekomendasi yang wajib digunakan semua trader.</p>
+
+    <p>Setiap orang memiliki kondisi modal, toleransi risiko, pengalaman, dan kebutuhan yang berbeda. Bahkan risiko 1% pun tetap bisa menghasilkan rangkaian kerugian yang berarti.</p>
+
+    <h3>B. Pahami Hubungan Lot, Stop Loss, dan Risiko</h3>
+
+    <p>Ukuran lot menentukan besar kecilnya eksposur posisi. Semakin besar volume transaksi, semakin besar pula dampak perubahan harga terhadap keuntungan atau kerugian.</p>
+
+    <p>Jarak Stop Loss juga memengaruhi ukuran lot yang dapat digunakan jika kamu ingin mempertahankan batas risiko tertentu.</p>
+
+    <p>Contohnya:</p>
+    <ul>
+      <li>Modal akun: USD 100.</li>
+      <li>Batas risiko ilustratif: USD 1.</li>
+      <li>Jarak Stop Loss: ditentukan berdasarkan analisis.</li>
+      <li>Ukuran lot: dihitung berdasarkan spesifikasi kontrak dan nilai pergerakan harga.</li>
+    </ul>
+
+    <p>Jika jarak Stop Loss semakin jauh, ukuran lot biasanya perlu diperkecil agar risiko uang tetap berada dalam batas yang direncanakan.</p>
+
+    <p>Jika jarak Stop Loss semakin dekat, ukuran lot secara perhitungan bisa lebih besar. Namun, Stop Loss yang terlalu dekat dapat lebih mudah tersentuh oleh pergerakan harga normal.</p>
+
+    <p>Jangan mengubah jarak Stop Loss hanya agar bisa menggunakan lot yang lebih besar. Tentukan Stop Loss berdasarkan alasan analisis, kemudian hitung lot yang sesuai.</p>
+
+    <h3>C. Cara Menghitung Risiko dengan Benar</h3>
+
+    <p>Untuk menghitung risiko XAUUSD, kamu harus mengetahui beberapa hal:</p>
+
+    <ul>
+      <li>Saldo atau Equity akun.</li>
+      <li>Persentase atau jumlah uang yang direncanakan untuk risiko.</li>
+      <li>Harga entry dan Stop Loss.</li>
+      <li>Contract Size simbol XAUUSD.</li>
+      <li>Tick Size dan Tick Value.</li>
+      <li>Ukuran volume atau lot.</li>
+      <li>Mata uang akun dan biaya transaksi.</li>
+    </ul>
+
+    <p>Rumus dasar untuk menentukan jumlah uang yang direncanakan sebagai risiko:</p>
+
+    <p><strong>Risiko Uang = Equity × Persentase Risiko</strong></p>
+
+    <p>Setelah itu, ukuran lot dihitung menggunakan nilai pergerakan harga sesuai spesifikasi kontrak dan Stop Loss yang digunakan.</p>
+
+    <p>Jangan menggunakan rumus sederhana yang menganggap semua akun XAUUSD memiliki nilai USD yang sama untuk setiap perubahan harga. Contract Size dan Tick Value dapat berbeda antara broker maupun jenis akun.</p>
+
+    <p>Untuk memeriksa spesifikasi, buka MT5, pilih simbol XAUUSD, lalu cari menu Specification atau Spesifikasi Simbol.</p>
+
+    <p>Perhatikan bahwa biaya Spread, Commission, Swap, konversi mata uang, dan Slippage dapat membuat hasil aktual berbeda dari perhitungan awal.</p>
+
+    <h3>D. Aturan 1 Entry 1 Hari</h3>
+
+    <p>Dalam metode latihan Choky Pinky, salah satu aturan yang digunakan adalah <strong>1 Entry 1 Hari</strong>.</p>
+
+    <p>Artinya, untuk latihan awal, kamu membatasi diri hanya mengambil satu transaksi dalam satu hari.</p>
+
+    <p>Tujuannya bukan karena satu entry pasti lebih menguntungkan daripada banyak entry. Tujuannya adalah melatih kesabaran, mengurangi kebiasaan overtrading, dan membiasakan diri memilih peluang dengan lebih selektif.</p>
+
+    <p>Aturan satu entry per hari adalah aturan latihan pribadi Choky Pinky, bukan standar wajib bagi semua trader.</p>
+
+    <p>Jika transaksi sudah selesai, jangan langsung mencari entry berikutnya hanya karena masih ingin mendapatkan profit atau ingin mengembalikan kerugian.</p>
+
+    <h3>E. Memahami Kerugian Beruntun</h3>
+
+    <p>Dalam trading, kerugian beruntun atau Losing Streak bisa terjadi walaupun kamu sudah mengikuti strategi.</p>
+
+    <p>Contohnya, jika kamu memiliki lima transaksi yang semuanya mengalami kerugian, dampaknya akan berbeda tergantung persentase risiko setiap transaksi.</p>
+
+    <p>Jika risiko dihitung dari saldo terbaru dan setiap transaksi mengalami kerugian sebesar 5%, maka setelah lima kerugian berturut-turut, saldo tersisa sekitar 77,4% dari saldo awal, sebelum biaya tambahan dan kemungkinan Slippage.</p>
+
+    <p>Setelah sepuluh kerugian berturut-turut dengan perhitungan yang sama, saldo tersisa sekitar 59,9% dari saldo awal.</p>
+
+    <p>Ini menunjukkan bahwa persentase risiko yang terlihat kecil sekalipun dapat memberikan dampak besar jika kerugian terjadi berulang kali.</p>
+
+    <p>Risiko 5% per transaksi tergolong agresif bagi banyak trader ritel dan tidak tepat disebut sebagai batas aman universal.</p>
 
     <h2>4. PENJELASAN MENDALAM</h2>
 
-    <h3>Bagian A: Cara Hitung Lot yang Benar</h3>
+    <h3>Bagian A: Jangan Menentukan Lot Hanya dari Modal</h3>
 
-    <p>Di wadah belajar ini, kita memakai aturan latihan yang sederhana.</p>
+    <p>Salah satu kesalahan paling umum adalah menentukan lot hanya berdasarkan besar saldo akun.</p>
 
-    <p>Selama masih di Level 2, kamu berlatih menggunakan Lot 0.01 terlebih dahulu. Jangan menaikkan Lot hanya karena merasa sudah bisa membaca chart atau baru mendapatkan profit.</p>
-
-    <p>Tujuan latihan ini bukan mengejar profit besar, tetapi membangun kebiasaan menghitung risiko dan menjalankan aturan.</p>
-
-    <p><strong>Perhatikan hal penting berikut:</strong></p>
-    <p>Lot 0.01 dengan SL 50 pips tidak selalu berarti risiko 5 Dolar. Nilai uang yang bergerak bergantung pada contract size, tick size, tick value, mata uang akun, serta biaya transaksi dari broker.</p>
-
-    <p>Contoh perhitungan berikut hanya ilustrasi dengan asumsi nilai kerugian 1 Lot untuk jarak SL tersebut sudah diketahui.</p>
+    <p>Contohnya, seseorang membuat aturan seperti berikut:</p>
 
     <ul>
-      <li>Jika 0.01 Lot memiliki perkiraan kerugian 5 Dolar, maka 1 SL diperkirakan rugi 5 Dolar.</li>
-      <li>Jika 0.02 Lot memiliki perkiraan kerugian 10 Dolar, maka 1 SL diperkirakan rugi 10 Dolar.</li>
-      <li>Jika 0.05 Lot memiliki perkiraan kerugian 25 Dolar, maka 1 SL diperkirakan rugi 25 Dolar.</li>
-      <li>Jika 0.10 Lot memiliki perkiraan kerugian 50 Dolar, maka 1 SL diperkirakan rugi 50 Dolar.</li>
+      <li>Modal USD 100 menggunakan 0.01 lot.</li>
+      <li>Modal USD 200 menggunakan 0.02 lot.</li>
+      <li>Modal USD 300 menggunakan 0.03 lot.</li>
     </ul>
 
-    <p>Angka di atas bukan patokan universal. Nilai tersebut hanya berlaku jika spesifikasi kontrak dan asumsi perhitungannya sesuai dengan akun yang digunakan.</p>
+    <p>Aturan seperti ini belum tentu benar atau aman.</p>
 
-    <p>Untuk mengetahui nilai yang benar, buka MT5 dan periksa <strong>Specification</strong> pada simbol XAUUSD. Perhatikan contract size, tick size, tick value, volume minimum, dan biaya transaksi.</p>
+    <p>Kenapa?</p>
 
-    <p>Rumus dasarnya:</p>
-    <p><strong>Risiko uang = Saldo akun × Persentase risiko</strong></p>
-    <p><strong>Ukuran posisi = Batas risiko uang ÷ Perkiraan kerugian untuk 1 Lot</strong></p>
+    <p>Karena risiko transaksi tidak hanya ditentukan oleh saldo dan ukuran lot. Jarak Stop Loss, Contract Size, Tick Value, mata uang akun, serta biaya transaksi juga memengaruhi nilai kerugian.</p>
 
-    <p>Perhitungan juga harus mempertimbangkan spread, komisi, swap jika berlaku, serta kemungkinan slippage.</p>
+    <p>Lot 0.01 pada satu jenis akun belum tentu memiliki risiko yang sama dengan lot 0.01 pada jenis akun lain.</p>
 
-    <p>Contohnya, modal 100 Dolar dengan risiko 5% berarti batas risiko yang direncanakan adalah 5 Dolar. Risiko 5% tergolong cukup tinggi untuk satu entry. Jangan menganggapnya sebagai risiko kecil atau aman hanya karena nominalnya terlihat sedikit.</p>
+    <p>Karena itu, jangan menganggap 0.01 lot otomatis aman untuk semua modal dan semua broker.</p>
 
-    <h3>Bagian B: Aturan 1 Entry 1 Hari</h3>
+    <h3>Bagian B: Memahami Perbedaan Jarak Harga dan Nilai Uang</h3>
 
-    <p>Ini adalah aturan latihan di wadah belajar Choky Pinky. Baca pelan-pelan dan hafalkan.</p>
+    <p>Ini sangat penting khususnya untuk trading XAUUSD.</p>
 
-    <p><strong>Aturan 1: Satu hari, satu entry.</strong></p>
-    <p>Kalau pending order sudah terpicu dan menjadi posisi, kamu tidak boleh membuka entry baru lagi pada hari yang sama. Kalau pending order belum terpicu, kamu juga tidak boleh sembarangan memasang pending order tambahan.</p>
+    <p>Misalnya:</p>
+    <ul>
+      <li>Entry BUY: 2641.00</li>
+      <li>Stop Loss: 2636.00</li>
+    </ul>
 
-    <p><strong>Aturan 2: Pengecualian kecil.</strong></p>
-    <p>Kalau pending order pertama tidak terpicu dan harga belum mencapai level yang direncanakan, kamu boleh menghapusnya dan memasang satu pending order pengganti, tetapi hanya jika masih sebelum jam 6 sore. Jika sudah jam 6 sore, jangan memasang order baru. Berhenti dan lanjutkan besok.</p>
+    <p>Jarak harga antara Entry dan Stop Loss adalah 5.00.</p>
 
-    <p>Aturan waktu ini merupakan aturan latihan pribadi, bukan ketentuan market atau broker.</p>
+    <p>Namun, angka 5.00 tersebut bukan otomatis berarti kerugian USD 5.</p>
 
-    <p><strong>Aturan 3: Kalau kena TP, berhenti.</strong></p>
-    <p>Kalau posisi sudah mencapai target yang direncanakan, kamu berhenti. Kamu tidak boleh entry lagi pada hari yang sama meskipun melihat peluang lain. Peluang besok masih ada.</p>
+    <p>Nilai uang yang hilang bergantung pada ukuran posisi, Contract Size, Tick Value, mata uang akun, serta biaya transaksi.</p>
 
-    <p><strong>Aturan 4: Kalau kena SL, berhenti.</strong></p>
-    <p>Kalau posisi sudah terkena SL, kamu berhenti. Jangan membuka posisi baru untuk mengembalikan kerugian. Terima hasilnya, catat, dan evaluasi.</p>
+    <p>Karena itu, selalu periksa spesifikasi simbol XAUUSD pada akun yang benar-benar digunakan.</p>
 
-    <p><strong>Aturan 5: Kalau tidak terpicu, berhenti.</strong></p>
-    <p>Kalau pending order tidak terpicu sampai batas waktu yang sudah ditentukan, hapus order tersebut dan lanjutkan besok. Tidak terpicu bukan kegagalan. Artinya harga belum mencapai level entry yang kamu rencanakan.</p>
+    <h3>Bagian C: Compounding dan Pertumbuhan Modal</h3>
 
-    <p>Pending order yang belum terpicu tidak menghasilkan profit atau loss dari posisi tersebut. Namun, tetap periksa apakah masih ada posisi atau order lain yang aktif.</p>
+    <p>Compounding adalah proses ketika keuntungan yang diperoleh tetap berada dalam modal dan ikut menjadi bagian dari perhitungan transaksi berikutnya.</p>
 
-    <h3>Bagian C: Cara Hitung Compound</h3>
+    <p>Contohnya, modal awal USD 100 mendapatkan keuntungan bersih USD 10. Jika keuntungan tersebut tetap berada di akun, saldo menjadi USD 110.</p>
 
-    <p>Compound berarti hasil trading yang dibiarkan di akun ikut memengaruhi saldo untuk aktivitas berikutnya. Kamu perlu mencatat profit dan loss setiap hari.</p>
+    <p>Namun, Compounding tidak menjamin modal akan terus bertambah.</p>
 
-    <p><strong>Contoh simulasi:</strong></p>
+    <p>Jika transaksi berikutnya mengalami kerugian, modal juga bisa berkurang. Bahkan, penggunaan ukuran posisi yang semakin besar dapat mempercepat kerugian jika tidak dikendalikan.</p>
+
+    <p>Karena itu, jangan menaikkan lot hanya karena saldo akun sedang bertambah. Hitung kembali risiko berdasarkan kondisi akun dan rencana transaksi.</p>
+
+    <p>Keuntungan juga tidak harus selalu dibiarkan berada di akun broker. Keputusan untuk menyimpan atau menarik dana perlu mempertimbangkan kebutuhan pribadi, biaya, ketentuan broker, dan risiko pihak penyedia layanan.</p>
+
+    <h3>Bagian D: Kapan Harus Berhenti Trading?</h3>
+
+    <p>Selain menentukan risiko per transaksi, kamu juga perlu memiliki batas risiko harian atau kondisi yang membuatmu berhenti sementara.</p>
+
+    <p>Contoh aturan pribadi yang dapat dipertimbangkan:</p>
 
     <ul>
-      <li>Hari 1: Modal 100 Dolar. Profit bersih 5 Dolar. Modal menjadi 105 Dolar.</li>
-      <li>Hari 2: Modal 105 Dolar. Profit bersih 5 Dolar. Modal menjadi 110 Dolar.</li>
-      <li>Hari 3: Modal 110 Dolar. Loss bersih 5 Dolar. Modal menjadi 105 Dolar.</li>
-      <li>Hari 4: Modal 105 Dolar. Tidak ada posisi yang terpicu. Modal tetap 105 Dolar.</li>
+      <li>Berhenti setelah satu transaksi selesai, sesuai latihan satu entry per hari.</li>
+      <li>Berhenti jika kondisi emosi sudah tidak mendukung pengambilan keputusan yang objektif.</li>
+      <li>Evaluasi jika terjadi kerugian beruntun.</li>
+      <li>Hentikan aktivitas jika kondisi market tidak sesuai dengan strategi.</li>
+      <li>Jangan membuka posisi baru hanya untuk mengejar kerugian sebelumnya.</li>
     </ul>
 
-    <p>Lihat, compound tidak selalu naik. Ada hari profit, ada hari loss, dan ada hari tanpa entry. Hasil di atas hanya simulasi, bukan target atau janji hasil trading.</p>
+    <p>Dalam metode latihan Choky Pinky, dua kali Stop Loss berturut-turut dapat dijadikan pemicu untuk mengevaluasi strategi dan menurunkan risiko sementara.</p>
 
-    <p>Aturan latihan:</p>
-    <ul>
-      <li>Profit boleh dibiarkan di akun selama satu bulan pertama sebagai latihan compound. Pastikan kamu tetap bisa memenuhi kebutuhan dana dan memahami risiko dana yang berada di akun trading.</li>
-      <li>Lot tetap 0.01 selama satu bulan pertama sebagai aturan latihan. Jangan menaikkan Lot hanya karena saldo bertambah sedikit.</li>
-      <li>Catat setiap entry di buku. Tulis tanggal, arah entry, SL, TP, hasil, biaya transaksi, dan saldo akhir.</li>
-      <li>Evaluasi hasil bersih, bukan hanya melihat profit kotor.</li>
-    </ul>
+    <p>Namun, aturan tersebut merupakan pilihan pribadi. Setiap trader perlu menentukan batas berdasarkan rencana dan hasil pengujian masing-masing.</p>
 
-    <h3>Bagian D: Kapan Kamu Sudah Boleh Naik Level?</h3>
-
-    <p>Kamu boleh melanjutkan ke materi berikutnya jika:</p>
-    <ul>
-      <li>Kamu sudah memahami cara menghitung risiko dan membaca spesifikasi kontrak.</li>
-      <li>Kamu mampu menjalankan aturan latihan selama dua minggu.</li>
-      <li>Kamu bisa berhenti setelah TP atau SL tanpa balas dendam.</li>
-      <li>Kamu mencatat setiap entry dan mengevaluasi hasilnya selama dua minggu.</li>
-    </ul>
-
-    <p>Kamu sebaiknya mengulang latihan jika:</p>
-    <ul>
-      <li>Masih sering entry lebih dari satu kali sehari meskipun sudah menetapkan aturan.</li>
-      <li>Masih sering menaikkan Lot tanpa perhitungan.</li>
-      <li>Masih sering memindahkan SL semakin jauh saat posisi mengalami kerugian.</li>
-      <li>Masih sering entry tanpa rencana SL.</li>
-      <li>Belum memahami berapa nilai uang yang sebenarnya berisiko pada setiap posisi.</li>
-    </ul>
-
-    <p>Tidak ada yang mengejarmu untuk cepat naik level. Lebih baik menguasai dasar-dasarnya terlebih dahulu daripada terburu-buru melanjutkan materi tanpa memahami risiko.</p>
+    <p>Jika strategi mengalami kerugian, jangan langsung menyimpulkan bahwa strategi sudah tidak layak hanya dari satu atau dua transaksi. Evaluasi menggunakan data yang cukup dan periksa apakah semua aturan sudah dijalankan dengan benar.</p>
 
     <h2>5. CONTOH NYATA</h2>
 
-    <h3>Contoh 1 - Compound yang Disiplin</h3>
-    <p>Modal 100 Dolar. Hari 1 mendapatkan profit bersih 5 Dolar, modal menjadi 105 Dolar. Hari 2 mendapatkan profit bersih 5 Dolar, modal menjadi 110 Dolar. Hari 3 terkena SL dengan loss bersih 5 Dolar, modal menjadi 105 Dolar.</p>
-    <p>Hasil simulasi tiga hari: modal 100 Dolar menjadi 105 Dolar. Ini contoh perhitungan sederhana, bukan jaminan hasil yang akan terjadi.</p>
+    <p>Semua angka di bawah ini adalah <strong>SIMULASI UNTUK BELAJAR</strong>. Angka tersebut bukan rekomendasi ukuran lot atau target keuntungan.</p>
 
-    <h3>Contoh 2 - Balas Dendam yang Menghabiskan Modal</h3>
-    <p>Modal 100 Dolar. Hari 1 terkena SL dengan kerugian 5 Dolar, saldo menjadi 95 Dolar.</p>
-    <p>Kamu tidak berhenti dan membuka entry kedua dengan Lot lebih besar. Kerugian berikutnya 25 Dolar, saldo menjadi 70 Dolar.</p>
-    <p>Kamu kembali membuka entry ketiga dengan risiko 50 Dolar. Jika kerugian tersebut benar-benar terjadi, saldo menjadi 20 Dolar.</p>
-    <p>Hasil simulasi: modal 100 Dolar menjadi 20 Dolar hanya karena tidak disiplin membatasi risiko. Inilah perilaku yang harus dihindari.</p>
+    <p><strong>Contoh 1 - Menentukan Batas Risiko:</strong></p>
+    <p>Saldo akun: USD 100.</p>
+    <p>Persentase risiko ilustratif: 1%.</p>
+    <p>Perhitungan: USD 100 × 1% = USD 1.</p>
+    <p>Artinya, rencana transaksi tersebut memiliki anggaran risiko sekitar USD 1 sebelum memperhitungkan biaya tambahan dan Slippage.</p>
 
-    <h3>Contoh 3 - Lot Terlalu Besar</h3>
-    <p>Modal 100 Dolar. Kamu menggunakan 0.10 Lot dengan perkiraan risiko 50 Dolar untuk jarak SL yang dipilih. Satu kali SL dapat membuat saldo turun menjadi sekitar 50 Dolar. Kerugian berikutnya sebesar 50 Dolar dapat menghabiskan sisa saldo.</p>
-    <p>Namun, jika menggunakan 0.01 Lot, bukan berarti risiko otomatis 5 Dolar. Kamu tetap harus memastikan nilai kerugian berdasarkan spesifikasi kontrak dan jarak SL.</p>
+    <p><strong>Contoh 2 - Jarak Stop Loss Berbeda:</strong></p>
+    <p>Seorang trader memiliki anggaran risiko yang sama untuk dua rencana transaksi.</p>
+    <p>Rencana pertama memiliki Stop Loss yang relatif dekat. Rencana kedua memiliki Stop Loss yang lebih jauh.</p>
+    <p>Jika nilai pergerakan harga dan spesifikasi kontrak sama, ukuran lot pada rencana kedua perlu lebih kecil agar risiko uang tetap berada dalam batas yang sama.</p>
 
-    <h3>Contoh 4 - Tidak Entry Karena Tidak Ada Peluang</h3>
-    <p>Hari 1 kamu memasang pending order, tetapi harga tidak sampai ke level yang direncanakan. Order dihapus dan tidak ada posisi yang terbuka. Saldo tetap 100 Dolar.</p>
-    <p>Hari 2 kejadian yang sama terulang. Tidak ada posisi yang terbuka dan saldo tetap 100 Dolar.</p>
-    <p>Keputusan untuk tidak memaksakan entry adalah bagian dari disiplin trading. Tidak setiap hari harus ada transaksi.</p>
+    <p><strong>Contoh 3 - Risiko 5%:</strong></p>
+    <p>Saldo akun USD 100 dengan risiko 5% berarti risiko yang direncanakan sekitar USD 5 untuk satu transaksi.</p>
+    <p>Jika terjadi lima kerugian berturut-turut dan risiko dihitung dari saldo terbaru, saldo tersisa sekitar USD 77,38 sebelum biaya tambahan dan Slippage.</p>
+    <p>Contoh ini menunjukkan bahwa risiko 5% dapat memberikan dampak yang besar. Jangan menganggap angka tersebut sebagai batas aman.</p>
 
-    <h3>Contoh 5 - Catatan Buku Tulis yang Benar</h3>
-    <p>Contoh berikut hanya simulasi pencatatan. Nilai profit atau loss harus dihitung berdasarkan spesifikasi akun yang digunakan.</p>
-
-    <ul>
-      <li>Tanggal: 17 Desember.</li>
-      <li>Modal awal: 100 Dolar.</li>
-      <li>Trend H1: Naik.</li>
-      <li>Entry: BUY 0.01 di 2641.</li>
-      <li>SL: 2636.</li>
-      <li>TP1: 2646.</li>
-      <li>Hasil: Kena TP.</li>
-      <li>Profit bersih: Isi sesuai hasil transaksi aktual.</li>
-      <li>Modal akhir: Isi setelah profit atau loss dan biaya transaksi diperhitungkan.</li>
-      <li>Catatan: Saya menunggu candle konfirmasi di area Support. Saya berhenti setelah posisi selesai dan tidak melakukan revenge trading.</li>
-    </ul>
+    <p><strong>Contoh 4 - Compounding:</strong></p>
+    <p>Saldo awal USD 100 kemudian memperoleh keuntungan bersih simulasi USD 10. Saldo menjadi USD 110 jika keuntungan tetap berada di akun.</p>
+    <p>Namun, saldo tersebut masih bisa berkurang jika transaksi berikutnya mengalami kerugian. Pertumbuhan modal tidak pernah dijamin.</p>
 
     <h2>6. PENERAPAN</h2>
 
-    <p><strong>Praktik hari ini:</strong></p>
+    <p>Sekarang waktunya membuat rencana risiko sederhana sebelum melakukan transaksi di akun Demo.</p>
 
-    <ol>
-      <li>
-        <strong>Hitung risiko kamu hari ini.</strong>
-        <p>Tulis di buku: modal saya berapa, Lot saya berapa, jarak SL berapa, dan perkiraan risiko saya berapa Dolar. Jangan menganggap Lot 0.01 dengan SL 50 pips selalu menghasilkan risiko 5 Dolar. Periksa spesifikasi XAUUSD terlebih dahulu.</p>
-      </li>
-      <li>
-        <strong>Tulis aturan 1 entry 1 hari di buku.</strong>
-        <p>Tempel aturan berikut di tempat yang mudah terlihat:</p>
-        <ul>
-          <li>1 HARI, 1 ENTRY.</li>
-          <li>KENA TP, BERHENTI.</li>
-          <li>KENA SL, BERHENTI.</li>
-          <li>TIDAK TERPICU, HAPUS, BERHENTI.</li>
-          <li>LATIHAN LOT 0.01 SAJA.</li>
-        </ul>
-      </li>
-      <li>
-        <strong>Latihan mencatat setiap entry.</strong>
-        <p>Setiap kali entry di akun Demo, catat tanggal, trend, entry, SL, TP, hasil, biaya transaksi, dan modal akhir. Jangan entry tanpa rencana dan catatan.</p>
-      </li>
-      <li>
-        <strong>Latihan berhenti setelah TP atau SL.</strong>
-        <p>Di akun Demo, setelah posisi mencapai TP atau SL, berhenti membuka posisi baru pada hari yang sama. Latihan mengendalikan diri merupakan bagian penting dari proses belajar.</p>
-      </li>
-      <li>
-        <strong>Cek Lot kamu.</strong>
-        <p>Buka MT5 dan pastikan ukuran posisi sesuai aturan latihan. Untuk Level 2, gunakan 0.01 Lot terlebih dahulu, tetapi tetap hitung risiko aktualnya.</p>
-      </li>
-    </ol>
+    <p><strong>1. Catat Saldo atau Equity.</strong></p>
+    <p>Pastikan kamu mengetahui jumlah modal yang sedang digunakan.</p>
+
+    <p><strong>2. Tentukan Batas Risiko.</strong></p>
+    <p>Tentukan jumlah uang yang sanggup kamu tanggung jika transaksi mengalami kerugian. Gunakan angka latihan yang masuk akal dan pahami bahwa tidak ada persentase yang menjamin keamanan.</p>
+
+    <p><strong>3. Tentukan Entry dan Stop Loss.</strong></p>
+    <p>Jarak Stop Loss harus berdasarkan alasan analisis, bukan sekadar agar lot bisa diperbesar.</p>
+
+    <p><strong>4. Periksa Spesifikasi XAUUSD.</strong></p>
+    <p>Periksa Contract Size, Tick Size, Tick Value, Volume Minimum, Volume Step, serta biaya transaksi di MT5.</p>
+
+    <p><strong>5. Hitung Ukuran Lot.</strong></p>
+    <p>Gunakan data spesifikasi simbol dan jarak Stop Loss untuk memperkirakan ukuran posisi yang sesuai dengan anggaran risiko.</p>
+
+    <p><strong>6. Buat Aturan Harian.</strong></p>
+    <p>Untuk latihan, kamu dapat menerapkan aturan satu entry per hari. Setelah transaksi selesai, catat hasilnya dan jangan memaksakan entry tambahan.</p>
+
+    <p><strong>7. Evaluasi Hasil.</strong></p>
+    <p>Catat apakah kerugian yang terjadi masih sesuai dengan rencana. Jika hasilnya berbeda jauh, periksa kemungkinan Spread, Slippage, biaya, dan kesalahan perhitungan.</p>
 
     <h2>7. KESALAHAN UMUM</h2>
 
-    <ol>
-      <li>
-        <strong>Menaikkan Lot setelah profit.</strong>
-        <p>Setelah mendapatkan profit, merasa hebat lalu menaikkan Lot menjadi 0.05 atau 0.10 tanpa perhitungan. Padahal, semakin besar Lot, semakin besar pula potensi kerugiannya.</p>
-      </li>
-      <li>
-        <strong>Balas dendam setelah loss.</strong>
-        <p>Setelah terkena SL, langsung entry lagi dengan Lot lebih besar untuk mengembalikan kerugian. Perilaku ini bisa membuat kerugian semakin besar.</p>
-      </li>
-      <li>
-        <strong>Entry lebih dari satu kali sehari.</strong>
-        <p>Melakukan banyak entry karena tidak sabar atau takut kehilangan peluang. Dalam aturan latihan ini, kamu belajar membatasi jumlah entry agar bisa lebih fokus mengevaluasi kualitas keputusan.</p>
-      </li>
-      <li>
-        <strong>Trading tanpa SL.</strong>
-        <p>Takut terkena SL lalu memilih tidak memasangnya. Padahal, tanpa batas kerugian yang jelas, posisi dapat mengalami kerugian jauh lebih besar ketika harga bergerak berlawanan.</p>
-      </li>
-      <li>
-        <strong>Memindahkan SL semakin jauh saat loss.</strong>
-        <p>Contohnya, SL awal di 2636. Saat harga mendekati SL, kamu memindahkannya ke 2630 karena tidak mau menerima kerugian. Tindakan ini memperbesar risiko yang sebelumnya sudah direncanakan. Jangan mengubah SL hanya karena panik.</p>
-      </li>
-      <li>
-        <strong>Tidak mencatat entry.</strong>
-        <p>Tidak tahu berapa profit dan loss, tidak tahu apakah sudah disiplin, dan tidak bisa mengevaluasi kesalahan. Mencatat adalah cara untuk melihat perkembangan diri sendiri.</p>
-      </li>
-      <li>
-        <strong>Menarik profit terlalu cepat tanpa rencana.</strong>
-        <p>Jika tujuanmu sedang berlatih compound, kamu bisa membiarkan sebagian hasil tetap berada di akun. Namun, jangan menganggap semua profit wajib ditahan. Penarikan dana tetap perlu disesuaikan dengan kebutuhan dan pengelolaan keuanganmu.</p>
-      </li>
-    </ol>
+    <p><strong>1. Menggunakan Lot Berdasarkan Perasaan.</strong></p>
+    <p>Jangan memperbesar lot hanya karena merasa yakin harga akan bergerak sesuai prediksi.</p>
+
+    <p><strong>2. Menganggap Lot 0.01 Selalu Aman.</strong></p>
+    <p>Ukuran lot yang sama bisa memiliki risiko uang berbeda pada spesifikasi akun yang berbeda.</p>
+
+    <p><strong>3. Menentukan Lot Sebelum Menentukan Stop Loss.</strong></p>
+    <p>Tentukan alasan dan lokasi Stop Loss terlebih dahulu, kemudian hitung ukuran lot yang sesuai dengan anggaran risiko.</p>
+
+    <p><strong>4. Menganggap Jarak Harga Sama dengan Nilai Kerugian.</strong></p>
+    <p>Perbedaan harga 5.00 pada XAUUSD tidak otomatis berarti kerugian USD 5. Perhitungannya bergantung pada spesifikasi kontrak dan volume posisi.</p>
+
+    <p><strong>5. Menggunakan Risiko 5% dan Menyebutnya Aman.</strong></p>
+    <p>Risiko 5% per transaksi tergolong agresif bagi banyak trader ritel. Jangan menjadikannya standar aman untuk semua orang.</p>
+
+    <p><strong>6. Menaikkan Lot Setelah Mendapat Profit.</strong></p>
+    <p>Saldo yang bertambah bukan alasan untuk langsung memperbesar posisi. Hitung ulang risiko berdasarkan rencana yang sudah diuji.</p>
+
+    <p><strong>7. Melakukan Revenge Trading.</strong></p>
+    <p>Jangan membuka transaksi baru hanya karena ingin mengembalikan uang yang hilang. Keputusan seperti ini dapat membuat risiko semakin besar.</p>
+
+    <p><strong>8. Menganggap Stop Loss Menjamin Kerugian Tepat Sesuai Angka.</strong></p>
+    <p>Stop Loss membantu membatasi risiko, tetapi harga eksekusi dapat berbeda karena Gap, volatilitas, dan Slippage.</p>
 
     <h2>8. TIPS CHOKY PINKY</h2>
 
-    <p><strong>Prinsip 1: Lindungi Modalmu Dulu, Jangan Mengejar Profit Besar.</strong></p>
-    <p>Trader pemula sering bertanya: Bagaimana cara mendapatkan profit besar? Padahal, pertanyaan yang tidak kalah penting adalah: Berapa kerugian yang sanggup saya tanggung jika analisis saya salah?</p>
+    <p><strong>Prinsip 1: Modal Harus Dijaga Terlebih Dahulu.</strong></p>
+    <p>Jangan hanya fokus pada berapa besar keuntungan yang bisa diperoleh. Pahami juga berapa besar kerugian yang mungkin terjadi.</p>
 
-    <p><strong>Prinsip 2: Satu Entry yang Disiplin Lebih Baik daripada Lima Entry yang Asal.</strong></p>
-    <p>Dalam latihan ini, satu entry yang memiliki alasan, rencana, dan batas risiko lebih berguna untuk dievaluasi daripada banyak entry yang dilakukan tanpa perhitungan.</p>
+    <p><strong>Prinsip 2: Hitung Risiko Sebelum Entry.</strong></p>
+    <p>Jangan membuka posisi sebelum mengetahui ukuran lot, jarak Stop Loss, dan perkiraan kerugian berdasarkan spesifikasi akun.</p>
 
-    <p><strong>Prinsip 3: Berhenti Itu Adalah Skill, Bukan Kegagalan.</strong></p>
-    <p>Banyak pemula merasa gagal ketika harus berhenti setelah SL. Padahal, berhenti sesuai aturan adalah bagian dari disiplin. Kamu tidak harus selalu berada di market untuk menjadi trader yang lebih baik.</p>
+    <p><strong>Prinsip 3: Jangan Memaksakan Trading Setiap Hari.</strong></p>
+    <p>Aturan satu entry per hari adalah latihan disiplin. Jika tidak ada peluang yang sesuai dengan strategi, tidak entry juga merupakan keputusan yang baik.</p>
 
-    <p><strong>Prinsip 4: Nikmati Prosesnya.</strong></p>
-    <p>Jangan merasa kurang hanya karena mendapatkan hasil sesuai target pertama. Fokus pada kualitas keputusan dan jalankan rencana yang sudah diuji. Jangan memaksakan target lebih jauh hanya karena ingin mendapatkan profit tambahan.</p>
+    <p><strong>Prinsip 4: Jangan Mengejar Kerugian.</strong></p>
+    <p>Kerugian adalah bagian dari risiko trading. Jangan membalas kerugian dengan memperbesar lot atau mengambil transaksi tanpa analisis.</p>
+
+    <p><strong>Prinsip 5: Gunakan Dana yang Siap Menanggung Risiko.</strong></p>
+    <p>Jangan menggunakan uang kebutuhan hidup, dana darurat, atau uang pinjaman untuk trading. Kerugian dapat terjadi dan modal bisa berkurang secara signifikan.</p>
+
+    <p><strong>Prinsip 6: Evaluasi Berdasarkan Data.</strong></p>
+    <p>Jangan mengubah strategi hanya karena satu atau dua kali mengalami kerugian. Kumpulkan data yang cukup dan evaluasi berdasarkan aturan yang sudah ditetapkan.</p>
 
     <h2>9. RANGKUMAN</h2>
 
     <ul>
-      <li>Manajemen Risiko adalah cara mengatur dan membatasi potensi kerugian agar modal tidak habis karena satu atau beberapa kesalahan.</li>
-      <li>Risiko 5 Dolar dari modal 100 Dolar berarti 5% dari modal. Angka ini merupakan contoh latihan, bukan ukuran risiko yang pasti aman.</li>
-      <li>Lot 0.01 digunakan sebagai aturan latihan Level 2. Namun, Lot 0.01 dengan SL 50 pips tidak selalu berarti loss 5 Dolar.</li>
-      <li>Selalu periksa spesifikasi kontrak XAUUSD, tick value, jarak SL, dan biaya transaksi sebelum menentukan ukuran posisi.</li>
-      <li>Aturan latihan: 1 hari, 1 entry. Jika kena TP, berhenti. Jika kena SL, berhenti. Jika tidak terpicu, hapus order sesuai batas waktu yang ditentukan.</li>
-      <li>Compound berarti membiarkan hasil trading tetap berada di akun untuk memengaruhi modal berikutnya. Saldo bisa naik maupun turun.</li>
-      <li>Jangan balas dendam setelah loss, jangan menaikkan Lot tanpa perhitungan, jangan trading tanpa rencana SL, dan jangan memperlebar SL hanya karena panik.</li>
-      <li>Catat setiap entry di buku: tanggal, trend, entry, SL, TP, hasil, biaya transaksi, dan modal akhir.</li>
+      <li>Manajemen Risiko adalah bagian penting dalam trading untuk mengendalikan eksposur dan potensi kerugian.</li>
+      <li>Ukuran lot harus disesuaikan dengan jarak Stop Loss dan spesifikasi kontrak.</li>
+      <li>Risiko uang dihitung berdasarkan Equity dan persentase risiko yang direncanakan.</li>
+      <li>Lot 0.01 tidak otomatis aman untuk semua akun dan broker.</li>
+      <li>Jarak harga XAUUSD tidak otomatis sama dengan jumlah kerugian dalam USD.</li>
+      <li>Periksa Contract Size, Tick Size, Tick Value, dan biaya transaksi.</li>
+      <li>Risiko 5% per transaksi tergolong agresif bagi banyak trader ritel.</li>
+      <li>Compounding dapat memperbesar pertumbuhan ketika hasil bersih positif, tetapi juga dapat mempercepat kerugian.</li>
+      <li>Aturan satu entry per hari merupakan latihan disiplin pribadi, bukan standar universal.</li>
+      <li>Jangan mengejar kerugian dengan memperbesar lot atau mengambil transaksi tanpa rencana.</li>
+      <li>Stop Loss tidak menjamin harga eksekusi selalu tepat pada level yang ditentukan.</li>
+      <li>Gunakan hanya dana yang sanggup kamu tanggung risikonya, bukan uang kebutuhan hidup atau pinjaman.</li>
     </ul>
 
-    <p><strong>Pesan Choky Pinky:</strong> Tujuan utama Level 2 bukan membuatmu cepat mendapatkan profit. Tujuannya adalah membiasakanmu berpikir sebelum entry, menghitung risiko sebelum membuka posisi, dan berani berhenti ketika rencana sudah selesai.</p>
+    <p><strong>Pesan Choky Pinky:</strong></p>
+    <p>Trader tidak hanya dinilai dari seberapa besar profit yang bisa diperoleh, tetapi juga dari bagaimana ia mengelola risiko ketika market tidak sesuai harapan. Jangan terburu-buru membesarkan lot. Belajarlah menghitung, mengendalikan, dan menjaga modal terlebih dahulu.</p>
 
-    <p>Ingat, market selalu punya peluang baru. Tetapi modal yang sudah habis tidak bisa digunakan untuk belajar lagi.</p>
+    <p><em>Catatan edukasi: Materi ini bersifat umum dan bukan rekomendasi investasi atau keuangan pribadi. Saya bukan penasihat keuangan. Trading XAUUSD memiliki risiko tinggi dan dapat menyebabkan kehilangan sebagian atau seluruh modal.</em></p>
   `
 },
 
 {
-  title: "Cara Baca Berita, Jam Trading Terbaik, dan Kapan Harus Tidak Trading",
+  title: "Berita Ekonomi, Jam Trading, dan Kapan Harus Tidak Trading",
   content: `
     <h2>1. PENGERTIAN</h2>
 
-    <p>Materi ini tentang kapan kamu boleh trading, dan kapan kamu harus istirahat.</p>
+    <p>Harga emas atau XAUUSD tidak hanya bergerak karena pola Candle, Support, Resistance, dan Trend. Ada faktor lain yang dapat memengaruhi pergerakannya, yaitu berita ekonomi dan kondisi fundamental global.</p>
 
-    <p>Banyak pemula fokusnya hanya ke analisa. Support sudah digambar, trend sudah ditentukan, candle sudah ditunggu. Tapi mereka lupa satu hal: hari ini ada berita ekonomi apa, dan jam berapa berita itu diumumkan?</p>
+    <p>Berita ekonomi adalah informasi mengenai kondisi perekonomian suatu negara atau dunia yang dapat memengaruhi nilai mata uang, suku bunga, inflasi, dan harga berbagai aset, termasuk emas.</p>
 
-    <p>Padahal, berita ekonomi bisa memengaruhi pergerakan harga dan kondisi trading. Harga dapat bergerak sangat cepat ketika ada pengumuman penting. Spread juga bisa melebar dan eksekusi order bisa mengalami slippage.</p>
+    <p>Beberapa berita ekonomi yang sering diperhatikan trader XAUUSD antara lain:</p>
 
-    <p>Bayangkan kamu sudah menyiapkan semuanya dengan rapi, lalu beberapa menit kemudian ada berita besar. Harga bergerak cepat dan bahkan bisa menembus area Support atau Resistance yang sudah kamu gambar.</p>
+    <ul>
+      <li>Non-Farm Payroll (NFP).</li>
+      <li>Consumer Price Index (CPI).</li>
+      <li>Personal Consumption Expenditures (PCE).</li>
+      <li>Keputusan suku bunga Federal Reserve (The Fed).</li>
+      <li>Gross Domestic Product (GDP).</li>
+      <li>Retail Sales.</li>
+      <li>Initial Jobless Claims.</li>
+      <li>Pernyataan dan pidato pejabat The Fed.</li>
+    </ul>
 
-    <p>Analisa teknikal tetap bisa digunakan, tetapi kamu harus memahami bahwa berita dan kondisi market dapat memengaruhi hasil trading.</p>
+    <p>Berita tersebut dapat memengaruhi ekspektasi pasar terhadap kondisi ekonomi dan kebijakan moneter Amerika Serikat.</p>
 
-    <p>Di wadah belajar ini, kita belajar untuk tidak memaksakan trading di semua kondisi. Kita memilih waktu yang sesuai dengan rencana dan menghindari kondisi yang belum kita pahami.</p>
+    <p>Karena XAUUSD merupakan harga emas terhadap Dolar AS, perubahan ekspektasi suku bunga, kekuatan Dolar AS, inflasi, dan kondisi ekonomi dapat ikut memengaruhi pergerakan harga emas.</p>
 
-    <p>Menurut Choky Pinky, trader yang pintar bukan hanya yang bisa membaca chart, tetapi juga yang tahu kapan harus menunggu dan kapan harus diam.</p>
+    <p>Namun, hubungan antara berita dan harga emas tidak selalu sederhana. Berita yang terlihat positif bagi Dolar AS tidak otomatis membuat emas turun, begitu juga sebaliknya.</p>
+
+    <p>Menurut Choky Pinky, seorang trader tidak harus memahami seluruh berita ekonomi secara mendalam sejak awal. Namun, trader perlu mengetahui kapan ada berita penting dan bagaimana cara mengelola risiko ketika market sedang tidak normal.</p>
 
     <h2>2. FUNGSI</h2>
 
-    <p>Kenapa materi ini penting?</p>
+    <p>Kenapa trader XAUUSD perlu memahami berita ekonomi dan jam trading?</p>
 
-    <p><strong>Pertama, supaya kamu lebih siap menghadapi lonjakan berita.</strong></p>
-    <p>Berita ekonomi penting bisa membuat harga bergerak sangat cepat dalam waktu singkat. Kalau kamu entry tepat sebelum berita, kamu harus siap menghadapi volatilitas yang mungkin lebih tinggi dari biasanya.</p>
+    <p><strong>1. Mengetahui Jadwal Berita Penting</strong></p>
+    <p>Dengan mengetahui jadwal berita, kamu bisa mempersiapkan diri sebelum market mengalami perubahan volatilitas.</p>
 
-    <p><strong>Kedua, supaya kamu memahami waktu aktif market.</strong></p>
-    <p>Tidak semua jam memiliki aktivitas yang sama. Ada waktu ketika aktivitas market relatif rendah, dan ada waktu ketika aktivitas meningkat karena pasar London dan New York sedang aktif.</p>
+    <p><strong>2. Memahami Penyebab Pergerakan Harga</strong></p>
+    <p>Berita ekonomi dapat membantu menjelaskan mengapa harga bergerak lebih cepat atau berbeda dari kondisi biasanya.</p>
 
-    <p>Dengan memahami waktu tersebut, kamu tidak perlu menatap chart sepanjang hari.</p>
+    <p><strong>3. Menghindari Risiko yang Tidak Dipahami</strong></p>
+    <p>Ketika berita penting dirilis, Spread dapat melebar, harga bergerak cepat, dan Slippage dapat meningkat. Trader perlu memahami risiko tersebut sebelum memutuskan untuk bertransaksi.</p>
 
-    <p><strong>Ketiga, supaya kamu punya tenaga dan pikiran yang tenang.</strong></p>
-    <p>Trading bukan soal siapa yang paling lama di depan chart. Trading juga membutuhkan konsentrasi dan kondisi pikiran yang baik.</p>
+    <p><strong>4. Menentukan Waktu Pengamatan</strong></p>
+    <p>Jam perdagangan dapat memengaruhi aktivitas dan likuiditas market. Dengan memahami sesi perdagangan, kamu bisa menyusun jadwal pengamatan yang lebih teratur.</p>
 
-    <p>Kalau kamu tahu kapan harus istirahat, kamu bisa mengurangi keputusan yang dibuat karena bosan, lelah, atau emosi.</p>
+    <p><strong>5. Mengetahui Kapan Lebih Baik Menunggu</strong></p>
+    <p>Tidak semua kondisi market cocok untuk setiap strategi. Jika kondisi terlalu cepat, Spread tidak wajar, atau alasan entry tidak lagi jelas, menunggu dapat menjadi pilihan yang lebih bijak.</p>
 
     <h2>3. CARA KERJA</h2>
 
-    <p><strong>Cara kerja berita ekonomi:</strong></p>
+    <h3>A. Hubungan Berita Ekonomi dengan XAUUSD</h3>
 
-    <p>Setiap hari ada jadwal pengumuman ekonomi dari berbagai negara. Beberapa berita memiliki dampak yang lebih besar terhadap market, terutama berita dari Amerika Serikat karena USD merupakan mata uang yang berhubungan langsung dengan XAUUSD.</p>
+    <p>Harga emas dipengaruhi oleh banyak faktor. Beberapa faktor penting yang sering diperhatikan pasar adalah:</p>
 
-    <p>Sebelum berita diumumkan, market bisa bergerak biasa saja, bergerak tidak menentu, atau justru sudah mulai aktif. Tidak ada aturan bahwa harga pasti bergerak pelan 30 menit sebelum berita.</p>
+    <p><strong>1. Suku Bunga Amerika Serikat</strong></p>
+    <p>Emas tidak memberikan bunga seperti instrumen berbunga. Ketika suku bunga atau ekspektasi suku bunga meningkat, daya tarik relatif emas dapat berubah karena investor mempertimbangkan peluang imbal hasil dari aset lain.</p>
 
-    <p>Begitu berita diumumkan, harga bisa bergerak cepat. Bisa naik, turun, atau bergerak bolak-balik. Reaksi harga tidak selalu sama karena market juga mempertimbangkan ekspektasi dan isi berita secara keseluruhan.</p>
+    <p>Namun, hubungan ini tidak selalu langsung. Pasar juga memperhatikan alasan perubahan suku bunga dan bagaimana kebijakan tersebut memengaruhi kondisi ekonomi.</p>
 
-    <p>Kalau kamu tidak tahu ada berita, kamu bisa bingung ketika harga tiba-tiba bergerak jauh. Karena itu, biasakan memeriksa kalender ekonomi sebelum membuat rencana trading.</p>
+    <p><strong>2. Kekuatan Dolar AS</strong></p>
+    <p>Emas secara umum diperdagangkan dalam denominasi Dolar AS di pasar internasional. Karena itu, perubahan nilai Dolar AS dapat memengaruhi harga emas.</p>
 
-    <p><strong>Cara kerja jam trading:</strong></p>
+    <p>Sering kali Dolar AS yang menguat memberikan tekanan pada emas, tetapi hubungan tersebut tidak selalu terjadi. Faktor lain seperti permintaan aset aman, inflasi, dan kondisi geopolitik juga dapat memengaruhi harga.</p>
 
-    <p>Perdagangan XAUUSD umumnya tersedia hampir 24 jam selama hari kerja, tetapi jadwal pembukaan, penutupan, dan jeda harian mengikuti ketentuan broker.</p>
+    <p><strong>3. Inflasi</strong></p>
+    <p>Inflasi menggambarkan kenaikan harga barang dan jasa secara umum. Emas sering diperhatikan sebagai salah satu aset yang dapat digunakan untuk diversifikasi atau perlindungan nilai dalam kondisi tertentu.</p>
 
-    <p>Dalam satu hari, ada beberapa sesi perdagangan dunia:</p>
+    <p>Namun, inflasi yang tinggi tidak otomatis membuat harga emas naik. Reaksi pasar juga bergantung pada ekspektasi suku bunga dan faktor lainnya.</p>
+
+    <p><strong>4. Kondisi Ekonomi dan Ketidakpastian Global</strong></p>
+    <p>Ketika terjadi ketidakpastian ekonomi, konflik geopolitik, atau kekhawatiran terhadap stabilitas keuangan, sebagian pelaku pasar dapat meningkatkan minat terhadap emas sebagai aset yang dianggap memiliki karakteristik safe haven.</p>
+
+    <p>Namun, permintaan tersebut tidak menjamin harga emas selalu naik dalam setiap kondisi krisis.</p>
+
+    <h3>B. Mengenal Economic Calendar</h3>
+
+    <p>Economic Calendar adalah kalender yang menampilkan jadwal rilis berita ekonomi dan indikator penting dari berbagai negara.</p>
+
+    <p>Informasi yang biasanya tersedia meliputi:</p>
 
     <ul>
-      <li>Sesi Asia.</li>
-      <li>Sesi London.</li>
-      <li>Sesi New York.</li>
+      <li>Nama berita atau indikator ekonomi.</li>
+      <li>Negara atau wilayah yang menerbitkan data.</li>
+      <li>Jadwal tanggal dan waktu rilis.</li>
+      <li>Previous atau data sebelumnya.</li>
+      <li>Forecast atau perkiraan pasar.</li>
+      <li>Actual atau hasil yang benar-benar dirilis.</li>
+      <li>Tingkat dampak atau kategori kepentingan berita.</li>
     </ul>
 
-    <p>Ketika sesi London dan New York aktif secara bersamaan, aktivitas market sering meningkat. Namun, aktivitas tinggi tidak otomatis berarti lebih mudah mendapatkan profit.</p>
+    <p>Untuk trader XAUUSD, berita Amerika Serikat sering menjadi perhatian karena berkaitan dengan Dolar AS dan kebijakan moneter The Fed.</p>
 
-    <p>Tugasmu bukan memantau semua sesi. Tugasmu adalah memilih waktu yang sesuai dengan strategi, jadwal, dan kondisi pikiranmu.</p>
+    <p>Namun, jangan hanya melihat warna atau kategori berita. Pahami nama indikator, waktu rilis, dan kemungkinan perubahan volatilitas.</p>
+
+    <h3>C. Memahami Previous, Forecast, dan Actual</h3>
+
+    <p>Ketiga istilah ini sering muncul dalam Economic Calendar.</p>
+
+    <p><strong>Previous:</strong> Data yang dirilis pada periode sebelumnya.</p>
+    <p><strong>Forecast:</strong> Perkiraan atau ekspektasi pasar terhadap data yang akan dirilis.</p>
+    <p><strong>Actual:</strong> Hasil data yang benar-benar diumumkan.</p>
+
+    <p>Perbedaan antara Actual dan Forecast dapat memengaruhi reaksi pasar. Namun, harga tidak selalu bergerak sesuai dugaan sederhana berdasarkan selisih kedua angka tersebut.</p>
+
+    <p>Pasar juga dapat mempertimbangkan revisi data sebelumnya, rincian laporan, ekspektasi yang sudah terbentuk, serta kondisi ekonomi yang lebih luas.</p>
+
+    <h3>D. Mengenal Sesi Perdagangan Dunia</h3>
+
+    <p>Perdagangan global berlangsung mengikuti jam kerja berbagai pusat keuangan dunia.</p>
+
+    <p>Secara umum, sesi yang sering diperhatikan trader adalah:</p>
+
+    <ul>
+      <li><strong>Sesi Asia:</strong> Aktivitas perdagangan dari kawasan Asia, termasuk Tokyo.</li>
+      <li><strong>Sesi London:</strong> Aktivitas perdagangan pusat keuangan Eropa.</li>
+      <li><strong>Sesi New York:</strong> Aktivitas perdagangan pusat keuangan Amerika Serikat.</li>
+    </ul>
+
+    <p>Periode ketika sesi London dan New York sama-sama aktif sering disebut London-New York Overlap.</p>
+
+    <p>Periode tersebut sering memiliki aktivitas perdagangan yang tinggi, tetapi bukan berarti selalu menjadi waktu terbaik atau paling aman untuk trading.</p>
+
+    <p>Sesi Asia juga tidak selalu sepi. Aktivitas dapat meningkat karena berita, kondisi pasar, dan pergerakan aset tertentu.</p>
+
+    <p>Jam sesi dapat berubah mengikuti Daylight Saving Time (DST) di beberapa negara. Karena itu, jam yang digunakan pada musim tertentu belum tentu sama sepanjang tahun.</p>
+
+    <p>Selain itu, jam perdagangan XAUUSD juga bergantung pada jadwal broker, waktu server, maintenance harian, hari libur, dan ketentuan kontrak yang berlaku.</p>
 
     <h2>4. PENJELASAN MENDALAM</h2>
 
-    <h3>Bagian A: Tiga Berita yang Paling Perlu Kamu Perhatikan</h3>
+    <h3>Bagian A: Cara Membaca Economic Calendar</h3>
 
-    <p>Kamu tidak perlu menghafal semua berita ekonomi. Untuk awal, kenali tiga berita penting berikut.</p>
+    <p>Untuk pemula, kamu tidak perlu membaca semua berita yang ada. Mulailah dengan memperhatikan berita yang berpotensi memberikan dampak besar terhadap Dolar AS dan emas.</p>
 
-    <p><strong>1. NFP (Non-Farm Payrolls)</strong></p>
-    <p>NFP adalah laporan ketenagakerjaan Amerika Serikat yang menunjukkan perubahan jumlah pekerjaan di luar sektor pertanian.</p>
-
-    <p>Berita ini biasanya dirilis pada Jumat pertama setiap bulan, tetapi jadwalnya dapat berubah karena hari libur atau penyesuaian kalender.</p>
-
-    <p>NFP dapat memengaruhi USD, ekspektasi suku bunga, dan pergerakan emas. Namun, arah pergerakan XAUUSD tidak bisa ditentukan hanya dari angka NFP yang lebih tinggi atau lebih rendah.</p>
-
-    <p><strong>2. CPI (Consumer Price Index)</strong></p>
-    <p>CPI adalah laporan yang mengukur perubahan harga barang dan jasa yang dibeli konsumen. Data ini digunakan untuk melihat perkembangan inflasi di Amerika Serikat.</p>
-
-    <p>CPI umumnya dirilis setiap bulan. Hasilnya dapat memengaruhi ekspektasi kebijakan suku bunga The Federal Reserve dan pergerakan USD serta emas.</p>
-
-    <p><strong>3. FOMC (Federal Open Market Committee)</strong></p>
-    <p>FOMC adalah komite di Federal Reserve yang menentukan kebijakan moneter Amerika Serikat, termasuk keputusan suku bunga.</p>
-
-    <p>Pengumuman keputusan FOMC biasanya disertai informasi kebijakan. Pada pertemuan tertentu, ada juga proyeksi ekonomi dan konferensi pers Ketua The Fed.</p>
-
-    <p>FOMC penting diperhatikan karena perubahan suku bunga dan pernyataan The Fed dapat memengaruhi USD, imbal hasil obligasi, dan harga emas.</p>
-
-    <p><strong>Perhatikan jam rilis berita:</strong></p>
-
-    <p>NFP dan CPI umumnya dijadwalkan pukul 08.30 waktu Eastern Amerika Serikat. Di Indonesia bagian WIB, waktunya dapat menjadi:</p>
-
-    <ul>
-      <li>Sekitar pukul 19.30 WIB ketika Amerika Serikat menggunakan daylight saving time.</li>
-      <li>Sekitar pukul 20.30 WIB ketika Amerika Serikat menggunakan waktu standar.</li>
-    </ul>
-
-    <p>Keputusan FOMC umumnya diumumkan pukul 14.00 waktu Eastern, sedangkan konferensi pers biasanya dimulai pukul 14.30. Di WIB, waktunya juga berubah mengikuti daylight saving time dan bisa berlangsung dini hari.</p>
-
-    <p>Jangan menghafalkan jam secara permanen. Selalu periksa kalender ekonomi untuk mengetahui tanggal dan jam yang benar.</p>
-
-    <p><strong>Cara mengecek berita:</strong></p>
+    <p>Ikuti langkah berikut:</p>
 
     <ol>
-      <li>Buka kalender ekonomi, misalnya Forex Factory.</li>
-      <li>Pilih tanggal hari ini atau minggu ini.</li>
-      <li>Perhatikan mata uang USD.</li>
-      <li>Periksa tingkat dampak berita. Warna merah pada beberapa kalender biasanya menunjukkan dampak tinggi, tetapi arti warna bisa berbeda antarplatform.</li>
-      <li>Baca nama berita, waktu rilis, dan hasil aktual ketika sudah diumumkan.</li>
+      <li>Buka Economic Calendar dari penyedia informasi yang tepercaya.</li>
+      <li>Pilih tanggal yang ingin diperiksa.</li>
+      <li>Perhatikan berita yang berasal dari Amerika Serikat.</li>
+      <li>Kenali berita yang berhubungan dengan inflasi, tenaga kerja, pertumbuhan ekonomi, dan suku bunga.</li>
+      <li>Periksa waktu rilis dan sesuaikan dengan zona waktu WIB.</li>
+      <li>Perhatikan Forecast, Previous, dan Actual ketika data sudah dirilis.</li>
+      <li>Amati reaksi harga XAUUSD, tetapi jangan langsung mengambil posisi hanya berdasarkan satu angka.</li>
     </ol>
 
-    <p>Untuk pemula, jika ada NFP, CPI, atau keputusan FOMC, lebih baik tidak membuka posisi baru menjelang pengumuman dan selama kondisi market masih belum stabil.</p>
+    <p>Selalu pastikan zona waktu Economic Calendar sudah sesuai. Jangan menganggap waktu yang ditampilkan otomatis menggunakan WIB.</p>
 
-    <p>Aturan tidak trading pada hari berita besar boleh digunakan sebagai aturan latihan Choky Pinky. Namun, bukan berarti setiap hari yang memiliki berita USD pasti berbahaya sepanjang hari. Perhatikan waktu pengumuman, kondisi market, dan strategi yang kamu gunakan.</p>
+    <h3>Bagian B: Kenapa Market Bisa Bergerak Sangat Cepat Saat Berita?</h3>
 
-    <h3>Bagian B: Jam Trading yang Perlu Kamu Kenali</h3>
+    <p>Ketika berita penting dirilis, pelaku pasar dapat memperbarui ekspektasi mereka terhadap kondisi ekonomi dan kebijakan moneter.</p>
 
-    <p>Berikut gambaran umum sesi perdagangan dalam WIB. Jam ini bersifat perkiraan karena waktu London dan New York berubah mengikuti daylight saving time.</p>
+    <p>Perubahan ekspektasi tersebut dapat memicu aktivitas transaksi yang lebih tinggi.</p>
 
-    <p><strong>1. Sesi Asia</strong></p>
-    <p>Sekitar pukul 07.00 sampai 14.00 atau 15.00 WIB.</p>
-    <p>Aktivitas market dapat lebih rendah dibandingkan periode London dan New York, meskipun bukan berarti harga selalu diam. Sesi ini bisa digunakan untuk mengamati pergerakan harga dan menandai area Support serta Resistance.</p>
-
-    <p><strong>2. Sesi London</strong></p>
-    <p>Kurang lebih mulai pukul 14.00 atau 15.00 WIB, tergantung daylight saving time di Inggris.</p>
-    <p>Aktivitas market sering mulai meningkat ketika pasar Eropa dibuka. Periode ini dapat menjadi waktu latihan untuk mengamati pergerakan XAUUSD.</p>
-
-    <p><strong>3. Sesi New York</strong></p>
-    <p>Kurang lebih mulai pukul 19.00 atau 20.00 WIB, tergantung daylight saving time di Amerika Serikat.</p>
-    <p>Aktivitas market sering meningkat, terutama ketika sesi New York bertepatan dengan sesi London. Namun, periode ini juga sering berdekatan dengan pengumuman data ekonomi Amerika.</p>
-
-    <p><strong>Waktu yang perlu diperhatikan:</strong></p>
+    <p>Akibatnya:</p>
 
     <ul>
-      <li>Periode pergantian sesi dapat membuat aktivitas market berubah.</li>
-      <li>Ketika London dan New York sama-sama aktif, volatilitas bisa meningkat.</li>
-      <li>Menjelang berita besar, spread dan pergerakan harga bisa berubah.</li>
-      <li>Menjelang penutupan perdagangan hari kerja, likuiditas dapat berubah dan broker bisa memiliki jeda perdagangan.</li>
+      <li>Harga dapat bergerak cepat ke atas atau ke bawah.</li>
+      <li>Spread dapat melebar.</li>
+      <li>Slippage dapat meningkat.</li>
+      <li>Pending Order dapat terpicu dalam kondisi harga yang berubah cepat.</li>
+      <li>Stop Loss dapat dieksekusi pada harga yang berbeda dari level yang ditentukan.</li>
     </ul>
 
-    <p>Untuk latihan Level 2, Choky Pinky menyarankan kamu mencoba mengamati sesi London, misalnya sekitar pukul 14.00 sampai 17.00 WIB ketika jadwalnya sesuai.</p>
+    <p>Inilah alasan mengapa trader perlu memperhatikan berita, terutama jika strategi yang digunakan sensitif terhadap perubahan volatilitas.</p>
 
-    <p>Ini adalah pilihan waktu latihan, bukan jaminan bahwa jam tersebut selalu paling bagus atau paling menguntungkan.</p>
+    <h3>Bagian C: Kapan Sebaiknya Tidak Trading?</h3>
 
-    <p>Kamu tidak perlu begadang hanya untuk trading. Pilih waktu yang sesuai dengan kondisi tubuh dan jadwal harianmu.</p>
+    <p>Tidak ada satu aturan waktu yang berlaku untuk semua trader. Namun, ada beberapa kondisi yang layak dipertimbangkan untuk tidak membuka posisi.</p>
 
-    <h3>Bagian C: Kapan Harus Tidak Trading?</h3>
+    <p><strong>1. Ketika Berita Penting Akan Dirilis</strong></p>
+    <p>Jika strategi belum diuji untuk menghadapi volatilitas berita, kamu dapat memilih menunggu sampai kondisi lebih stabil.</p>
 
-    <p>Ada lima kondisi ketika keputusan terbaik bisa jadi adalah tidak trading.</p>
+    <p>Jarak waktu untuk menghindari berita tidak harus selalu sama. Tentukan berdasarkan jenis berita, karakteristik strategi, Spread, volatilitas, dan hasil pengujian.</p>
 
-    <p><strong>1. Ketika ada berita besar.</strong></p>
-    <p>Jika ada NFP, CPI, FOMC, atau berita penting lainnya, jangan memaksakan entry menjelang pengumuman. Tunggu sampai pergerakan harga, spread, dan kondisi market lebih jelas.</p>
+    <p><strong>2. Ketika Spread Tidak Normal</strong></p>
+    <p>Jika Spread melebar jauh dari kondisi biasanya, biaya transaksi dapat meningkat dan memengaruhi perhitungan risiko.</p>
 
-    <p><strong>2. Ketika market belum menunjukkan arah yang jelas.</strong></p>
-    <p>Misalnya pada awal pekan, harga sedang membentuk struktur baru atau bergerak tidak beraturan. Kamu tidak harus entry hanya karena hari sudah berganti menjadi Senin.</p>
+    <p><strong>3. Ketika Market Terlalu Cepat untuk Dikelola</strong></p>
+    <p>Jika harga bergerak sangat cepat dan kamu tidak mampu menjalankan aturan entry serta pengelolaan risiko dengan baik, tidak perlu memaksakan transaksi.</p>
 
-    <p>Amati terlebih dahulu. Jika arah belum jelas, tunggu.</p>
+    <p><strong>4. Ketika Tidak Ada Setup yang Jelas</strong></p>
+    <p>Jika trend, area, dan konfirmasi tidak sesuai dengan aturan strategi, lebih baik menunggu daripada mengambil posisi hanya karena ingin trading.</p>
 
-    <p><strong>3. Ketika menjelang akhir pekan.</strong></p>
-    <p>Menjelang penutupan pasar hari Jumat, kondisi likuiditas dan pergerakan harga bisa berubah. Jika belum memiliki rencana yang jelas, jangan memaksakan entry baru.</p>
+    <p><strong>5. Ketika Kondisi Emosi Tidak Stabil</strong></p>
+    <p>Jika sedang marah, takut, terlalu bersemangat, atau ingin membalas kerugian, sebaiknya berhenti sejenak dan jangan memaksakan keputusan.</p>
 
-    <p>Dalam aturan latihan ini, kamu bisa menghindari entry baru pada Jumat malam, misalnya setelah pukul 21.00 WIB. Jam tersebut merupakan batas latihan pribadi, bukan aturan universal market.</p>
+    <p><strong>6. Ketika Tidak Bisa Mengelola Posisi</strong></p>
+    <p>Jika kamu tidak memiliki kesempatan untuk memantau atau mengelola risiko sesuai rencana, pertimbangkan untuk tidak membuka posisi baru.</p>
 
-    <p><strong>4. Ketika kamu sedang tidak enak badan, capek, atau emosi.</strong></p>
-    <p>Trading sambil emosi atau mengantuk dapat membuat keputusan menjadi tidak objektif. Kalau pikiran sedang tidak tenang, lebih baik istirahat.</p>
+    <h3>Bagian D: Jam Trading dalam Metode Choky Pinky</h3>
 
-    <p><strong>5. Ketika kamu sudah menyelesaikan entry hari itu.</strong></p>
-    <p>Dalam aturan latihan Level 2, satu entry sudah cukup untuk satu hari. Kalau posisi sudah selesai, baik profit maupun loss, sudahi aktivitas trading hari itu.</p>
+    <p>Dalam metode latihan Choky Pinky, salah satu waktu pengamatan yang digunakan adalah sekitar pukul 14.00 sampai 17.00 WIB.</p>
 
-    <p>Tidak trading bukan berarti malas. Tidak trading saat kondisi tidak mendukung adalah bagian dari disiplin.</p>
+    <p>Waktu tersebut merupakan pilihan jadwal pribadi untuk membantu membangun rutinitas dan membatasi waktu di depan chart.</p>
 
-    <h3>Bagian D: Cara Menggabungkan Semuanya dalam Satu Rutinitas</h3>
+    <p>Jam tersebut bukan jaminan bahwa market selalu aktif, selalu memberikan peluang, atau selalu lebih menguntungkan.</p>
 
-    <p>Biar tidak bingung, berikut rutinitas sederhana yang bisa kamu gunakan.</p>
+    <p>Perhatikan juga perubahan DST, jadwal berita, jam perdagangan broker, serta kondisi market pada hari tersebut.</p>
 
-    <p><strong>Pagi hari:</strong></p>
-    <ul>
-      <li>Cek kalender ekonomi untuk hari ini.</li>
-      <li>Catat berita penting USD dan jam rilisnya dalam WIB.</li>
-      <li>Tentukan apakah hari ini cocok untuk latihan atau lebih baik istirahat.</li>
-    </ul>
-
-    <p><strong>Siang hari:</strong></p>
-    <ul>
-      <li>Buka chart H1.</li>
-      <li>Amati trend dan struktur harga.</li>
-      <li>Tentukan area Support dan Resistance yang relevan.</li>
-      <li>Buat rencana BUY atau SELL jika memang ada peluang yang sesuai strategi.</li>
-    </ul>
-
-    <p><strong>Ketika waktu trading tiba:</strong></p>
-    <ul>
-      <li>Periksa kembali kalender ekonomi.</li>
-      <li>Pastikan tidak ada berita penting yang berdekatan dengan waktu entry.</li>
-      <li>Tunggu konfirmasi sesuai metode yang sudah kamu pelajari.</li>
-      <li>Pastikan risiko dan SL sudah dihitung sebelum membuka posisi.</li>
-    </ul>
-
-    <p><strong>Setelah aktivitas selesai:</strong></p>
-    <ul>
-      <li>Catat hasil trading atau alasan tidak entry.</li>
-      <li>Hapus pending order yang tidak lagi sesuai rencana.</li>
-      <li>Pastikan tidak ada posisi atau order aktif yang terlupakan.</li>
-      <li>Tutup chart dan lanjutkan aktivitas harianmu.</li>
-    </ul>
-
-    <p>Rutinitas sederhana seperti ini membantu kamu trading dengan lebih terencana daripada membuka chart sepanjang hari tanpa tujuan.</p>
+    <p>Jika pada waktu tersebut tidak ada peluang yang sesuai dengan strategi, tidak perlu memaksakan entry.</p>
 
     <h2>5. CONTOH NYATA</h2>
 
-    <h3>Contoh 1 - Memilih Tidak Trading karena Berita</h3>
-    <p>Hari ini adalah jadwal pengumuman NFP. Pagi hari kamu mengecek kalender ekonomi dan melihat pengumuman dijadwalkan malam hari.</p>
-    <p>Kamu memutuskan tidak membuka posisi menjelang berita tersebut. Setelah berita keluar, harga bergerak cepat naik dan turun.</p>
-    <p>Kamu mengamati tanpa posisi karena belum memiliki strategi khusus untuk menghadapi volatilitas berita. Keputusan ini merupakan bentuk disiplin, bukan kehilangan peluang.</p>
+    <p>Contoh berikut merupakan <strong>SIMULASI UNTUK BELAJAR</strong>, bukan prediksi pergerakan XAUUSD.</p>
 
-    <h3>Contoh 2 - Trading pada Waktu yang Sesuai</h3>
-    <p>Hari ini tidak ada berita besar yang berdekatan dengan waktu latihanmu. Trend H1 terlihat naik dan area Support sudah ditandai.</p>
-    <p>Sekitar sesi London, kamu mengamati harga dan menunggu candle konfirmasi sesuai metode yang dipelajari.</p>
-    <p>Jika semua syarat strategi terpenuhi dan risiko sudah dihitung, barulah kamu mempertimbangkan entry. Jika tidak ada konfirmasi, kamu tidak perlu memaksakan transaksi.</p>
+    <p><strong>Contoh 1 - Menjelang Berita CPI:</strong></p>
 
-    <h3>Contoh 3 - Entry pada Waktu yang Kurang Cocok</h3>
-    <p>Kamu membuka chart tengah malam karena tidak sabar menunggu kesempatan. Harga bergerak lambat dan tidak sesuai harapan.</p>
-    <p>Kamu mulai bosan lalu mengubah rencana dan menutup posisi bukan berdasarkan aturan strategi, melainkan karena tidak sabar.</p>
-    <p>Masalahnya bukan semata-mata jam tersebut, tetapi kamu melakukan transaksi tanpa alasan yang jelas dan tanpa mengikuti rencana.</p>
+    <p>Harga XAUUSD sedang bergerak dalam rentang yang relatif sempit. Economic Calendar menunjukkan bahwa data CPI Amerika Serikat akan dirilis.</p>
 
-    <h3>Contoh 4 - Trading Saat Emosi</h3>
-    <p>Kamu baru saja bertengkar dengan teman. Pikiran masih panas, tetapi kamu tetap membuka chart dan mencari entry.</p>
-    <p>Ketika harga bergerak berlawanan, kamu semakin emosi dan mulai ingin membalas pergerakan market.</p>
-    <p>Padahal, jika sejak awal kamu memilih istirahat, kamu bisa menghindari keputusan yang dibuat karena emosi.</p>
+    <p>Seorang trader yang belum memiliki strategi khusus untuk menghadapi berita memilih menunggu sampai data dirilis dan kondisi harga serta Spread kembali sesuai dengan batas yang telah ditentukan.</p>
 
-    <h3>Contoh 5 - Menunggu sampai Market Lebih Jelas</h3>
-    <p>Hari Senin pagi kamu membuka chart dan melihat harga masih bergerak dalam range yang belum jelas.</p>
-    <p>Kamu tidak entry. Kamu hanya mengamati dan menandai area penting.</p>
-    <p>Ketika sesi London dimulai, kamu memeriksa kembali struktur harga. Jika arah dan peluang belum jelas, kamu tetap menunggu.</p>
-    <p>Keputusan untuk menunggu lebih baik daripada memaksakan entry hanya karena ingin segera melakukan transaksi.</p>
+    <p>Keputusan tersebut bukan berarti semua trader wajib menghindari CPI. Itu adalah pilihan pengelolaan risiko sesuai strategi yang digunakan.</p>
+
+    <p><strong>Contoh 2 - Spread Melebar:</strong></p>
+
+    <p>Dalam kondisi normal, Spread XAUUSD pada akun yang digunakan relatif kecil. Namun, menjelang berita penting, Spread meningkat jauh dari kebiasaan.</p>
+
+    <p>Trader memutuskan tidak membuka posisi karena biaya transaksi sudah tidak sesuai dengan perhitungan dan aturan strateginya.</p>
+
+    <p><strong>Contoh 3 - Tidak Ada Setup:</strong></p>
+
+    <p>Waktu pengamatan sudah tiba, tetapi harga masih berada di tengah rentang dan belum menunjukkan struktur yang jelas.</p>
+
+    <p>Trader memilih tidak entry dan mencatat bahwa pada hari tersebut belum ada peluang yang sesuai dengan strateginya.</p>
+
+    <p><strong>Contoh 4 - Berita Tidak Sesuai Dugaan Sederhana:</strong></p>
+
+    <p>Data ekonomi Amerika Serikat dirilis lebih tinggi daripada perkiraan. Sebagian orang mungkin langsung menduga Dolar AS akan menguat dan emas akan turun.</p>
+
+    <p>Namun, harga XAUUSD justru bergerak naik setelah berita dirilis.</p>
+
+    <p>Hal ini bisa terjadi karena pasar mempertimbangkan berbagai faktor lain, termasuk ekspektasi yang sudah terbentuk, rincian data, dan reaksi aset lainnya.</p>
+
+    <p>Karena itu, jangan menganggap satu angka berita selalu menentukan arah harga.</p>
 
     <h2>6. PENERAPAN</h2>
 
-    <p><strong>Bagaimana cara praktiknya hari ini?</strong></p>
+    <p>Sekarang waktunya membiasakan diri memeriksa berita dan kondisi market sebelum trading.</p>
 
-    <ol>
-      <li>
-        <strong>Cek kalender ekonomi.</strong>
-        <p>Tulis di buku: Hari ini ada berita penting USD atau tidak? Apa nama beritanya? Jam berapa diumumkan dalam WIB?</p>
-      </li>
-      <li>
-        <strong>Tentukan jam latihanmu.</strong>
-        <p>Tulis: Hari ini saya akan melihat chart jam berapa? Kamu bisa mencoba mengamati sesi London sekitar pukul 14.00 sampai 17.00 WIB, dengan memperhatikan perubahan daylight saving time.</p>
-      </li>
-      <li>
-        <strong>Gambar Support dan Resistance.</strong>
-        <p>Buka chart H1 pada waktu yang sudah kamu tentukan. Tandai area penting dan amati pergerakan harga. Jangan menganggap jam tertentu pasti memberikan sinyal yang lebih akurat.</p>
-      </li>
-      <li>
-        <strong>Latihan membuat keputusan tidak trading.</strong>
-        <p>Coba satu hari ini kamu hanya mengamati tanpa entry. Rasakan perbedaannya. Belajar bahwa tidak semua kondisi harus diikuti dengan transaksi.</p>
-      </li>
-      <li>
-        <strong>Tulis aturanmu sendiri di buku.</strong>
-        <p>Contohnya:</p>
-        <ul>
-          <li>Cek berita sebelum membuka chart.</li>
-          <li>Kalau ada berita besar, saya tidak membuka posisi menjelang pengumuman.</li>
-          <li>Jam latihan saya adalah sesi London.</li>
-          <li>Kalau pikiran sedang tidak tenang, saya memilih istirahat.</li>
-          <li>Kalau sudah menyelesaikan satu entry, saya berhenti.</li>
-        </ul>
-      </li>
-    </ol>
+    <p><strong>1. Periksa Economic Calendar.</strong></p>
+    <p>Lihat jadwal berita untuk hari ini dan identifikasi berita penting dari Amerika Serikat.</p>
 
-    <p>Aturan yang ditulis dengan bahasamu sendiri akan lebih mudah kamu ingat dan jalankan.</p>
+    <p><strong>2. Catat Waktu Berita.</strong></p>
+    <p>Pastikan waktu yang ditampilkan sudah sesuai dengan WIB. Perhatikan kemungkinan perbedaan zona waktu dan DST.</p>
+
+    <p><strong>3. Periksa Kondisi XAUUSD.</strong></p>
+    <p>Amati trend, Support, Resistance, dan volatilitas harga.</p>
+
+    <p><strong>4. Periksa Spread.</strong></p>
+    <p>Bandingkan Spread saat ini dengan kondisi normal pada akun yang kamu gunakan.</p>
+
+    <p><strong>5. Tentukan Apakah Kondisi Sesuai Strategi.</strong></p>
+    <p>Jika berita, volatilitas, dan kondisi harga masih berada dalam batas yang sudah diuji, jalankan rencana sesuai aturan. Jika tidak, tunggu.</p>
+
+    <p><strong>6. Catat Hasil Pengamatan.</strong></p>
+    <ul>
+      <li>Berita penting apa yang akan dirilis?</li>
+      <li>Jam berapa berita tersebut dirilis dalam WIB?</li>
+      <li>Bagaimana kondisi XAUUSD sebelum berita?</li>
+      <li>Apakah Spread berubah?</li>
+      <li>Apakah kondisi market sesuai dengan strategi?</li>
+      <li>Apakah kamu memilih trading atau menunggu? Apa alasannya?</li>
+    </ul>
+
+    <p>Lakukan latihan ini selama beberapa hari agar kamu terbiasa memeriksa kondisi market sebelum mengambil keputusan.</p>
 
     <h2>7. KESALAHAN UMUM</h2>
 
-    <ol>
-      <li>
-        <strong>Tidak pernah mengecek berita.</strong>
-        <p>Langsung membuka chart dan entry tanpa mengetahui bahwa sebentar lagi ada pengumuman ekonomi penting.</p>
-      </li>
-      <li>
-        <strong>Trading di semua jam.</strong>
-        <p>Dari pagi sampai tengah malam menatap chart. Akhirnya capek, bosan, dan mengambil keputusan tanpa pertimbangan yang matang.</p>
-      </li>
-      <li>
-        <strong>Memaksakan trading saat ada berita besar.</strong>
-        <p>Merasa bisa menebak arah harga setelah berita. Padahal, reaksi market dipengaruhi banyak faktor dan tidak bisa dipastikan hanya dari satu angka berita.</p>
-      </li>
-      <li>
-        <strong>Trading saat emosi, capek, atau sakit.</strong>
-        <p>Tetap memaksakan diri padahal pikiran sedang tidak jernih. Kondisi seperti ini dapat membuatmu lebih mudah melanggar aturan sendiri.</p>
-      </li>
-      <li>
-        <strong>Membiarkan posisi menginap tanpa rencana.</strong>
-        <p>Posisi dibiarkan terbuka semalaman tanpa memahami risiko berita, swap, perubahan spread, dan kemungkinan gap. Setiap posisi yang dibiarkan terbuka harus memiliki rencana pengelolaan risiko.</p>
-      </li>
-      <li>
-        <strong>Menganggap tidak trading itu gagal.</strong>
-        <p>Padahal, tidak trading ketika kondisi tidak sesuai strategi merupakan keputusan yang benar-benar boleh diambil oleh seorang trader.</p>
-      </li>
-    </ol>
+    <p><strong>1. Menganggap Berita Positif untuk Dolar Selalu Membuat Emas Turun.</strong></p>
+    <p>Hubungan berita dengan harga emas tidak selalu langsung. Pasar mempertimbangkan banyak faktor dan ekspektasi yang sudah terbentuk.</p>
+
+    <p><strong>2. Menganggap Berita Negatif Selalu Membuat Emas Naik.</strong></p>
+    <p>Harga emas juga dipengaruhi suku bunga, Dolar AS, permintaan aset aman, dan kondisi pasar lainnya.</p>
+
+    <p><strong>3. Mengabaikan Jadwal Berita.</strong></p>
+    <p>Berita penting dapat meningkatkan volatilitas dan risiko eksekusi. Biasakan memeriksa Economic Calendar sebelum trading.</p>
+
+    <p><strong>4. Salah Membaca Zona Waktu.</strong></p>
+    <p>Jadwal pada Economic Calendar bisa menggunakan zona waktu berbeda. Selalu periksa pengaturan waktu sebelum menyusun jadwal trading.</p>
+
+    <p><strong>5. Menganggap Jam Tertentu Selalu Paling Bagus.</strong></p>
+    <p>Aktivitas market dapat berubah karena DST, berita, hari libur, dan kondisi perdagangan. Tidak ada jam yang menjamin peluang terbaik.</p>
+
+    <p><strong>6. Menghindari Seluruh Hari Hanya karena Ada Berita.</strong></p>
+    <p>Tidak semua berita mengharuskan trader menghindari seluruh sesi. Pertimbangkan dampak berita dan aturan strategi yang sudah diuji.</p>
+
+    <p><strong>7. Entry Saat Spread Tidak Normal.</strong></p>
+    <p>Spread yang melebar dapat meningkatkan biaya transaksi. Jangan mengabaikannya hanya karena ingin segera masuk market.</p>
+
+    <p><strong>8. Memaksakan Entry karena Sudah Menentukan Jam Trading.</strong></p>
+    <p>Jadwal trading dibuat untuk membantu disiplin, bukan kewajiban untuk membuka posisi setiap kali jam tersebut tiba.</p>
 
     <h2>8. TIPS CHOKY PINKY</h2>
 
-    <p><strong>Prinsip 1: Cek Berita Dulu, Baru Cek Chart.</strong></p>
-    <p>Biasakan memeriksa kalender ekonomi sebelum membuat rencana. Berita penting dapat memengaruhi volatilitas, spread, dan eksekusi. Jangan menganggap Support dan Resistance menjamin harga akan berhenti di area tersebut.</p>
+    <p><strong>Prinsip 1: Periksa Berita Sebelum Membuka Chart Terlalu Lama.</strong></p>
+    <p>Biasakan mengetahui jadwal berita penting terlebih dahulu agar kamu tidak terkejut ketika market bergerak cepat.</p>
 
-    <p><strong>Prinsip 2: Pilih Waktu yang Sesuai dengan Strategimu.</strong></p>
-    <p>Jam yang ramai tidak selalu lebih mudah untuk trading. Pilih waktu ketika kamu bisa fokus, memahami kondisi market, dan menjalankan strategi yang sudah kamu pelajari.</p>
+    <p><strong>Prinsip 2: Jangan Menebak Arah Hanya dari Berita.</strong></p>
+    <p>Berita membantu memahami konteks fundamental, tetapi keputusan trading tetap harus mengikuti aturan strategi dan pengelolaan risiko.</p>
 
-    <p><strong>Prinsip 3: Istirahat Itu Bagian dari Trading.</strong></p>
-    <p>Trader yang disiplin bukan trader yang setiap hari harus membuka posisi. Trader yang disiplin tahu kapan harus mengamati, kapan harus bertindak, dan kapan harus menutup chart untuk beristirahat.</p>
+    <p><strong>Prinsip 3: Hindari Kondisi yang Belum Kamu Pahami.</strong></p>
+    <p>Jika strategi belum diuji pada saat berita berdampak tinggi, menunggu adalah pilihan yang dapat dipertimbangkan.</p>
 
-    <p><strong>Prinsip 4: Nikmati Proses Menunggu.</strong></p>
-    <p>Menunggu memang membosankan di awal. Tetapi semakin kamu terbiasa, semakin mudah kamu menerima bahwa tidak semua pergerakan harga harus menjadi peluang entry.</p>
+    <p><strong>Prinsip 4: Gunakan Jam Trading sebagai Rutinitas.</strong></p>
+    <p>Jadwal 14.00 sampai 17.00 WIB merupakan contoh waktu pengamatan pribadi Choky Pinky. Sesuaikan dengan aktivitas dan hasil pengujian strategimu sendiri.</p>
+
+    <p><strong>Prinsip 5: Tidak Trading Juga Merupakan Keputusan.</strong></p>
+    <p>Jika market tidak sesuai dengan strategi, jangan memaksakan transaksi hanya karena ingin mendapatkan hasil setiap hari.</p>
 
     <h2>9. RANGKUMAN</h2>
 
     <ul>
-      <li>Berita ekonomi penting dapat meningkatkan volatilitas dan memengaruhi pergerakan XAUUSD.</li>
-      <li>Tiga berita yang perlu kamu kenali adalah NFP, CPI, dan FOMC.</li>
-      <li>Jadwal berita dan jam rilis harus diperiksa melalui kalender ekonomi. Jangan menghafalkan jam WIB secara permanen karena daylight saving time dapat mengubah waktunya.</li>
-      <li>Sesi Asia, London, dan New York memiliki karakteristik aktivitas yang berbeda. Periode London dan New York sering lebih aktif, tetapi tidak menjamin profit.</li>
-      <li>Jam latihan sekitar pukul 14.00 sampai 17.00 WIB dapat digunakan untuk mengamati sesi London, dengan menyesuaikan perubahan waktu.</li>
-      <li>Jangan memaksakan trading ketika ada berita besar, market belum jelas, kondisi tubuh tidak baik, atau pikiran sedang emosi.</li>
-      <li>Perhatikan jadwal perdagangan dan jeda harian dari broker karena jam XAUUSD dapat berbeda antarbroker.</li>
-      <li>Rutinitas sederhana: cek berita, tentukan waktu latihan, amati trend dan Support Resistance, buat rencana, hitung risiko, lalu berhenti ketika aktivitas selesai.</li>
-      <li>Tidak trading juga merupakan keputusan. Kamu tidak harus membuka posisi setiap hari untuk terus belajar.</li>
+      <li>Berita ekonomi dapat memengaruhi ekspektasi pasar terhadap Dolar AS, suku bunga, dan harga emas.</li>
+      <li>Berita penting yang sering diperhatikan trader XAUUSD antara lain NFP, CPI, PCE, keputusan The Fed, GDP, Retail Sales, dan Jobless Claims.</li>
+      <li>Previous adalah data sebelumnya, Forecast adalah perkiraan, dan Actual adalah hasil yang dirilis.</li>
+      <li>Reaksi harga tidak selalu sesuai dengan dugaan sederhana berdasarkan satu angka berita.</li>
+      <li>Berita penting dapat meningkatkan volatilitas, Spread, dan risiko Slippage.</li>
+      <li>Economic Calendar membantu mengetahui jadwal rilis berita.</li>
+      <li>Jam sesi perdagangan dapat berubah karena DST dan ketentuan broker.</li>
+      <li>London-New York Overlap sering aktif, tetapi tidak otomatis menjadi waktu terbaik.</li>
+      <li>Jam 14.00 sampai 17.00 WIB adalah jadwal pengamatan pribadi Choky Pinky, bukan aturan universal.</li>
+      <li>Tidak semua berita mengharuskan trader menghindari seluruh hari.</li>
+      <li>Jika Spread tidak normal, kondisi market tidak jelas, atau strategi tidak sesuai, menunggu adalah keputusan yang baik.</li>
     </ul>
 
-    <p><strong>Pesan Choky Pinky:</strong> Jangan merasa harus selalu mendapatkan peluang dari market. Terkadang keputusan terbaik adalah menutup chart dan melanjutkan aktivitasmu.</p>
-
-    <p>Ingat, market akan selalu buka kembali sesuai jadwalnya. Kamu tidak perlu mengejar setiap pergerakan harga. Belajarlah menunggu kondisi yang sesuai dengan rencanamu.</p>
+    <p><strong>Pesan Choky Pinky:</strong></p>
+    <p>Jangan hanya melihat chart dan melupakan kondisi di luar chart. Trader perlu memahami kapan market sedang dipengaruhi berita dan kapan risiko menjadi lebih besar. Tidak perlu memaksakan diri trading setiap hari. Kesempatan selalu bisa datang lagi, tetapi modal yang hilang tidak selalu mudah dikembalikan.</p>
   `
 },
-
-{
+    {
   title: "Cara Buat Jurnal Trading, Evaluasi Harian, dan Cara Naik ke Level 3",
   content: `
     <h2>1. PENGERTIAN</h2>
 
-    <p>Jurnal trading itu bukan sekadar catatan. Jurnal itu cermin.</p>
+    <p>Jurnal Trading adalah catatan yang dibuat untuk merekam seluruh aktivitas dan keputusan trading, mulai dari alasan entry, kondisi market, pengaturan risiko, hasil transaksi, hingga evaluasi setelah trading selesai.</p>
 
-    <p>Banyak trader merasa sudah trading dengan benar, padahal kalau dilihat catatannya, ternyata mereka mengulang kesalahan yang sama setiap minggu. Jurnal membantu kita melihat pola tersebut.</p>
+    <p>Jurnal bukan hanya tempat mencatat profit dan loss. Jurnal membantu kita mengetahui apakah keputusan yang diambil sudah sesuai dengan Trading Plan atau justru menyimpang karena emosi.</p>
 
-    <p>Bayangkan kamu lagi belajar naik motor. Kalau kamu jatuh, kamu harus mengevaluasi kenapa kamu jatuh. Apakah karena rem terlalu kencang? Apakah karena belok terlalu tajam? Kalau tidak mengingat dan mengevaluasi penyebabnya, besok kamu bisa melakukan kesalahan yang sama lagi.</p>
+    <p>Seorang trader tidak cukup hanya mengingat transaksi yang pernah dilakukan. Ingatan manusia dapat berubah dan sering kali hanya mengingat hasil yang paling menonjol.</p>
 
-    <p>Trading juga begitu.</p>
+    <p>Dengan jurnal, setiap transaksi dapat diperiksa kembali berdasarkan catatan yang lebih objektif.</p>
 
-    <p>Di wadah belajar ini, jurnal bukan untuk pamer profit. Jurnal itu untuk jujur sama diri sendiri. Jujur kalau hari ini kita serakah, jujur kalau hari ini kita tidak sabar, atau jujur kalau hari ini kita melanggar rencana trading.</p>
-
-    <p>Menurut Choky Pinky, trader yang memiliki jurnal dan rutin mengevaluasinya memiliki alat bantu untuk memahami perkembangan dirinya. Karena ingatan bisa melupakan detail kejadian, sedangkan catatan membantu kita melihat kembali apa yang benar-benar terjadi.</p>
+    <p>Menurut Choky Pinky, salah satu kebiasaan penting dalam proses belajar trading adalah membiasakan diri mencatat dan mengevaluasi keputusan, bukan hanya melihat hasil akhirnya.</p>
 
     <h2>2. FUNGSI</h2>
 
-    <p>Kenapa jurnal itu penting banget?</p>
+    <p>Kenapa Jurnal Trading penting?</p>
 
-    <p>Ada tiga alasan sederhana.</p>
+    <p><strong>1. Mengetahui Kualitas Keputusan</strong></p>
+    <p>Kamu bisa memeriksa apakah entry dilakukan sesuai strategi atau hanya karena takut ketinggalan pergerakan harga.</p>
 
-    <p><strong>Pertama, supaya kamu tahu pola kesalahanmu.</strong></p>
+    <p><strong>2. Mengukur Hasil Strategi</strong></p>
+    <p>Catatan transaksi membantu mengetahui hasil strategi dalam sejumlah sampel, termasuk keuntungan, kerugian, biaya, dan Drawdown.</p>
 
-    <p>Tanpa jurnal, kamu mungkin merasa kesalahanmu terjadi secara acak. Padahal setelah dicatat dan diperiksa selama beberapa minggu, bisa saja terlihat pola tertentu.</p>
+    <p><strong>3. Menemukan Kesalahan Berulang</strong></p>
+    <p>Contohnya terlalu cepat entry, memindahkan Stop Loss tanpa alasan, atau membuka posisi ketika tidak ada setup yang sesuai.</p>
 
-    <p>Contohnya:</p>
-    <ul>
-      <li>Ternyata saya sering entry sebelum candle konfirmasi selesai.</li>
-      <li>Ternyata saya sering melanggar aturan ketika merasa bosan.</li>
-      <li>Ternyata saya sering entry ketika ada berita besar.</li>
-    </ul>
+    <p><strong>4. Melatih Disiplin</strong></p>
+    <p>Dengan mencatat setiap transaksi, kamu belajar bertanggung jawab terhadap keputusan yang dibuat sendiri.</p>
 
-    <p>Dari catatan tersebut, kamu bisa mengetahui bagian mana yang perlu diperbaiki.</p>
-
-    <p><strong>Kedua, supaya kamu tidak mengulang kesalahan yang sama.</strong></p>
-
-    <p>Kesalahan bisa menjadi pelajaran kalau kamu mau mengevaluasinya. Tetapi kalau kesalahan yang sama terus dilakukan tanpa perbaikan, kamu tidak mendapatkan banyak manfaat dari pengalaman tersebut.</p>
-
-    <p>Jurnal membantu kamu mengingat kesalahan dan membuat rencana untuk menghindarinya.</p>
-
-    <p><strong>Ketiga, supaya kamu bisa melihat perkembanganmu.</strong></p>
-
-    <p>Kadang kita merasa tidak berkembang. Padahal kalau dilihat dari jurnal, mungkin kita sudah jauh lebih disiplin daripada minggu lalu.</p>
-
-    <p>Contohnya, minggu lalu kamu masih sering entry lima kali sehari. Minggu ini kamu sudah mampu menjalankan aturan satu entry sehari dan berhenti setelah TP atau SL.</p>
-
-    <p>Itu adalah perkembangan dalam kedisiplinan, meskipun hasil profit belum tentu selalu meningkat.</p>
+    <p><strong>5. Menentukan Hal yang Perlu Diperbaiki</strong></p>
+    <p>Evaluasi membantu menentukan apakah masalah berasal dari pelaksanaan aturan, strategi, pengelolaan risiko, atau kondisi market yang belum dipahami.</p>
 
     <h2>3. CARA KERJA</h2>
 
-    <p>Cara kerja jurnal sebenarnya sederhana. Jangan dibuat terlalu ribet.</p>
+    <h3>A. Apa Saja yang Harus Dicatat?</h3>
 
-    <p>Setiap kali selesai melakukan aktivitas trading, kamu tulis tiga hal:</p>
+    <p>Jurnal Trading tidak harus rumit. Untuk pemula, beberapa informasi berikut sudah cukup sebagai dasar.</p>
+
+    <ul>
+      <li><strong>Tanggal:</strong> Hari dan tanggal transaksi.</li>
+      <li><strong>Waktu:</strong> Jam ketika posisi dibuka.</li>
+      <li><strong>Posisi:</strong> BUY atau SELL.</li>
+      <li><strong>Alasan Entry:</strong> Setup atau kondisi yang menjadi dasar keputusan.</li>
+      <li><strong>Harga Entry:</strong> Harga saat posisi dibuka.</li>
+      <li><strong>Stop Loss:</strong> Level pembatas risiko yang direncanakan.</li>
+      <li><strong>Take Profit:</strong> Target harga jika digunakan dalam strategi.</li>
+      <li><strong>Lot:</strong> Volume transaksi.</li>
+      <li><strong>Risiko:</strong> Perkiraan nilai uang atau persentase modal yang berisiko.</li>
+      <li><strong>Hasil:</strong> Profit atau Loss setelah transaksi ditutup.</li>
+      <li><strong>Biaya:</strong> Spread, komisi, swap, dan biaya lain yang relevan.</li>
+      <li><strong>Evaluasi:</strong> Apakah keputusan sudah sesuai dengan Trading Plan?</li>
+    </ul>
+
+    <h3>B. Catat Kondisi Market</h3>
+
+    <p>Selain data transaksi, catat juga kondisi market ketika entry dilakukan.</p>
+
+    <ul>
+      <li>Trend pada timeframe yang digunakan.</li>
+      <li>Posisi harga terhadap Support dan Resistance.</li>
+      <li>Struktur market.</li>
+      <li>Konfirmasi Candle.</li>
+      <li>Apakah ada berita ekonomi penting?</li>
+      <li>Apakah Spread dalam kondisi normal?</li>
+      <li>Apakah entry sesuai dengan aturan strategi?</li>
+    </ul>
+
+    <p>Jika memungkinkan, simpan screenshot chart sebelum entry dan setelah posisi ditutup. Screenshot membantu membandingkan rencana awal dengan keputusan yang benar-benar dilakukan.</p>
+
+    <h3>C. Evaluasi Hasil Transaksi</h3>
+
+    <p>Setelah transaksi selesai, jangan hanya bertanya apakah hasilnya profit atau loss.</p>
+
+    <p>Ajukan beberapa pertanyaan berikut:</p>
 
     <ol>
-      <li>Apa yang kamu rencanakan?</li>
-      <li>Apa yang benar-benar terjadi?</li>
-      <li>Apa yang akan kamu perbaiki berikutnya?</li>
+      <li>Apakah saya entry sesuai dengan Trading Plan?</li>
+      <li>Apakah posisi dibuka berdasarkan alasan yang jelas?</li>
+      <li>Apakah risiko sudah dihitung sebelum entry?</li>
+      <li>Apakah saya mematuhi aturan Stop Loss dan pengelolaan posisi?</li>
+      <li>Apakah ada keputusan yang dipengaruhi emosi?</li>
+      <li>Apa yang perlu dipertahankan atau diperbaiki?</li>
     </ol>
 
-    <p><strong>Contohnya begini:</strong></p>
-
-    <p><strong>Rencana:</strong> Hari ini saya mau BUY di Support karena trend H1 naik.</p>
-
-    <p><strong>Yang terjadi:</strong> Saya tidak sabar. Saya BUY di tengah jalan sebelum harga sampai ke Support. Akhirnya posisi terkena SL.</p>
-
-    <p><strong>Yang diperbaiki:</strong> Berikutnya saya harus menunggu harga sampai ke area yang sudah direncanakan dan menunggu konfirmasi sesuai strategi.</p>
-
-    <p>Sudah, seperti itu saja sudah cukup untuk memulai. Tidak perlu menulis esai panjang.</p>
-
-    <p>Yang penting, jurnal ditulis setelah aktivitas selesai, saat kejadian masih mudah diingat. Jangan ditunda terlalu lama karena detail keputusan, emosi, dan alasan entry bisa terlupakan.</p>
+    <p>Perlu diingat, transaksi yang berakhir loss belum tentu merupakan transaksi yang buruk jika seluruh proses sudah sesuai dengan sistem. Sebaliknya, transaksi yang profit belum tentu merupakan transaksi yang baik jika dilakukan dengan melanggar aturan.</p>
 
     <h2>4. PENJELASAN MENDALAM</h2>
 
-    <h3>Bagian A: Isi Jurnal yang Benar</h3>
+    <h3>Bagian A: Evaluasi Harian</h3>
 
-    <p>Kamu tidak perlu aplikasi mahal. Buku tulis saja sudah cukup. Kalau mau menggunakan HP, aplikasi Notes juga bisa digunakan.</p>
+    <p>Evaluasi harian dilakukan setelah aktivitas trading selesai atau ketika kamu memutuskan tidak lagi membuka posisi pada hari tersebut.</p>
 
-    <p>Ini format sederhana yang bisa kamu pakai:</p>
-
-    <ul>
-      <li><strong>Tanggal:</strong> Tanggal melakukan aktivitas trading.</li>
-      <li><strong>Pair:</strong> XAUUSD.</li>
-      <li><strong>Trend H1:</strong> Naik / Turun / Belum Jelas.</li>
-      <li><strong>Rencana:</strong> BUY di Support / SELL di Resistance / Tidak Entry.</li>
-      <li><strong>Entry:</strong> Harga ketika posisi terbuka.</li>
-      <li><strong>SL dan TP:</strong> Harga Stop Loss dan Take Profit yang direncanakan.</li>
-      <li><strong>Hasil:</strong> TP / SL / Ditutup Manual / Tidak Terpicu / Tidak Entry.</li>
-      <li><strong>Alasan Entry:</strong> Apakah sesuai dengan aturan strategi yang digunakan?</li>
-      <li><strong>Emosi:</strong> Tenang / Tidak Sabar / Takut / Serakah / Capek.</li>
-      <li><strong>Risiko:</strong> Perkiraan risiko uang sebelum entry.</li>
-      <li><strong>Catatan:</strong> Apa yang bisa diperbaiki berikutnya?</li>
-    </ul>
-
-    <p>Kalau memungkinkan, simpan juga screenshot chart sebelum entry dan setelah posisi selesai. Screenshot membantu kamu mengingat kondisi market saat keputusan dibuat.</p>
-
-    <p>Bagian emosi juga penting untuk dicatat. Namun, jangan langsung menganggap semua kerugian terjadi karena emosi. Kerugian bisa berasal dari banyak hal, termasuk strategi yang belum teruji, kondisi market, dan biaya transaksi.</p>
-
-    <p>Karena itu, jurnal harus mencatat dua hal: kualitas keputusan dan hasil transaksi.</p>
-
-    <h3>Bagian B: Cara Evaluasi Harian, 10 Menit Saja</h3>
-
-    <p>Evaluasi bukan berarti marah-marah sama diri sendiri. Evaluasi adalah waktu untuk melihat kembali keputusan yang sudah kamu ambil.</p>
-
-    <p>Setiap malam, luangkan sekitar 10 menit. Tanya tiga pertanyaan ini:</p>
-
-    <p><strong>1. Hari ini saya mengikuti rencana atau tidak?</strong></p>
-
-    <p>Kalau mengikuti rencana, bagus. Kalau tidak, kenapa? Apa yang membuat saya melanggar aturan?</p>
-
-    <p>Contohnya, apakah kamu entry karena FOMO, memindahkan SL karena panik, atau membuka posisi tambahan padahal sudah berjanji berhenti?</p>
-
-    <p><strong>2. Entry hari ini sesuai aturan strategi atau tidak?</strong></p>
-
-    <p>Untuk metode latihan Choky Pinky di Level 2, kamu mempelajari kombinasi Trend, Support atau Resistance, dan Candle Konfirmasi.</p>
-
-    <p>Periksa apakah syarat yang sudah kamu tetapkan benar-benar terpenuhi sebelum entry.</p>
-
-    <p>Ingat, hasil profit tidak otomatis membuktikan bahwa entry sudah benar. Sebaliknya, hasil loss juga tidak otomatis membuktikan bahwa keputusan entry salah.</p>
-
-    <p>Yang harus dinilai adalah apakah keputusan tersebut sesuai dengan rencana dan aturan strategi yang sudah diuji.</p>
-
-    <p><strong>3. Besok apa satu hal yang mau saya perbaiki?</strong></p>
-
-    <p>Jangan mencoba memperbaiki sepuluh hal sekaligus. Pilih satu hal yang paling penting.</p>
-
-    <p>Contohnya: Besok saya mau lebih sabar menunggu candle selesai sebelum mengambil keputusan.</p>
-
-    <p>Evaluasi yang baik bukan yang panjang. Evaluasi yang baik adalah evaluasi yang jujur dan bisa digunakan untuk memperbaiki kebiasaan berikutnya.</p>
-
-    <h3>Bagian C: Cara Evaluasi Mingguan</h3>
-
-    <p>Kalau evaluasi harian digunakan untuk memperbaiki kesalahan kecil, evaluasi mingguan digunakan untuk melihat gambaran yang lebih besar.</p>
-
-    <p>Setiap akhir pekan, buka kembali jurnal selama satu minggu. Periksa beberapa hal berikut:</p>
-
-    <ol>
-      <li>Berapa kali kamu melakukan entry?</li>
-      <li>Berapa kali posisi profit dan berapa kali posisi loss?</li>
-      <li>Berapa hari kamu memutuskan tidak entry?</li>
-      <li>Apa kesalahan yang paling sering muncul?</li>
-      <li>Apakah kamu mengikuti aturan risiko dan jumlah entry?</li>
-      <li>Apakah ada waktu atau kondisi market tertentu yang hasilnya berbeda?</li>
-    </ol>
-
-    <p>Kamu juga bisa menghitung:</p>
+    <p>Hal yang perlu diperiksa:</p>
 
     <ul>
-      <li><strong>Total Profit:</strong> Jumlah seluruh hasil transaksi yang profit.</li>
-      <li><strong>Total Loss:</strong> Jumlah seluruh hasil transaksi yang loss.</li>
-      <li><strong>Hasil Bersih:</strong> Total profit dikurangi total loss dan biaya transaksi.</li>
-      <li><strong>Win Rate:</strong> Persentase transaksi yang menghasilkan profit dari seluruh transaksi yang dihitung.</li>
-      <li><strong>Rata-rata Profit:</strong> Rata-rata hasil dari transaksi yang profit.</li>
-      <li><strong>Rata-rata Loss:</strong> Rata-rata kerugian dari transaksi yang loss.</li>
+      <li>Berapa transaksi yang dilakukan?</li>
+      <li>Apakah semua entry sesuai strategi?</li>
+      <li>Apakah ada kesalahan dalam pengelolaan risiko?</li>
+      <li>Bagaimana kondisi emosi selama trading?</li>
+      <li>Apakah ada berita atau perubahan kondisi market yang memengaruhi keputusan?</li>
+      <li>Apakah ada hal yang perlu dicatat untuk evaluasi berikutnya?</li>
     </ul>
 
-    <p><strong>Contoh sederhana:</strong></p>
+    <p>Jika hari itu tidak ada transaksi, tetap boleh mencatat kondisi market dan alasan tidak entry. Tidak trading juga merupakan bagian dari proses pengambilan keputusan.</p>
 
-    <p>Dalam satu minggu kamu melakukan 10 transaksi. Enam transaksi profit dan empat transaksi loss.</p>
+    <h3>Bagian B: Evaluasi Mingguan</h3>
 
-    <p>Win Rate kamu adalah 60%. Tetapi angka 60% saja belum cukup untuk membuktikan strategi tersebut menguntungkan.</p>
+    <p>Evaluasi mingguan membantu melihat aktivitas trading dalam periode yang lebih luas.</p>
 
-    <p>Kenapa? Karena kamu juga harus melihat berapa besar rata-rata profit, berapa besar rata-rata loss, dan biaya transaksi.</p>
+    <p>Jangan hanya menghitung berapa kali profit dan berapa kali loss. Perhatikan juga:</p>
 
-    <p>Contohnya, jika rata-rata profit lebih kecil daripada rata-rata loss, strategi dengan Win Rate 60% pun belum tentu menghasilkan keuntungan bersih.</p>
+    <ul>
+      <li>Jumlah transaksi yang benar-benar selesai.</li>
+      <li>Hasil bersih setelah biaya transaksi.</li>
+      <li>Rata-rata keuntungan dan kerugian.</li>
+      <li>Persentase kemenangan atau Win Rate.</li>
+      <li>Expectancy atau rata-rata hasil yang diharapkan per transaksi berdasarkan data.</li>
+      <li>Drawdown atau penurunan nilai akun dari titik tertinggi.</li>
+      <li>Tingkat kepatuhan terhadap Trading Plan.</li>
+      <li>Kondisi market dan jenis setup yang paling sering digunakan.</li>
+    </ul>
 
-    <p>Selain itu, 10 transaksi masih merupakan sampel yang kecil. Jangan langsung menyimpulkan bahwa suatu jam atau metode pasti lebih bagus hanya dari beberapa transaksi.</p>
+    <p>Win Rate tinggi tidak otomatis berarti strategi bagus. Strategi dengan banyak kemenangan tetap dapat merugi jika rata-rata kerugiannya jauh lebih besar daripada rata-rata keuntungannya.</p>
 
-    <p>Gunakan catatan lebih banyak dan lakukan evaluasi secara berkelanjutan sebelum mengubah strategi.</p>
+    <p>Sebaliknya, Win Rate yang lebih rendah belum tentu berarti strategi buruk jika rata-rata keuntungan cukup untuk menutup kerugian dan biaya transaksi.</p>
 
-    <h3>Bagian D: Tanda Kamu Sudah Siap Naik ke Level 3</h3>
+    <h3>Bagian C: Evaluasi Bulanan</h3>
 
-    <p>Naik level bukan soal sudah berapa lama kamu belajar. Naik level adalah soal seberapa baik kamu memahami dan menjalankan fondasi yang sudah dipelajari.</p>
+    <p>Evaluasi bulanan digunakan untuk melihat perkembangan strategi dan kebiasaan trading dalam periode yang lebih panjang.</p>
 
-    <p>Menurut Choky Pinky, kamu sudah siap melanjutkan ke Level 3 jika:</p>
+    <p>Beberapa hal yang perlu diperiksa:</p>
 
-    <p><strong>1. Kamu sudah bisa menunggu.</strong></p>
-    <p>Kamu tidak lagi entry karena bosan atau tidak sabar. Kamu mampu menunggu harga sampai ke area yang sudah direncanakan.</p>
+    <ul>
+      <li>Apakah strategi masih dijalankan sesuai aturan?</li>
+      <li>Bagaimana hasil bersih setelah Spread, komisi, swap, dan biaya lain?</li>
+      <li>Berapa besar Drawdown yang terjadi?</li>
+      <li>Apakah ada pola kesalahan yang terus berulang?</li>
+      <li>Apakah hasil berbeda antara sesi atau kondisi market tertentu?</li>
+      <li>Apakah jumlah sampel sudah cukup untuk menarik kesimpulan sementara?</li>
+      <li>Apakah ada perubahan market yang perlu diuji lebih lanjut?</li>
+    </ul>
 
-    <p><strong>2. Kamu sudah bisa berhenti.</strong></p>
-    <p>Kamu bisa berhenti setelah terkena TP atau SL sesuai aturan latihan. Kamu tidak lagi melakukan revenge trading atau mengejar-ngejar market.</p>
+    <p>Jangan langsung mengubah strategi hanya karena mengalami beberapa kerugian. Perubahan perlu didasarkan pada data yang cukup dan alasan yang jelas, bukan sekadar perasaan.</p>
 
-    <p><strong>3. Kamu sudah bisa jujur dalam jurnal.</strong></p>
-    <p>Jurnalmu bukan hanya berisi profit. Ada juga loss, hari tanpa entry, kesalahan, dan alasan kenapa kamu mengambil keputusan tertentu.</p>
+    <h3>Bagian D: Memahami Win Rate dan Expectancy</h3>
 
-    <p><strong>4. Kamu sudah bisa menjelaskan alasan entry.</strong></p>
-    <p>Kalau ditanya temanmu, "Kenapa kamu BUY di sini?" Kamu bisa menjawab dengan jelas berdasarkan rencana dan aturan strategi, bukan hanya menjawab "Feeling saja" atau "Katanya orang".</p>
+    <p><strong>Win Rate</strong> adalah persentase transaksi yang menghasilkan keuntungan dari seluruh transaksi yang selesai.</p>
 
-    <p><strong>5. Kamu sudah memahami dasar manajemen risiko.</strong></p>
-    <p>Kamu tahu ukuran Lot yang digunakan, memahami jarak SL, dan mampu memperkirakan risiko uang berdasarkan spesifikasi kontrak XAUUSD serta biaya transaksi.</p>
+    <p>Contoh simulasi:</p>
 
-    <p>Kalau beberapa hal tersebut belum dikuasai, tidak apa-apa. Berarti kamu masih membutuhkan latihan di Level 2.</p>
+    <ul>
+      <li>Total transaksi selesai: 20.</li>
+      <li>Transaksi profit: 12.</li>
+      <li>Transaksi loss: 8.</li>
+      <li>Win Rate: 60%.</li>
+    </ul>
 
-    <p>Ingat, naik ke Level 3 berarti kamu siap mempelajari materi berikutnya. Bukan berarti kamu sudah terbukti memiliki strategi yang selalu profit atau siap mendapatkan hasil konsisten di akun Real.</p>
+    <p>Perhitungan:</p>
+    <p><strong>Win Rate = (Jumlah Transaksi Profit ÷ Total Transaksi Selesai) × 100%</strong></p>
 
-    <p>Lebih baik lama di Level 2 tetapi fondasinya kuat, daripada buru-buru naik level tanpa memahami materi sebelumnya.</p>
+    <p>Dalam contoh tersebut, Win Rate adalah 60%. Namun, angka ini belum cukup untuk menyimpulkan bahwa strategi menguntungkan.</p>
+
+    <p>Misalnya, rata-rata profit hanya USD 2, sedangkan rata-rata loss USD 5. Walaupun Win Rate mencapai 60%, hasil keseluruhan masih dapat negatif sebelum biaya transaksi.</p>
+
+    <p><strong>Expectancy</strong> membantu memperkirakan rata-rata hasil per transaksi berdasarkan tingkat kemenangan, rata-rata keuntungan, dan rata-rata kerugian.</p>
+
+    <p>Rumus sederhana:</p>
+
+    <p><strong>Expectancy = (Win Rate × Rata-rata Profit) − (Loss Rate × Rata-rata Loss)</strong></p>
+
+    <p>Gunakan Win Rate dan Loss Rate dalam bentuk desimal. Perhitungan ini sebaiknya memakai hasil bersih setelah biaya yang relevan agar evaluasi lebih realistis.</p>
+
+    <p>Expectancy positif dari sampel terbatas belum menjamin hasil masa depan. Semakin besar dan representatif sampel pengujian, semakin berguna data tersebut untuk menilai strategi.</p>
 
     <h2>5. CONTOH NYATA</h2>
 
-    <p>Berikut contoh jurnal yang jujur dan mudah dibaca. Semua contoh harga dan hasil berikut hanya simulasi pembelajaran.</p>
+    <p>Berikut contoh jurnal trading sederhana. Semua angka merupakan <strong>SIMULASI UNTUK BELAJAR</strong>, bukan hasil transaksi nyata atau jaminan profit.</p>
 
-    <h3>Contoh 1 - Hari yang Disiplin</h3>
+    <p><strong>Contoh Jurnal Harian:</strong></p>
+
+    <table style="width:100%;border-collapse:collapse;font-size:13px;">
+      <thead>
+        <tr style="background:#f3dce9;color:#54243e;">
+          <th style="padding:9px;border:1px solid #e6c6d7;">Waktu</th>
+          <th style="padding:9px;border:1px solid #e6c6d7;">Posisi</th>
+          <th style="padding:9px;border:1px solid #e6c6d7;">Alasan</th>
+          <th style="padding:9px;border:1px solid #e6c6d7;">Hasil</th>
+        </tr>
+      </thead>
+      <tbody>
+        <tr>
+          <td style="padding:9px;border:1px solid #e6c6d7;">14.20</td>
+          <td style="padding:9px;border:1px solid #e6c6d7;">BUY</td>
+          <td style="padding:9px;border:1px solid #e6c6d7;">Retest Support</td>
+          <td style="padding:9px;border:1px solid #e6c6d7;color:#16834a;">+USD 3</td>
+        </tr>
+        <tr>
+          <td style="padding:9px;border:1px solid #e6c6d7;">15.10</td>
+          <td style="padding:9px;border:1px solid #e6c6d7;">SELL</td>
+          <td style="padding:9px;border:1px solid #e6c6d7;">Konfirmasi Resistance</td>
+          <td style="padding:9px;border:1px solid #e6c6d7;color:#c03950;">-USD 2</td>
+        </tr>
+        <tr>
+          <td style="padding:9px;border:1px solid #e6c6d7;">16.05</td>
+          <td style="padding:9px;border:1px solid #e6c6d7;">BUY</td>
+          <td style="padding:9px;border:1px solid #e6c6d7;">Breakout dan Retest</td>
+          <td style="padding:9px;border:1px solid #e6c6d7;color:#16834a;">+USD 4</td>
+        </tr>
+        <tr>
+          <td style="padding:9px;border:1px solid #e6c6d7;">16.40</td>
+          <td style="padding:9px;border:1px solid #e6c6d7;">BUY</td>
+          <td style="padding:9px;border:1px solid #e6c6d7;">Konfirmasi lanjutan</td>
+          <td style="padding:9px;border:1px solid #e6c6d7;color:#16834a;">+USD 2</td>
+        </tr>
+      </tbody>
+    </table>
+
+    <p><strong>Hasil simulasi hari tersebut: +USD 7 sebelum biaya tambahan yang belum dimasukkan.</strong></p>
+
+    <p>Jangan hanya mencatat angka akhir. Periksa juga apakah seluruh transaksi sesuai dengan aturan yang sudah ditetapkan.</p>
+
+    <h3>Contoh Evaluasi Mingguan</h3>
 
     <ul>
-      <li>Tanggal: 17 Desember.</li>
-      <li>Trend H1: Naik.</li>
-      <li>Rencana: BUY di Support.</li>
-      <li>Entry: BUY di 2641.</li>
-      <li>Hasil: Kena TP.</li>
-      <li>Alasan Entry: Harga berada di area Support, trend H1 naik, dan muncul Bullish Engulfing sesuai aturan latihan.</li>
-      <li>Emosi: Tenang, tidak terburu-buru.</li>
-      <li>Catatan: Hari ini saya menunggu dengan sabar. Saya mengikuti rencana dan tidak mengejar harga.</li>
+      <li>Total transaksi selesai: 4.</li>
+      <li>Profit: 3 transaksi.</li>
+      <li>Loss: 1 transaksi.</li>
+      <li>Win Rate: 75%.</li>
+      <li>Hasil simulasi: +USD 7 sebelum biaya tambahan yang belum dimasukkan.</li>
     </ul>
 
-    <h3>Contoh 2 - Hari yang Tidak Disiplin</h3>
+    <p>Angka tersebut hanya contoh kecil. Empat transaksi belum cukup untuk membuktikan bahwa strategi memiliki keunggulan yang konsisten.</p>
+
+    <h3>Contoh Evaluasi Bulanan</h3>
 
     <ul>
-      <li>Tanggal: 18 Desember.</li>
-      <li>Trend H1: Turun.</li>
-      <li>Rencana: SELL di Resistance, tetapi harga tidak sampai.</li>
-      <li>Entry: Saya malah BUY di tengah jalan karena tidak sabar.</li>
-      <li>Hasil: Kena SL.</li>
-      <li>Alasan Entry: Tidak sesuai rencana, tidak ada alasan teknikal yang memenuhi aturan strategi.</li>
-      <li>Emosi: Tidak sabar dan bosan menunggu.</li>
-      <li>Catatan: Berikutnya saya tidak boleh entry hanya karena bosan. Saya harus menunggu kondisi yang sesuai dengan strategi.</li>
+      <li>Total transaksi selesai: 16.</li>
+      <li>Profit: 10 transaksi.</li>
+      <li>Loss: 6 transaksi.</li>
+      <li>Win Rate: 62,5%.</li>
+      <li>Hasil simulasi: +USD 18 sebelum biaya tambahan yang belum dimasukkan.</li>
     </ul>
 
-    <h3>Contoh 3 - Hari Tidak Entry</h3>
-
-    <ul>
-      <li>Tanggal: 19 Desember.</li>
-      <li>Trend H1: Belum Jelas.</li>
-      <li>Rencana: Tidak entry.</li>
-      <li>Entry: Tidak ada.</li>
-      <li>Hasil: Tidak ada transaksi.</li>
-      <li>Emosi: Awalnya gelisah karena tidak entry, tetapi akhirnya merasa lebih tenang.</li>
-      <li>Catatan: Hari ini saya memilih menunggu karena kondisi market belum sesuai dengan strategi.</li>
-    </ul>
-
-    <p>Lihat, jurnal yang bagus bukan jurnal yang isinya selalu profit. Jurnal yang bagus adalah jurnal yang jujur dan bisa digunakan untuk belajar.</p>
+    <p>Hasil bulanan perlu diperiksa bersama rata-rata profit, rata-rata loss, biaya transaksi, Drawdown, dan kepatuhan terhadap sistem.</p>
 
     <h2>6. PENERAPAN</h2>
 
-    <p><strong>Bagaimana cara mulai praktik hari ini?</strong></p>
+    <p>Mulai sekarang, biasakan membuat jurnal setiap kali melakukan transaksi.</p>
 
-    <ol>
-      <li>
-        <strong>Siapkan satu buku khusus untuk jurnal.</strong>
-        <p>Jangan dicampur dengan buku lain. Dengan begitu, ketika dibuka kembali sebulan kemudian, kamu bisa melihat perjalanan dan perkembanganmu.</p>
-      </li>
-      <li>
-        <strong>Tulis jurnal setelah aktivitas trading selesai.</strong>
-        <p>Catat apa yang direncanakan, apa yang terjadi, hasilnya, dan apa yang perlu diperbaiki. Jangan menunggu terlalu lama sampai detailnya terlupakan.</p>
-      </li>
-      <li>
-        <strong>Mulai dengan satu hari dulu.</strong>
-        <p>Jangan langsung menargetkan jurnal selama satu bulan. Target hari ini saja: saya mau menulis satu jurnal dengan jujur.</p>
-      </li>
-      <li>
-        <strong>Besok, baca lagi jurnal sebelumnya sebelum membuka chart.</strong>
-        <p>Periksa apa kesalahan kemarin dan apa yang sudah kamu rencanakan untuk diperbaiki. Usahakan tidak mengulangi kesalahan yang sama.</p>
-      </li>
-      <li>
-        <strong>Kalau kamu trading di akun Demo atau akun kecil untuk latihan, tetap tulis jurnalnya.</strong>
-        <p>Jurnal bukan soal besar kecilnya modal. Jurnal adalah soal membangun kebiasaan. Namun, ingat bahwa hasil latihan Demo tidak sepenuhnya menggambarkan tekanan psikologis ketika menggunakan uang sungguhan.</p>
-      </li>
-      <li>
-        <strong>Simpan screenshot chart.</strong>
-        <p>Ambil screenshot sebelum entry dan setelah posisi selesai jika memungkinkan. Ini membantu kamu mengevaluasi alasan entry dan kondisi market secara lebih objektif.</p>
-      </li>
-    </ol>
+    <p><strong>Langkah 1: Catat Sebelum Entry.</strong></p>
+    <p>Tuliskan alasan entry, kondisi market, harga, Stop Loss, Take Profit, lot, dan risiko yang direncanakan.</p>
+
+    <p><strong>Langkah 2: Simpan Screenshot.</strong></p>
+    <p>Ambil gambar chart sebelum entry agar kamu bisa memeriksa kembali kondisi market ketika keputusan dibuat.</p>
+
+    <p><strong>Langkah 3: Catat Setelah Posisi Ditutup.</strong></p>
+    <p>Masukkan hasil transaksi, biaya, serta alasan posisi ditutup.</p>
+
+    <p><strong>Langkah 4: Evaluasi Proses.</strong></p>
+    <p>Periksa apakah semua aturan sudah dijalankan. Jangan hanya fokus pada profit atau loss.</p>
+
+    <p><strong>Langkah 5: Buat Rekap Mingguan.</strong></p>
+    <p>Hitung hasil transaksi, Win Rate, rata-rata profit dan loss, biaya, serta kesalahan yang sering muncul.</p>
+
+    <p><strong>Langkah 6: Buat Evaluasi Bulanan.</strong></p>
+    <p>Periksa perkembangan strategi berdasarkan data yang tersedia. Jika sampel masih sedikit, lanjutkan pengamatan tanpa membuat kesimpulan berlebihan.</p>
 
     <h2>7. KESALAHAN UMUM</h2>
 
-    <ol>
-      <li>
-        <strong>Hanya menulis entry yang profit.</strong>
-        <p>Ini kesalahan yang sering terjadi. Transaksi yang loss tidak ditulis karena malu atau kecewa. Padahal transaksi loss juga penting untuk dievaluasi.</p>
-      </li>
-      <li>
-        <strong>Menulis jurnal tetapi tidak pernah membacanya lagi.</strong>
-        <p>Jurnal yang hanya ditulis tanpa dievaluasi tidak akan memberikan banyak manfaat. Biasakan membaca kembali catatan sebelum memulai aktivitas trading berikutnya.</p>
-      </li>
-      <li>
-        <strong>Hanya menyalahkan market.</strong>
-        <p>Banyak jurnal berisi kalimat seperti "Market jahat", "Saya sial", atau "Market dimanipulasi". Padahal yang perlu kamu evaluasi adalah keputusan yang bisa kamu kontrol, seperti alasan entry, ukuran risiko, dan kepatuhan terhadap rencana.</p>
-      </li>
-      <li>
-        <strong>Ingin langsung sempurna.</strong>
-        <p>Baru menulis jurnal dua hari, sudah ingin disiplin 100%. Padahal kebiasaan membutuhkan latihan. Fokus pada perbaikan bertahap dan jangan menyerah hanya karena masih ada kesalahan.</p>
-      </li>
-      <li>
-        <strong>Jurnal terlalu panjang dan ribet.</strong>
-        <p>Kalau jurnal terlalu rumit, kamu bisa malas mengisinya. Mulai dengan format sederhana. Yang penting informasi utamanya lengkap dan jujur.</p>
-      </li>
-      <li>
-        <strong>Menganggap satu minggu sudah cukup untuk membuktikan strategi.</strong>
-        <p>Hasil beberapa hari belum tentu menggambarkan performa strategi dalam jangka panjang. Kumpulkan catatan yang cukup dan evaluasi hasil bersih sebelum mengambil kesimpulan.</p>
-      </li>
-      <li>
-        <strong>Hanya melihat profit tanpa melihat risiko.</strong>
-        <p>Profit besar belum tentu menunjukkan keputusan yang baik jika risiko yang diambil terlalu besar. Evaluasi juga ukuran Lot, jarak SL, potensi kerugian, dan biaya transaksi.</p>
-      </li>
-    </ol>
+    <p><strong>1. Hanya Mencatat Profit dan Loss.</strong></p>
+    <p>Jurnal perlu mencatat alasan entry, risiko, kondisi market, biaya, dan kepatuhan terhadap aturan.</p>
+
+    <p><strong>2. Tidak Mencatat Transaksi yang Loss.</strong></p>
+    <p>Semua transaksi perlu dicatat, termasuk transaksi yang berakhir rugi atau transaksi yang dilakukan di luar rencana.</p>
+
+    <p><strong>3. Mengubah Strategi Setelah Beberapa Kali Loss.</strong></p>
+    <p>Beberapa kerugian belum tentu membuktikan strategi tidak bekerja. Evaluasi berdasarkan sampel dan aturan yang telah ditentukan.</p>
+
+    <p><strong>4. Menganggap Win Rate Tinggi Pasti Menguntungkan.</strong></p>
+    <p>Win Rate harus dilihat bersama rata-rata keuntungan, rata-rata kerugian, biaya transaksi, dan Drawdown.</p>
+
+    <p><strong>5. Tidak Memasukkan Biaya Transaksi.</strong></p>
+    <p>Spread, komisi, swap, dan Slippage dapat mengubah hasil bersih. Masukkan biaya yang relevan dalam evaluasi.</p>
+
+    <p><strong>6. Menarik Kesimpulan dari Sampel Terlalu Kecil.</strong></p>
+    <p>Hasil beberapa transaksi atau satu minggu belum tentu mewakili kemampuan strategi dalam kondisi market yang berbeda.</p>
+
+    <p><strong>7. Tidak Pernah Membaca Ulang Jurnal.</strong></p>
+    <p>Mencatat saja tidak otomatis membuat kemampuan meningkat. Jurnal perlu dibaca, dianalisis, dan digunakan untuk memperbaiki proses.</p>
 
     <h2>8. TIPS CHOKY PINKY</h2>
 
-    <p><strong>Prinsip 1: Jujur Itu Lebih Penting daripada Profit.</strong></p>
+    <p><strong>Prinsip 1: Catat Semua Transaksi dengan Jujur.</strong></p>
+    <p>Jangan mengubah catatan hanya agar hasil terlihat bagus. Jurnal dibuat untuk membantu diri sendiri memahami kenyataan.</p>
 
-    <p>Di jurnal, tidak ada yang perlu kamu tutupi. Jadi jujurlah. Kalau hari ini kamu serakah, tulis serakah. Kalau hari ini kamu tidak sabar, tulis tidak sabar.</p>
+    <p><strong>Prinsip 2: Nilai Proses, Bukan Hanya Hasil.</strong></p>
+    <p>Profit tidak selalu berarti keputusan sudah benar. Loss juga tidak selalu berarti keputusan sudah salah.</p>
 
-    <p>Kejujuran membuat kamu lebih mudah mengenali apa yang perlu diperbaiki.</p>
+    <p><strong>Prinsip 3: Evaluasi Secara Berkala.</strong></p>
+    <p>Gunakan evaluasi harian untuk memeriksa pelaksanaan aturan, evaluasi mingguan untuk melihat pola awal, dan evaluasi bulanan untuk menilai data yang lebih luas.</p>
 
-    <p><strong>Prinsip 2: Satu Perbaikan Sehari Sudah Cukup.</strong></p>
+    <p><strong>Prinsip 4: Jangan Terburu-buru Mengubah Sistem.</strong></p>
+    <p>Jika ingin mengubah aturan, tuliskan alasan perubahan dan uji kembali. Jangan mengubah sistem hanya karena tidak menyukai hasil beberapa transaksi.</p>
 
-    <p>Jangan mencoba memperbaiki semua kesalahan dalam satu hari. Pilih satu hal yang paling penting.</p>
+    <p><strong>Prinsip 5: Terus Belajar dari Data.</strong></p>
+    <p>Jurnal yang baik bukan yang paling panjang, tetapi yang berisi informasi penting dan benar-benar digunakan untuk evaluasi.</p>
 
-    <p>Satu perbaikan sehari, jika dilakukan secara konsisten selama 30 hari, dapat memberikan banyak kesempatan untuk membangun kebiasaan yang lebih baik.</p>
+    <h2>9. RANGKUMAN DAN PERSIAPAN MENUJU LEVEL 3</h2>
 
-    <p><strong>Prinsip 3: Tidak Entry Itu Juga Sebuah Keputusan.</strong></p>
-
-    <p>Banyak orang merasa jurnalnya kosong kalau tidak entry. Padahal catatan seperti "Hari ini saya memutuskan tidak entry karena trend belum jelas" adalah catatan yang berguna.</p>
-
-    <p>Itu menunjukkan bahwa kamu mampu mengikuti rencana dan tidak memaksakan transaksi.</p>
-
-    <p><strong>Prinsip 4: Nikmati Prosesnya.</strong></p>
-
-    <p>Trading itu perjalanan panjang, bukan lomba lari sprint. Kalau kamu menikmati proses mencatat, mengevaluasi, dan memperbaiki sedikit demi sedikit, kamu sedang membangun kebiasaan belajar yang lebih terarah.</p>
-
-    <p><strong>Prinsip 5: Nilai Keputusan, Bukan Hanya Hasil.</strong></p>
-
-    <p>Transaksi profit belum tentu berasal dari keputusan yang baik. Transaksi loss juga belum tentu berasal dari keputusan yang buruk.</p>
-
-    <p>Karena itu, jangan hanya melihat warna hijau atau merah pada riwayat transaksi. Periksa apakah keputusanmu sudah sesuai dengan rencana dan apakah risiko sudah dikelola dengan benar.</p>
-
-    <h2>9. RANGKUMAN</h2>
+    <p>Jurnal Trading merupakan alat penting untuk memahami proses dan hasil trading.</p>
 
     <ul>
-      <li>Jurnal trading adalah alat untuk melihat pola kesalahan, mengevaluasi keputusan, dan memahami perkembangan diri.</li>
-      <li>Isi jurnal yang penting: tanggal, trend, rencana, entry, SL, TP, hasil, alasan entry, risiko, emosi, dan hal yang perlu diperbaiki.</li>
-      <li>Evaluasi harian bisa dilakukan sekitar 10 menit dengan tiga pertanyaan: Apakah saya mengikuti rencana? Apakah entry saya sesuai aturan strategi? Apa satu hal yang mau saya perbaiki?</li>
-      <li>Evaluasi mingguan digunakan untuk melihat jumlah transaksi, profit, loss, hasil bersih, biaya transaksi, dan kesalahan yang paling sering muncul.</li>
-      <li>Jangan menyimpulkan strategi berhasil hanya dari beberapa transaksi. Perhatikan jumlah sampel dan hasil secara keseluruhan.</li>
-      <li>Kamu siap melanjutkan ke Level 3 jika sudah bisa menunggu, berhenti sesuai aturan, jujur dalam jurnal, menjelaskan alasan entry, dan memahami dasar manajemen risiko.</li>
-      <li>Naik ke Level 3 bukan berarti sudah pasti profit atau sudah menjadi trader profesional. Artinya kamu siap mempelajari materi berikutnya dengan fondasi yang lebih baik.</li>
-      <li>Lebih baik lama di Level 2 tetapi memahami dasarnya, daripada terburu-buru naik level tanpa menguasai materi sebelumnya.</li>
+      <li>Catat alasan entry, risiko, lot, Stop Loss, dan Take Profit.</li>
+      <li>Simpan screenshot sebelum dan sesudah transaksi jika memungkinkan.</li>
+      <li>Evaluasi apakah keputusan sesuai Trading Plan.</li>
+      <li>Periksa hasil bersih setelah biaya transaksi.</li>
+      <li>Gunakan Win Rate, rata-rata profit/loss, Expectancy, dan Drawdown secara bersama-sama.</li>
+      <li>Jangan menarik kesimpulan dari sampel yang terlalu kecil.</li>
+      <li>Jangan mengubah strategi hanya karena beberapa kali mengalami loss.</li>
+      <li>Gunakan catatan untuk memperbaiki proses dan menguji sistem.</li>
     </ul>
 
-    <p><strong>Pesan Choky Pinky:</strong> Jangan hanya mencatat berapa banyak uang yang kamu hasilkan dari market. Catat juga bagaimana kamu mengambil keputusan, bagaimana kamu mengendalikan diri, dan apa yang kamu pelajari dari setiap transaksi.</p>
+    <h3>Persiapan Sebelum Masuk Level 3</h3>
 
-    <p>Karena tujuan belajar trading bukan hanya mencari profit. Tujuannya adalah membangun kemampuan untuk berpikir, mengambil keputusan, mengelola risiko, dan terus memperbaiki diri.</p>
+    <p>Sebelum melanjutkan ke Level 3, pastikan kamu sudah memahami dasar-dasar berikut:</p>
 
-    <p>Jika kamu sudah mampu melakukan itu, berarti fondasi Level 2 sedang kamu bangun dengan baik. Selanjutnya, kita akan melanjutkan perjalanan belajar ke Level 3.</p>
+    <ul>
+      <li>Memahami Support dan Resistance.</li>
+      <li>Mampu mengenali trend dan kondisi sideways.</li>
+      <li>Memahami Candle konfirmasi dan keterbatasannya.</li>
+      <li>Memahami Pending Order.</li>
+      <li>Mampu menghitung risiko berdasarkan spesifikasi kontrak yang digunakan.</li>
+      <li>Memahami pengaruh berita ekonomi dan kondisi Spread.</li>
+      <li>Mulai terbiasa membuat Jurnal Trading.</li>
+      <li>Mampu mengevaluasi keputusan tanpa hanya berpatokan pada profit dan loss.</li>
+    </ul>
+
+    <p>Jika masih ada bagian yang belum dipahami, tidak perlu terburu-buru. Ulangi materi dan lakukan latihan menggunakan akun Demo atau simulasi.</p>
+
+    <p>Level 3 akan membawa pembelajaran ke tahap berikutnya, yaitu memahami struktur market, breakout, retest, liquidity, dan pengembangan strategi trading.</p>
+
+    <p>Perlu diingat, menyelesaikan materi bukan berarti sudah terbukti mampu menghasilkan profit. Kemampuan trading perlu dibangun melalui latihan, pengujian, evaluasi, dan pengelolaan risiko secara berkelanjutan.</p>
+
+    <p><strong>Pesan Choky Pinky:</strong></p>
+    <p>Jangan hanya mengingat berapa banyak uang yang kamu hasilkan atau hilangkan. Ingat juga alasan mengapa kamu mengambil keputusan tersebut. Trader yang mau mengevaluasi dirinya memiliki kesempatan untuk memahami kesalahan dan memperbaiki proses belajar.</p>
+
+    <p><strong>Selamat! Kamu telah menyelesaikan seluruh materi Level 2.</strong></p>
   `
 }
+        ]
+};
+
 
     
-    
-  ]
-};
