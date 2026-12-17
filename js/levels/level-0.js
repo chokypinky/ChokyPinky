@@ -1,7 +1,7 @@
 
 export default {
-  title: "Dasar-Dasar Trading dan Pengenalan XAUUSD",
-  description: "Memahami fondasi trading, Forex, dan cara kerja instrumen XAUUSD.",
+  title: "FONDASI AWAL TRADING XAUUSD",
+  description: "Mengenal Dunia Trading dan Memahami Cara Kerja Pasar Emas",
 
   lessons: [
     {
