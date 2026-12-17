@@ -10,8 +10,387 @@
   <title>Choky Pinky | XAUUSD Learning</title>
 
   <link rel="stylesheet" href="./style.css">
+
+  <style>
+    /* =================================
+       DASHBOARD PREMIUM REDESIGN
+    ================================= */
+
+    #dashboard {
+      padding-bottom: 25px;
+    }
+
+    #dashboard .dashboard-hero {
+      position: relative;
+      overflow: hidden;
+      min-height: 390px;
+      padding: clamp(30px, 6vw, 65px);
+      border: 1px solid #51432d;
+      border-radius: 20px;
+      background:
+        radial-gradient(
+          circle at 85% 15%,
+          rgba(215, 173, 98, 0.20),
+          transparent 35%
+        ),
+        radial-gradient(
+          circle at 5% 100%,
+          rgba(215, 173, 98, 0.08),
+          transparent 40%
+        ),
+        linear-gradient(135deg, #191d27, #0b0d12 75%);
+      display: flex;
+      align-items: center;
+    }
+
+    #dashboard .dashboard-hero::after {
+      content: "XAU";
+      position: absolute;
+      right: -15px;
+      bottom: -65px;
+      font-family: 'Playfair Display', serif;
+      font-size: clamp(130px, 22vw, 260px);
+      font-weight: 700;
+      color: rgba(215, 173, 98, 0.045);
+      line-height: 1;
+      pointer-events: none;
+    }
+
+    #dashboard .hero-content {
+      max-width: 720px;
+      position: relative;
+      z-index: 2;
+    }
+
+    #dashboard .hero-label {
+      display: inline-flex;
+      align-items: center;
+      gap: 9px;
+      color: var(--gold);
+      font-size: 11px;
+      font-weight: 700;
+      letter-spacing: 2px;
+      margin-bottom: 22px;
+    }
+
+    #dashboard .hero-label::before {
+      content: "";
+      width: 25px;
+      height: 1px;
+      background: var(--gold);
+    }
+
+    #dashboard .dashboard-hero h1 {
+      font-family: 'Playfair Display', serif;
+      font-size: clamp(34px, 5.5vw, 58px);
+      line-height: 1.2;
+      margin-bottom: 20px;
+      letter-spacing: -0.5px;
+    }
+
+    #dashboard .dashboard-hero h1 span {
+      color: var(--gold);
+    }
+
+    #dashboard .hero-description {
+      color: #c5c8d0;
+      font-size: 15px;
+      line-height: 1.9;
+      max-width: 590px;
+      margin-bottom: 27px;
+    }
+
+    #dashboard .hero-buttons {
+      display: flex;
+      flex-wrap: wrap;
+      align-items: center;
+      gap: 13px;
+    }
+
+    #dashboard .hero-primary {
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      gap: 10px;
+      padding: 13px 21px;
+      border-radius: 8px;
+      background: var(--gold);
+      color: #17130d;
+      font-size: 14px;
+      font-weight: 700;
+      transition: .2s;
+    }
+
+    #dashboard .hero-primary:hover {
+      background: var(--gold-light);
+      transform: translateY(-2px);
+    }
+
+    #dashboard .hero-secondary {
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      padding: 12px 18px;
+      border: 1px solid #55505a;
+      border-radius: 8px;
+      color: var(--text);
+      font-size: 13px;
+      transition: .2s;
+    }
+
+    #dashboard .hero-secondary:hover {
+      border-color: var(--gold);
+      color: var(--gold-light);
+    }
+
+    /* DASHBOARD STATS */
+
+    #dashboard .stats-grid {
+      margin: 20px 0 35px;
+      gap: 15px;
+    }
+
+    #dashboard .stat-card {
+      padding: 22px 24px;
+      border-radius: 14px;
+      background: linear-gradient(145deg, #171b25, #11141b);
+    }
+
+    #dashboard .stat-card span {
+      font-size: 12px;
+      letter-spacing: .4px;
+    }
+
+    #dashboard .stat-card strong {
+      font-family: 'Playfair Display', serif;
+      font-size: 32px;
+      margin-top: 8px;
+    }
+
+    /* INTRO SECTION */
+
+    #dashboard .dashboard-section {
+      margin-top: 42px;
+    }
+
+    #dashboard .dashboard-section-heading {
+      margin-bottom: 20px;
+    }
+
+    #dashboard .dashboard-section-heading h2 {
+      font-family: 'Playfair Display', serif;
+      font-size: clamp(23px, 3vw, 30px);
+      margin-top: 9px;
+    }
+
+    #dashboard .dashboard-section-heading p {
+      color: var(--muted);
+      font-size: 14px;
+      margin-top: 9px;
+      line-height: 1.8;
+    }
+
+    /* LEARNING CARDS */
+
+    #dashboard .learning-grid {
+      display: grid;
+      grid-template-columns: repeat(3, minmax(0, 1fr));
+      gap: 15px;
+    }
+
+    #dashboard .learning-card {
+      background: var(--panel);
+      border: 1px solid var(--border);
+      border-radius: 14px;
+      padding: 23px 20px;
+      transition: .2s;
+    }
+
+    #dashboard .learning-card:hover {
+      border-color: #80643b;
+      transform: translateY(-3px);
+    }
+
+    #dashboard .learning-icon {
+      width: 43px;
+      height: 43px;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      border-radius: 11px;
+      background: rgba(215, 173, 98, 0.10);
+      color: var(--gold);
+      font-size: 21px;
+      margin-bottom: 17px;
+    }
+
+    #dashboard .learning-card h3 {
+      font-size: 16px;
+      margin-bottom: 9px;
+    }
+
+    #dashboard .learning-card p {
+      color: var(--muted);
+      font-size: 13px;
+      line-height: 1.8;
+    }
+
+    /* PHILOSOPHY */
+
+    #dashboard .dashboard-philosophy {
+      position: relative;
+      overflow: hidden;
+      margin-top: 30px;
+      padding: clamp(25px, 5vw, 38px);
+      border: 1px solid #4a3a23;
+      border-radius: 16px;
+      background:
+        radial-gradient(
+          circle at 90% 50%,
+          rgba(215, 173, 98, 0.10),
+          transparent 45%
+        ),
+        #151821;
+    }
+
+    #dashboard .dashboard-philosophy h2 {
+      font-family: 'Playfair Display', serif;
+      font-size: clamp(22px, 3vw, 29px);
+      color: var(--gold-light);
+      margin: 12px 0 16px;
+    }
+
+    #dashboard .dashboard-philosophy > p {
+      color: #c5c8d0;
+      font-size: 14px;
+      line-height: 1.9;
+      max-width: 780px;
+    }
+
+    #dashboard .philosophy-quote {
+      border-left: 3px solid var(--gold);
+      padding: 14px 19px;
+      margin-top: 22px;
+      background: rgba(215, 173, 98, 0.06);
+      color: #f0d49b;
+      font-size: 14px;
+      line-height: 1.9;
+      font-style: italic;
+    }
+
+    /* START LEARNING */
+
+    #dashboard .dashboard-start {
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      gap: 20px;
+      margin-top: 25px;
+      padding: 25px;
+      border-radius: 14px;
+      background: #12151d;
+      border: 1px solid var(--border);
+    }
+
+    #dashboard .dashboard-start h3 {
+      font-family: 'Playfair Display', serif;
+      font-size: 21px;
+      margin-bottom: 8px;
+    }
+
+    #dashboard .dashboard-start p {
+      color: var(--muted);
+      font-size: 13px;
+      line-height: 1.8;
+    }
+
+    #dashboard .dashboard-start .primary-button {
+      white-space: nowrap;
+      flex-shrink: 0;
+    }
+
+    /* RESPONSIVE DASHBOARD */
+
+    @media (max-width: 800px) {
+      #dashboard .dashboard-hero {
+        min-height: 350px;
+      }
+
+      #dashboard .learning-grid {
+        grid-template-columns: 1fr;
+      }
+
+      #dashboard .dashboard-start {
+        align-items: flex-start;
+        flex-direction: column;
+      }
+
+      #dashboard .dashboard-start .primary-button {
+        width: 100%;
+        text-align: center;
+      }
+    }
+
+    @media (max-width: 600px) {
+      #dashboard .dashboard-hero {
+        min-height: 380px;
+        padding: 27px 21px;
+        border-radius: 16px;
+      }
+
+      #dashboard .dashboard-hero h1 {
+        font-size: 36px;
+      }
+
+      #dashboard .hero-description {
+        font-size: 14px;
+        line-height: 1.9;
+      }
+
+      #dashboard .hero-buttons {
+        align-items: stretch;
+        flex-direction: column;
+      }
+
+      #dashboard .hero-primary,
+      #dashboard .hero-secondary {
+        width: 100%;
+        text-align: center;
+      }
+
+      #dashboard .stats-grid {
+        margin: 16px 0 30px;
+      }
+
+      #dashboard .stat-card {
+        padding: 17px 13px;
+      }
+
+      #dashboard .stat-card strong {
+        font-size: 27px;
+      }
+
+      #dashboard .dashboard-section {
+        margin-top: 32px;
+      }
+
+      #dashboard .learning-card {
+        padding: 21px;
+      }
+
+      #dashboard .dashboard-philosophy {
+        padding: 24px 20px;
+      }
+
+      #dashboard .dashboard-start {
+        padding: 22px 19px;
+      }
+    }
+  </style>
+
   <script type="module" src="./js/script.js"></script>
 </head>
+
 <body>
 
   <header class="topbar">
@@ -56,30 +435,49 @@
 
     <main class="main-content">
 
-      <!-- DASHBOARD -->
-      <section class="page-section" id="dashboard">
+      <!-- DASHBOARD BARU -->
+      <section class="page-section active" id="dashboard">
 
-        <div class="welcome-card">
-          <div class="welcome-content">
-            <span class="eyebrow">XAUUSD LEARNING JOURNEY</span>
+        <div class="dashboard-hero">
+
+          <div class="hero-content">
+
+            <span class="hero-label">
+              CHOKY PINKY • XAUUSD LEARNING
+            </span>
 
             <h1>
-              Bangun Pemahaman.<br>
-              <span>Bangun Pendirian.</span>
+              Jangan Sekadar<br>
+              Mengikuti Market.<br>
+              <span>Belajarlah Memahaminya.</span>
             </h1>
 
-            <p>
-              Perjalanan belajar trading XAUUSD dari dasar hingga membangun
-              pemahaman market dan sistem trading sendiri.
+            <p class="hero-description">
+              Selamat datang di ruang belajar Choky Pinky.
+              Sebuah tempat untuk mempelajari trading XAUUSD dari dasar,
+              memahami karakter market, mengenal manajemen risiko,
+              dan membangun sistem trading berdasarkan pemahaman sendiri.
             </p>
 
-            <a href="#roadmap" class="primary-button">
-              Mulai Belajar →
-            </a>
+            <div class="hero-buttons">
+
+              <a href="#roadmap" class="hero-primary">
+                Mulai Belajar Sekarang →
+              </a>
+
+              <a href="#profile" class="hero-secondary">
+                Mengenal Choky Pinky
+              </a>
+
+            </div>
+
           </div>
+
         </div>
 
+        <!-- STATISTIK -->
         <div class="stats-grid">
+
           <div class="stat-card">
             <span>Total Level Pembelajaran</span>
             <strong id="totalLevels">0</strong>
@@ -89,22 +487,118 @@
             <span>Total Materi Pembelajaran</span>
             <strong id="totalLessons">0</strong>
           </div>
+
         </div>
 
-        <div class="section-heading">
-          <div>
-            <span class="eyebrow">START YOUR JOURNEY</span>
-            <h2>Mulai Perjalanan Belajarmu</h2>
+        <!-- TENTANG WEBSITE -->
+        <div class="dashboard-section">
+
+          <div class="dashboard-section-heading">
+            <span class="eyebrow">ABOUT THIS LEARNING SPACE</span>
+            <h2>Bukan Sekadar Belajar Entry dan Exit</h2>
+
+            <p>
+              Tujuan belajar trading bukan hanya mengetahui kapan harus
+              membeli atau menjual. Lebih dari itu, kita perlu memahami
+              alasan di balik setiap keputusan yang diambil.
+            </p>
           </div>
+
+          <div class="learning-grid">
+
+            <div class="learning-card">
+
+              <div class="learning-icon">◈</div>
+
+              <h3>Memahami Market</h3>
+
+              <p>
+                Pelajari bagaimana market bekerja, memahami pergerakan
+                harga, serta mengenali karakter XAUUSD secara bertahap.
+              </p>
+
+            </div>
+
+            <div class="learning-card">
+
+              <div class="learning-icon">⌁</div>
+
+              <h3>Menguji Strategi</h3>
+
+              <p>
+                Jangan hanya percaya pada sebuah strategi.
+                Pelajari, lakukan backtesting, evaluasi, dan cari tahu
+                apakah strategi tersebut sesuai dengan pemahamanmu.
+              </p>
+
+            </div>
+
+            <div class="learning-card">
+
+              <div class="learning-icon">◎</div>
+
+              <h3>Membangun Pendirian</h3>
+
+              <p>
+                Bangun kemampuan mengambil keputusan sendiri.
+                Jangan bergantung pada signal atau mengikuti entry
+                orang lain tanpa memahami alasannya.
+              </p>
+
+            </div>
+
+          </div>
+
         </div>
 
-        <div class="notice-card">
-          <h3>Belajar dengan Pemahaman, Bukan Sekadar Mengikuti</h3>
+        <!-- PRINSIP BELAJAR -->
+        <div class="dashboard-philosophy">
+
+          <span class="eyebrow">THE WAY WE LEARN</span>
+
+          <h2>Belajar dengan Pemahaman, Bukan Ketergantungan.</h2>
+
           <p>
-            Pelajari setiap materi secara bertahap. Pahami alasan di balik
-            setiap konsep, lakukan backtesting, dan bangun pendirian trading
-            berdasarkan hasil pembelajaranmu sendiri.
+            Saya percaya setiap trader perlu memiliki alasan sendiri
+            sebelum mengambil keputusan di market. Signal mungkin
+            memberikan informasi entry, tetapi pemahaman akan membantu
+            kita mengetahui mengapa harus entry, kapan harus menunggu,
+            dan kapan sebaiknya tidak melakukan transaksi.
           </p>
+
+          <p style="margin-top: 13px;">
+            Karena itu, materi di website ini disusun untuk membantu
+            kamu belajar secara mandiri. Pelajari setiap pembahasan,
+            uji apa yang dipelajari, dan kembangkan sistem trading
+            berdasarkan proses serta hasil evaluasimu sendiri.
+          </p>
+
+          <div class="philosophy-quote">
+            "Jangan hanya mencari tahu di mana harus entry.
+            Belajarlah memahami mengapa kamu harus entry,
+            bagaimana mengelola risikonya, dan kapan harus berhenti."
+          </div>
+
+        </div>
+
+        <!-- AJAKAN MULAI BELAJAR -->
+        <div class="dashboard-start">
+
+          <div>
+            <h3>Setiap Perjalanan Dimulai dari Dasar.</h3>
+
+            <p>
+              Tidak perlu terburu-buru mengejar hasil.
+              Mulailah dari fondasi, pahami setiap materi,
+              dan nikmati proses belajar untuk menjadi trader
+              yang lebih mandiri.
+            </p>
+          </div>
+
+          <a href="#roadmap" class="primary-button">
+            Lihat Roadmap →
+          </a>
+
         </div>
 
       </section>
@@ -441,7 +935,6 @@
 
       </section>
 
-      
       <!-- PROFILE -->
       <section class="page-section" id="profile">
 
@@ -568,7 +1061,6 @@
         </div>
 
       </section>
-
 
       <!-- HALAMAN MATERI -->
       <section class="lesson-page hidden" id="lessonPage">
