@@ -4,71 +4,196 @@
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="theme-color" content="#090b10">
+  <meta name="description" content="Choky Pinky - Independent Retail Trader dan pembelajaran XAUUSD.">
   <title>Choky Pinky | XAUUSD Academy</title>
-  <link rel="stylesheet" href="style.css">
+
+  <link rel="stylesheet" href="./style.css">
+  <script src="./script.js" defer></script>
 </head>
 <body>
-  <header class="topbar">
-    <a class="brand" href="#home">CHOKY <span>PINKY</span></a>
-    <button class="menu-btn" id="menuBtn">☰</button>
-  </header>
 
-  <aside class="sidebar" id="sidebar">
-    <div class="profile">
-      <div class="avatar">CP</div>
-      <h2>Choky Pinky</h2>
-      <p>XAUUSD Learning Academy</p>
+<header class="topbar">
+  <a href="#" class="brand" id="brandHome">
+    CHOKY <span>PINKY</span>
+  </a>
+  <button class="menu-btn" id="menuBtn" aria-label="Buka menu">☰</button>
+</header>
+
+<aside class="sidebar" id="sidebar">
+  <div class="profile">
+    <div class="avatar">CP</div>
+    <h2>Choky Pinky</h2>
+    <p>INDEPENDENT RETAIL TRADER</p>
+  </div>
+
+  <nav>
+    <a href="#" class="nav-link active" id="homeNav">⌂ Beranda</a>
+    <a href="#roadmap" class="nav-link" id="roadmapNav">▤ Roadmap Belajar</a>
+    <a href="#profile" class="nav-link" id="profileNav">♙ Profil Trader</a>
+
+    <div class="nav-label">MATERI PEMBELAJARAN</div>
+    <div id="levelLinks"></div>
+  </nav>
+</aside>
+
+<main id="mainContent">
+
+  <section class="hero">
+    <div class="eyebrow">XAUUSD • TRADING JOURNEY</div>
+    <h1>Bangun pemahaman trading dari <span class="gold">nol hingga mandiri.</span></h1>
+    <p>
+      Sebuah perjalanan untuk memahami market, membaca chart,
+      membangun strategi, dan mengelola risiko. Bukan sekadar
+      mengikuti signal, tetapi memahami alasan di balik setiap keputusan.
+    </p>
+    <a href="#roadmap" class="primary-btn">MULAI BELAJAR →</a>
+  </section>
+
+  <section class="stats">
+    <div class="stat-card">
+      <strong>11</strong>
+      <span>LEVEL PEMBELAJARAN</span>
     </div>
-    <nav>
-      <a href="#home">⌂ Beranda</a>
-      <a href="#roadmap">▤ Roadmap Belajar</a>
-      <a href="#mentor">♙ Tentang Mentor</a>
-      <div class="nav-label">MATERI PEMBELAJARAN</div>
-      <div id="levelLinks"></div>
-    </nav>
-  </aside>
+    <div class="stat-card">
+      <strong>0–10</strong>
+      <span>ROADMAP BERTAHAP</span>
+    </div>
+    <div class="stat-card">
+      <strong>3+ Tahun</strong>
+      <span>PROSES BELAJAR</span>
+    </div>
+  </section>
 
-  <main>
-    <section id="home" class="hero">
-      <div class="eyebrow">XAUUSD • TRADING EDUCATION</div>
-      <h1>Bangun kemampuan trading dari <span>nol hingga mandiri.</span></h1>
-      <p>Belajar memahami market, membaca chart, menyusun strategi, dan mengelola risiko. Bukan sekadar mengikuti sinyal, tetapi memahami alasan di balik setiap keputusan.</p>
-      <a class="primary-btn" href="#roadmap">Mulai Belajar →</a>
-    </section>
+  <section class="section" id="roadmap">
+    <div class="eyebrow">LEARNING PATH</div>
+    <h2 class="section-title">Roadmap Pembelajaran</h2>
+    <p class="section-desc">
+      Materi disusun secara bertahap untuk membantu memahami
+      trading dari dasar hingga membangun sistem sendiri.
+      Pelajari setiap level sesuai proses dan kemampuanmu.
+    </p>
 
-    <section class="stats">
-      <div><strong>11</strong><span>Level Belajar</span></div>
-      <div><strong>100%</strong><span>Fokus Pemahaman</span></div>
-      <div><strong>0 → 10</strong><span>Roadmap Bertahap</span></div>
-    </section>
-
-    <section id="roadmap" class="section">
-      <div class="eyebrow">LEARNING PATH</div>
-      <h2>Roadmap Pembelajaran</h2>
-      <p class="muted">Ikuti materi secara bertahap. Selesaikan setiap level sebelum melanjutkan ke tahap berikutnya.</p>
-      <div class="progress-wrap">
-        <div class="progress-info"><span>Progress belajar</span><strong id="progressText">0%</strong></div>
-        <div class="progress-track"><div id="progressBar"></div></div>
+    <div class="progress-box">
+      <div class="progress-info">
+        <span>Progress belajar keseluruhan</span>
+        <strong id="progressText">0%</strong>
       </div>
-      <div class="level-grid" id="levelCards"></div>
-    </section>
+      <div class="progress-track">
+        <div class="progress-bar" id="progressBar"></div>
+      </div>
+      <p class="empty-note" id="progressCount">0 materi selesai</p>
+    </div>
 
-    <section id="mentor" class="section mentor">
-      <div class="eyebrow">ABOUT THE MENTOR</div>
-      <h2>Kenali Choky Pinky</h2>
-      <p>Materi pembelajaran ini disusun berdasarkan proses belajar dan pengalaman Choky selama lebih dari 3 tahun mempelajari trading, khususnya XAUUSD.</p>
-      <p>Tujuannya bukan membuat kamu bergantung pada mentor, grup, atau signal. Tujuannya adalah membantu kamu membangun pemahaman dan sistem trading sendiri.</p>
-      <div class="quote">"Jangan hanya mengikuti signal. Pelajari alasan entry, lakukan backtest, dan bangun pendirian berdasarkan sistem yang sudah kamu uji sendiri."</div>
-    </section>
+    <div class="level-grid" id="levelCards"></div>
+  </section>
 
-    <section class="section disclaimer">
-      <h3>Catatan Penting</h3>
-      <p>Trading memiliki risiko kerugian. Materi ini bersifat edukasi, bukan ajakan membeli atau menjual instrumen keuangan dan bukan jaminan keuntungan. Selalu lakukan latihan, backtesting, dan manajemen risiko.</p>
-    </section>
+  <section class="section" id="profile">
+    <div class="eyebrow">BEHIND THE CHART</div>
 
-    <footer>© 2026 CHOKY PINKY • XAUUSD LEARNING ACADEMY</footer>
-  </main>
+    <div class="profile-card">
+      <div class="profile-cover">
+        <div class="profile-symbol">CP</div>
+        <div class="profile-tag">INDEPENDENT RETAIL TRADER</div>
+      </div>
 
-  <script src="script.js"></script>
+      <div class="profile-content">
+        <div class="profile-status">
+          <span class="status-dot"></span>
+          RETAIL TRADER
+        </div>
+
+        <h2>Choky <span class="gold">Pinky</span></h2>
+
+        <p class="profile-subtitle">
+          Independent Trader | XAUUSD Enthusiast
+        </p>
+
+        <p class="profile-description">
+          Saya bukan mentor, bukan guru trading, dan bukan penyedia signal.
+          Saya hanyalah seorang trader retail yang masih terus belajar,
+          berkembang, dan memahami bagaimana market bekerja.
+        </p>
+
+        <p class="profile-description">
+          Selama lebih dari 3 tahun mempelajari dunia trading,
+          khususnya XAUUSD, saya menyadari bahwa perjalanan menjadi
+          trader bukan tentang mencari jalan pintas, tetapi tentang
+          membangun pemahaman, pengalaman, disiplin, dan sistem sendiri.
+        </p>
+
+        <div class="profile-divider"></div>
+
+        <h3>Prinsip Saya</h3>
+
+        <div class="principle-list">
+          <div class="principle-item">
+            <span>01</span>
+            <div>
+              <strong>Belajar Secara Mandiri</strong>
+              <p>Tidak bergantung pada signal atau keputusan orang lain.</p>
+            </div>
+          </div>
+
+          <div class="principle-item">
+            <span>02</span>
+            <div>
+              <strong>Backtest Sebelum Percaya</strong>
+              <p>Menguji strategi sendiri sebelum menerapkannya di market.</p>
+            </div>
+          </div>
+
+          <div class="principle-item">
+            <span>03</span>
+            <div>
+              <strong>Risk Management</strong>
+              <p>Menjaga modal lebih penting daripada mengejar keuntungan.</p>
+            </div>
+          </div>
+
+          <div class="principle-item">
+            <span>04</span>
+            <div>
+              <strong>Terus Berkembang</strong>
+              <p>Market selalu memberikan pelajaran baru bagi siapa pun yang mau belajar.</p>
+            </div>
+          </div>
+        </div>
+
+        <div class="profile-quote">
+          "Saya tidak mengajarkan bahwa saya paling benar.
+          Saya hanya membagikan apa yang sudah saya pelajari,
+          agar kita bisa berkembang dan belajar bersama."
+        </div>
+
+        <div class="profile-footer">
+          <span>CHOKY PINKY</span>
+          <span>RETAIL TRADER • XAUUSD</span>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section class="section">
+    <div class="disclaimer">
+      <h3>⚠ Catatan dan Risiko</h3>
+      <p>
+        Website ini merupakan dokumentasi perjalanan belajar dan
+        berbagi pengetahuan seputar trading, khususnya XAUUSD.
+        Saya bukan mentor, penasihat keuangan, atau penyedia signal.
+        Seluruh materi bersifat edukasi dan bukan jaminan keuntungan.
+        Trading memiliki risiko kerugian. Selalu lakukan riset,
+        backtesting, dan gunakan manajemen risiko.
+      </p>
+    </div>
+  </section>
+
+  <footer>
+    © 2026 CHOKY PINKY<br>
+    INDEPENDENT RETAIL TRADER • XAUUSD
+  </footer>
+
+</main>
+
 </body>
 </html>
