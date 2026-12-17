@@ -43,6 +43,7 @@ function renderRoadmap() {
 
 function openLevel(levelIndex, openLessonIndex = null) {
   const level = levels[levelIndex];
+
   if (!level) return;
 
   document.querySelectorAll(".page-section").forEach(section => {
@@ -81,6 +82,7 @@ function openLevel(levelIndex, openLessonIndex = null) {
       const icon = button.querySelector(".lesson-toggle");
 
       body.classList.toggle("hidden");
+
       icon.textContent = body.classList.contains("hidden") ? "+" : "−";
     });
   });
@@ -109,8 +111,13 @@ function openLevel(levelIndex, openLessonIndex = null) {
   }
 
   $("sidebar").classList.remove("open");
+
   history.replaceState(null, "", "#roadmap");
-  window.scrollTo({ top: 0, behavior: "smooth" });
+
+  window.scrollTo({
+    top: 0,
+    behavior: "smooth"
+  });
 }
 
 function showPage(pageId) {
@@ -125,7 +132,11 @@ function showPage(pageId) {
   });
 
   $("sidebar").classList.remove("open");
-  window.scrollTo({ top: 0, behavior: "smooth" });
+
+  window.scrollTo({
+    top: 0,
+    behavior: "smooth"
+  });
 }
 
 function escapeHTML(value = "") {
@@ -138,7 +149,8 @@ function escapeHTML(value = "") {
   })[char]);
 }
 
-// NAVIGASI SIDEBAR
+/* NAVIGASI SIDEBAR */
+
 document.querySelectorAll(".nav-link").forEach(link => {
   link.addEventListener("click", event => {
     event.preventDefault();
@@ -146,11 +158,13 @@ document.querySelectorAll(".nav-link").forEach(link => {
     const page = link.dataset.page;
 
     showPage(page);
+
     history.replaceState(null, "", `#${page}`);
   });
 });
 
-// PERBAIKAN TOMBOL MULAI BELAJAR
+/* TOMBOL MULAI BELAJAR */
+
 const startButton = document.querySelector(".primary-button");
 
 if (startButton) {
@@ -158,32 +172,39 @@ if (startButton) {
     event.preventDefault();
 
     showPage("roadmap");
+
     history.replaceState(null, "", "#roadmap");
   });
 }
 
-// TOMBOL KEMBALI KE ROADMAP
+/* TOMBOL KEMBALI KE ROADMAP */
+
 $("backButton").addEventListener("click", () => {
   showPage("roadmap");
+
   history.replaceState(null, "", "#roadmap");
 });
 
-// MENU MOBILE
+/* MENU MOBILE */
+
 $("menuToggle").addEventListener("click", () => {
   $("sidebar").classList.toggle("open");
 });
 
-// TAHUN FOOTER
+/* TAHUN FOOTER */
+
 $("currentYear").textContent = new Date().getFullYear();
 
-// RENDER AWAL
+/* RENDER AWAL */
+
 renderDashboard();
 renderRoadmap();
 
-// HALAMAN AWAL BERDASARKAN URL
+/* HALAMAN AWAL BERDASARKAN URL */
+
 const initialPage = location.hash.replace("#", "");
 
-if (["dashboard", "roadmap", "profile"].includes(initialPage)) {
+if (["dashboard", "roadmap", "brokers", "profile"].includes(initialPage)) {
   showPage(initialPage);
 } else {
   showPage("dashboard");
