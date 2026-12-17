@@ -106,12 +106,11 @@ button {
   height: 64px;
   margin: 0 auto 12px;
   border-radius: 50%;
-  display: grid;
-  place-items: center;
+  display: block;
+  object-fit: cover;
+  object-position: center;
   background: linear-gradient(135deg, #f0d49b, #9b7136);
-  color: #17130d;
-  font-weight: 700;
-  font-size: 20px;
+  border: 2px solid var(--gold);
 }
 
 .sidebar-profile h2 {
@@ -178,13 +177,32 @@ button {
   }
 }
 
+/* DASHBOARD IMAGE */
+
 .welcome-card {
+  min-height: 370px;
   padding: clamp(28px, 6vw, 65px);
   border: 1px solid #4a3a23;
   border-radius: 18px;
+  display: flex;
+  align-items: center;
   background:
-    radial-gradient(circle at 90% 10%, #4a3922 0, transparent 35%),
-    linear-gradient(135deg, #1a1b20, #11141c);
+    linear-gradient(
+      90deg,
+      rgba(11, 13, 18, 0.94) 0%,
+      rgba(11, 13, 18, 0.78) 50%,
+      rgba(11, 13, 18, 0.35) 100%
+    ),
+    url('./Pinky.jpg');
+  background-size: cover;
+  background-position: center;
+  background-repeat: no-repeat;
+}
+
+.welcome-content {
+  max-width: 650px;
+  position: relative;
+  z-index: 1;
 }
 
 h1,
@@ -206,7 +224,7 @@ h3 {
 
 .welcome-card p,
 .page-heading p {
-  color: var(--muted);
+  color: #d0d0d0;
   max-width: 650px;
   margin-bottom: 25px;
 }
@@ -219,7 +237,14 @@ h3 {
   background: var(--gold);
   font-weight: 700;
   font-size: 14px;
+  transition: .2s;
 }
+
+.primary-button:hover {
+  background: var(--gold-light);
+}
+
+/* STATISTIK */
 
 .stats-grid {
   display: grid;
@@ -262,6 +287,8 @@ h3 {
   font-size: 22px;
   margin-top: 5px;
 }
+
+/* ROADMAP */
 
 .page-heading {
   margin-bottom: 28px;
@@ -341,11 +368,11 @@ h3 {
   cursor: pointer;
 }
 
-.level-button:hover,
-.continue-card button:hover,
-.primary-button:hover {
+.level-button:hover {
   background: var(--gold-light);
 }
+
+/* PROFIL */
 
 .profile-card {
   max-width: 850px;
@@ -368,9 +395,13 @@ h3 {
 }
 
 .large-avatar {
-  width: 85px;
-  height: 85px;
-  font-size: 26px;
+  width: 110px;
+  height: 110px;
+  margin-bottom: 18px;
+  border-radius: 50%;
+  object-fit: cover;
+  object-position: center;
+  border: 3px solid var(--gold);
 }
 
 blockquote {
@@ -395,6 +426,8 @@ blockquote {
   color: var(--muted);
   font-size: 13px;
 }
+
+/* MATERI */
 
 .lesson-page {
   animation: fadeIn .3s ease;
@@ -496,6 +529,8 @@ blockquote {
   border-radius: 0 8px 8px 0;
 }
 
+/* FOOTER */
+
 .footer {
   border-top: 1px solid var(--border);
   margin-top: 60px;
@@ -507,7 +542,10 @@ blockquote {
   font-size: 12px;
 }
 
+/* RESPONSIVE */
+
 @media (max-width: 800px) {
+
   .menu-toggle {
     display: block;
   }
@@ -560,12 +598,18 @@ blockquote {
     font-size: 22px;
   }
 
+  .welcome-card {
+    min-height: 330px;
+    background-position: center;
+  }
+
   .footer {
     flex-direction: column;
   }
 }
 
 @media (max-width: 420px) {
+
   .welcome-card {
     padding: 25px 20px;
   }
@@ -582,4 +626,10 @@ blockquote {
   .level-button {
     width: 100%;
   }
+
+  .large-avatar {
+    width: 95px;
+    height: 95px;
+  }
+
 }
