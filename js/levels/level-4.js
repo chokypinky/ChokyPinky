@@ -1,7 +1,7 @@
 
 export default {
-  title: "Liquidity",
-  description: "Template materi untuk memahami likuiditas dalam pergerakan harga.",
+  title: "PENGEMBANGAN SISTEM TRADING DAN KEMANDIRIAN TRADER",
+  description: "Membangun Sistem Pribadi, Mengembangkan Kebiasaan Profesional, dan Menjaga Modal dalam Jangka Panjang",
   lessons: [
     
 {
