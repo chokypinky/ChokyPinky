@@ -1,9 +1,8 @@
-
 export default {
   title: "PENGEMBANGAN STRATEGI DAN SISTEM TRADING",
   description: "Membaca Struktur Market, Memahami Pergerakan Harga, dan Membangun Trading Plan",
   lessons: [
-    
+
 {
   title: "Multi Timeframe: Cara Baca H1, H4, dan D1 Supaya Tidak Bingung",
   content: `
@@ -104,7 +103,7 @@ export default {
 
     <p>Struktur tersebut menunjukkan kecenderungan trend naik pada D1.</p>
 
-    <p>Area 2600 bisa menjadi salah satu area Support yang perlu diperhatikan, sedangkan area 2700 bisa menjadi area Resistance yang perlu diamati.</p>
+    <p>Area 2600 bisa menjadi salah satu area Support yang perlu diperhatikan, sedangkan area 2700 bisa menjadi salah satu area Resistance yang perlu diamati.</p>
 
     <p>Angka tersebut hanya contoh pembelajaran, bukan level harga aktual atau rekomendasi entry.</p>
 
@@ -298,7 +297,7 @@ export default {
         <strong>Menganggap setiap koreksi sebagai perubahan trend.</strong>
         <p>H4 turun sedikit, langsung dianggap trend D1 sudah berubah menjadi turun. Padahal, penurunan tersebut bisa saja masih berupa koreksi. Periksa struktur sebelum mengambil kesimpulan.</p>
       </li>
-      <li>
+            <li>
         <strong>Menganggap setiap pergerakan berlawanan pasti hanya koreksi.</strong>
         <p>D1 naik dan H4 turun, langsung menganggap H4 hanya istirahat. Padahal, pergerakan tersebut juga bisa menjadi awal perubahan trend. Jangan membuat kesimpulan tanpa melihat struktur harga.</p>
       </li>
@@ -357,7 +356,7 @@ export default {
     <p>Ingat, semakin lengkap pemahamanmu terhadap market, semakin baik kamu bisa menyusun rencana. Tetapi keputusan terbaik terkadang tetap menunggu sampai kondisi benar-benar sesuai dengan aturan yang sudah kamu pelajari.</p>
   `
 },
-    
+
 {
   title: "Breakout dan Retest, Serta Cara Bedakan Breakout Asli dan Palsu",
   content: `
@@ -598,7 +597,7 @@ export default {
       <li>Harga turun sampai sekitar 2639.</li>
       <li>Namun, candle selesai ditutup di sekitar 2642, kembali di atas area Support.</li>
       <li>Harga kemudian bergerak naik menuju 2650.</li>
-    </ul>
+          </ul>
 
     <p>Ini merupakan contoh penolakan harga atau potensi false breakout ke bawah.</p>
 
@@ -897,8 +896,7 @@ export default {
     <p><strong>2. Terdapat sumbu candle yang menembus area.</strong></p>
 
     <p>Harga menembus Support atau Resistance, tetapi candle akhirnya kembali ditutup di dalam area sebelumnya.</p>
-
-    <p>Kondisi ini bisa menunjukkan penolakan harga.</p>
+        <p>Kondisi ini bisa menunjukkan penolakan harga.</p>
 
     <p>Namun, sumbu panjang saja belum cukup untuk memastikan bahwa pergerakan tersebut adalah Sweep.</p>
 
@@ -1189,7 +1187,7 @@ export default {
     <p>Ingat, tujuan kita bukan menebak ke mana market akan mengambil pesanan. Tujuan kita adalah membaca kondisi dengan lebih baik dan tetap menjaga risiko ketika analisa tidak berjalan sesuai rencana.</p>
   `
 },
-    
+
 {
   title: "Psikologi Trading Lanjutan: FOMO, Balas Dendam, dan Overtrading",
   content: `
@@ -1198,8 +1196,7 @@ export default {
     <p>Di Level 2 kita sudah belajar cara membaca chart. Di Level 3 Materi 4 ini, kita belajar cara membaca diri sendiri.</p>
 
     <p>Karena dalam trading, tantangan bukan hanya memahami market, tetapi juga mengendalikan keputusan diri sendiri.</p>
-
-    <p>Ada tiga kebiasaan yang perlu kamu waspadai.</p>
+        <p>Ada tiga kebiasaan yang perlu kamu waspadai.</p>
 
     <p><strong>FOMO:</strong> Fear of Missing Out atau takut ketinggalan peluang. Melihat harga sudah bergerak jauh, lalu ikut entry karena takut tidak mendapatkan profit.</p>
 
@@ -1497,8 +1494,7 @@ export default {
         <p>Jangan mengubah catatan hanya agar terlihat disiplin. Tujuan jurnal adalah membantu kamu mengenali kebiasaan yang perlu diperbaiki.</p>
       </li>
     </ol>
-
-    <p><strong>Tulis aturan ini di buku dan tempel di dinding:</strong></p>
+        <p><strong>Tulis aturan ini di buku dan tempel di dinding:</strong></p>
 
     <p>KALAU EMOSI, JANGAN TERBURU-BURU ENTRY.</p>
     <p>KALAU KENA SL, EVALUASI DAN BERHENTI SESUAI ATURAN.</p>
@@ -1797,8 +1793,7 @@ export default {
     <p>Contoh: Jika dari 20 transaksi selesai terdapat 10 transaksi profit, Win Rate-nya adalah 50%.</p>
 
     <p><strong>2. Average Win dan Average Loss</strong></p>
-
-    <p>Average Win adalah rata-rata keuntungan dari transaksi yang profit.</p>
+        <p>Average Win adalah rata-rata keuntungan dari transaksi yang profit.</p>
 
     <p>Average Loss adalah rata-rata kerugian dari transaksi yang loss.</p>
 
@@ -2098,7 +2093,7 @@ export default {
       <li>Forward Testing adalah menguji strategi pada market yang sedang berjalan, biasanya menggunakan akun demo.</li>
       <li>Sebelum pengujian, aturan strategi harus jelas dan tertulis.</li>
       <li>20 sampel bisa digunakan sebagai latihan awal, tetapi belum cukup untuk membuktikan strategi memiliki keunggulan.</li>
-      <li>Jangan hanya menghitung jumlah profit dan loss. Perhatikan Win Rate, rata-rata profit, rata-rata loss, biaya transaksi, Expectancy, dan Drawdown.</li>
+            <li>Jangan hanya menghitung jumlah profit dan loss. Perhatikan Win Rate, rata-rata profit, rata-rata loss, biaya transaksi, Expectancy, dan Drawdown.</li>
       <li>Forward Testing membantu melihat bagaimana strategi dijalankan pada market yang sedang berjalan.</li>
       <li>Hasil Backtesting dan Forward Testing bisa berbeda karena kondisi market, biaya, eksekusi, maupun faktor psikologis.</li>
       <li>Jika hasil pengujian belum memadai, lanjutkan latihan dan evaluasi. Tidak perlu terburu-buru ke akun real.</li>
@@ -2398,8 +2393,7 @@ export default {
     <p>Posisi akhirnya terkena TP.</p>
 
     <p>Kamu berhenti sesuai aturan dan mencatat hasilnya di jurnal.</p>
-
-    <p>Kamu merasa lebih tenang karena keputusan yang diambil sesuai dengan rencana, bukan karena hasilnya selalu harus profit.</p>
+        <p>Kamu merasa lebih tenang karena keputusan yang diambil sesuai dengan rencana, bukan karena hasilnya selalu harus profit.</p>
 
     <h3>Contoh 2 - Trading Tanpa Trading Plan</h3>
 
@@ -2598,7 +2592,7 @@ export default {
     <p>Karena trader yang baik bukan hanya trader yang tahu kapan harus entry, tetapi juga tahu kapan harus menunggu dan kapan harus tidak melakukan apa-apa.</p>
   `
 },
-    
+
 {
   title: "Live Trading Disiplin dan Cara Evaluasi untuk Naik ke Level Berikutnya",
   content: `
@@ -2698,7 +2692,7 @@ export default {
       <li><strong>Di Demo:</strong> Kamu mungkin lebih mudah mengikuti Trading Plan.</li>
       <li><strong>Di Live:</strong> Kamu mungkin tergoda mengubah keputusan karena takut atau ingin cepat mendapatkan profit.</li>
       <li><strong>Di Demo:</strong> Tekanan psikologis biasanya berbeda dengan penggunaan uang sungguhan.</li>
-      <li><strong>Di Live:</strong> Spread, komisi, slippage, dan kondisi eksekusi broker dapat memengaruhi hasil transaksi.</li>
+            <li><strong>Di Live:</strong> Spread, komisi, slippage, dan kondisi eksekusi broker dapat memengaruhi hasil transaksi.</li>
     </ul>
 
     <p>Perbedaan tersebut tidak berarti semua orang pasti akan kehilangan kendali ketika Live. Namun, kamu perlu mempersiapkan diri terhadap kemungkinan munculnya tekanan psikologis.</p>
@@ -2997,8 +2991,7 @@ export default {
     <p><strong>Prinsip 2: Nikmati Proses Belajarnya, Jangan Terobsesi dengan Hasil.</strong></p>
 
     <p>Belajarlah membaca chart, menunggu peluang, menghitung risiko, menulis jurnal, dan mengevaluasi kesalahan.</p>
-
-    <p>Jangan menjadikan profit harian sebagai satu-satunya ukuran keberhasilan.</p>
+        <p>Jangan menjadikan profit harian sebagai satu-satunya ukuran keberhasilan.</p>
 
     <p><strong>Prinsip 3: Dana Kecil Tetap Harus Dijaga.</strong></p>
 
@@ -3058,7 +3051,9 @@ export default {
     <p><strong>LEVEL 3 SELESAI.</strong></p>
     <p>Selamat melanjutkan perjalanan belajar ke level berikutnya.</p>
   `
+
 }
 
   ]
 };
+
