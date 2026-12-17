@@ -1409,6 +1409,1163 @@ export default {
           <li>Manajemen risiko tetap lebih penting daripada sekadar menebak arah harga.</li>
         </ul>
       `
+    },
+    
+    {
+      title: "Mindset Trader Pemula vs Trader Profesional",
+      content: `
+        <h2>1. PENGERTIAN</h2>
+
+        <p>Mindset adalah cara berpikir. Cara berpikir inilah yang memengaruhi cara kamu mengambil keputusan saat trading.</p>
+
+        <p>Banyak orang mengira yang membedakan trader pemula dan trader profesional itu adalah indikatornya. Padahal bukan hanya itu. Indikatornya bisa sama. Chart-nya bisa sama. Bahkan modalnya bisa sama. Tapi cara mengambil keputusannya bisa sangat berbeda.</p>
+
+        <p>Kenapa? Karena mindset dan kedisiplinannya berbeda.</p>
+
+        <p><strong>Trader pemula berpikir:</strong> Bagaimana caranya cepat kaya dari trading?</p>
+        <p><strong>Trader yang berpengalaman berpikir:</strong> Bagaimana caranya mengelola risiko, menjaga modal, dan bertahan lama di market?</p>
+
+        <p>Perbedaan cara berpikir ini bisa memberikan pengaruh besar terhadap perjalanan trading dalam jangka panjang.</p>
+
+        <p>Di materi ini, kamu akan belajar 7 perbedaan mindset yang penting untuk dipahami. Tujuannya bukan membuat kamu langsung menjadi trader profesional, tetapi membantu kamu membangun cara berpikir yang lebih disiplin sejak awal.</p>
+
+        <h2>2. FUNGSI</h2>
+
+        <p>Kenapa materi mindset ini penting banget buat kamu?</p>
+
+        <p>Karena ada 3 alasan ini:</p>
+
+        <p><strong>1. Supaya kamu tidak mudah kecewa di awal.</strong></p>
+        <p>Banyak pemula berhenti trading karena ekspektasinya terlalu tinggi. Mereka mengira trading bisa memberikan keuntungan besar dalam waktu singkat. Saat kenyataannya tidak seperti itu, mereka kecewa dan menyerah.</p>
+
+        <p>Kalau kamu memahami sejak awal bahwa trading membutuhkan proses, kamu akan lebih siap menghadapi keuntungan maupun kerugian.</p>
+
+        <p><strong>2. Supaya kamu tidak mengulang kesalahan yang sama.</strong></p>
+        <p>Banyak kesalahan trading dipengaruhi oleh emosi dan kurangnya disiplin. Contohnya Overtrading, Revenge Trading, dan FOMO.</p>
+
+        <p>Kalau kamu mulai memperbaiki cara berpikir dan kebiasaan mengambil keputusan, kamu bisa mengurangi kesalahan-kesalahan tersebut.</p>
+
+        <p><strong>3. Supaya kamu punya fondasi yang kuat sebelum belajar teknik.</strong></p>
+        <p>Teknik tanpa pengelolaan risiko dan disiplin bisa menjadi berbahaya. Ibarat mobil kencang tanpa rem. Bisa berjalan cepat, tetapi sulit dikendalikan.</p>
+
+        <p>Mindset dan disiplin adalah bagian penting dari fondasi trading. Setelah itu, kamu bisa belajar teknik, analisa, dan strategi secara bertahap.</p>
+
+        <h2>3. CARA KERJA</h2>
+
+        <p>Cara kerja mindset itu bisa diibaratkan seperti sistem operasi di HP.</p>
+
+        <p>HP yang sama, jika digunakan dengan pengaturan dan kebiasaan yang berbeda, hasil penggunaannya juga bisa berbeda.</p>
+
+        <p>Begitu juga cara berpikir kamu saat trading.</p>
+
+        <p>Cara kerjanya seperti ini:</p>
+
+        <p><strong>Langkah 1: Ada Kejadian di Market</strong></p>
+        <p>Contoh: XAUUSD tiba-tiba turun 20 Dolar dalam waktu 10 menit.</p>
+
+        <p><strong>Langkah 2: Otak Kamu Memberi Arti</strong></p>
+        <ul>
+          <li><strong>Cara berpikir yang panik:</strong> Wah, gawat! Saya akan loss besar! Harus cepat mengambil keputusan dan segera balas dendam!</li>
+          <li><strong>Cara berpikir yang disiplin:</strong> Saya periksa dulu. Apakah pergerakan ini masih sesuai dengan rencana saya? Apakah alasan entry saya masih berlaku? Jika tidak, saya ikuti aturan cut loss yang sudah dibuat.</li>
+        </ul>
+
+        <p><strong>Langkah 3: Tindakan Kamu Mengikuti Cara Berpikir Itu</strong></p>
+        <p>Karena cara berpikirnya berbeda, tindakannya juga bisa berbeda. Orang yang panik mungkin mengambil keputusan secara terburu-buru. Sementara orang yang disiplin akan memeriksa kondisi market dan mengikuti rencananya.</p>
+
+        <p>Jadi, untuk memperbaiki hasil trading, kamu tidak perlu mencoba mengendalikan market. Market tidak bisa kamu kendalikan. Yang bisa kamu kendalikan adalah cara kamu merespons pergerakan market.</p>
+
+        <p><strong>Contoh cara berpikir Choky Pinky:</strong></p>
+        <p>Saya loss 2 kali berturut-turut.</p>
+
+        <p><strong>Cara berpikir lama:</strong> Saya gagal. Saya tidak berbakat trading. Saya harus langsung entry lagi untuk mengembalikan loss saya.</p>
+
+        <p><strong>Cara berpikir baru:</strong> Loss 2 kali itu bisa terjadi dalam trading. Saya berhenti dulu, saya cek journal, dan saya evaluasi. Saya akan trading lagi ketika kondisi sudah lebih siap dan sesuai dengan aturan yang saya buat.</p>
+
+        <h2>4. PENJELASAN MENDALAM</h2>
+
+        <p>Ini 7 perbedaan mindset yang penting untuk kamu pahami. Baca pelan-pelan, dan jujur ke diri sendiri, kamu sekarang lebih sering berpikir seperti kolom yang mana?</p>
+
+        <p><strong>Perbedaan 1: Tujuan</strong></p>
+
+        <p><strong>Pemula:</strong> Tujuan saya adalah mendapatkan profit besar secepat mungkin.</p>
+        <p><strong>Trader yang disiplin:</strong> Tujuan saya adalah menjaga modal, mengelola risiko, dan menjalankan sistem trading yang memiliki hasil positif dalam jangka panjang.</p>
+
+        <p>Pemula sering ingin modal 100 Dolar menjadi 10.000 Dolar dalam sebulan. Padahal, target keuntungan yang terlalu tinggi bisa membuat seseorang mengambil risiko yang berlebihan.</p>
+
+        <p>Trader yang berpengalaman memahami bahwa keuntungan tidak bisa dipaksakan. Mereka lebih memperhatikan kualitas keputusan, besarnya risiko, dan hasil trading dalam banyak transaksi, bukan hanya satu atau dua kali entry.</p>
+
+        <p><strong>Perbedaan 2: Cara Melihat Loss</strong></p>
+
+        <p><strong>Pemula:</strong> Loss itu kegagalan. Loss itu memalukan. Saya harus menghindari loss dengan cara apa pun.</p>
+        <p><strong>Trader yang disiplin:</strong> Loss adalah bagian dari risiko trading yang harus dikelola dan dievaluasi.</p>
+
+        <p>Trading tidak mungkin selalu profit. Bahkan strategi yang sudah diuji pun tetap bisa mengalami kerugian.</p>
+
+        <p>Trader yang berpengalaman tidak berharap tidak pernah loss. Mereka memahami bahwa yang penting adalah apakah hasil keseluruhan trading masih positif setelah memperhitungkan kerugian dan biaya transaksi.</p>
+
+        <p>Contoh: Dalam 10 kali trading, seseorang mengalami 4 kali loss dan 6 kali profit. Apakah hasilnya pasti untung? Belum tentu. Semuanya tergantung pada besarnya profit, loss, dan biaya transaksi dari setiap posisi.</p>
+
+        <p><strong>Perbedaan 3: Cara Melihat Market</strong></p>
+
+        <p><strong>Pemula:</strong> Market adalah sesuatu yang harus saya kalahkan. Saya harus menebak market mau ke mana.</p>
+        <p><strong>Trader yang disiplin:</strong> Saya tidak bisa mengendalikan market. Saya hanya bisa membaca kondisi, menunggu peluang, dan mengikuti rencana yang sudah dibuat.</p>
+
+        <p>Pemula sering berkata: Saya yakin harga akan naik! Saya harus BUY sekarang!</p>
+
+        <p>Trader yang disiplin akan berpikir: Apakah ada alasan yang sesuai dengan strategi saya untuk BUY? Di mana batas risiko saya? Kalau kondisi tidak lagi sesuai, saya harus siap keluar.</p>
+
+        <p>Jangan memaksa market mengikuti keinginan kamu. Justru kamu yang harus menyesuaikan keputusan dengan kondisi market.</p>
+
+        <p><strong>Perbedaan 4: Jumlah Entry</strong></p>
+
+        <p><strong>Pemula:</strong> Semakin banyak entry, semakin banyak peluang profit. Kalau sehari tidak entry, rasanya rugi.</p>
+        <p><strong>Trader yang disiplin:</strong> Saya hanya entry ketika ada peluang yang sesuai dengan strategi dan aturan risiko saya.</p>
+
+        <p>Trading bukan tentang seberapa sering kamu membuka posisi. Trading adalah tentang kualitas keputusan yang kamu ambil.</p>
+
+        <p>Ibarat seorang pemancing, dia tidak harus melempar kail setiap detik. Dia bisa menunggu sampai ada peluang yang tepat.</p>
+
+        <p>Kalau sehari tidak ada peluang yang jelas, tidak entry juga merupakan keputusan yang benar.</p>
+
+        <p><strong>Perbedaan 5: Setelah Loss</strong></p>
+
+        <p><strong>Pemula:</strong> Setelah loss, langsung entry lagi dengan lot lebih besar untuk balas dendam. Ini disebut Revenge Trading.</p>
+        <p><strong>Trader yang disiplin:</strong> Setelah loss, saya periksa kondisi emosi dan aturan trading saya. Jika sudah tidak tenang atau batas kerugian harian tercapai, saya berhenti.</p>
+
+        <p>Revenge Trading adalah kebiasaan mengambil posisi baru karena ingin segera mengembalikan kerugian sebelumnya. Kebiasaan ini bisa membuat seseorang mengambil risiko yang semakin besar dan memperparah kerugian.</p>
+
+        <p>Ingat, tujuan trading bukan mengembalikan loss secepat mungkin. Tujuannya adalah mengambil keputusan yang benar sesuai rencana.</p>
+
+        <p><strong>Perbedaan 6: Cara Melihat Trader Lain</strong></p>
+
+        <p><strong>Pemula:</strong> Melihat orang lain profit besar di Instagram, lalu iri dan ikut-ikutan entry tanpa memahami alasannya.</p>
+        <p><strong>Trader yang disiplin:</strong> Melihat orang lain profit bisa menjadi motivasi untuk belajar. Tapi saya tidak langsung mengikuti entry-nya karena strategi dan kondisi setiap trader belum tentu sama.</p>
+
+        <p>Ingat, di media sosial orang bisa saja hanya menunjukkan hasil profitnya. Kamu belum tentu melihat seluruh proses, kerugian, risiko, dan kesalahan yang mereka alami.</p>
+
+        <p>Jangan membandingkan proses belajar kamu dengan hasil yang ditampilkan orang lain.</p>
+
+        <p><strong>Perbedaan 7: Cara Melihat Belajar</strong></p>
+
+        <p><strong>Pemula:</strong> Belajar cukup satu minggu, setelah itu langsung trading dengan modal besar.</p>
+        <p><strong>Trader yang disiplin:</strong> Belajar adalah proses yang terus berjalan. Saya tetap melakukan backtesting, mencatat hasil trading, dan mengevaluasi strategi.</p>
+
+        <p>Trading bukan lomba siapa yang paling cepat kaya. Trading adalah proses panjang yang membutuhkan pengetahuan, pengalaman, dan pengelolaan risiko.</p>
+
+        <p>Yang penting bukan seberapa cepat kamu mulai trading dengan modal besar, tetapi seberapa baik kamu memahami apa yang sedang kamu lakukan.</p>
+
+        <h2>5. CONTOH NYATA</h2>
+
+        <p><strong>Semua angka di bawah ini adalah SIMULASI UNTUK BELAJAR, bukan prediksi harga atau rekomendasi ukuran lot.</strong></p>
+
+        <p><strong>Contoh 1 - Pemula vs Trader Disiplin Saat Loss</strong></p>
+
+        <p>Modal awal: 100 Dolar.</p>
+
+        <p><strong>Pemula:</strong></p>
+        <ul>
+          <li>Saya loss 10 Dolar.</li>
+          <li>Saya panik, lalu langsung entry lagi dengan ukuran posisi 2 kali lebih besar agar cepat balik modal.</li>
+          <li>Hasilnya, saya loss lagi 20 Dolar.</li>
+          <li>Total loss menjadi 30 Dolar dalam waktu singkat.</li>
+          <li>Saya semakin panik dan terus entry tanpa rencana.</li>
+        </ul>
+
+        <p><strong>Trader yang disiplin:</strong></p>
+        <ul>
+          <li>Saya loss 10 Dolar.</li>
+          <li>Saya berhenti dan memeriksa apakah loss ini terjadi karena saya melanggar rencana atau karena kondisi market memang tidak sesuai dengan perkiraan.</li>
+          <li>Kalau saya melanggar aturan, saya catat di journal agar tidak mengulanginya.</li>
+          <li>Kalau saya sudah mengikuti rencana, saya evaluasi apakah strategi masih berjalan sesuai hasil pengujian.</li>
+          <li>Jika batas kerugian sudah tercapai atau emosi belum stabil, saya berhenti trading.</li>
+        </ul>
+
+        <p>Catatan: Kerugian 10 Dolar dari modal 100 Dolar berarti 10% dari modal. Ini hanya angka simulasi dan bukan contoh risiko yang disarankan untuk setiap transaksi.</p>
+
+        <p><strong>Contoh 2 - Pemula vs Trader Disiplin Saat Profit</strong></p>
+
+        <p><strong>Pemula:</strong></p>
+        <ul>
+          <li>Saya profit 20 Dolar.</li>
+          <li>Saya merasa sudah jago.</li>
+          <li>Saya langsung menaikkan lot 5 kali lipat.</li>
+          <li>Hasilnya, saya loss 50 Dolar. Profit sebelumnya hilang dan modal ikut berkurang.</li>
+        </ul>
+
+        <p><strong>Trader yang disiplin:</strong></p>
+        <ul>
+          <li>Saya profit 20 Dolar.</li>
+          <li>Saya catat di journal apa yang sudah saya lakukan dengan benar.</li>
+          <li>Saya tidak menaikkan ukuran posisi secara tiba-tiba hanya karena baru mendapatkan profit.</li>
+          <li>Saya tetap mengikuti aturan risiko yang sudah dibuat.</li>
+        </ul>
+
+        <p>Karena profit hari ini bukan jaminan bahwa transaksi berikutnya juga akan profit.</p>
+
+        <p><strong>Contoh 3 - Pemula vs Trader Disiplin Saat Tidak Ada Peluang</strong></p>
+
+        <p><strong>Pemula:</strong></p>
+        <ul>
+          <li>Saya buka chart jam 19.00, tetapi tidak ada peluang yang jelas.</li>
+          <li>Saya bosan dan memaksakan entry karena merasa sudah membuka laptop, masa tidak trading?</li>
+          <li>Hasilnya, saya mengalami loss karena entry tanpa alasan yang sesuai strategi.</li>
+        </ul>
+
+        <p><strong>Trader yang disiplin:</strong></p>
+        <ul>
+          <li>Saya buka chart jam 19.00, tetapi tidak ada peluang yang jelas.</li>
+          <li>Saya tidak memaksakan entry.</li>
+          <li>Saya menggunakan waktu untuk backtesting, mengevaluasi chart, atau beristirahat.</li>
+        </ul>
+
+        <p><strong>Tidak ada peluang = Tidak ada entry.</strong> Itu juga merupakan keputusan yang benar.</p>
+
+        <h2>6. PENERAPAN</h2>
+
+        <p>Bagaimana cara kamu menerapkan mindset yang lebih disiplin mulai hari ini?</p>
+
+        <p><strong>1. Ganti Target Harian Kamu</strong></p>
+
+        <p>Jangan hanya memasang target: Saya harus profit 100 Dolar hari ini.</p>
+
+        <p>Ganti menjadi: Saya harus mengikuti rencana trading saya hari ini tanpa melanggar aturan yang sudah dibuat.</p>
+
+        <p>Fokuslah pada hal yang bisa kamu kendalikan, seperti kualitas entry, ukuran risiko, dan kedisiplinan. Mengikuti rencana tidak menjamin profit, tetapi membantu kamu menghindari keputusan sembarangan.</p>
+
+        <p><strong>2. Buat Aturan Berhenti Setelah Loss</strong></p>
+
+        <p>Contoh aturan pribadi yang bisa kamu pertimbangkan:</p>
+        <ul>
+          <li>Kalau saya loss 2 kali berturut-turut dalam sehari, saya berhenti trading hari itu dan melakukan evaluasi.</li>
+          <li>Saya menentukan batas kerugian harian dan mingguan berdasarkan kemampuan serta toleransi risiko saya sebelum mulai trading.</li>
+          <li>Jika batas tersebut tercapai, saya berhenti dan tidak memaksakan entry baru.</li>
+        </ul>
+
+        <p>Angka batas kerugian setiap trader bisa berbeda. Jangan langsung meniru persentase milik orang lain. Sesuaikan dengan modal, strategi, dan kemampuan menanggung risiko.</p>
+
+        <p>Aturan ini membantu kamu mengurangi risiko Revenge Trading dan kerugian yang tidak terkendali.</p>
+
+        <p><strong>3. Buat Journal Setiap Hari</strong></p>
+
+        <p>Setiap selesai trading, catat 3 hal ini:</p>
+        <ul>
+          <li>Apa yang saya lakukan dengan benar hari ini?</li>
+          <li>Apa yang saya lakukan dengan salah hari ini?</li>
+          <li>Apa yang akan saya perbaiki pada sesi berikutnya?</li>
+        </ul>
+
+        <p>Journal membantu kamu melihat kebiasaan, kesalahan, dan perkembangan strategi. Di Level 8, kamu akan belajar cara membuat journal yang lebih lengkap.</p>
+
+        <p><strong>4. Jangan Bandingkan Diri Kamu dengan Orang Lain</strong></p>
+
+        <p>Fokus pada perkembangan kamu sendiri. Bandingkan kemampuan kamu hari ini dengan minggu lalu.</p>
+
+        <p>Apakah kamu lebih disiplin? Apakah kamu lebih sabar? Apakah kamu mulai bisa menahan diri untuk tidak entry sembarangan?</p>
+
+        <p>Hal-hal seperti itulah yang perlu kamu perhatikan selama proses belajar.</p>
+
+        <h2>7. KESALAHAN UMUM</h2>
+
+        <p><strong>1. Mengira Trading Itu Jalan Pintas untuk Kaya</strong></p>
+        <p>Trading membutuhkan proses belajar, latihan, modal yang dikelola dengan baik, dan kesabaran. Trading bukan jalan pintas untuk menjadi kaya.</p>
+
+        <p>Kalau ada yang menjanjikan profit tetap 100% per hari tanpa risiko, kamu harus sangat waspada. Tidak ada keuntungan trading yang bisa dijamin tanpa risiko.</p>
+
+        <p><strong>2. Revenge Trading</strong></p>
+        <p>Setelah loss, langsung entry lagi dengan lot lebih besar untuk balas dendam. Kebiasaan ini bisa membuat kerugian semakin besar karena keputusan tidak lagi berdasarkan rencana.</p>
+
+        <p><strong>3. Overtrading</strong></p>
+        <p>Trading berkali-kali dalam sehari karena bosan atau merasa harus selalu memiliki posisi. Padahal, semakin sering bertransaksi tanpa alasan yang jelas, semakin besar pula biaya transaksi yang harus ditanggung.</p>
+
+        <p><strong>4. FOMO / Takut Ketinggalan</strong></p>
+        <p>Melihat harga naik cepat, lalu ikut-ikutan BUY karena takut kehilangan peluang.</p>
+
+        <p>Padahal, setelah pergerakan besar, harga bisa saja melanjutkan arah yang sama atau justru berbalik. Jangan mengambil keputusan hanya karena takut ketinggalan. Periksa dulu apakah peluangnya sesuai strategi kamu.</p>
+
+        <p><strong>5. Tidak Mau Menerima Loss</strong></p>
+        <p>Posisi yang sudah salah dibiarkan floating terlalu lama karena tidak mau mengakui bahwa analisa bisa saja keliru.</p>
+
+        <p>Trader yang disiplin harus siap menerima kemungkinan salah. Karena itu, sebelum entry, tentukan batas kerugian dan aturan keluar yang jelas. Stop Loss bisa membantu membatasi risiko, meskipun pada kondisi tertentu harga eksekusi dapat berbeda dari harga yang diminta.</p>
+
+        <h2>8. TIPS MENTOR</h2>
+
+        <p><strong>Prinsip 1: Trading Itu Maraton, Bukan Sprint</strong></p>
+
+        <p>Jangan hanya mengejar profit besar dalam satu hari. Fokuslah membangun kebiasaan yang baik dalam jangka panjang.</p>
+
+        <p>Jangan terburu-buru menaikkan modal atau ukuran posisi hanya karena beberapa kali mendapatkan profit. Berikan waktu untuk menguji dan mengevaluasi strategi kamu.</p>
+
+        <p><strong>Prinsip 2: Kendalikan yang Bisa Kamu Kendalikan</strong></p>
+
+        <p>Kamu tidak bisa mengendalikan market mau naik atau turun. Tapi kamu bisa mengendalikan:</p>
+        <ul>
+          <li>Berapa besar risiko yang kamu ambil.</li>
+          <li>Kapan kamu entry berdasarkan strategi.</li>
+          <li>Kapan kamu cut loss.</li>
+          <li>Kapan kamu mengambil profit sesuai rencana.</li>
+          <li>Kapan kamu harus berhenti trading.</li>
+        </ul>
+
+        <p>Fokus pada hal-hal yang memang bisa kamu kendalikan.</p>
+
+        <p><strong>Prinsip 3: Disiplin Lebih Penting dari Sekadar Pintar</strong></p>
+
+        <p>Trader yang memiliki strategi sederhana tetapi disiplin menjalankannya bisa memiliki hasil yang lebih baik dibandingkan trader yang memiliki banyak pengetahuan tetapi sering melanggar aturannya sendiri.</p>
+
+        <p>Namun, disiplin saja tidak cukup. Strategi juga harus diuji dan dievaluasi. Karena disiplin menjalankan strategi yang belum terbukti menguntungkan tidak otomatis membuat trading menjadi profit.</p>
+
+        <h2>9. RANGKUMAN</h2>
+
+        <ul>
+          <li>Yang membedakan cara trading seseorang bukan hanya indikator, tetapi juga mindset, strategi, dan kedisiplinannya.</li>
+          <li>Pemula sering ingin cepat kaya, sedangkan trader yang disiplin lebih memperhatikan pengelolaan risiko dan keberlangsungan trading.</li>
+          <li>Loss adalah bagian dari risiko trading yang harus dikelola dan dievaluasi.</li>
+          <li>Market tidak bisa dikendalikan. Kita hanya bisa membaca kondisi dan merespons sesuai rencana.</li>
+          <li>Jumlah entry bukan ukuran keberhasilan. Kualitas peluang dan keputusan jauh lebih penting.</li>
+          <li>Setelah loss, jangan terburu-buru membalas kerugian. Berhenti dan evaluasi jika diperlukan.</li>
+          <li>Revenge Trading, Overtrading, dan FOMO adalah kebiasaan yang perlu dihindari.</li>
+          <li>Jangan membandingkan hasil trading kamu dengan orang lain. Fokus pada proses belajar sendiri.</li>
+          <li>Ganti target harian dari harus profit menjadi disiplin mengikuti rencana.</li>
+          <li>Buat aturan risiko dan journal agar setiap keputusan bisa dievaluasi.</li>
+        </ul>
+
+        <div class="material-highlight">
+          <strong>Pesan penting dari Choky Pinky:</strong>
+          <p>Jangan hanya belajar bagaimana cara mendapatkan profit. Belajarlah juga bagaimana cara menjaga modal, menerima kerugian, mengendalikan emosi, dan mengetahui kapan harus berhenti.</p>
+          <p>Karena dalam trading, kemampuan untuk tidak mengambil keputusan yang salah juga merupakan bagian dari kemampuan seorang trader.</p>
+        </div>
+      `
+    },
+    
+    {
+      title: "Istilah Penting yang Wajib Hafal Sebelum Trading",
+      content: `
+        <h2>1. PENGERTIAN</h2>
+
+        <p>Istilah trading itu seperti bahasa baru. Kalau kamu tidak memahami bahasanya, kamu akan bingung saat melihat MT4 / MT5, saat membaca grup trading, atau saat mendengar orang menjelaskan analisa.</p>
+
+        <p>Bayangkan kamu pergi ke negara baru dan tidak tahu bahasanya sama sekali. Semua orang berbicara, tetapi kamu tidak paham. Akhirnya kamu bisa salah mengerti dan salah jalan.</p>
+
+        <p>Begitu juga di trading. Kalau kamu tidak paham apa itu BUY, SELL, Lot, Pip, Spread, Margin, Stop Loss, dan Take Profit, kamu bisa bingung saat membaca informasi atau menggunakan platform trading.</p>
+
+        <p>Di materi ini, kamu akan belajar 15 istilah yang sering muncul dan penting untuk dipahami sebelum mulai trading.</p>
+
+        <p>Tidak perlu dihafal seperti menghafal kamus. Cukup pahami artinya melalui contoh sederhana. Nanti istilah-istilah ini akan semakin mudah diingat saat kamu mulai praktek.</p>
+
+        <h2>2. FUNGSI</h2>
+
+        <p>Kenapa materi istilah ini penting banget buat kamu?</p>
+
+        <p>Karena ada 3 alasan ini:</p>
+
+        <p><strong>1. Supaya kamu tidak salah memilih transaksi.</strong></p>
+        <p>Banyak pemula bisa melakukan kesalahan karena belum memahami perbedaan BUY dan SELL, atau salah memasukkan ukuran Lot. Kesalahan seperti ini bisa membuat risiko transaksi jauh lebih besar dari yang direncanakan.</p>
+
+        <p>Kalau kamu memahami istilahnya, kamu akan lebih teliti sebelum membuka posisi.</p>
+
+        <p><strong>2. Supaya kamu paham saat membaca analisa orang lain.</strong></p>
+        <p>Saat seseorang berkata: Saya BUY di area Support dengan Stop Loss 20 Pip, kamu perlu memahami maksudnya.</p>
+
+        <p>Dengan memahami istilah trading, kamu tidak mudah bingung saat membaca analisa atau materi belajar.</p>
+
+        <p><strong>3. Supaya kamu bisa berkomunikasi dengan benar.</strong></p>
+        <p>Saat bertanya di grup atau membuat journal, kamu bisa menggunakan istilah yang tepat.</p>
+
+        <p>Bukan hanya bilang: Saya tadi pencet tombol yang warna biru itu.</p>
+        <p>Tetapi bisa menjelaskan: Saya membuka posisi BUY 0.01 Lot di harga 3,658.0.</p>
+
+        <h2>3. CARA KERJA</h2>
+
+        <p>Cara memahami istilah ini bisa menggunakan satu cerita sederhana: Cerita Warung Bakso.</p>
+
+        <p>Bayangkan kamu mau membuka usaha jualan bakso.</p>
+
+        <ul>
+          <li>Kamu harus punya <strong>MODAL</strong> untuk membeli gerobak dan bahan. Dalam trading, Balance adalah saldo akun yang tercatat setelah transaksi ditutup dan penyesuaian lainnya.</li>
+          <li>Kamu harus menentukan berapa banyak bakso yang mau dijual. Dalam trading, <strong>LOT</strong> menunjukkan ukuran transaksi.</li>
+          <li>Kamu harus tahu harga jual dan harga beli. Dalam trading, selisih harga jual dan beli disebut <strong>SPREAD</strong>.</li>
+          <li>Kamu harus menentukan batas kerugian. Dalam trading, salah satu alat untuk membantu membatasi kerugian adalah <strong>STOP LOSS</strong>.</li>
+          <li>Kamu juga bisa menentukan target keuntungan. Dalam trading, itu disebut <strong>TAKE PROFIT</strong>.</li>
+        </ul>
+
+        <p>Jadi, istilah trading sebenarnya adalah istilah yang digunakan untuk menjelaskan berbagai hal dalam aktivitas jual beli instrumen keuangan. Tidak semuanya sama persis dengan istilah dalam bisnis biasa, tetapi bisa dipahami melalui contoh sederhana.</p>
+
+        <p><strong>Contoh cara kerja Choky Pinky:</strong></p>
+
+        <p>Saya membuka MT5.</p>
+        <p>Saya melihat harga XAUUSD di 3,658.0.</p>
+        <p>Saya memutuskan BUY 0.01 Lot.</p>
+        <p>Saya memasang Stop Loss di 3,648.0 dan Take Profit di 3,678.0.</p>
+
+        <p>Artinya: Saya membuka posisi BUY dengan ukuran 0.01 Lot. Jika harga bergerak berlawanan hingga mencapai area Stop Loss, posisi saya akan ditutup sesuai mekanisme eksekusi broker. Jika harga bergerak sesuai arah hingga mencapai Take Profit, posisi akan ditutup untuk merealisasikan keuntungan.</p>
+
+        <p>Catatan: Contoh harga di atas menggunakan selisih harga 10 Dolar untuk Stop Loss dan 20 Dolar untuk Take Profit. Jangan langsung menyebutnya 10 Pip dan 20 Pip sebelum memahami spesifikasi XAUUSD di broker yang kamu gunakan.</p>
+
+        <h2>4. PENJELASAN MENDALAM</h2>
+
+        <p>Ini 15 istilah penting yang perlu kamu pahami. Baca satu per satu, pelan-pelan.</p>
+
+        <p><strong>1. BUY / LONG</strong></p>
+        <p>Artinya: Membeli atau membuka posisi dengan harapan harga NAIK.</p>
+
+        <p>Contoh:</p>
+        <ul>
+          <li>Harga XAUUSD sekarang 3,658.0.</li>
+          <li>Kamu membuka posisi BUY.</li>
+          <li>Jika harga naik menjadi 3,668.0, posisi kamu berpotensi profit.</li>
+        </ul>
+
+        <p><strong>2. SELL / SHORT</strong></p>
+        <p>Artinya: Menjual atau membuka posisi dengan harapan harga TURUN.</p>
+
+        <p>Contoh:</p>
+        <ul>
+          <li>Harga XAUUSD sekarang 3,658.0.</li>
+          <li>Kamu membuka posisi SELL.</li>
+          <li>Jika harga turun menjadi 3,648.0, posisi kamu berpotensi profit.</li>
+        </ul>
+
+        <p><strong>Penting:</strong> Dalam trading XAUUSD berbasis CFD atau kontrak derivatif, kamu bisa memperoleh keuntungan dari pergerakan naik maupun turun. Namun, membuka posisi BUY atau SELL tidak berarti kamu memiliki atau menjual emas fisik.</p>
+
+        <p><strong>3. LOT</strong></p>
+        <p>Artinya: Ukuran atau volume transaksi kamu.</p>
+
+        <p>Semakin besar Lot, semakin besar pula nilai transaksi dan potensi keuntungan maupun kerugiannya untuk pergerakan harga yang sama.</p>
+
+        <p>Contoh ukuran Lot:</p>
+        <ul>
+          <li>0.01 Lot = Ukuran transaksi lebih kecil.</li>
+          <li>0.10 Lot = 10 kali ukuran 0.01 Lot.</li>
+          <li>1.00 Lot = 100 kali ukuran 0.01 Lot.</li>
+        </ul>
+
+        <p>Namun, ukuran kontrak 1 Lot dan volume minimum bisa berbeda untuk setiap broker atau jenis akun.</p>
+
+        <p><strong>Catatan untuk pemula:</strong> Jangan menganggap 0.01 Lot pasti aman. Risiko tetap bergantung pada nilai kontrak, jarak Stop Loss, dan pergerakan harga. Gunakan ukuran posisi berdasarkan perhitungan risiko, bukan sekadar memilih Lot paling kecil.</p>
+
+        <p><strong>4. PIP / POINT</strong></p>
+        <p>Artinya: Satuan untuk mengukur pergerakan harga.</p>
+
+        <p>Dalam trading forex, Pip sering digunakan untuk menyebut satuan perubahan harga. Sementara Point di MT4 / MT5 adalah satuan perubahan terkecil sesuai jumlah digit harga yang ditampilkan.</p>
+
+        <p>Untuk XAUUSD, jangan langsung menganggap 1 Pip selalu sama dengan 0.1 Dolar. Cara broker menampilkan digit harga, Point, dan ukuran Pip bisa berbeda.</p>
+
+        <p>Contoh sederhana menggunakan perubahan harga:</p>
+        <ul>
+          <li>Harga bergerak dari 3,658.0 ke 3,659.0 = Naik 1 Dolar.</li>
+          <li>Harga bergerak dari 3,658.0 ke 3,648.0 = Turun 10 Dolar.</li>
+          <li>Harga bergerak dari 3,658.0 ke 3,678.0 = Naik 20 Dolar.</li>
+        </ul>
+
+        <p>Untuk mengetahui berapa Pip atau Point dari pergerakan tersebut, periksa spesifikasi simbol XAUUSD di platform atau broker kamu.</p>
+
+        <p><strong>5. SPREAD</strong></p>
+        <p>Artinya: Selisih antara harga Ask dan harga Bid.</p>
+
+        <ul>
+          <li><strong>Ask:</strong> Harga yang digunakan untuk membuka posisi BUY.</li>
+          <li><strong>Bid:</strong> Harga yang digunakan untuk membuka posisi SELL.</li>
+        </ul>
+
+        <p>Contoh:</p>
+        <ul>
+          <li>Harga Ask: 3,658.5.</li>
+          <li>Harga Bid: 3,658.0.</li>
+          <li>Spread: 0.5 Dolar.</li>
+        </ul>
+
+        <p>Artinya, terdapat selisih 0.5 Dolar antara harga Ask dan Bid.</p>
+
+        <p>Ketika kamu membuka posisi, perbedaan harga ini menjadi salah satu biaya transaksi yang memengaruhi hasil awal posisi. Spread bisa berubah mengikuti kondisi market dan ketentuan broker.</p>
+
+        <p><strong>6. BALANCE</strong></p>
+        <p>Artinya: Saldo akun setelah transaksi yang sudah ditutup dan penyesuaian akun lainnya diperhitungkan. Balance tidak memasukkan Floating Profit atau Floating Loss dari posisi yang masih terbuka.</p>
+
+        <p>Contoh sederhana:</p>
+        <ul>
+          <li>Kamu deposit 100 Dolar, Balance menjadi 100 Dolar.</li>
+          <li>Kamu menutup posisi dengan profit 10 Dolar, Balance menjadi 110 Dolar sebelum biaya atau penyesuaian lainnya.</li>
+          <li>Kamu menutup posisi dengan loss 10 Dolar, Balance menjadi 90 Dolar sebelum biaya atau penyesuaian lainnya.</li>
+        </ul>
+
+        <p><strong>7. EQUITY</strong></p>
+        <p>Artinya: Nilai akun saat ini yang memperhitungkan Balance dan hasil posisi yang masih terbuka.</p>
+
+        <p>Rumus sederhana:</p>
+        <p><strong>Equity = Balance + Floating Profit / Loss</strong></p>
+
+        <p>Dalam kondisi tertentu, kredit, komisi, dan penyesuaian akun lainnya juga ikut diperhitungkan.</p>
+
+        <p>Contoh:</p>
+        <ul>
+          <li>Balance: 100 Dolar.</li>
+          <li>Floating Profit: 5 Dolar.</li>
+          <li>Equity: 105 Dolar.</li>
+        </ul>
+
+        <p>Jika posisi sedang Floating Loss 5 Dolar, Equity menjadi 95 Dolar.</p>
+
+        <p><strong>8. MARGIN</strong></p>
+        <p>Artinya: Dana jaminan yang diperlukan broker untuk mempertahankan posisi trading yang sedang terbuka.</p>
+
+        <p>Bayangkan kamu menyewa mobil dan harus memberikan uang jaminan. Gambaran ini bisa membantu memahami Margin, meskipun dalam trading Margin bukan uang sewa atau biaya transaksi.</p>
+
+        <p>Besarnya Margin dipengaruhi oleh ukuran transaksi, harga, leverage, jenis instrumen, dan ketentuan broker.</p>
+
+        <p>Semakin besar ukuran posisi, biasanya semakin besar pula Margin yang dibutuhkan.</p>
+
+        <p><strong>9. FREE MARGIN</strong></p>
+        <p>Artinya: Dana akun yang masih tersedia setelah dikurangi Margin yang sedang digunakan.</p>
+
+        <p>Rumus sederhana:</p>
+        <p><strong>Free Margin = Equity - Used Margin</strong></p>
+
+        <p>Contoh:</p>
+        <ul>
+          <li>Equity: 100 Dolar.</li>
+          <li>Used Margin: 20 Dolar.</li>
+          <li>Free Margin: 80 Dolar.</li>
+        </ul>
+
+        <p>Free Margin menunjukkan dana yang masih tersedia untuk membuka posisi baru atau menahan perubahan nilai posisi yang sedang berjalan. Ketersediaan untuk membuka posisi baru tetap mengikuti persyaratan broker.</p>
+
+        <p><strong>10. MARGIN CALL / MC</strong></p>
+        <p>Artinya: Kondisi ketika Margin Level akun mencapai batas tertentu yang ditetapkan broker.</p>
+
+        <p>Margin Call tidak selalu berarti akun langsung habis atau semua posisi otomatis ditutup. Pada sebagian broker, Margin Call merupakan peringatan bahwa kondisi Margin akun sudah terlalu rendah.</p>
+
+        <p>Ada juga kondisi yang disebut <strong>Stop Out</strong>, yaitu ketika Margin Level mencapai batas yang membuat broker mulai menutup posisi secara otomatis.</p>
+
+        <p>Contoh sederhana:</p>
+        <ul>
+          <li>Margin Call Level: 100%.</li>
+          <li>Stop Out Level: 50%.</li>
+        </ul>
+
+        <p>Angka tersebut hanya contoh. Setiap broker dan jenis akun bisa memiliki aturan yang berbeda.</p>
+
+        <p>Jadi, jangan hanya menghafal istilah Margin Call. Kamu juga harus memahami Margin Level dan Stop Out sesuai ketentuan broker yang kamu gunakan.</p>
+
+        <p>Nanti di level berikutnya, kamu akan belajar lebih dalam tentang Margin, Leverage, dan cara mengelola risiko akun.</p>
+
+        <p><strong>11. STOP LOSS (SL)</strong></p>
+        <p>Artinya: Batas harga yang kamu tentukan untuk membatasi kerugian ketika market bergerak berlawanan dengan posisi kamu.</p>
+
+        <p>Contoh:</p>
+        <ul>
+          <li>Saya BUY di harga 3,658.0.</li>
+          <li>Saya memasang Stop Loss di 3,648.0.</li>
+          <li>Jika harga mencapai level Stop Loss, posisi akan dikirim untuk ditutup sesuai mekanisme eksekusi broker.</li>
+        </ul>
+
+        <p>Stop Loss membantu membatasi risiko, tetapi tidak selalu menjamin posisi ditutup tepat pada harga yang kamu tentukan. Saat market bergerak sangat cepat atau terjadi gap, harga eksekusi bisa berbeda.</p>
+
+        <p><strong>12. TAKE PROFIT (TP)</strong></p>
+        <p>Artinya: Batas harga yang kamu tentukan untuk menutup posisi ketika market bergerak sesuai arah yang diharapkan.</p>
+
+        <p>Contoh:</p>
+        <ul>
+          <li>Saya BUY di harga 3,658.0.</li>
+          <li>Saya memasang Take Profit di 3,678.0.</li>
+          <li>Jika harga mencapai level Take Profit, posisi akan dikirim untuk ditutup sesuai mekanisme eksekusi broker.</li>
+        </ul>
+
+        <p>Take Profit membantu menjalankan target keuntungan yang sudah direncanakan. Namun, hasil akhirnya tetap dapat dipengaruhi oleh spread dan kondisi eksekusi.</p>
+
+        <p><strong>13. FLOATING</strong></p>
+        <p>Artinya: Keuntungan atau kerugian yang sedang berjalan dari posisi yang masih terbuka dan belum ditutup.</p>
+
+        <p>Contoh:</p>
+        <ul>
+          <li>Saya membuka posisi BUY.</li>
+          <li>Harga bergerak naik dan posisi menunjukkan Floating Profit.</li>
+          <li>Jika harga berbalik turun, Floating Profit bisa berkurang bahkan berubah menjadi Floating Loss.</li>
+        </ul>
+
+        <p>Selama posisi belum ditutup, hasilnya masih bisa berubah mengikuti pergerakan harga.</p>
+
+        <p><strong>14. CLOSE / CUT LOSS</strong></p>
+        <p>Artinya: Menutup posisi trading yang sedang terbuka.</p>
+
+        <ul>
+          <li><strong>CLOSE PROFIT:</strong> Menutup posisi ketika hasilnya sedang untung.</li>
+          <li><strong>CUT LOSS:</strong> Menutup posisi ketika mengalami kerugian untuk membatasi risiko lebih lanjut.</li>
+        </ul>
+
+        <p>Contoh: Saya membuka posisi BUY, tetapi kondisi market sudah tidak sesuai dengan rencana. Saya memutuskan melakukan Cut Loss untuk membatasi kerugian.</p>
+
+        <p>Ingat, menutup posisi saat loss bukan berarti kamu gagal. Itu bisa menjadi bagian dari pengelolaan risiko yang sudah direncanakan.</p>
+
+        <p><strong>15. LEVERAGE</strong></p>
+        <p>Artinya: Fasilitas daya ungkit yang memungkinkan trader membuka posisi dengan nilai transaksi lebih besar dibandingkan dana jaminan yang dibutuhkan.</p>
+
+        <p>Contoh sederhana:</p>
+        <p>Leverage 1:500 berarti secara perhitungan umum, kebutuhan Margin bisa setara dengan 1 bagian dari setiap 500 bagian nilai transaksi yang memenuhi ketentuan perhitungan Margin tersebut.</p>
+
+        <p>Namun, perhitungan Margin XAUUSD tidak selalu sesederhana membagi nilai transaksi dengan angka leverage. Ukuran kontrak, harga emas, jenis akun, dan aturan broker juga berpengaruh.</p>
+
+        <p>Leverage seperti pedang bermata dua. Leverage memungkinkan kamu membuka posisi lebih besar dengan Margin yang lebih kecil, tetapi jika kamu menggunakan ukuran posisi terlalu besar, kerugian juga bisa meningkat dengan cepat.</p>
+
+        <p><strong>Penting:</strong> Leverage besar tidak otomatis membuat kerugian per pergerakan harga menjadi lebih besar jika ukuran posisi tetap sama. Risiko meningkat ketika leverage digunakan untuk membuka posisi yang lebih besar dari kemampuan modal.</p>
+
+        <h2>5. CONTOH NYATA</h2>
+
+        <p><strong>Semua angka di bawah ini adalah SIMULASI UNTUK BELAJAR, bukan prediksi harga hari ini atau rekomendasi ukuran Lot.</strong></p>
+
+        <p><strong>Contoh Lengkap 1 Transaksi:</strong></p>
+
+        <p>Saya memiliki Balance 100 Dolar.</p>
+        <p>Saya melihat harga XAUUSD di 3,658.0.</p>
+        <p>Saya memutuskan BUY 0.01 Lot.</p>
+        <p>Saya memasang Stop Loss di 3,648.0.</p>
+        <p>Saya memasang Take Profit di 3,678.0.</p>
+        <p>Spread saat itu 0.5 Dolar.</p>
+
+        <p><strong>Skenario A - Profit:</strong></p>
+        <p>Harga bergerak naik hingga mencapai area Take Profit. Posisi ditutup sesuai mekanisme eksekusi broker. Jika hasil akhirnya positif setelah memperhitungkan spread, komisi, swap, dan biaya lain yang berlaku, Balance akan bertambah.</p>
+
+        <p><strong>Skenario B - Loss:</strong></p>
+        <p>Harga bergerak turun hingga mencapai area Stop Loss. Posisi ditutup sesuai mekanisme eksekusi broker. Jika terjadi kerugian, hasilnya akan mengurangi Balance setelah posisi benar-benar ditutup.</p>
+
+        <p>Catatan: Jarak dari 3,658.0 ke 3,648.0 adalah 10 Dolar pergerakan harga. Besarnya kerugian dalam Dolar tidak bisa ditentukan hanya dari jarak harga tersebut. Kamu juga perlu mengetahui ukuran kontrak, Lot, dan spesifikasi XAUUSD dari broker.</p>
+
+        <p><strong>Contoh Kesalahan Pemula:</strong></p>
+
+        <p>Saya tidak memahami ukuran Lot. Maksud saya memasukkan 0.01 Lot, tetapi ternyata saya memasukkan 1.00 Lot.</p>
+
+        <p>Ukuran posisi yang terbuka menjadi 100 kali lebih besar dibandingkan 0.01 Lot, jika spesifikasi kontraknya sama.</p>
+
+        <p>Akibatnya, perubahan harga yang sama bisa menghasilkan keuntungan atau kerugian yang jauh lebih besar. Margin yang dibutuhkan juga bisa jauh lebih besar.</p>
+
+        <p>Karena itu, selalu periksa ukuran Lot sebelum membuka posisi.</p>
+
+        <h2>6. PENERAPAN</h2>
+
+        <p>Bagaimana cara kamu memahami istilah ini dengan lebih cepat?</p>
+
+        <p><strong>1. Pahami 5 Istilah Inti Dulu</strong></p>
+
+        <p>Jangan langsung menghafal semuanya. Pahami 5 istilah ini terlebih dahulu:</p>
+        <ul>
+          <li>BUY = Membuka posisi dengan harapan harga naik.</li>
+          <li>SELL = Membuka posisi dengan harapan harga turun.</li>
+          <li>LOT = Ukuran transaksi.</li>
+          <li>STOP LOSS = Batas harga untuk membatasi kerugian.</li>
+          <li>TAKE PROFIT = Batas harga untuk mengambil keuntungan.</li>
+        </ul>
+
+        <p>Kalau 5 istilah ini sudah kamu pahami, istilah lainnya akan lebih mudah dipelajari.</p>
+
+        <p><strong>2. Praktekkan di Akun Demo</strong></p>
+
+        <p>Buka MT4 / MT5 menggunakan akun Demo. Pelajari cara membuka posisi, mengatur ukuran Lot, memasang Stop Loss dan Take Profit, serta melihat Balance, Equity, Margin, dan Free Margin.</p>
+
+        <p>Gunakan akun Demo terlebih dahulu agar kamu bisa memahami cara kerja platform tanpa mempertaruhkan uang sungguhan.</p>
+
+        <p>Nanti di Level 1, kamu akan belajar cara download dan setting MT5 dari awal.</p>
+
+        <p><strong>3. Buat Catatan Kecil di HP</strong></p>
+
+        <p>Buat catatan sederhana di HP kamu dengan format seperti ini:</p>
+        <ul>
+          <li>BUY = ...</li>
+          <li>SELL = ...</li>
+          <li>LOT = ...</li>
+          <li>SPREAD = ...</li>
+          <li>MARGIN = ...</li>
+          <li>STOP LOSS = ...</li>
+          <li>TAKE PROFIT = ...</li>
+        </ul>
+
+        <p>Setiap kali lupa, buka kembali catatan tersebut. Lama-lama kamu akan terbiasa menggunakan istilah trading.</p>
+
+        <h2>7. KESALAHAN UMUM</h2>
+
+        <p><strong>1. Salah Memilih BUY dan SELL</strong></p>
+        <p>Sudah melakukan analisa ingin SELL, tetapi justru membuka posisi BUY karena terburu-buru.</p>
+
+        <p>Solusinya: Periksa kembali arah transaksi sebelum mengonfirmasi order. Pastikan kamu memahami posisi yang sedang dibuka.</p>
+
+        <p><strong>2. Salah Memasukkan Lot</strong></p>
+        <p>Maksudnya memasukkan 0.01, tetapi yang terisi 0.10 atau 1.00. Akibatnya, ukuran posisi jauh lebih besar dari rencana.</p>
+
+        <p>Solusinya: Selalu periksa ukuran Lot sebelum membuka posisi. Jangan hanya melihat angka, tetapi pahami juga nilai transaksi dan risiko yang ditimbulkan.</p>
+
+        <p><strong>3. Tidak Memahami Stop Loss</strong></p>
+        <p>Banyak pemula tidak menggunakan Stop Loss karena takut kerugiannya menjadi nyata.</p>
+
+        <p>Padahal, tanpa batas kerugian yang jelas, posisi bisa mengalami kerugian lebih besar dari yang direncanakan.</p>
+
+        <p>Stop Loss dapat membantu membatasi risiko, meskipun tidak menjamin harga eksekusi selalu tepat sama dengan level yang dipasang.</p>
+
+        <p><strong>4. Tidak Memahami Spread</strong></p>
+        <p>Baru membuka posisi sudah melihat Floating Loss, lalu panik dan langsung menutup posisi.</p>
+
+        <p>Hal ini bisa terjadi karena adanya selisih harga Bid dan Ask. Selain itu, komisi atau biaya lain juga bisa memengaruhi hasil awal transaksi.</p>
+
+        <p>Solusinya: Pahami Spread dan biaya transaksi sebelum mulai trading. Perhatikan juga bahwa Spread bisa melebar pada kondisi market tertentu.</p>
+
+        <p><strong>5. Mengira Leverage Besar Pasti Lebih Bagus</strong></p>
+        <p>Leverage 1:1000 terlihat menarik karena kebutuhan Margin bisa lebih kecil untuk nilai transaksi yang sama.</p>
+
+        <p>Namun, jika kamu menggunakan fasilitas tersebut untuk membuka posisi terlalu besar, risiko kerugian juga bisa meningkat.</p>
+
+        <p>Solusinya: Jangan memilih ukuran posisi berdasarkan seberapa besar leverage yang tersedia. Tentukan ukuran posisi berdasarkan modal dan risiko yang sanggup kamu tanggung.</p>
+
+        <h2>8. TIPS MENTOR</h2>
+
+        <p><strong>Prinsip 1: Pahami dengan Praktek, Bukan Sekadar Menghafal</strong></p>
+
+        <p>Kamu tidak perlu menghafal 15 istilah ini seperti sedang menghadapi ujian. Cukup pahami artinya, lalu lihat langsung bagaimana istilah tersebut digunakan di akun Demo.</p>
+
+        <p>Dengan praktek, kamu akan lebih mudah memahami hubungan antara istilah satu dengan yang lainnya.</p>
+
+        <p><strong>Prinsip 2: Kalau Tidak Paham, Jangan Pencet</strong></p>
+
+        <p>Di trading, ada satu aturan penting: Kalau kamu tidak memahami tombol atau fungsi yang akan digunakan, jangan terburu-buru menekannya.</p>
+
+        <p>Lebih baik bertanya atau membaca kembali petunjuknya daripada melakukan kesalahan yang bisa merugikan akun kamu.</p>
+
+        <p><strong>Prinsip 3: Biasakan Menggunakan Istilah Trading dengan Benar</strong></p>
+
+        <p>Jangan takut dengan istilah bahasa Inggris. Pelajari artinya satu per satu. BUY berarti membuka posisi beli, SELL berarti membuka posisi jual, dan LOT menunjukkan ukuran transaksi.</p>
+
+        <p>Semakin sering kamu membaca, memahami, dan mempraktekkannya, semakin terbiasa kamu menggunakan bahasa trading.</p>
+
+        <h2>9. RANGKUMAN</h2>
+
+        <ul>
+          <li>BUY / LONG = Membuka posisi dengan harapan harga naik.</li>
+          <li>SELL / SHORT = Membuka posisi dengan harapan harga turun.</li>
+          <li>LOT = Ukuran transaksi. Ukuran kontrak dan volume minimum bisa berbeda di setiap broker.</li>
+          <li>PIP / POINT = Satuan untuk mengukur pergerakan harga. Pada XAUUSD, periksa spesifikasi simbol broker sebelum menghitungnya.</li>
+          <li>SPREAD = Selisih antara harga Ask dan Bid.</li>
+          <li>BALANCE = Saldo akun yang tidak memasukkan Floating Profit atau Loss.</li>
+          <li>EQUITY = Nilai akun saat ini setelah memperhitungkan hasil posisi yang masih terbuka dan penyesuaian lainnya.</li>
+          <li>MARGIN = Dana jaminan yang dibutuhkan untuk mempertahankan posisi.</li>
+          <li>FREE MARGIN = Equity dikurangi Margin yang sedang digunakan.</li>
+          <li>MARGIN CALL = Kondisi ketika Margin Level mencapai batas tertentu sesuai aturan broker.</li>
+          <li>STOP OUT = Kondisi ketika broker mulai menutup posisi secara otomatis sesuai aturan Margin.</li>
+          <li>STOP LOSS = Batas harga untuk membantu membatasi kerugian.</li>
+          <li>TAKE PROFIT = Batas harga untuk mengambil keuntungan.</li>
+          <li>FLOATING = Keuntungan atau kerugian yang masih berjalan dari posisi terbuka.</li>
+          <li>CLOSE = Menutup posisi. CUT LOSS = Menutup posisi dalam kondisi rugi.</li>
+          <li>LEVERAGE = Fasilitas daya ungkit yang memengaruhi kebutuhan Margin dan kemampuan membuka posisi.</li>
+        </ul>
+
+        <div class="material-highlight">
+          <strong>Pesan penting dari Choky Pinky:</strong>
+          <p>Jangan hanya menghafal istilah trading. Pastikan kamu benar-benar memahami apa artinya dan bagaimana pengaruhnya terhadap akun kamu.</p>
+          <p>Karena sebelum belajar bagaimana cara mendapatkan profit, kamu harus memahami terlebih dahulu bagaimana cara kerja transaksi dan risiko yang ada di dalamnya.</p>
+        </div>
+      `
+    },
+    
+    {
+      title: "Kenapa Banyak Trader Pemula Loss - dan Cara Menghindarinya",
+      content: `
+        <h2>1. PENGERTIAN</h2>
+
+        <p>Ada data yang sering dibahas di dunia trading: banyak trader pemula mengalami kerugian. Bahkan, beberapa penelitian dan laporan regulator menunjukkan bahwa sebagian besar akun trader ritel mengalami loss.</p>
+
+        <p>Contohnya, ASIC Australia melaporkan bahwa 68% investor ritel CFD mengalami kerugian pada tahun keuangan 2023–2024. CFTC Amerika Serikat juga menyebut sekitar dua dari tiga nasabah forex OTC mengalami kerugian dalam data yang mereka tinjau.</p>
+
+        <p>Namun, angka tersebut tidak berarti bahwa 90% seluruh trader pemula pasti loss dan berhenti pada tahun pertama. Hasilnya bisa berbeda tergantung jenis instrumen, broker, negara, dan periode pengamatan.</p>
+
+        <p>Pertanyaannya: Kenapa banyak trader pemula mengalami loss? Apakah mereka tidak pintar? Apakah mereka tidak berbakat?</p>
+
+        <p>Jawabannya bukan sesederhana itu. Banyak trader mengalami kerugian karena melakukan kesalahan yang sebenarnya bisa dikurangi jika mereka memahami dasar trading sejak awal.</p>
+
+        <p>Bayangkan ada 100 orang yang baru belajar naik motor. Sebagian langsung ngebut tanpa belajar rem, tanpa memakai helm, dan tanpa memahami cara mengendalikan motor.</p>
+
+        <p>Begitu juga di trading. Banyak pemula langsung menggunakan modal besar, tanpa memahami dasar, tanpa manajemen risiko, dan tanpa mengendalikan emosi.</p>
+
+        <p>Di materi ini, kamu akan belajar 7 penyebab umum kenapa trader pemula mengalami loss, serta cara menghindarinya.</p>
+
+        <h2>2. FUNGSI</h2>
+
+        <p>Kenapa materi ini penting banget buat kamu?</p>
+
+        <p>Karena ada 3 alasan ini:</p>
+
+        <p><strong>1. Supaya kamu tidak mengulang kesalahan yang sama.</strong></p>
+
+        <p>Kesalahan dalam trading sering memiliki pola yang sama. Kalau kamu memahami kesalahan tersebut sejak awal, kamu bisa belajar dari pengalaman orang lain tanpa harus mengalami semua kerugiannya sendiri.</p>
+
+        <p><strong>2. Supaya kamu punya peta jalan yang jelas.</strong></p>
+
+        <p>Banyak pemula mengalami kebingungan karena tidak tahu apa yang harus dipelajari terlebih dahulu. Akhirnya mereka mencoba banyak hal secara acak.</p>
+
+        <p>Materi ini membantu kamu memahami apa yang perlu dihindari dan apa yang perlu dibangun sebelum menggunakan modal sungguhan.</p>
+
+        <p><strong>3. Supaya kamu tidak mudah menyerah di tengah jalan.</strong></p>
+
+        <p>Banyak orang masuk trading dengan ekspektasi terlalu tinggi. Mereka mengira trading itu mudah, ternyata membutuhkan proses belajar dan latihan.</p>
+
+        <p>Kalau kamu memahami sejak awal bahwa trading memiliki risiko dan membutuhkan proses, kamu akan lebih siap menghadapi keuntungan maupun kerugian.</p>
+
+        <h2>3. CARA KERJA</h2>
+
+        <p>Kenapa banyak trader pemula mengalami loss bisa dipahami melalui satu lingkaran kesalahan.</p>
+
+        <p><strong>Lingkaran kesalahan itu seperti ini:</strong></p>
+
+        <p><strong>Langkah 1: Ekspektasi Salah</strong></p>
+        <p>Kamu masuk trading dengan harapan cepat kaya. Kamu melihat orang lain mendapatkan profit besar di Instagram, lalu ingin mendapatkan hasil yang sama dalam waktu singkat.</p>
+
+        <p><strong>Langkah 2: Trading Tanpa Rencana</strong></p>
+        <p>Karena ingin cepat mendapatkan profit, kamu langsung entry tanpa rencana. Kamu BUY karena merasa harga akan naik, atau SELL karena merasa harga akan turun. Tidak ada alasan entry yang jelas dan tidak ada batas risiko.</p>
+
+        <p><strong>Langkah 3: Loss</strong></p>
+        <p>Karena tidak memiliki rencana yang jelas, kamu kesulitan mengendalikan posisi ketika market bergerak berlawanan. Akhirnya kamu mengalami kerugian.</p>
+
+        <p><strong>Langkah 4: Emosi Muncul</strong></p>
+        <p>Karena loss, kamu panik dan kecewa. Kamu ingin segera mengembalikan kerugian tersebut.</p>
+
+        <p><strong>Langkah 5: Balas Dendam</strong></p>
+        <p>Kamu membuka posisi lagi dengan Lot yang lebih besar. Kamu berharap satu kali entry bisa mengembalikan semua kerugian sebelumnya.</p>
+
+        <p><strong>Langkah 6: Loss Lebih Besar</strong></p>
+        <p>Karena mengambil keputusan berdasarkan emosi dan menggunakan risiko yang lebih besar, kerugian bisa semakin bertambah.</p>
+
+        <p><strong>Langkah 7: Menyerah atau Deposit Lagi</strong></p>
+        <p>Akhirnya kamu menyerah dan menganggap trading tidak bisa dipelajari. Atau kamu melakukan deposit lagi tanpa memperbaiki kesalahan sebelumnya, lalu mengulangi lingkaran yang sama.</p>
+
+        <p><strong>Bagaimana cara memutus lingkaran tersebut?</strong></p>
+
+        <p>Mulai dari langkah pertama dan kedua. Perbaiki ekspektasi, pelajari dasar trading, dan buat rencana sebelum membuka posisi.</p>
+
+        <p><strong>Contoh cara kerja Choky Pinky:</strong></p>
+
+        <p>Dulu saya pernah masuk ke lingkaran kesalahan tersebut. Saya loss, saya ingin balas dendam, lalu mengalami loss lagi.</p>
+
+        <p>Sekarang, salah satu cara saya mengendalikan kebiasaan tersebut adalah membuat aturan berhenti. Jika saya sudah loss 2 kali dalam sehari, saya berhenti trading dan melakukan evaluasi.</p>
+
+        <p>Saya tutup laptop. Saya tidak membiarkan emosi mengambil keputusan. Saya akan trading kembali ketika kondisi sudah lebih siap dan sesuai rencana.</p>
+
+        <h2>4. PENJELASAN MENDALAM</h2>
+
+        <p>Ini 7 penyebab umum kenapa trader pemula mengalami loss. Baca dan periksa, mana yang pernah kamu lakukan.</p>
+
+        <p><strong>Penyebab 1: Tidak Punya Manajemen Risiko</strong></p>
+
+        <p>Ini salah satu kesalahan paling berbahaya dalam trading.</p>
+
+        <p>Manajemen risiko artinya: Kamu sudah menentukan dari awal, berapa maksimal kerugian yang siap kamu terima dalam satu kali trading.</p>
+
+        <p><strong>Pemula:</strong> Trading tanpa Stop Loss, atau memasang Stop Loss terlalu jauh tanpa menghitung risikonya. Bahkan ada yang mempertaruhkan sebagian besar modal hanya dalam satu transaksi.</p>
+
+        <p><strong>Trader yang disiplin:</strong> Menentukan batas risiko sebelum entry dan menyesuaikan ukuran Lot dengan jarak Stop Loss serta kemampuan modal.</p>
+
+        <p>Contoh pendekatan risiko 1% - 2%:</p>
+
+        <ul>
+          <li>Modal: 100 Dolar.</li>
+          <li>Risiko 1%: 1 Dolar.</li>
+          <li>Risiko 2%: 2 Dolar.</li>
+        </ul>
+
+        <p>Artinya, jika kamu menggunakan pendekatan risiko 1% - 2%, kerugian yang direncanakan untuk satu transaksi adalah sekitar 1 - 2 Dolar, sebelum memperhitungkan biaya dan kemungkinan selisih eksekusi.</p>
+
+        <p>Namun, angka 1% - 2% bukan aturan yang menjamin aman. Setiap trader memiliki kondisi modal dan toleransi risiko yang berbeda.</p>
+
+        <p>Perlu diingat, kerugian berturut-turut juga bisa mengurangi modal secara bertahap. Jadi, jangan menganggap risiko 2% berarti modal baru habis setelah 50 kali loss. Perhitungannya bergantung pada apakah risiko dihitung dari modal awal atau saldo yang terus berubah, serta biaya transaksi.</p>
+
+        <p>Nanti di Level 2, kamu akan belajar cara menghitung risiko dan ukuran Lot dengan lebih detail.</p>
+
+        <p><strong>Penyebab 2: Overtrading</strong></p>
+
+        <p>Overtrading artinya: Trading terlalu sering tanpa alasan yang sesuai dengan strategi.</p>
+
+        <p><strong>Pemula:</strong> Trading berkali-kali dalam sehari karena bosan, ingin selalu punya posisi, atau merasa kalau tidak trading berarti kehilangan peluang.</p>
+
+        <p><strong>Trader yang disiplin:</strong> Hanya membuka posisi ketika ada peluang yang sesuai dengan sistemnya. Jika tidak ada peluang, mereka tidak memaksakan entry.</p>
+
+        <p>Semakin sering kamu bertransaksi tanpa alasan yang jelas, semakin banyak biaya seperti Spread dan Komisi yang bisa terkumpul. Selain itu, keputusan yang terlalu sering diambil juga bisa dipengaruhi oleh emosi.</p>
+
+        <p>Tidak ada aturan bahwa trader harus entry hanya 1 - 2 kali sehari. Jumlah transaksi yang tepat bergantung pada strategi masing-masing.</p>
+
+        <p><strong>Penyebab 3: Revenge Trading / Balas Dendam</strong></p>
+
+        <p>Ini sudah dibahas di Materi 6, tetapi sangat penting untuk diingat kembali.</p>
+
+        <p>Revenge Trading artinya: Membuka posisi baru karena ingin segera mengembalikan kerugian sebelumnya, sering kali dengan Lot lebih besar dan tanpa mengikuti rencana.</p>
+
+        <p>Ini seperti orang yang mengalami kerugian, lalu mengambil risiko yang lebih besar hanya untuk mencoba mengembalikan uangnya secepat mungkin.</p>
+
+        <p>Cara menghindarinya: Buat aturan berhenti. Misalnya, kalau sudah loss 2 kali berturut-turut dalam sehari, berhenti trading dan lakukan evaluasi.</p>
+
+        <p><strong>Penyebab 4: Tidak Punya Sistem / Rencana Trading</strong></p>
+
+        <p><strong>Pemula:</strong> Hari ini menggunakan indikator A, besok indikator B, lusa hanya menggunakan feeling. Tidak ada aturan yang jelas kapan harus BUY, kapan harus SELL, dan kapan harus berhenti.</p>
+
+        <p><strong>Trader yang disiplin:</strong> Memiliki sistem yang jelas, mulai dari alasan entry, kondisi yang membatalkan analisa, batas risiko, hingga aturan keluar dari posisi.</p>
+
+        <p>Sistem trading perlu diuji melalui Backtesting dan dicatat hasilnya. Jangan langsung mengganti sistem hanya karena mengalami beberapa kali loss.</p>
+
+        <p>Namun, 100 kali trading bukan angka ajaib yang otomatis membuktikan suatu sistem pasti berhasil. Jumlah pengujian harus disesuaikan dengan strategi, kondisi market, dan kualitas data.</p>
+
+        <p>Di Level 1 sampai Level 8, kamu akan belajar membangun pemahaman dan sistem trading secara bertahap, bukan mengumpulkan banyak strategi tanpa benar-benar memahaminya.</p>
+
+        <p><strong>Penyebab 5: FOMO dan Ikut-Ikutan</strong></p>
+
+        <p>FOMO adalah singkatan dari Fear Of Missing Out, artinya takut ketinggalan peluang.</p>
+
+        <p><strong>Pemula:</strong> Melihat harga naik cepat, langsung ikut BUY karena takut ketinggalan. Melihat orang lain profit di grup, langsung mengikuti sinyal tanpa memahami alasannya.</p>
+
+        <p><strong>Trader yang disiplin:</strong> Tidak memaksakan entry hanya karena harga bergerak cepat. Mereka menunggu peluang yang sesuai dengan strategi.</p>
+
+        <p>Jika peluang sudah terlewat, tidak perlu mengejarnya. Masih akan ada kesempatan lain selama market terus bergerak.</p>
+
+        <p>Ingat: Peluang itu seperti bus. Kalau satu bus sudah berangkat, kamu tidak harus mengejarnya. Tunggu bus berikutnya.</p>
+
+        <p><strong>Penyebab 6: Terlalu Cepat Menggunakan Modal Besar / Akun Real</strong></p>
+
+        <p><strong>Pemula:</strong> Baru belajar satu minggu, langsung deposit dengan modal besar. Belum memahami cara kerja platform, ukuran Lot, Margin, dan Stop Loss.</p>
+
+        <p><strong>Trader yang lebih siap:</strong> Belajar terlebih dahulu menggunakan akun Demo. Mereka memahami cara membuka dan menutup posisi, memasang Stop Loss, menghitung risiko, dan menguji strategi.</p>
+
+        <p>Setelah memahami dasar-dasarnya, mereka mempertimbangkan apakah sudah siap menggunakan akun Real dengan risiko yang benar-benar mampu ditanggung.</p>
+
+        <p>Akun Demo sangat berguna untuk belajar teknis dan menguji strategi. Namun, Demo tidak sepenuhnya menggambarkan tekanan emosi ketika menggunakan uang sungguhan.</p>
+
+        <p>Tidak ada kewajiban bahwa setiap orang harus belajar Demo tepat 1 - 2 bulan. Yang lebih penting adalah kemampuan dan kesiapan kamu, bukan sekadar lamanya waktu belajar.</p>
+
+        <p>Jika suatu saat menggunakan akun Real, jangan memaksakan deposit dengan nominal tertentu. Perhatikan juga minimum deposit, ukuran kontrak, dan risiko dari broker yang digunakan.</p>
+
+        <p><strong>Penyebab 7: Tidak Membuat Journal dan Tidak Evaluasi</strong></p>
+
+        <p><strong>Pemula:</strong> Trading, loss, lupa, trading lagi, loss lagi, dan lupa lagi. Tidak pernah mencatat apa yang salah. Akhirnya mengulang kesalahan yang sama.</p>
+
+        <p><strong>Trader yang disiplin:</strong> Setelah selesai trading, mencatat alasan entry, kondisi market, hasil transaksi, dan apa yang perlu diperbaiki.</p>
+
+        <p>Journal itu seperti kaca. Tanpa journal, kamu akan kesulitan melihat kebiasaan dan kesalahan trading kamu sendiri.</p>
+
+        <p>Dengan journal, kamu bisa mengetahui apakah masalahnya ada pada strategi, pengelolaan risiko, atau kedisiplinan.</p>
+
+        <h2>5. CONTOH NYATA</h2>
+
+        <p><strong>Semua angka di bawah ini adalah SIMULASI UNTUK BELAJAR, bukan prediksi harga hari ini atau rekomendasi ukuran Lot.</strong></p>
+
+        <p><strong>Contoh 1 - Trader yang Mengambil Risiko Terlalu Besar</strong></p>
+
+        <p>Modal awal: 100 Dolar.</p>
+
+        <ul>
+          <li><strong>Transaksi pertama:</strong> Saya membuka posisi BUY 0.10 Lot tanpa menghitung risiko. Harga bergerak berlawanan dan saya mengalami kerugian 30 Dolar. Sisa Balance menjadi 70 Dolar.</li>
+          <li><strong>Transaksi kedua:</strong> Saya ingin balas dendam. Saya membuka posisi lagi dengan 0.20 Lot. Saya kembali mengalami kerugian 40 Dolar. Sisa Balance menjadi 30 Dolar.</li>
+          <li><strong>Transaksi ketiga:</strong> Saya panik dan membuka posisi 0.30 Lot agar cepat mengembalikan kerugian. Jika kerugian terus berlanjut, akun bisa mengalami Margin Call atau Stop Out sesuai aturan broker.</li>
+        </ul>
+
+        <p>Hasil: Modal bisa habis atau berkurang sangat besar karena ukuran posisi dan risiko tidak dikendalikan.</p>
+
+        <p>Catatan: Angka kerugian di atas hanya simulasi. Kerugian sebenarnya tidak bisa ditentukan dari Lot saja. Harus diketahui juga spesifikasi kontrak XAUUSD, perubahan harga, biaya, dan ketentuan akun broker.</p>
+
+        <p><strong>Contoh 2 - Trader yang Mengutamakan Pengelolaan Risiko</strong></p>
+
+        <p>Modal awal: 100 Dolar.</p>
+
+        <ul>
+          <li><strong>Hari 1:</strong> Saya membuka posisi dengan risiko yang sudah dihitung. Hasilnya loss 1 Dolar. Sisa Balance menjadi 99 Dolar.</li>
+          <li><strong>Hari 2:</strong> Saya menemukan peluang sesuai sistem dan mendapatkan profit 2 Dolar. Balance menjadi 101 Dolar.</li>
+          <li><strong>Hari 3:</strong> Saya tidak menemukan peluang yang sesuai. Saya memilih tidak trading. Balance tetap 101 Dolar.</li>
+          <li><strong>Hari 4:</strong> Saya membuka posisi sesuai rencana dan mengalami loss 1 Dolar. Balance menjadi 100 Dolar.</li>
+        </ul>
+
+        <p>Hasil: Setelah empat hari, Balance kembali ke 100 Dolar sebelum biaya lainnya. Saya tidak memaksakan entry dan tetap bisa mengevaluasi setiap transaksi.</p>
+
+        <p>Perhatikan perbedaannya: Yang pertama mengambil risiko besar karena ingin cepat mengembalikan kerugian. Yang kedua mengutamakan pengelolaan risiko dan proses belajar.</p>
+
+        <p>Contoh kedua bukan berarti pasti akan selalu berhasil. Trader yang disiplin pun tetap bisa mengalami kerugian. Perbedaannya adalah mereka berusaha menjaga agar setiap kerugian tetap sesuai dengan batas risiko yang direncanakan.</p>
+
+        <p><strong>Contoh 3 - Contoh Journal Sederhana</strong></p>
+
+        <p>Hari ini saya mengalami loss 2 kali.</p>
+
+        <p><strong>Loss 1:</strong> Saya entry karena FOMO, bukan karena ada peluang yang sesuai strategi.</p>
+        <p><strong>Kesalahan saya:</strong> Tidak mengikuti rencana.</p>
+
+        <p><strong>Loss 2:</strong> Saya entry karena bosan dan tidak menunggu konfirmasi yang dibutuhkan strategi.</p>
+        <p><strong>Kesalahan saya:</strong> Memaksakan entry.</p>
+
+        <p><strong>Perbaikan berikutnya:</strong> Saya hanya akan entry jika ada alasan yang sesuai sistem. Saya juga akan mengevaluasi jam trading berdasarkan hasil Backtesting, bukan hanya karena menganggap jam tertentu pasti lebih bagus.</p>
+
+        <p>Journal sederhana seperti ini bisa membantu kamu mengenali kesalahan dan memperbaiki proses trading secara bertahap.</p>
+
+        <h2>6. PENERAPAN</h2>
+
+        <p>Bagaimana cara kamu mengurangi kesalahan trading mulai hari ini?</p>
+
+        <p><strong>1. Terapkan Batas Risiko</strong></p>
+
+        <p>Salah satu pendekatan yang sering digunakan trader adalah membatasi risiko sekitar 1% - 2% dari modal dalam satu transaksi.</p>
+
+        <p>Contoh:</p>
+        <ul>
+          <li>Modal: 100 Dolar.</li>
+          <li>Risiko 1%: 1 Dolar.</li>
+          <li>Risiko 2%: 2 Dolar.</li>
+        </ul>
+
+        <p>Jika perhitungan risiko dari Stop Loss melebihi batas yang sudah kamu tentukan, kamu bisa memperkecil ukuran Lot atau tidak mengambil transaksi tersebut.</p>
+
+        <p>Ingat, angka tersebut hanya contoh pendekatan. Sesuaikan dengan kemampuan dan toleransi risiko kamu. Tidak ada persentase yang menjamin kamu tidak akan mengalami kerugian.</p>
+
+        <p><strong>2. Terapkan Aturan Berhenti Setelah Loss</strong></p>
+
+        <p>Contoh aturan pribadi:</p>
+        <ul>
+          <li>Kalau saya sudah loss 2 kali berturut-turut dalam sehari, saya berhenti dan melakukan evaluasi.</li>
+          <li>Kalau batas kerugian harian sudah tercapai, saya tidak membuka posisi baru.</li>
+          <li>Kalau emosi sedang tidak stabil, saya memilih tidak trading.</li>
+        </ul>
+
+        <p>Aturan ini membantu kamu mengurangi risiko Revenge Trading.</p>
+
+        <p><strong>3. Belajar di Demo Terlebih Dahulu</strong></p>
+
+        <p>Jangan terburu-buru menggunakan modal besar. Kamu bisa mengikuti urutan belajar seperti ini:</p>
+
+        <ul>
+          <li><strong>Tahap 1:</strong> Gunakan akun Demo untuk memahami platform, cara membuka posisi, memasang Stop Loss, dan menghitung risiko.</li>
+          <li><strong>Tahap 2:</strong> Lakukan Backtesting untuk menguji strategi pada data historis.</li>
+          <li><strong>Tahap 3:</strong> Evaluasi hasil Demo dan Backtesting. Periksa apakah strategi memiliki aturan yang jelas dan hasil yang layak untuk dipelajari lebih lanjut.</li>
+          <li><strong>Tahap 4:</strong> Jika sudah siap dan mampu menerima risikonya, pertimbangkan akun Real dengan ukuran posisi sekecil yang diizinkan broker dan risiko yang terkendali.</li>
+        </ul>
+
+        <p>Jangan menjadikan lamanya waktu belajar sebagai satu-satunya ukuran kesiapan. Pastikan kamu benar-benar memahami apa yang sedang dilakukan.</p>
+
+        <p><strong>4. Buat Sistem, Jangan Gonta-Ganti</strong></p>
+
+        <p>Di Level 1 sampai Level 8, kamu akan belajar membangun pemahaman dan sistem trading secara bertahap.</p>
+
+        <p>Jangan mengganti strategi setiap kali mengalami beberapa kali loss. Pelajari terlebih dahulu hasil Backtesting dan Journal kamu.</p>
+
+        <p>Sistem yang sederhana tetapi dipahami dan diuji dengan baik lebih berguna daripada banyak sistem yang hanya digunakan berdasarkan feeling.</p>
+
+        <p><strong>5. Buat Journal Setiap Hari</strong></p>
+
+        <p>Setiap selesai trading, catat 3 hal:</p>
+
+        <ul>
+          <li>Apa yang saya lakukan dengan benar?</li>
+          <li>Apa yang saya lakukan dengan salah?</li>
+          <li>Apa yang akan saya perbaiki pada transaksi berikutnya?</li>
+        </ul>
+
+        <p>Journal membantu kamu belajar dari setiap keputusan, bukan hanya mengingat jumlah profit dan loss.</p>
+
+        <h2>7. KESALAHAN UMUM</h2>
+
+        <p><strong>1. Mengira Trading Itu Sama dengan Judi</strong></p>
+
+        <p>Trading dan judi tidak bisa disamakan begitu saja. Trading merupakan aktivitas mengambil posisi pada instrumen keuangan yang memiliki risiko pasar, biaya, dan ketidakpastian.</p>
+
+        <p>Memiliki sistem dan manajemen risiko membantu membuat keputusan lebih terukur. Namun, hal tersebut tidak otomatis menjamin trading selalu menguntungkan atau menghilangkan unsur spekulasi.</p>
+
+        <p>Jika seseorang membuka posisi hanya berdasarkan tebakan, tanpa memahami risiko dan tanpa rencana, aktivitas tersebut menjadi sangat spekulatif.</p>
+
+        <p><strong>2. Mencari Holy Grail / Indikator Ajaib</strong></p>
+
+        <p>Banyak pemula mengira ada satu indikator ajaib yang bisa membuat mereka selalu profit.</p>
+
+        <p>Padahal tidak ada indikator yang bisa menjamin hasil setiap transaksi. Indikator hanyalah alat bantu untuk membaca kondisi market.</p>
+
+        <p>Yang perlu kamu pelajari adalah bagaimana menguji strategi, mengelola risiko, dan menjalankan aturan dengan disiplin.</p>
+
+        <p><strong>3. Membeli Sinyal atau Robot yang Menjanjikan Profit Pasti</strong></p>
+
+        <p>Kalau ada yang menjual sinyal atau robot dan menjanjikan profit tetap tanpa risiko, kamu harus sangat waspada.</p>
+
+        <p>Tidak ada sistem trading yang bisa menjamin profit setiap hari. Selalu periksa rekam jejak, risiko, biaya, dan cara kerja sistem sebelum mempercayakan uang kepada pihak lain.</p>
+
+        <p><strong>4. Meminjam Uang untuk Trading</strong></p>
+
+        <p>Jangan menggunakan uang pinjaman, apalagi pinjaman online, untuk trading.</p>
+
+        <p>Trading sebaiknya menggunakan dana yang memang mampu kamu tanggung risikonya tanpa mengganggu kebutuhan hidup, tagihan, dan kewajiban lainnya.</p>
+
+        <p>Jika kamu trading menggunakan uang pinjaman, tekanan untuk mendapatkan profit bisa membuat keputusan semakin tidak objektif.</p>
+
+        <p><strong>5. Selalu Menyalahkan Market, Broker, atau Orang Lain Saat Loss</strong></p>
+
+        <p>Market memang tidak bisa dikendalikan, dan loss bisa terjadi meskipun kamu sudah mengikuti rencana.</p>
+
+        <p>Namun, bukan berarti semua kerugian harus langsung dianggap sebagai kesalahan diri sendiri atau selalu dianggap sebagai kesalahan broker.</p>
+
+        <p>Trader perlu mengevaluasi prosesnya secara objektif: apakah entry sudah sesuai strategi, apakah risiko sudah dihitung, apakah ada biaya atau masalah eksekusi, dan apakah ada ketentuan broker yang perlu diperiksa.</p>
+
+        <p>Jangan mencari kambing hitam, tetapi jangan juga mengabaikan kemungkinan adanya masalah pada layanan broker.</p>
+
+        <h2>8. TIPS MENTOR</h2>
+
+        <p><strong>Prinsip 1: Bertahan Dulu, Baru Memikirkan Pertumbuhan Profit</strong></p>
+
+        <p>Target pertama kamu bukan mendapatkan profit besar. Target pertama adalah memahami cara kerja trading, menjaga risiko, dan membangun kebiasaan yang baik.</p>
+
+        <p>Semakin lama kamu belajar dan mengevaluasi strategi, semakin banyak pengalaman yang bisa kamu gunakan untuk memperbaiki keputusan.</p>
+
+        <p>Namun, bertahan selama 6 bulan bukan jaminan bahwa seseorang sudah menjadi trader yang konsisten atau pasti lebih baik daripada trader lainnya.</p>
+
+        <p><strong>Prinsip 2: Kecil dengan Risiko Terkendali Lebih Baik daripada Besar Tanpa Perhitungan</strong></p>
+
+        <p>Jangan hanya mengejar profit besar dalam satu hari, lalu mengambil risiko yang tidak sanggup kamu tanggung pada hari berikutnya.</p>
+
+        <p>Lebih baik fokus pada keputusan yang terukur, memahami risiko, dan mengevaluasi hasil trading dalam jangka panjang.</p>
+
+        <p>Konsistensi bukan berarti harus selalu profit setiap hari. Konsistensi berarti menjalankan proses dan aturan dengan disiplin, termasuk ketika mengalami loss.</p>
+
+        <p><strong>Prinsip 3: Jangan Bandingkan Bab 1 Kamu dengan Bab 20 Orang Lain</strong></p>
+
+        <p>Kamu baru berada di Level 0. Orang yang kamu lihat mendapatkan profit besar di Instagram mungkin sudah memiliki pengalaman bertahun-tahun. Kamu juga tidak selalu mengetahui kerugian dan risiko yang mereka alami.</p>
+
+        <p>Jangan membandingkan awal perjalanan kamu dengan hasil yang ditampilkan orang lain.</p>
+
+        <p>Fokus pada perjalanan kamu sendiri, satu materi demi satu materi.</p>
+
+        <h2>9. RANGKUMAN</h2>
+
+        <ul>
+          <li>Banyak trader pemula mengalami loss karena berbagai faktor, seperti kurangnya pengetahuan, pengelolaan risiko, dan kedisiplinan.</li>
+          <li>Angka 90% trader loss dan berhenti di tahun pertama bukan fakta universal. Data kerugian berbeda berdasarkan instrumen, broker, negara, dan periode pengamatan.</li>
+          <li>7 penyebab umum trader pemula mengalami loss: Tidak punya manajemen risiko, Overtrading, Revenge Trading, tidak punya sistem, FOMO, terlalu cepat menggunakan modal besar, serta tidak membuat Journal.</li>
+          <li>Manajemen risiko membantu membatasi kerugian, tetapi tidak menjamin kamu tidak akan mengalami loss.</li>
+          <li>Risiko 1% - 2% adalah salah satu pendekatan yang bisa dipelajari, bukan aturan yang wajib cocok untuk semua trader.</li>
+          <li>Lingkaran kesalahan pemula: Ekspektasi salah → Trading tanpa rencana → Loss → Emosi muncul → Balas dendam → Loss lebih besar → Menyerah atau deposit lagi.</li>
+          <li>Cara memutus lingkaran tersebut adalah memperbaiki ekspektasi, membuat rencana, dan memiliki aturan berhenti.</li>
+          <li>Jangan terburu-buru menggunakan modal besar. Pelajari platform, uji strategi, dan pahami risiko terlebih dahulu.</li>
+          <li>Jangan pernah menggunakan uang pinjaman untuk trading.</li>
+          <li>Buat Journal agar kamu bisa mengevaluasi keputusan dan memperbaiki kesalahan.</li>
+        </ul>
+
+        <div class="material-highlight">
+          <strong>Pesan penting dari Choky Pinky:</strong>
+          <p>Jangan terburu-buru mengejar profit sebelum kamu memahami risiko yang ada di dalam trading.</p>
+          <p>Belajarlah dari kesalahan orang lain, lakukan Backtesting, buat Journal, dan bangun sistem yang benar-benar kamu pahami.</p>
+          <p>Ingat, tujuan belajar bukan membuat kamu tidak pernah loss. Tujuannya adalah membantu kamu memahami risiko, mengurangi kesalahan yang bisa dihindari, dan mengambil keputusan dengan lebih baik.</p>
+        </div>
+
+        <div class="material-highlight">
+          <h2>LEVEL 0 SELESAI SAMPAI DI SINI.</h2>
+          <p><strong>KAMU SUDAH MENYELESAIKAN SEMUA MATERI LEVEL 0.</strong></p>
+
+          <h3>LEVEL 0 - REKAP MATERI</h3>
+          <ol>
+            <li>Pengertian Trading dan Cara Kerja Trading XAUUSD.</li>
+            <li>Apa Itu Forex dan Bagaimana Cara Kerja Pasar Forex?</li>
+            <li>Cara Kerja Pasar Forex, Broker, Liquidity Provider, dan Market Maker.</li>
+            <li>Jam Perdagangan Dunia dan Sesi Market XAUUSD.</li>
+            <li>Kenapa Harga Emas Cenderung Naik dalam Jangka Panjang?</li>
+            <li>Mindset Trader Pemula vs Trader Profesional.</li>
+            <li>Istilah Penting yang Wajib Hafal Sebelum Trading.</li>
+            <li>Kenapa Banyak Trader Pemula Loss - dan Cara Menghindarinya.</li>
+          </ol>
+
+          <p><strong>Selamat, Choky Pinky.</strong></p>
+          <p>Fondasi dasar kamu sudah selesai. Selanjutnya, kita akan masuk ke materi yang lebih praktis dan mulai mempelajari cara menggunakan platform trading serta memahami hal-hal teknis secara bertahap.</p>
+        </div>
+      `
     }
+
   ]
 };
