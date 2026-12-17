@@ -670,3 +670,223 @@ footer {
     font-size: 9px;
   }
 }
+
+
+/* =========================================
+   MATERI PEMBELAJARAN — CHOKY PINKY
+========================================= */
+
+.lesson-item {
+  background: rgba(255, 255, 255, 0.025);
+  border: 1px solid rgba(255, 255, 255, 0.09);
+  border-radius: 16px;
+  padding: 24px;
+  margin-bottom: 22px;
+}
+
+.lesson-heading {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  gap: 12px;
+  margin-bottom: 14px;
+}
+
+.lesson-number {
+  color: #d8b66a;
+  font-size: 11px;
+  font-weight: 800;
+  letter-spacing: 1.5px;
+}
+
+.lesson-status {
+  color: #aaa;
+  font-size: 10px;
+  letter-spacing: 1px;
+}
+
+.lesson-item.completed {
+  border-color: rgba(216, 182, 106, 0.45);
+}
+
+.lesson-item h3 {
+  color: #f4e7c4;
+  margin-bottom: 16px;
+}
+
+.lesson-body {
+  color: #d1d1d1;
+  line-height: 1.8;
+  overflow-wrap: anywhere;
+}
+
+.material-content {
+  max-width: 900px;
+}
+
+.material-content h2 {
+  color: #e6c77e;
+  font-size: 21px;
+  line-height: 1.4;
+  margin-top: 32px;
+  margin-bottom: 14px;
+  padding-bottom: 9px;
+  border-bottom: 1px solid rgba(230, 199, 126, 0.2);
+}
+
+.material-content h2:first-child {
+  margin-top: 4px;
+}
+
+.material-content h3 {
+  color: #f1dfb1;
+  font-size: 16px;
+  margin-top: 22px;
+  margin-bottom: 10px;
+}
+
+.material-content p {
+  color: #c9c9c9;
+  font-size: 14px;
+  line-height: 1.85;
+  margin-bottom: 14px;
+}
+
+.material-content ul,
+.material-content ol {
+  padding-left: 24px;
+  margin: 12px 0 20px;
+}
+
+.material-content li {
+  color: #c9c9c9;
+  font-size: 14px;
+  line-height: 1.8;
+  margin-bottom: 8px;
+}
+
+.material-content strong {
+  color: #f2dfae;
+}
+
+.material-highlight {
+  background: rgba(216, 182, 106, 0.08);
+  border: 1px solid rgba(216, 182, 106, 0.3);
+  border-left: 4px solid #d8b66a;
+  border-radius: 10px;
+  padding: 17px 19px;
+  color: #e1d6bc;
+  font-size: 14px;
+  line-height: 1.85;
+  margin: 20px 0;
+}
+
+.done-btn {
+  background: transparent;
+  color: #d8b66a;
+  border: 1px solid #d8b66a;
+  padding: 11px 18px;
+  border-radius: 8px;
+  cursor: pointer;
+  margin-top: 22px;
+  font-weight: 700;
+  transition: 0.2s ease;
+}
+
+.done-btn:hover,
+.done-btn.done {
+  background: #d8b66a;
+  color: #171717;
+}
+
+.level-header {
+  margin-bottom: 28px;
+}
+
+.level-header .eyebrow {
+  color: #d8b66a;
+  font-size: 11px;
+  font-weight: 800;
+  letter-spacing: 2px;
+}
+
+.level-header h2 {
+  color: #f2dfae;
+  margin: 10px 0;
+}
+
+.level-header p {
+  color: #aaa;
+  line-height: 1.7;
+}
+
+.back-btn {
+  background: transparent;
+  border: 1px solid rgba(255, 255, 255, 0.2);
+  color: #ddd;
+  border-radius: 8px;
+  padding: 11px 18px;
+  cursor: pointer;
+  margin: 12px 0 30px;
+}
+
+.back-btn:hover {
+  border-color: #d8b66a;
+  color: #d8b66a;
+}
+
+.roadmap-card {
+  text-align: left;
+  cursor: pointer;
+  width: 100%;
+}
+
+.roadmap-card:hover {
+  border-color: rgba(216, 182, 106, 0.65);
+  transform: translateY(-2px);
+}
+
+.roadmap-number {
+  display: block;
+  color: #d8b66a;
+  font-size: 10px;
+  font-weight: 800;
+  letter-spacing: 1.5px;
+  margin-bottom: 10px;
+}
+
+.roadmap-progress {
+  display: block;
+  color: #d8b66a;
+  font-size: 12px;
+  margin-top: 14px;
+}
+
+/* RESPONSIVE */
+
+@media (max-width: 600px) {
+  .lesson-item {
+    padding: 17px;
+  }
+
+  .material-content h2 {
+    font-size: 18px;
+  }
+
+  .material-content h3 {
+    font-size: 15px;
+  }
+
+  .material-content p,
+  .material-content li,
+  .material-highlight {
+    font-size: 13px;
+  }
+
+  .lesson-heading {
+    align-items: flex-start;
+    flex-direction: column;
+    gap: 6px;
+  }
+}
+
