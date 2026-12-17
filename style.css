@@ -197,19 +197,13 @@ button {
   border-radius: 18px;
   display: flex;
   align-items: center;
-
-  /* TANPA GAMBAR BACKGROUND */
   background:
     radial-gradient(
       circle at 85% 20%,
       rgba(215, 173, 98, 0.13),
       transparent 40%
     ),
-    linear-gradient(
-      135deg,
-      #181c26,
-      #0b0d12
-    );
+    linear-gradient(135deg, #181c26, #0b0d12);
 }
 
 .welcome-content {
@@ -552,6 +546,226 @@ blockquote {
   border-radius: 0 8px 8px 0;
 }
 
+/* =================================
+   BROKER PARTNER
+================================= */
+
+.broker-intro {
+  background:
+    radial-gradient(
+      circle at 90% 10%,
+      rgba(215, 173, 98, 0.12),
+      transparent 40%
+    ),
+    var(--panel);
+  border: 1px solid var(--border);
+  border-radius: 14px;
+  padding: 28px;
+  margin-bottom: 25px;
+}
+
+.broker-intro h2 {
+  font-family: 'Playfair Display', serif;
+  font-size: 27px;
+  margin: 10px 0;
+}
+
+.broker-intro p {
+  color: var(--muted);
+  font-size: 14px;
+  margin-top: 10px;
+}
+
+.broker-grid {
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  gap: 16px;
+}
+
+.broker-card {
+  background: linear-gradient(145deg, #191d27, #11141b);
+  border: 1px solid var(--border);
+  border-radius: 15px;
+  padding: 25px 20px;
+  display: flex;
+  flex-direction: column;
+  transition: .25s;
+}
+
+.broker-card:hover {
+  border-color: var(--gold);
+  transform: translateY(-4px);
+}
+
+.broker-number {
+  color: var(--gold);
+  font-size: 11px;
+  font-weight: 700;
+  letter-spacing: 2px;
+}
+
+.broker-logo {
+  min-height: 85px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  margin: 15px 0;
+  border-radius: 10px;
+  background: #0b0d12;
+  font-size: 27px;
+  font-weight: 700;
+  letter-spacing: 2px;
+}
+
+.valetax-logo {
+  color: #e3bd76;
+}
+
+.hfm-logo {
+  color: #f4f1e9;
+  font-style: italic;
+}
+
+.juno-logo {
+  color: #d7ad62;
+  font-size: 23px;
+}
+
+.broker-card h2 {
+  font-family: 'Playfair Display', serif;
+  font-size: 25px;
+  margin-bottom: 10px;
+}
+
+.broker-card p {
+  color: var(--muted);
+  font-size: 13px;
+  line-height: 1.8;
+}
+
+.broker-tagline {
+  color: var(--gold-light) !important;
+  font-weight: 600;
+  font-size: 13px !important;
+  margin-bottom: 10px;
+}
+
+.broker-features {
+  margin-top: 20px;
+  padding: 16px;
+  background: rgba(11, 13, 18, 0.65);
+  border: 1px solid var(--border);
+  border-radius: 10px;
+}
+
+.broker-features h3 {
+  color: var(--gold);
+  font-size: 14px;
+  margin-bottom: 12px;
+}
+
+.broker-features ul {
+  list-style: none;
+  padding: 0;
+}
+
+.broker-features li {
+  color: var(--muted);
+  font-size: 12px;
+  line-height: 1.8;
+  padding: 9px 0;
+  border-bottom: 1px solid rgba(255,255,255,0.07);
+}
+
+.broker-features li:last-child {
+  border-bottom: none;
+}
+
+.broker-features li::before {
+  content: "✓";
+  color: var(--gold);
+  font-weight: bold;
+  margin-right: 8px;
+}
+
+.broker-features strong {
+  color: var(--text);
+}
+
+.broker-button {
+  display: block;
+  text-align: center;
+  background: var(--gold);
+  color: #17130d;
+  padding: 13px 15px;
+  border-radius: 8px;
+  font-size: 14px;
+  font-weight: 700;
+  margin-top: 22px;
+  transition: .2s;
+}
+
+.broker-button:hover {
+  background: var(--gold-light);
+  transform: translateY(-2px);
+}
+
+.broker-link-label {
+  color: var(--muted);
+  font-size: 10px;
+  text-align: center;
+  margin-top: 10px;
+}
+
+.broker-cta {
+  text-align: center;
+  margin-top: 28px;
+  padding: 35px 24px;
+  border: 1px solid #4a3a23;
+  border-radius: 14px;
+  background:
+    radial-gradient(
+      circle at center,
+      rgba(215, 173, 98, 0.12),
+      transparent 70%
+    ),
+    var(--panel);
+}
+
+.broker-cta h2 {
+  font-family: 'Playfair Display', serif;
+  font-size: clamp(23px, 4vw, 32px);
+  margin: 12px 0;
+}
+
+.broker-cta p {
+  color: var(--muted);
+  font-size: 13px;
+  max-width: 650px;
+  margin: 0 auto;
+  line-height: 1.9;
+}
+
+.broker-disclaimer {
+  margin-top: 25px;
+  padding: 22px;
+  background: #17150f;
+  border: 1px solid #4a3a23;
+  border-radius: 12px;
+}
+
+.broker-disclaimer h3 {
+  color: var(--gold);
+  margin-bottom: 10px;
+}
+
+.broker-disclaimer p {
+  color: var(--muted);
+  font-size: 12px;
+  margin-top: 9px;
+  line-height: 1.8;
+}
+
 /* FOOTER */
 
 .footer {
@@ -565,7 +779,15 @@ blockquote {
   font-size: 12px;
 }
 
-/* RESPONSIVE TABLET DAN HP */
+/* RESPONSIVE TABLET */
+
+@media (max-width: 1000px) {
+  .broker-grid {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
+}
+
+/* RESPONSIVE HP */
 
 @media (max-width: 800px) {
 
@@ -633,6 +855,20 @@ blockquote {
 
   .footer {
     flex-direction: column;
+  }
+}
+
+@media (max-width: 600px) {
+  .broker-grid {
+    grid-template-columns: 1fr;
+  }
+
+  .broker-intro {
+    padding: 22px;
+  }
+
+  .broker-card {
+    padding: 22px;
   }
 }
 
