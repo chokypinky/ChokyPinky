@@ -28,16 +28,8 @@
       border: 1px solid #51432d;
       border-radius: 20px;
       background:
-        radial-gradient(
-          circle at 85% 15%,
-          rgba(215, 173, 98, 0.20),
-          transparent 35%
-        ),
-        radial-gradient(
-          circle at 5% 100%,
-          rgba(215, 173, 98, 0.08),
-          transparent 40%
-        ),
+        radial-gradient(circle at 85% 15%, rgba(215, 173, 98, 0.20), transparent 35%),
+        radial-gradient(circle at 5% 100%, rgba(215, 173, 98, 0.08), transparent 40%),
         linear-gradient(135deg, #191d27, #0b0d12 75%);
       display: flex;
       align-items: center;
@@ -143,6 +135,17 @@
       color: var(--gold-light);
     }
 
+    /* Memastikan tombol navigasi tidak berubah tampilannya */
+    #dashboard .hero-buttons .nav-link {
+      text-decoration: none;
+      cursor: pointer;
+    }
+
+    #dashboard .dashboard-start .nav-link {
+      text-decoration: none;
+      cursor: pointer;
+    }
+
     /* DASHBOARD STATS */
 
     #dashboard .stats-grid {
@@ -245,11 +248,7 @@
       border: 1px solid #4a3a23;
       border-radius: 16px;
       background:
-        radial-gradient(
-          circle at 90% 50%,
-          rgba(215, 173, 98, 0.10),
-          transparent 45%
-        ),
+        radial-gradient(circle at 90% 50%, rgba(215, 173, 98, 0.10), transparent 45%),
         #151821;
     }
 
@@ -435,7 +434,7 @@
 
     <main class="main-content">
 
-      <!-- DASHBOARD BARU -->
+      <!-- DASHBOARD -->
       <section class="page-section active" id="dashboard">
 
         <div class="dashboard-hero">
@@ -461,11 +460,15 @@
 
             <div class="hero-buttons">
 
-              <a href="#roadmap" class="hero-primary">
+              <a href="#roadmap"
+                 class="hero-primary nav-link"
+                 data-page="roadmap">
                 Mulai Belajar Sekarang →
               </a>
 
-              <a href="#profile" class="hero-secondary">
+              <a href="#profile"
+                 class="hero-secondary nav-link"
+                 data-page="profile">
                 Mengenal Choky Pinky
               </a>
 
@@ -507,44 +510,32 @@
           <div class="learning-grid">
 
             <div class="learning-card">
-
               <div class="learning-icon">◈</div>
-
               <h3>Memahami Market</h3>
-
               <p>
                 Pelajari bagaimana market bekerja, memahami pergerakan
                 harga, serta mengenali karakter XAUUSD secara bertahap.
               </p>
-
             </div>
 
             <div class="learning-card">
-
               <div class="learning-icon">⌁</div>
-
               <h3>Menguji Strategi</h3>
-
               <p>
                 Jangan hanya percaya pada sebuah strategi.
                 Pelajari, lakukan backtesting, evaluasi, dan cari tahu
                 apakah strategi tersebut sesuai dengan pemahamanmu.
               </p>
-
             </div>
 
             <div class="learning-card">
-
               <div class="learning-icon">◎</div>
-
               <h3>Membangun Pendirian</h3>
-
               <p>
                 Bangun kemampuan mengambil keputusan sendiri.
                 Jangan bergantung pada signal atau mengikuti entry
                 orang lain tanpa memahami alasannya.
               </p>
-
             </div>
 
           </div>
@@ -595,7 +586,9 @@
             </p>
           </div>
 
-          <a href="#roadmap" class="primary-button">
+          <a href="#roadmap"
+             class="primary-button nav-link"
+             data-page="roadmap">
             Lihat Roadmap →
           </a>
 
@@ -634,15 +627,12 @@
 
         <div class="broker-intro">
           <span class="eyebrow">TRADING STARTS WITH THE RIGHT CHOICE</span>
-
           <h2>Temukan Broker Pilihanmu</h2>
-
           <p>
             Setiap trader memiliki kebutuhan yang berbeda. Ada yang
             mengutamakan pilihan akun, ada yang memperhatikan platform,
             dan ada pula yang lebih fokus pada kondisi trading.
           </p>
-
           <p>
             Berikut empat broker partner yang saya bagikan agar kamu
             bisa mengenal pilihan yang tersedia sebelum memutuskan
@@ -656,13 +646,10 @@
           <article class="broker-card">
             <div class="broker-number">BROKER 01</div>
             <div class="broker-logo valetax-logo">VALETAX</div>
-
             <h2>Valetax</h2>
-
             <p class="broker-tagline">
               Banyak Pilihan Akun untuk Berbagai Kebutuhan
             </p>
-
             <p>
               Valetax menawarkan beberapa jenis akun yang dapat
               dipelajari sesuai kebutuhan dan gaya trading masing-masing.
@@ -671,31 +658,17 @@
             <div class="broker-features">
               <h3>Keunggulan yang Ditawarkan</h3>
               <ul>
-                <li>
-                  <strong>Beragam pilihan akun:</strong>
-                  Cent, Standard, ECN, Booster, Bonus, dan PRO.
-                </li>
-                <li>
-                  <strong>Akun Cent:</strong>
-                  Mendukung transaksi dengan ukuran mikro.
-                </li>
-                <li>
-                  <strong>Platform populer:</strong>
-                  Mendukung MetaTrader 4 dan MetaTrader 5.
-                </li>
-                <li>
-                  <strong>Beragam instrumen:</strong>
-                  Forex, logam, energi, indeks, dan kripto.
-                </li>
+                <li><strong>Beragam pilihan akun:</strong> Cent, Standard, ECN, Booster, Bonus, dan PRO.</li>
+                <li><strong>Akun Cent:</strong> Mendukung transaksi dengan ukuran mikro.</li>
+                <li><strong>Platform populer:</strong> Mendukung MetaTrader 4 dan MetaTrader 5.</li>
+                <li><strong>Beragam instrumen:</strong> Forex, logam, energi, indeks, dan kripto.</li>
               </ul>
             </div>
 
-            <a
-              href="https://ma.valetaxid.com/p/6402719"
-              class="broker-button"
-              target="_blank"
-              rel="noopener noreferrer"
-            >
+            <a href="https://ma.valetaxid.com/p/6402719"
+               class="broker-button"
+               target="_blank"
+               rel="noopener noreferrer">
               Daftar Valetax →
             </a>
 
@@ -708,13 +681,10 @@
           <article class="broker-card">
             <div class="broker-number">BROKER 02</div>
             <div class="broker-logo hfm-logo">HFM</div>
-
             <h2>HFM</h2>
-
             <p class="broker-tagline">
               Pilihan Platform Trading yang Beragam
             </p>
-
             <p>
               HFM menyediakan beberapa pilihan akun dan platform
               yang bisa digunakan untuk mengakses pasar trading.
@@ -723,35 +693,18 @@
             <div class="broker-features">
               <h3>Keunggulan yang Ditawarkan</h3>
               <ul>
-                <li>
-                  <strong>Beragam pilihan akun:</strong>
-                  Cent, Zero, Pro, dan Premium.
-                </li>
-                <li>
-                  <strong>Platform populer:</strong>
-                  MetaTrader 4 dan MetaTrader 5.
-                </li>
-                <li>
-                  <strong>WebTrader:</strong>
-                  Mengakses chart TradingView melalui browser.
-                </li>
-                <li>
-                  <strong>Akses mobile:</strong>
-                  Tersedia aplikasi HFM untuk perangkat seluler.
-                </li>
-                <li>
-                  <strong>Beragam instrumen:</strong>
-                  Forex, logam, energi, indeks, dan instrumen lainnya.
-                </li>
+                <li><strong>Beragam pilihan akun:</strong> Cent, Zero, Pro, dan Premium.</li>
+                <li><strong>Platform populer:</strong> MetaTrader 4 dan MetaTrader 5.</li>
+                <li><strong>WebTrader:</strong> Mengakses chart TradingView melalui browser.</li>
+                <li><strong>Akses mobile:</strong> Tersedia aplikasi HFM untuk perangkat seluler.</li>
+                <li><strong>Beragam instrumen:</strong> Forex, logam, energi, indeks, dan instrumen lainnya.</li>
               </ul>
             </div>
 
-            <a
-              href="https://www.hfmtrade-ind.com/sv/en/?refid=30438351"
-              class="broker-button"
-              target="_blank"
-              rel="noopener noreferrer"
-            >
+            <a href="https://www.hfmtrade-ind.com/sv/en/?refid=30438351"
+               class="broker-button"
+               target="_blank"
+               rel="noopener noreferrer">
               Daftar HFM →
             </a>
 
@@ -764,13 +717,10 @@
           <article class="broker-card">
             <div class="broker-number">BROKER 03</div>
             <div class="broker-logo juno-logo">JUNO MARKET</div>
-
             <h2>JunoMarket</h2>
-
             <p class="broker-tagline">
               Pilihan Akun STP dan ECN
             </p>
-
             <p>
               JunoMarket menawarkan beberapa jenis akun dengan
               karakteristik trading yang berbeda untuk dipelajari
@@ -780,35 +730,18 @@
             <div class="broker-features">
               <h3>Keunggulan yang Ditawarkan</h3>
               <ul>
-                <li>
-                  <strong>Pilihan akun:</strong>
-                  STP dan ECN.
-                </li>
-                <li>
-                  <strong>Akun demo:</strong>
-                  Tersedia fasilitas latihan menggunakan akun demo.
-                </li>
-                <li>
-                  <strong>Instrumen trading:</strong>
-                  Forex, logam, indeks saham, dan minyak.
-                </li>
-                <li>
-                  <strong>Swap-free:</strong>
-                  Tersedia pada pilihan akun atau ketentuan tertentu.
-                </li>
-                <li>
-                  <strong>Fleksibilitas akun:</strong>
-                  Pilihan akun dapat dipelajari sesuai kebutuhan trading.
-                </li>
+                <li><strong>Pilihan akun:</strong> STP dan ECN.</li>
+                <li><strong>Akun demo:</strong> Tersedia fasilitas latihan menggunakan akun demo.</li>
+                <li><strong>Instrumen trading:</strong> Forex, logam, indeks saham, dan minyak.</li>
+                <li><strong>Swap-free:</strong> Tersedia pada pilihan akun atau ketentuan tertentu.</li>
+                <li><strong>Fleksibilitas akun:</strong> Pilihan akun dapat dipelajari sesuai kebutuhan trading.</li>
               </ul>
             </div>
 
-            <a
-              href="https://www.my.junoportal.com/id/auth?refercode=XTPryD"
-              class="broker-button"
-              target="_blank"
-              rel="noopener noreferrer"
-            >
+            <a href="https://www.my.junoportal.com/id/auth?refercode=XTPryD"
+               class="broker-button"
+               target="_blank"
+               rel="noopener noreferrer">
               Daftar JunoMarket →
             </a>
 
@@ -821,13 +754,10 @@
           <article class="broker-card">
             <div class="broker-number">BROKER 04</div>
             <div class="broker-logo roboforex-logo">RoboForex</div>
-
             <h2>RoboForex</h2>
-
             <p class="broker-tagline">
               Beragam Pilihan Akun dan Platform Trading
             </p>
-
             <p>
               RoboForex menawarkan berbagai pilihan akun dan fasilitas
               trading yang dapat dipelajari sesuai kebutuhan trader,
@@ -838,55 +768,20 @@
             <div class="broker-features">
               <h3>Keunggulan RoboForex</h3>
               <ul>
-                <li>
-                  <strong>5 pilihan jenis akun:</strong>
-                  Prime, Pro, ProCent, ECN, dan R StocksTrader.
-                </li>
-
-                <li>
-                  <strong>Akun ProCent:</strong>
-                  Cocok untuk menguji strategi trading dan Expert Advisor
-                  (EA) menggunakan sistem akun cent.
-                </li>
-
-                <li>
-                  <strong>MetaTrader 4 dan MetaTrader 5:</strong>
-                  Mendukung platform trading populer untuk analisis
-                  dan eksekusi transaksi.
-                </li>
-
-                <li>
-                  <strong>Platform tambahan:</strong>
-                  Tersedia R StocksTrader untuk aktivitas trading
-                  melalui web dan aplikasi.
-                </li>
-
-                <li>
-                  <strong>Beragam instrumen trading:</strong>
-                  Forex, logam, indeks, saham, ETF, minyak, dan
-                  instrumen lainnya sesuai jenis akun.
-                </li>
-
-                <li>
-                  <strong>Spread kompetitif:</strong>
-                  Spread floating mulai dari 0 pip pada akun
-                  Prime dan ECN, dengan komisi yang dapat berlaku.
-                </li>
-
-                <li>
-                  <strong>Pilihan leverage:</strong>
-                  Batas leverage berbeda berdasarkan jenis akun
-                  dan ketentuan yang berlaku.
-                </li>
+                <li><strong>5 pilihan jenis akun:</strong> Prime, Pro, ProCent, ECN, dan R StocksTrader.</li>
+                <li><strong>Akun ProCent:</strong> Cocok untuk menguji strategi trading dan Expert Advisor (EA) menggunakan sistem akun cent.</li>
+                <li><strong>MetaTrader 4 dan MetaTrader 5:</strong> Mendukung platform trading populer untuk analisis dan eksekusi transaksi.</li>
+                <li><strong>Platform tambahan:</strong> Tersedia R StocksTrader untuk aktivitas trading melalui web dan aplikasi.</li>
+                <li><strong>Beragam instrumen trading:</strong> Forex, logam, indeks, saham, ETF, minyak, dan instrumen lainnya sesuai jenis akun.</li>
+                <li><strong>Spread kompetitif:</strong> Spread floating mulai dari 0 pip pada akun Prime dan ECN, dengan komisi yang dapat berlaku.</li>
+                <li><strong>Pilihan leverage:</strong> Batas leverage berbeda berdasarkan jenis akun dan ketentuan yang berlaku.</li>
               </ul>
             </div>
 
-            <a
-              href="https://my.roboforex.com/en/?a=rhwws"
-              class="broker-button"
-              target="_blank"
-              rel="noopener noreferrer"
-            >
+            <a href="https://my.roboforex.com/en/?a=rhwws"
+               class="broker-button"
+               target="_blank"
+               rel="noopener noreferrer">
               Daftar RoboForex →
             </a>
 
@@ -900,7 +795,6 @@
         <div class="broker-cta">
           <span class="eyebrow">YOUR TRADING JOURNEY STARTS HERE</span>
           <h2>Kenali Pilihanmu. Bangun Pendirianmu.</h2>
-
           <p>
             Jangan memilih broker hanya karena mengikuti orang lain.
             Pelajari ketentuan, pahami biaya, sesuaikan dengan kebutuhan,
@@ -910,21 +804,18 @@
 
         <div class="broker-disclaimer">
           <h3>Informasi dan Transparansi Referral</h3>
-
           <p>
             Link pendaftaran di halaman ini merupakan link referral
             Choky Pinky. Saya mungkin menerima manfaat atau komisi
             apabila kamu mendaftar melalui tautan tersebut sesuai
             ketentuan program referral masing-masing broker.
           </p>
-
           <p>
             Pencantuman broker bukan jaminan keamanan, legalitas,
             keuntungan, atau rekomendasi investasi. Informasi fitur
             dapat berubah sewaktu-waktu. Periksa kembali ketentuan
             terbaru langsung pada situs broker.
           </p>
-
           <p>
             Pastikan status perizinan dan legalitas penyedia layanan
             sesuai dengan ketentuan yang berlaku di Indonesia.
@@ -949,11 +840,9 @@
 
         <div class="profile-card">
 
-          <img
-            src="./Bangjoe.jpg"
-            class="avatar large-avatar"
-            alt="Foto Choky Pinky"
-          >
+          <img src="./Bangjoe.jpg"
+               class="avatar large-avatar"
+               alt="Foto Choky Pinky">
 
           <h2>Choky Pinky</h2>
 
@@ -1038,7 +927,6 @@
 
         <div class="notice-card">
           <h3>Tujuan Saya Sederhana</h3>
-
           <p>
             Saya ingin membagikan apa yang telah saya pelajari,
             bukan untuk membuat orang bergantung kepada saya,
@@ -1050,7 +938,6 @@
 
         <div class="notice-card">
           <h3>Disclaimer</h3>
-
           <p>
             Saya bukan mentor, bukan guru trading, dan bukan penyedia
             signal. Seluruh materi di website ini bertujuan untuk edukasi,
