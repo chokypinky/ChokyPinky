@@ -500,6 +500,325 @@ export default {
           <li>Fokus kita hanya satu pasangan: XAUUSD. Kuasai satu dulu sampai hafal karakternya.</li>
         </ul>
       `
+    },
+
+    {
+      title: "Cara Kerja Pasar Forex, Broker, Liquidity Provider, dan Market Maker",
+      content: `
+        <h2>1. PENGERTIAN</h2>
+
+        <p>Di Materi 1 dan 2, kamu sudah tahu trading itu jual-beli selisih harga, dan Forex itu pasar pertukaran mata uang.</p>
+
+        <p>Di Materi 3 ini, kita akan bedah JALURNYA.<br>
+        Bagaimana caranya klik BUY di HP kamu bisa sampai ke pasar dunia?</p>
+
+        <p>Banyak pemula mengira kalau mereka klik BUY, uang mereka langsung sampai ke pasar dunia. Padahal tidak sesederhana itu. Ada perantara-perantara di tengahnya.</p>
+
+        <p>Perantaranya ada 3:</p>
+        <ol>
+          <li>Broker = Perantara kamu</li>
+          <li>Liquidity Provider = Penyedia stok harga</li>
+          <li>Market Maker = Pihak yang menyediakan harga Buy dan Sell</li>
+        </ol>
+
+        <p>Kalau kamu tidak paham 3 peran ini, kamu akan mudah bingung dan mudah menyalahkan broker saat loss. Padahal loss itu seringnya bukan karena broker, tapi karena analisamu yang salah.</p>
+
+        <h2>2. FUNGSI</h2>
+
+        <p>Kenapa materi ini penting?</p>
+
+        <p>Karena ini yang membedakan trader yang paham sistem, dengan trader yang asal klik.</p>
+
+        <p>Fungsinya ada 3:</p>
+
+        <ol>
+          <li>
+            <strong>Supaya kamu tahu ke mana uangmu pergi.</strong>
+            <p>Kamu deposit ke siapa? Siapa yang memproses order kamu? Siapa yang membayar profit kamu?</p>
+          </li>
+          <li>
+            <strong>Supaya kamu bisa memilih broker dengan benar.</strong>
+            <p>Nanti di Level 1, kamu akan belajar cara daftar dan pakai MT4 / MT5. Kalau kamu tidak paham peran broker, kamu bisa salah pilih broker yang abal-abal.</p>
+          </li>
+          <li>
+            <strong>Supaya kamu tidak punya mindset yang salah.</strong>
+            <p>Banyak pemula berpikir: "Broker itu musuh saya, broker sengaja membuat saya loss."<br>
+            Itu tidak sepenuhnya benar. Broker itu adalah bisnis. Tugas mereka adalah menyediakan layanan. Tugas kamu adalah trading dengan benar. Kalau kamu paham sistemnya, kamu tidak akan buang energi untuk menyalahkan broker.</p>
+          </li>
+        </ol>
+
+        <h2>3. CARA KERJA</h2>
+
+        <p>Bayangkan alur trading itu seperti kamu pesan makanan lewat aplikasi ojek online.</p>
+
+        <ul>
+          <li>Kamu = Pembeli</li>
+          <li>Aplikasi Ojek Online = Broker</li>
+          <li>Restoran = Liquidity Provider</li>
+          <li>Kurir = Market Maker yang mengantarkan harga</li>
+        </ul>
+
+        <p>Kamu tidak langsung datang ke restoran. Kamu pesan lewat aplikasi. Aplikasi meneruskan pesananmu ke restoran. Restoran menyiapkan makanan. Kurir mengantarkan ke kamu.</p>
+
+        <p>Di trading, alurnya seperti ini:</p>
+
+        <h3>Langkah 1: Kamu Klik BUY / SELL di HP</h3>
+        <p>Kamu buka MT4 / MT5, kamu lihat XAUUSD di 3.658, kamu klik BUY.</p>
+
+        <h3>Langkah 2: Order Kamu Masuk Ke Broker</h3>
+        <p>Broker menerima order kamu. Broker itu seperti aplikasi ojek online. Dia yang menghubungkan kamu ke pasar.</p>
+
+        <h3>Langkah 3: Broker Meneruskan Order Kamu Ke Liquidity Provider</h3>
+        <p>Liquidity Provider itu adalah bank-bank besar dunia, seperti JP Morgan, Citibank, Barclays, dan lain-lain. Mereka yang punya stok uang dan harga dalam jumlah sangat besar.</p>
+
+        <p>Bayangkan Liquidity Provider itu seperti grosir raksasa. Mereka punya stok barang yang sangat banyak, jadi mereka selalu siap melayani pembeli dalam jumlah besar.</p>
+
+        <h3>Langkah 4: Transaksi Terjadi</h3>
+        <p>Begitu ada pembeli dan penjual yang ketemu harganya, transaksi terjadi. Harganya bergerak.</p>
+
+        <h3>Langkah 5: Hasilnya Kembali Ke Kamu</h3>
+        <p>Kalau harga bergerak sesuai arahmu, profit masuk ke akunmu. Kalau bergerak berlawanan, loss masuk ke akunmu.</p>
+
+        <p>Semua proses ini terjadi dalam hitungan mili-detik. Kamu klik, langsung tereksekusi. Kamu tidak merasakan jedanya, tapi di belakang layar, prosesnya seperti di atas.</p>
+
+        <h2>4. PENJELASAN MENDALAM</h2>
+
+        <h3>A. Broker (Perantara)</h3>
+
+        <p>Broker dalam bahasa Indonesia artinya Perantara atau Pialang.</p>
+
+        <p><strong>Fungsi Broker:</strong></p>
+        <ul>
+          <li>Menyediakan aplikasi trading (MT4 / MT5) agar kamu bisa melihat chart dan klik BUY / SELL.</li>
+          <li>Menyediakan akun untuk kamu deposit dan withdraw.</li>
+          <li>Meneruskan order kamu ke pasar.</li>
+          <li>Menyediakan layanan customer service, edukasi, dan lain-lain.</li>
+        </ul>
+
+        <p>Tanpa broker, kamu tidak bisa masuk ke pasar Forex. Karena pasar Forex itu hanya bisa diakses oleh institusi besar dengan modal sangat besar. Broker lah yang membuat orang dengan modal kecil seperti kita bisa ikut trading.</p>
+
+        <p>Ada 2 jenis Broker yang harus kamu tahu:</p>
+
+        <h3>1. Broker STP / ECN (Straight Through Processing / Electronic Communication Network)</h3>
+        <p>Artinya: Broker ini meneruskan order kamu langsung ke Liquidity Provider.</p>
+        <p>Analogi: Broker ini seperti aplikasi ojek online yang benar-benar meneruskan pesananmu ke restoran. Dia hanya mengambil komisi kecil dari setiap transaksi.</p>
+        <p>Ini adalah jenis broker yang lebih transparan.</p>
+
+        <h3>2. Broker Market Maker / Bandar (Dealing Desk)</h3>
+        <p>Artinya: Broker ini tidak meneruskan order kamu ke pasar. Dia sendiri yang menjadi lawan transaksi kamu.</p>
+        <p>Analogi: Broker ini seperti warung yang juga punya dapur sendiri. Kamu pesan ke dia, dia yang masak sendiri. Dia tidak meneruskan ke restoran lain.</p>
+        <p>Jadi saat kamu BUY, dia yang SELL ke kamu. Saat kamu SELL, dia yang BUY ke kamu.</p>
+
+        <p><strong>Apakah Broker Market Maker itu selalu jahat?</strong></p>
+        <p>Tidak selalu. Banyak broker besar yang legal dan teregulasi juga menggunakan sistem Market Maker untuk order kecil, karena lebih cepat. Yang berbahaya adalah broker yang tidak teregulasi dan sengaja memanipulasi harga.</p>
+
+        <p>Kuncinya bukan di jenisnya, tapi di LEGALITASNYA. Apakah broker itu punya izin resmi dari badan pengawas keuangan? Nanti kita bahas cara ceknya di Level 1.</p>
+
+        <h3>B. Liquidity Provider (Penyedia Likuiditas)</h3>
+
+        <p>Liquidity dalam bahasa Indonesia artinya Kelancaran atau Ketersediaan.</p>
+
+        <p>Liquidity Provider artinya Penyedia Kelancaran / Penyedia Stok.</p>
+
+        <p>Siapa mereka? Bank-bank besar dunia dan institusi keuangan raksasa.</p>
+
+        <p><strong>Tugas mereka:</strong></p>
+        <ul>
+          <li>Menyediakan harga Buy dan Sell secara terus menerus.</li>
+          <li>Memastikan selalu ada pembeli dan penjual di pasar, agar transaksi tidak macet.</li>
+          <li>Menyediakan uang dalam jumlah sangat besar.</li>
+        </ul>
+
+        <p><strong>Analogi paling gampang:</strong></p>
+        <p>Bayangkan pasar tradisional tanpa grosir. Pedagang kecil harus cari pembeli satu per satu. Pasti macet.</p>
+
+        <p>Dengan adanya grosir (Liquidity Provider), pedagang kecil tinggal ambil barang dari grosir, pembeli tinggal beli dari pedagang. Pasar jadi lancar.</p>
+
+        <p>Tanpa Liquidity Provider, pasar Forex akan macet. Kamu klik BUY, tapi tidak ada yang mau SELL ke kamu. Transaksi tidak terjadi.</p>
+
+        <p>Makanya Liquidity Provider itu sangat penting. Mereka yang membuat pasar Forex menjadi pasar terbesar di dunia, dengan transaksi lebih dari 7 Triliun Dollar per hari.</p>
+
+        <h3>C. Market Maker (Pembuat Pasar)</h3>
+
+        <p>Market Maker dalam bahasa Indonesia artinya Pembuat Pasar.</p>
+
+        <p>Tugas Market Maker adalah membuat harga selalu tersedia.</p>
+
+        <p>Bayangkan kamu ke toko emas. Kamu mau beli emas, toko itu selalu punya harga beli dan harga jual. Kamu mau jual emas, toko itu juga selalu siap membeli. Toko itu tidak perlu menunggu ada pembeli lain. Dia sendiri yang siap melayani kamu. Itulah Market Maker.</p>
+
+        <p>Di pasar Forex, Market Maker bisa berupa:</p>
+        <ul>
+          <li>Bank besar</li>
+          <li>Broker itu sendiri</li>
+          <li>Perusahaan keuangan khusus</li>
+        </ul>
+
+        <p>Mereka selalu menampilkan 2 harga:</p>
+        <ul>
+          <li>Harga BUY (Ask) = Harga yang harus kamu bayar kalau mau membeli</li>
+          <li>Harga SELL (Bid) = Harga yang kamu dapat kalau mau menjual</li>
+        </ul>
+
+        <p>Selisih antara Harga BUY dan Harga SELL itu namanya Spread. Spread ini akan kita bahas tuntas di Level 1.</p>
+
+        <p><strong>Contoh:</strong></p>
+        <p>Harga XAUUSD di layar kamu:</p>
+        <ul>
+          <li>Bid (Sell) = 3.658,00</li>
+          <li>Ask (Buy) = 3.658,30</li>
+        </ul>
+
+        <p>Selisihnya 0,30 Dollar. Itu adalah Spread. Itu adalah biaya yang kamu bayar untuk setiap transaksi.</p>
+
+        <p><strong>Kenapa Market Maker mau menyediakan harga terus menerus?</strong></p>
+        <p>Karena mereka mendapatkan keuntungan dari Spread itu. Setiap kali kamu buka posisi, mereka dapat sedikit keuntungan dari selisih harga itu. Makanya mereka selalu siap melayani.</p>
+
+        <h3>D. Hubungan Ketiganya Dalam Satu Alur</h3>
+
+        <p>Biar tidak bingung, ini ringkasan hubungannya:</p>
+
+        <div class="material-highlight">
+          Kamu (Trader Retail) -&gt; Kirim Order -&gt; Broker -&gt; Teruskan Ke -&gt; Liquidity Provider / Market Maker -&gt; Transaksi Terjadi -&gt; Hasil Kembali Ke Kamu
+        </div>
+
+        <ul>
+          <li>Broker = Jembatan</li>
+          <li>Liquidity Provider = Gudang Uang dan Harga</li>
+          <li>Market Maker = Pihak Yang Selalu Siap Melayani Transaksi</li>
+        </ul>
+
+        <p>Ketiganya harus ada. Kalau salah satu tidak ada, pasar tidak akan jalan.</p>
+
+        <h2>5. CONTOH NYATA</h2>
+
+        <div class="material-highlight">
+          Semua angka di bawah ini adalah SIMULASI UNTUK BELAJAR, bukan prediksi harga hari ini.
+        </div>
+
+        <h3>Contoh 1 - Alur Order Kamu:</h3>
+        <p>Harga XAUUSD di HP kamu 3.658.</p>
+        <p>Kamu klik BUY 0,01 Lot (Lot kecil).</p>
+
+        <ul>
+          <li>Order kamu masuk ke Broker.</li>
+          <li>Broker meneruskan ke Liquidity Provider (Bank Besar).</li>
+          <li>Di Bank Besar, ada orang lain yang sedang SELL di 3.658.</li>
+          <li>Transaksi kamu ketemu dengan orang itu. Transaksi terjadi.</li>
+          <li>Sekarang posisi kamu terbuka: Kamu BUY di 3.658.</li>
+        </ul>
+
+        <p>1 jam kemudian harga naik ke 3.668.</p>
+        <p>Kamu klik CLOSE.</p>
+
+        <ul>
+          <li>Broker memproses penutupan kamu.</li>
+          <li>Liquidity Provider membayar selisihnya.</li>
+          <li>Profit masuk ke akunmu.</li>
+        </ul>
+
+        <h3>Contoh 2 - Kenapa Harga Bisa Berbeda Sedikit Antar Broker?</h3>
+        <p>Kamu buka 2 aplikasi broker yang berbeda di waktu yang sama.</p>
+
+        <ul>
+          <li>Broker A: XAUUSD = 3.658,00</li>
+          <li>Broker B: XAUUSD = 3.658,15</li>
+        </ul>
+
+        <p>Kenapa beda 0,15 Dollar? Apakah ada yang menipu?</p>
+
+        <p>Tidak. Ini wajar. Karena setiap Broker mengambil harga dari Liquidity Provider yang berbeda-beda. Sama seperti harga emas di 2 toko emas yang berbeda, pasti beda sedikit. Ada yang jual 1.000.000, ada yang jual 1.002.000. Selisihnya kecil dan wajar.</p>
+
+        <p>Yang tidak wajar adalah kalau selisihnya sangat jauh, misal Broker A 3.658, Broker B 3.700. Itu baru patut dicurigai.</p>
+
+        <h3>Contoh 3 - Dalam Kehidupan Sehari-hari:</h3>
+        <p>Kamu mau tukar Rupiah ke Dollar untuk liburan.</p>
+
+        <p>Kamu tidak bisa langsung datang ke Bank Sentral Amerika. Kamu harus datang ke Money Changer.</p>
+
+        <ul>
+          <li>Kamu = Trader</li>
+          <li>Money Changer = Broker</li>
+          <li>Bank Besar yang menyediakan Dollar = Liquidity Provider</li>
+          <li>Money Changer yang selalu siap beli dan jual Dollar = Market Maker</li>
+        </ul>
+
+        <p>Money Changer mengambil untung dari selisih kurs jual dan kurs beli. Itu sama seperti Spread di trading.</p>
+
+        <h2>6. PENERAPAN</h2>
+
+        <p>Bagaimana cara menggunakan ilmu ini saat kamu trading nanti?</p>
+
+        <h3>1. Pilih Broker Yang Teregulasi</h3>
+        <p>Jangan tergiur bonus besar, bonus deposit 100%, atau janji profit pasti. Broker yang bagus itu ciri-cirinya:</p>
+
+        <ul>
+          <li>Punya izin resmi dari badan pengawas keuangan (Contoh di Indonesia: BAPPEBTI. Di luar: FCA Inggris, ASIC Australia)</li>
+          <li>Proses withdraw atau penarikan dana jelas dan tidak dipersulit</li>
+          <li>Spread atau biayanya wajar, tidak terlalu murah sampai tidak masuk akal, dan tidak terlalu mahal</li>
+        </ul>
+
+        <p>Ingat: Uangmu itu dititipkan ke Broker. Kalau brokernya abal-abal, uangmu bisa hilang meskipun analisamu benar.</p>
+
+        <h3>2. Jangan Menyalahkan Broker Saat Loss</h3>
+        <p>Banyak pemula yang loss, lalu bilang: "Broker ini curang, harga saya digerakkan."</p>
+
+        <p>Padahal 90% loss pemula itu karena:</p>
+        <ul>
+          <li>Entry tanpa alasan</li>
+          <li>Tidak pakai Stop Loss</li>
+          <li>Lot terlalu besar</li>
+          <li>Tidak paham cara kerja market</li>
+        </ul>
+
+        <p>Sebelum menyalahkan broker, cek dulu 4 hal di atas. Kalau 4 hal itu sudah benar, baru kamu boleh curiga ke broker.</p>
+
+        <h3>3. Perhatikan Spread Saat Trading</h3>
+        <p>Spread itu adalah biaya kamu di setiap transaksi. Kalau Spread XAUUSD di broker kamu terlalu besar, misal 3 Dollar, maka setiap kali kamu buka posisi, kamu sudah langsung minus 3 Dollar. Kamu harus menunggu harga bergerak 3 Dollar dulu baru balik modal.</p>
+
+        <p>Makanya, untuk XAUUSD, cari broker yang Spread-nya wajar dan stabil. Nanti kita akan bahas cara menghitungnya di Level 1.</p>
+
+        <h2>7. KESALAHAN UMUM</h2>
+
+        <h3>1. Deposit Ke Broker Tanpa Cek Legalitas</h3>
+        <p>Karena tergiur iklan di Instagram atau TikTok yang pamer profit dan mobil mewah. Padahal broker itu tidak punya izin. Akhirnya saat mau withdraw, dananya tidak bisa ditarik.</p>
+
+        <h3>2. Mengira Semua Broker Itu Sama</h3>
+        <p>Padahal beda broker, beda Spread, beda kecepatan eksekusi, beda layanan. Memilih broker itu seperti memilih bank. Harus hati-hati.</p>
+
+        <h3>3. Mengira Broker Yang Membuat Harga Naik Turun</h3>
+        <p>Harga naik turun itu karena jutaan pembeli dan penjual di seluruh dunia. Broker hanya menampilkan harga itu ke kamu. Broker tidak bisa menggerakkan harga emas dunia sendirian.</p>
+
+        <h3>4. Pindah-Pindah Broker Terus</h3>
+        <p>Hari ini pakai Broker A, besok pindah ke Broker B, lusa pindah lagi. Akhirnya tidak pernah fokus belajar tradingnya, sibuk terus pindah broker. Padahal broker itu hanya alat. Yang paling penting adalah skill kamu.</p>
+
+        <h3>5. Percaya Broker Yang Menjanjikan Profit Pasti</h3>
+        <p>Tidak ada broker yang bisa menjanjikan profit. Broker yang benar akan selalu menulis peringatan: Trading itu berisiko, kamu bisa kehilangan modalmu. Kalau ada broker yang bilang "Pasti profit 10% per hari", itu sudah pasti penipuan.</p>
+
+        <h2>8. TIPS MENTOR</h2>
+
+        <h3>Prinsip 1: Broker Itu Partner, Bukan Musuh</h3>
+        <p>Pilih broker yang baik, lalu fokuslah ke skill tradingmu. Jangan buang energi untuk berdebat dengan broker. Energi kamu lebih baik dipakai untuk belajar baca chart dan mengelola risiko.</p>
+
+        <h3>Prinsip 2: Uangmu Lebih Penting Dari Bonus</h3>
+        <p>Broker yang menawarkan bonus deposit 100% itu seringnya punya syarat withdraw yang sangat sulit. Lebih baik pilih broker tanpa bonus tapi withdraw lancar, daripada broker bonus besar tapi withdraw dipersulit.</p>
+
+        <h3>Prinsip 3: Jangan Titipkan Uang Yang Tidak Siap Hilang</h3>
+        <p>Ini prinsip paling penting di trading. Uang yang kamu pakai untuk trading haruslah uang dingin. Artinya uang yang kalau hilang pun, kehidupan sehari-harimu tidak terganggu. Jangan pakai uang untuk bayar kos, uang sekolah anak, atau uang pinjaman untuk trading.</p>
+
+        <h2>9. RANGKUMAN</h2>
+
+        <ul>
+          <li>Broker = Perantara yang menghubungkan kamu ke pasar. Menyediakan aplikasi trading dan akun.</li>
+          <li>Liquidity Provider = Bank-bank besar dunia yang menyediakan stok uang dan harga dalam jumlah sangat besar agar pasar selalu lancar.</li>
+          <li>Market Maker = Pihak yang selalu siap menyediakan harga Buy dan Sell agar transaksi selalu bisa terjadi.</li>
+          <li>Alurnya: Kamu -&gt; Broker -&gt; Liquidity Provider / Market Maker -&gt; Transaksi Terjadi -&gt; Hasil Kembali Ke Kamu.</li>
+          <li>Ada 2 jenis Broker: STP / ECN (meneruskan order ke pasar) dan Market Maker (menjadi lawan transaksi kamu). Keduanya bisa bagus, yang penting legalitasnya jelas dan teregulasi.</li>
+          <li>Spread = Selisih antara Harga Buy (Ask) dan Harga Sell (Bid). Itu adalah biaya transaksi kamu.</li>
+          <li>Harga bisa beda sedikit antar broker itu wajar, karena setiap broker mengambil harga dari Liquidity Provider yang berbeda.</li>
+          <li>Pilih broker yang teregulasi, withdraw lancar, dan tidak menjanjikan profit pasti.</li>
+          <li>Jangan menyalahkan broker saat loss sebelum kamu cek dulu apakah analisamu dan manajemen risikomu sudah benar.</li>
+        </ul>
+      `
     }
   ]
 };
