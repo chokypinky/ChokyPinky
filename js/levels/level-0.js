@@ -2561,7 +2561,7 @@ export default {
             <li>Kenapa Banyak Trader Pemula Loss - dan Cara Menghindarinya.</li>
           </ol>
 
-          <p><strong>Selamat, Choky Pinky.</strong></p>
+          <p><strong>Choky Pinky.</strong></p>
           <p>Fondasi dasar kamu sudah selesai. Selanjutnya, kita akan masuk ke materi yang lebih praktis dan mulai mempelajari cara menggunakan platform trading serta memahami hal-hal teknis secara bertahap.</p>
         </div>
       `
