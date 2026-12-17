@@ -381,48 +381,154 @@ h3 {
   background: var(--gold-light);
 }
 
-/* PROFIL TRADER */
+/* =================================
+   PROFILE TRADER - REDESIGNED
+================================= */
 
-.profile-card {
-  max-width: 850px;
-  padding: 35px;
+#profile .page-heading {
+  margin-bottom: 32px;
 }
 
-.profile-card h2 {
+#profile .page-heading h1 {
+  margin-bottom: 12px;
+}
+
+#profile .page-heading p {
+  line-height: 1.8;
+}
+
+#profile .profile-card {
+  max-width: 900px;
+  margin: 0 auto 25px;
+  padding: clamp(24px, 5vw, 48px);
+  border-radius: 20px;
+  background:
+    radial-gradient(
+      circle at 50% 0%,
+      rgba(215, 173, 98, 0.07),
+      transparent 38%
+    ),
+    var(--panel);
+  border: 1px solid var(--border);
   text-align: center;
-  margin-bottom: 4px;
 }
 
-.profile-card > p {
-  color: var(--muted);
-  margin-top: 16px;
-}
-
-.profile-card .gold-text {
-  text-align: center;
-  margin-top: 0;
-}
-
-.large-avatar {
-  width: 110px;
-  height: 110px;
-  margin: 0 auto 18px;
+#profile .large-avatar {
+  width: 115px;
+  height: 115px;
+  margin: 0 auto 20px;
   border-radius: 50%;
   display: block;
   object-fit: cover;
   object-position: center;
   border: 3px solid var(--gold);
+  box-shadow: 0 0 25px rgba(215, 173, 98, 0.12);
 }
 
-blockquote {
-  border-left: 3px solid var(--gold);
-  padding: 15px 20px;
-  margin-top: 25px;
+#profile .profile-card h2 {
+  font-family: 'Playfair Display', serif;
+  font-size: 29px;
+  text-align: center;
+  margin-bottom: 8px;
+}
+
+#profile .profile-card > .gold-text {
+  color: var(--gold);
+  text-align: center;
+  margin: 0 0 35px;
+  font-size: 12px;
+  letter-spacing: 1.5px;
+  font-weight: 700;
+  line-height: 1.8;
+}
+
+#profile .profile-bio {
+  width: 100%;
+  max-width: 700px;
+  margin: 0 auto;
+  text-align: left;
+}
+
+#profile .profile-bio h3 {
   color: var(--gold-light);
-  background: #1c1a16;
+  font-family: 'Playfair Display', serif;
+  font-size: clamp(20px, 3vw, 25px);
+  line-height: 1.5;
+  margin-top: 42px;
+  margin-bottom: 18px;
+  padding-left: 15px;
+  border-left: 3px solid var(--gold);
 }
 
-/* NOTICE */
+#profile .profile-bio h3:first-child {
+  margin-top: 0;
+}
+
+#profile .profile-bio p {
+  color: #d1d3dc;
+  font-size: 16px;
+  line-height: 1.95;
+  margin: 0 0 24px;
+  text-align: left;
+  letter-spacing: 0.1px;
+}
+
+#profile .profile-bio p:last-child {
+  margin-bottom: 0;
+}
+
+#profile .profile-card blockquote {
+  max-width: 700px;
+  margin: 42px auto 30px;
+  padding: 25px 28px;
+  border-left: 3px solid var(--gold);
+  border-radius: 0 14px 14px 0;
+  background: rgba(215, 173, 98, 0.07);
+  color: var(--gold-light);
+  font-size: 16px;
+  line-height: 1.9;
+  font-style: italic;
+  text-align: left;
+}
+
+#profile .profile-card > .gold-text:last-of-type {
+  margin: 25px 0 5px;
+}
+
+#profile .profile-card > span {
+  display: block;
+  color: var(--muted);
+  font-size: 12px;
+  letter-spacing: 1px;
+  margin-top: 5px;
+}
+
+/* PROFILE NOTICE */
+
+#profile .notice-card {
+  max-width: 900px;
+  margin: 20px auto;
+  padding: 28px 30px;
+  border-radius: 16px;
+  background: var(--panel);
+}
+
+#profile .notice-card h3 {
+  color: var(--gold);
+  font-family: 'Playfair Display', serif;
+  font-size: 21px;
+  line-height: 1.5;
+  margin: 0 0 14px;
+}
+
+#profile .notice-card p {
+  color: #c4c7d0;
+  font-size: 15px;
+  line-height: 1.9;
+  margin: 0;
+}
+
+/* NOTICE UMUM */
 
 .notice-card {
   max-width: 850px;
@@ -859,6 +965,7 @@ blockquote {
 }
 
 @media (max-width: 600px) {
+
   .broker-grid {
     grid-template-columns: 1fr;
   }
@@ -869,6 +976,66 @@ blockquote {
 
   .broker-card {
     padding: 22px;
+  }
+
+  /* PROFILE MOBILE */
+
+  #profile .page-heading {
+    margin-bottom: 24px;
+  }
+
+  #profile .profile-card {
+    padding: 25px 20px;
+    border-radius: 17px;
+  }
+
+  #profile .large-avatar {
+    width: 100px;
+    height: 100px;
+  }
+
+  #profile .profile-card h2 {
+    font-size: 25px;
+  }
+
+  #profile .profile-card > .gold-text {
+    font-size: 11px;
+    margin-bottom: 30px;
+  }
+
+  #profile .profile-bio h3 {
+    font-size: 20px;
+    line-height: 1.5;
+    margin-top: 34px;
+    margin-bottom: 15px;
+    padding-left: 12px;
+  }
+
+  #profile .profile-bio p {
+    font-size: 15px;
+    line-height: 1.9;
+    margin-bottom: 22px;
+  }
+
+  #profile .profile-card blockquote {
+    margin-top: 32px;
+    padding: 20px;
+    font-size: 14px;
+    line-height: 1.9;
+  }
+
+  #profile .notice-card {
+    padding: 23px 20px;
+    margin-top: 16px;
+  }
+
+  #profile .notice-card h3 {
+    font-size: 19px;
+  }
+
+  #profile .notice-card p {
+    font-size: 14px;
+    line-height: 1.9;
   }
 }
 
@@ -898,4 +1065,12 @@ blockquote {
     height: 95px;
   }
 
+  #profile .profile-bio p {
+    font-size: 14px;
+    line-height: 1.9;
+  }
+
+  #profile .profile-bio h3 {
+    font-size: 19px;
+  }
 }
