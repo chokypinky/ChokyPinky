@@ -1,147 +1,43 @@
 
 import { levels } from "./levels/index.js";
 
-const STORAGE_KEY = "chokyPinkyProgress";
-
-let completedLessons = loadProgress();
-
 const $ = (id) => document.getElementById(id);
-
-function loadProgress() {
-  try {
-    return JSON.parse(localStorage.getItem(STORAGE_KEY)) || [];
-  } catch {
-    return [];
-  }
-}
-
-function saveProgress() {
-  localStorage.setItem(STORAGE_KEY, JSON.stringify(completedLessons));
-}
-
-function lessonId(levelIndex, lessonIndex) {
-  return `${levelIndex}-${lessonIndex}`;
-}
-
-function isCompleted(levelIndex, lessonIndex) {
-  return completedLessons.includes(lessonId(levelIndex, lessonIndex));
-}
 
 function totalLessonCount() {
   return levels.reduce((sum, level) => sum + level.lessons.length, 0);
 }
 
-function completedCount() {
-  return completedLessons.length;
-}
-
-function progressPercent() {
-  const total = totalLessonCount();
-  return total ? Math.round((completedCount() / total) * 100) : 0;
-}
-
-function updateProgress() {
-  const total = totalLessonCount();
-  const done = completedCount();
-  const percent = progressPercent();
-
+function renderDashboard() {
   $("totalLevels").textContent = levels.length;
-  $("totalLessons").textContent = total;
-  $("completedCount").textContent = done;
-  $("overallPercent").textContent = `${percent}%`;
-
-  $("mainProgress").style.width = `${percent}%`;
-  $("sideProgress").style.width = `${percent}%`;
-  $("sideProgressText").textContent = `${percent}% selesai`;
-
-  renderRoadmap();
-  renderContinue();
+  $("totalLessons").textContent = totalLessonCount();
 }
 
 function renderRoadmap() {
   const container = $("roadmapGrid");
 
-  container.innerHTML = levels.map((level, index) => {
-    const done = level.lessons.filter((_, lessonIndex) =>
-      isCompleted(index, lessonIndex)
-    ).length;
+  container.innerHTML = levels.map((level, index) => `
+    <article class="level-card">
+      <div class="level-top">
+        <span class="level-number">LEVEL ${index}</span>
+        <span class="level-status">${level.lessons.length} Materi</span>
+      </div>
 
-    const percent = level.lessons.length
-      ? Math.round((done / level.lessons.length) * 100)
-      : 0;
+      <h3>${escapeHTML(level.title)}</h3>
+      <p>${escapeHTML(level.description)}</p>
 
-    return `
-      <article class="level-card">
-        <div class="level-top">
-          <span class="level-number">LEVEL ${index}</span>
-          <span class="level-status">${percent}% selesai</span>
-        </div>
-        <h3>${escapeHTML(level.title)}</h3>
-        <p>${escapeHTML(level.description)}</p>
-        <div class="progress-track">
-          <div class="progress-fill" style="width:${percent}%"></div>
-        </div>
-        <div class="level-footer">
-          <span>${done}/${level.lessons.length} materi selesai</span>
-          <button class="level-button" data-level="${index}">Buka Level →</button>
-        </div>
-      </article>
-    `;
-  }).join("");
+      <div class="level-footer">
+        <span>${level.lessons.length} materi pembelajaran</span>
+        <button class="level-button" data-level="${index}">
+          Buka Level →
+        </button>
+      </div>
+    </article>
+  `).join("");
 
   container.querySelectorAll("[data-level]").forEach(button => {
     button.addEventListener("click", () => {
       openLevel(Number(button.dataset.level));
     });
-  });
-}
-
-function renderContinue() {
-  const container = $("continueCard");
-  let targetLevel = 0;
-  let targetLesson = 0;
-  let found = false;
-
-  for (let i = 0; i < levels.length; i++) {
-    for (let j = 0; j < levels[i].lessons.length; j++) {
-      if (!isCompleted(i, j)) {
-        targetLevel = i;
-        targetLesson = j;
-        found = true;
-        break;
-      }
-    }
-    if (found) break;
-  }
-
-  if (!found) {
-    container.innerHTML = `
-      <div class="continue-card">
-        <div>
-          <h3>Semua materi selesai!</h3>
-          <p>Terus ulangi materi dan lakukan latihan mandiri.</p>
-        </div>
-      </div>
-    `;
-    return;
-  }
-
-  const level = levels[targetLevel];
-  const lesson = level.lessons[targetLesson];
-
-  container.innerHTML = `
-    <div class="continue-card">
-      <div>
-        <span class="eyebrow">LEVEL ${targetLevel} · MATERI ${targetLesson + 1}</span>
-        <h3>${escapeHTML(lesson.title)}</h3>
-        <p>${escapeHTML(level.title)}</p>
-      </div>
-      <button id="continueButton">Lanjutkan →</button>
-    </div>
-  `;
-
-  $("continueButton").addEventListener("click", () => {
-    openLevel(targetLevel, targetLesson);
   });
 }
 
@@ -169,23 +65,11 @@ function openLevel(levelIndex, openLessonIndex = null) {
         <span>
           MATERI ${lessonIndex + 1} · ${escapeHTML(lesson.title)}
         </span>
-        <span>${isCompleted(levelIndex, lessonIndex) ? "✓" : "+"}</span>
+        <span class="lesson-toggle">+</span>
       </button>
 
       <div class="lesson-body material-content hidden" id="body-${lessonIndex}">
         ${lesson.content}
-
-        <div class="lesson-complete">
-          <label for="check-${lessonIndex}">
-            Tandai materi ini sudah selesai
-          </label>
-          <input
-            type="checkbox"
-            id="check-${lessonIndex}"
-            data-complete="${lessonIndex}"
-            ${isCompleted(levelIndex, lessonIndex) ? "checked" : ""}
-          >
-        </div>
       </div>
     </article>
   `).join("");
@@ -193,30 +77,28 @@ function openLevel(levelIndex, openLessonIndex = null) {
   $("lessonList").querySelectorAll("[data-lesson]").forEach(button => {
     button.addEventListener("click", () => {
       const index = Number(button.dataset.lesson);
-      $("body-" + index).classList.toggle("hidden");
-    });
-  });
+      const body = $("body-" + index);
+      const icon = button.querySelector(".lesson-toggle");
 
-  $("lessonList").querySelectorAll("[data-complete]").forEach(input => {
-    input.addEventListener("change", () => {
-      const id = lessonId(levelIndex, Number(input.dataset.complete));
-
-      if (input.checked && !completedLessons.includes(id)) {
-        completedLessons.push(id);
-      } else {
-        completedLessons = completedLessons.filter(item => item !== id);
-      }
-
-      saveProgress();
-      updateProgress();
-      showToast(input.checked ? "Materi ditandai selesai." : "Progress diperbarui.");
+      body.classList.toggle("hidden");
+      icon.textContent = body.classList.contains("hidden") ? "+" : "−";
     });
   });
 
   if (openLessonIndex !== null) {
     const body = $("body-" + openLessonIndex);
+
     if (body) {
       body.classList.remove("hidden");
+
+      const button = document.querySelector(
+        `[data-lesson="${openLessonIndex}"]`
+      );
+
+      if (button) {
+        button.querySelector(".lesson-toggle").textContent = "−";
+      }
+
       setTimeout(() => {
         $("lesson-" + openLessonIndex).scrollIntoView({
           behavior: "smooth",
@@ -254,13 +136,6 @@ function escapeHTML(value = "") {
   })[char]);
 }
 
-function showToast(message) {
-  const toast = $("toast");
-  toast.textContent = message;
-  toast.classList.add("show");
-  setTimeout(() => toast.classList.remove("show"), 2200);
-}
-
 document.querySelectorAll(".nav-link").forEach(link => {
   link.addEventListener("click", event => {
     event.preventDefault();
@@ -280,9 +155,11 @@ $("menuToggle").addEventListener("click", () => {
 
 $("currentYear").textContent = new Date().getFullYear();
 
-updateProgress();
+renderDashboard();
+renderRoadmap();
 
 const initialPage = location.hash.replace("#", "");
+
 if (["dashboard", "roadmap", "profile"].includes(initialPage)) {
   showPage(initialPage);
 } else {
