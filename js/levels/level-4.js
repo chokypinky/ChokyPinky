@@ -2560,7 +2560,7 @@ export default {
 
     <p>Periksa apakah keputusan sesuai aturan dan evaluasi hasil sistem dalam jumlah sampel yang memadai.</p>
 
-    <h2>9. RANGKUMAN</h2>
+    <h2>5. RANGKUMAN</h2>
 
     <ul>
       <li>Kebiasaan trader yang disiplin dibangun melalui rutinitas harian, jurnal, evaluasi mingguan, dan evaluasi bulanan.</li>
