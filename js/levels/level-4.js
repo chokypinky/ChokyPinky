@@ -3083,38 +3083,47 @@ export default {
       </div>
     </div>
 
-    <h3>Grafik Hasil Transaksi Mingguan</h3>
+    
+<div style="background:#ffffff; border:1px solid #e5e7eb; border-radius:12px; padding:15px; margin:15px 0;">
+  <div style="display:flex; justify-content:space-between; font-size:12px; color:#6b7280; margin-bottom:12px;">
+    <span>Profit dan Loss per transaksi</span>
+    <span>USD</span>
+  </div>
 
-    <div style="background:#ffffff; border:1px solid #e5e7eb; border-radius:12px; padding:15px; margin:15px 0;">
-      <div style="display:flex; justify-content:space-between; font-size:12px; color:#6b7280; margin-bottom:12px;">
-        <span>Profit dan Loss per transaksi</span>
-        <span>USD</span>
-      </div>
-      <div style="height:170px; position:relative; display:flex; align-items:center; justify-content:space-around; border-bottom:1px solid #9ca3af; padding:0 8px;">
-        <div style="position:absolute; left:0; right:0; top:50%; border-top:1px dashed #9ca3af;"></div>
-        <div style="height:100%; width:20%; display:flex; flex-direction:column; align-items:center; justify-content:flex-start; z-index:1;">
-          <span style="font-size:12px; color:#15803d; font-weight:bold;">+$5</span>
-          <div style="height:65px; width:65%; background:#22c55e; border-radius:5px 5px 0 0;"></div>
-          <span style="font-size:11px; margin-top:7px;">Trade 1</span>
-        </div>
-        <div style="height:100%; width:20%; display:flex; flex-direction:column; align-items:center; justify-content:flex-end; z-index:1;">
-          <div style="height:39px; width:65%; background:#ef4444; border-radius:0 0 5px 5px; margin-bottom:0;"></div>
-          <span style="font-size:12px; color:#dc2626; font-weight:bold; margin-top:5px;">-$3</span>
-          <span style="font-size:11px; margin-top:4px;">Trade 2</span>
-        </div>
-        <div style="height:100%; width:20%; display:flex; flex-direction:column; align-items:center; justify-content:flex-start; z-index:1;">
-          <span style="font-size:12px; color:#15803d; font-weight:bold;">+$4</span>
-          <div style="height:52px; width:65%; background:#22c55e; border-radius:5px 5px 0 0;"></div>
-          <span style="font-size:11px; margin-top:7px;">Trade 3</span>
-        </div>
-        <div style="height:100%; width:20%; display:flex; flex-direction:column; align-items:center; justify-content:flex-start; z-index:1;">
-          <span style="font-size:12px; color:#15803d; font-weight:bold;">+$1</span>
-          <div style="height:13px; width:65%; background:#22c55e; border-radius:5px 5px 0 0;"></div>
-          <span style="font-size:11px; margin-top:7px;">Trade 4</span>
-        </div>
-      </div>
-      <p style="font-size:11px; color:#6b7280; margin-bottom:0;">Ilustrasi posisi batang terhadap garis nol. Tinggi batang tidak menggunakan skala uang yang presisi.</p>
+  <div style="height:190px; position:relative; display:flex; justify-content:space-around; padding:0 8px;">
+    <div style="position:absolute; left:0; right:0; top:50%; border-top:1px dashed #9ca3af;"></div>
+
+    <!-- TRADE 1: PROFIT +$5 -->
+    <div style="position:relative; height:100%; width:20%; z-index:1;">
+      <div style="position:absolute; bottom:calc(50% + 65px); width:100%; text-align:center; font-size:12px; color:#15803d; font-weight:bold;">+$5</div>
+      <div style="position:absolute; bottom:50%; left:17.5%; width:65%; height:65px; background:#22c55e; border-radius:5px 5px 0 0;"></div>
+      <div style="position:absolute; bottom:3px; width:100%; text-align:center; font-size:11px;">Trade 1</div>
     </div>
+
+    <!-- TRADE 2: LOSS -$3 -->
+    <div style="position:relative; height:100%; width:20%; z-index:1;">
+      <div style="position:absolute; top:calc(50% + 42px); width:100%; text-align:center; font-size:12px; color:#dc2626; font-weight:bold;">-$3</div>
+      <div style="position:absolute; top:50%; left:17.5%; width:65%; height:39px; background:#ef4444; border-radius:0 0 5px 5px;"></div>
+      <div style="position:absolute; bottom:3px; width:100%; text-align:center; font-size:11px;">Trade 2</div>
+    </div>
+
+    <!-- TRADE 3: PROFIT +$4 -->
+    <div style="position:relative; height:100%; width:20%; z-index:1;">
+      <div style="position:absolute; bottom:calc(50% + 52px); width:100%; text-align:center; font-size:12px; color:#15803d; font-weight:bold;">+$4</div>
+      <div style="position:absolute; bottom:50%; left:17.5%; width:65%; height:52px; background:#22c55e; border-radius:5px 5px 0 0;"></div>
+      <div style="position:absolute; bottom:3px; width:100%; text-align:center; font-size:11px;">Trade 3</div>
+    </div>
+
+    <!-- TRADE 4: PROFIT +$1 -->
+    <div style="position:relative; height:100%; width:20%; z-index:1;">
+      <div style="position:absolute; bottom:calc(50% + 13px); width:100%; text-align:center; font-size:12px; color:#15803d; font-weight:bold;">+$1</div>
+      <div style="position:absolute; bottom:50%; left:17.5%; width:65%; height:13px; background:#22c55e; border-radius:5px 5px 0 0;"></div>
+      <div style="position:absolute; bottom:3px; width:100%; text-align:center; font-size:11px;">Trade 4</div>
+    </div>
+  </div>
+
+  <p style="font-size:11px; color:#6b7280; margin-bottom:0;">Ilustrasi posisi batang terhadap garis nol. Batang profit berada di atas garis nol, sedangkan batang loss berada di bawah garis nol. Tinggi batang tidak menggunakan skala uang yang presisi.</p>
+</div>
 
     <p>Win rate 75% berarti tiga dari empat transaksi berakhir profit. Namun, angka tersebut belum cukup untuk membuktikan bahwa sistem memiliki keunggulan.</p>
 
