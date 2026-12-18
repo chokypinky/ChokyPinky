@@ -972,7 +972,7 @@ export default {
 
     <p>Ingat, trader yang baik bukan orang yang selalu berhasil menebak arah harga. Trader yang baik adalah orang yang mampu membaca kondisi market, menunggu peluang yang sesuai, dan mengelola risiko ketika prediksinya salah.</p>
 
-    <p><strong>IKUTI STRUKTUR, JANGAN MENEBak ARAH.</strong></p>
+    <p><strong>IKUTI STRUKTUR, JANGAN MENEBAK ARAH.</strong></p>
     <p><strong>JIKA BELUM JELAS, LEBIH BAIK MENUNGGU.</strong></p>
   `
 },
