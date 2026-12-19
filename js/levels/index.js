@@ -11,6 +11,7 @@ import level8 from "./level-8.js";
 import level9 from "./level-9.js";
 import level10 from "./level-10.js";
 import level11 from "./level-11.js";
+import level12 from "./level-12.js";
 
 export const levels = [
   level0,
