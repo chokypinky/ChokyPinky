@@ -1,10 +1,10 @@
 
 export default {
-  title: "Level 8 - Manajemen Portofolio, Risiko Lanjutan, dan Psikologi Profesional",
+  title: "Manajemen Portofolio, Risiko Lanjutan, dan Psikologi Profesional",
   description: "Belajar mengelola risiko secara menyeluruh, memahami eksposur portofolio, menjaga modal, menghadapi tekanan psikologis, dan membangun kebiasaan trading yang lebih profesional.",
   lessons: [
     {
-      title: "1. Memahami Manajemen Portofolio dalam Trading XAUUSD",
+      title: "Memahami Manajemen Portofolio dalam Trading XAUUSD",
       content: `
         <h2>MEMAHAMI MANAJEMEN PORTOFOLIO DALAM TRADING XAUUSD</h2>
 
@@ -84,7 +84,7 @@ export default {
       `
     },
     {
-      title: "2. Korelasi dan Konsentrasi Risiko: Menghindari Risiko yang Menumpuk",
+      title: "orelasi dan Konsentrasi Risiko: Menghindari Risiko yang Menumpuk",
       content: `
         <h2>KORELASI DAN KONSENTRASI RISIKO: MENGHINDARI RISIKO YANG MENUMPUK</h2>
 
@@ -156,7 +156,7 @@ export default {
       `
     },
     {
-      title: "3. Position Sizing Lanjutan dan Pengelolaan Risiko Total Akun",
+      title: "Position Sizing Lanjutan dan Pengelolaan Risiko Total Akun",
       content: `
         <h2>POSITION SIZING LANJUTAN DAN PENGELOLAAN RISIKO TOTAL AKUN</h2>
 
@@ -232,7 +232,7 @@ export default {
       `
     },
     {
-      title: "4. Drawdown Lanjutan, Risiko Kehancuran Akun, dan Perlindungan Modal",
+      title: "Drawdown Lanjutan, Risiko Kehancuran Akun, dan Perlindungan Modal",
       content: `
         <h2>DRAWDOWN LANJUTAN, RISIKO KEHANCURAN AKUN, DAN PERLINDUNGAN MODAL</h2>
 
@@ -309,7 +309,7 @@ export default {
       `
     },
     {
-      title: "5. Menghadapi Volatilitas Tinggi, Spread Melebar, dan Risiko Eksekusi",
+      title: "Menghadapi Volatilitas Tinggi, Spread Melebar, dan Risiko Eksekusi",
       content: `
         <h2>MENGHADAPI VOLATILITAS TINGGI, SPREAD MELEBAR, DAN RISIKO EKSEKUSI</h2>
 
@@ -381,7 +381,7 @@ export default {
       `
     },
     {
-      title: "6. Psikologi Profesional: Menghadapi Losing Streak, FOMO, dan Tekanan Mental",
+      title: "Psikologi Profesional: Menghadapi Losing Streak, FOMO, dan Tekanan Mental",
       content: `
         <h2>PSIKOLOGI PROFESIONAL: MENGHADAPI LOSING STREAK, FOMO, DAN TEKANAN MENTAL</h2>
 
@@ -469,7 +469,7 @@ export default {
       `
     },
     {
-      title: "7. Rutinitas Trader Profesional, Pengelolaan Waktu, dan Keseimbangan Hidup",
+      title: "Rutinitas Trader Profesional, Pengelolaan Waktu, dan Keseimbangan Hidup",
       content: `
         <h2>RUTINITAS TRADER PROFESIONAL, PENGELOLAAN WAKTU, DAN KESEIMBANGAN HIDUP</h2>
 
@@ -562,7 +562,7 @@ export default {
       `
     },
     {
-      title: "8. Evaluasi Portofolio, Review Bulanan, dan Roadmap Menjaga Modal Jangka Panjang",
+      title: "Evaluasi Portofolio, Review Bulanan, dan Roadmap Menjaga Modal Jangka Panjang",
       content: `
         <h2>EVALUASI PORTOFOLIO, REVIEW BULANAN, DAN ROADMAP MENJAGA MODAL JANGKA PANJANG</h2>
 
