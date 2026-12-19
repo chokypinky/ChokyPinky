@@ -1,6 +1,6 @@
 
 export default {
-  title: "Level 5 - Statistik Trading dan Analisis Performa",
+  title: "STATISTIK TRADING & ANALISIS PERFORMA",
 
   description:
     "Mempelajari cara mengukur kualitas sistem trading menggunakan statistik, Win Rate, Risk Reward Ratio, Expectancy, Drawdown, Profit Factor, dan berbagai ukuran performa agar sistem dapat dievaluasi berdasarkan data.",
