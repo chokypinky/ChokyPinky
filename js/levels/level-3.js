@@ -753,7 +753,7 @@ export default {
 },
 
 {
-  title: "Liquidity, Sweep, dan Stop Hunt: Memahami Pergerakan Harga di Sekitar Area Penting",
+  title: "Liquidity, Sweep, dan Stop Hunt Memahami Pergerakan Harga di Sekitar Area Penting",
   content: `
     <h2>1. PENGERTIAN</h2>
 
