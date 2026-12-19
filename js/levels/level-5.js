@@ -1,9 +1,9 @@
 
 export default {
-  title: "STATISTIK TRADING & ANALISIS PERFORMA",
+  title: "LEVEL 5 - STATISTIK TRADING DAN ANALISIS PERFORMA",
 
   description:
-    "Mempelajari cara mengukur kualitas sistem trading menggunakan statistik, Win Rate, Risk Reward Ratio, Expectancy, Drawdown, Profit Factor, dan berbagai ukuran performa agar sistem dapat dievaluasi berdasarkan data.",
+    "Belajar membaca hasil trading melalui Win Rate, Risk Reward Ratio, Expectancy, Drawdown, Profit Factor, Sample Size, dan evaluasi performa untuk mengetahui kekuatan serta kelemahan sistem trading.",
 
   lessons: [
 
@@ -15,319 +15,242 @@ export default {
       title: "Memahami Win Rate, Risk Reward Ratio, dan Expectancy",
 
       content: `
-        <h2>1. MENGAPA TRADER HARUS MEMAHAMI STATISTIK?</h2>
+        <h2>1. PENGERTIAN</h2>
 
-        <p>
-          Pada level sebelumnya, kita sudah mempelajari dasar trading,
-          analisis market, manajemen risiko, struktur market, hingga
-          membangun sistem trading pribadi.
-        </p>
+        <p>Pada level sebelumnya, kita sudah mempelajari cara membuat trading plan, mengelola risiko, membaca market structure, dan membangun sistem trading.</p>
 
-        <p>
-          Sekarang kita masuk ke tahap berikutnya, yaitu belajar mengukur
-          performa sistem trading menggunakan data statistik.
-        </p>
+        <p>Sekarang muncul pertanyaan penting:</p>
 
-        <p>
-          Seorang trader tidak cukup hanya mengetahui apakah transaksi
-          terakhir menghasilkan profit atau loss. Trader juga harus
-          memahami apakah sistem yang digunakan memiliki hasil yang
-          baik apabila dijalankan secara konsisten dalam jangka panjang.
-        </p>
+        <p><strong>Bagaimana cara mengetahui apakah sistem trading kita benar-benar memiliki hasil yang baik?</strong></p>
 
-        <p>Ada tiga dasar statistik yang perlu dipahami terlebih dahulu:</p>
+        <p>Jawabannya tidak cukup hanya dengan melihat berapa kali kita profit. Kita perlu memahami statistik trading.</p>
+
+        <p>Statistik trading adalah kumpulan angka yang digunakan untuk mengukur dan mengevaluasi hasil transaksi.</p>
+
+        <p>Ada tiga istilah dasar yang perlu kamu pahami:</p>
 
         <ul>
-          <li><strong>Win Rate:</strong> Persentase transaksi yang menghasilkan profit.</li>
-          <li><strong>Risk Reward Ratio:</strong> Perbandingan risiko dengan target keuntungan.</li>
-          <li><strong>Expectancy:</strong> Perkiraan rata-rata hasil dari setiap transaksi berdasarkan data.</li>
+          <li><strong>Win Rate</strong> = Persentase transaksi yang menghasilkan profit.</li>
+          <li><strong>Risk Reward Ratio (RR)</strong> = Perbandingan antara risiko yang direncanakan dengan potensi keuntungan.</li>
+          <li><strong>Expectancy</strong> = Perkiraan rata-rata hasil yang diharapkan dari setiap transaksi berdasarkan data historis.</li>
         </ul>
 
-        <h2>2. MEMAHAMI WIN RATE</h2>
+        <h2>2. FUNGSI</h2>
 
-        <p>
-          Win Rate adalah persentase jumlah transaksi yang menghasilkan
-          profit dibandingkan dengan seluruh transaksi yang sudah selesai.
-        </p>
+        <p>Kenapa tiga angka ini penting?</p>
 
-        <div class="formula-box">
-          Win Rate = (Jumlah Transaksi Profit / Total Transaksi) × 100%
+        <ol>
+          <li>Membantu mengetahui seberapa sering strategi menghasilkan profit.</li>
+          <li>Membantu membandingkan potensi keuntungan dengan risiko.</li>
+          <li>Membantu mengetahui apakah sistem memiliki expectancy positif atau negatif.</li>
+          <li>Mengurangi kebiasaan menilai strategi hanya dari beberapa transaksi.</li>
+        </ol>
+
+        <p>Ingat, strategi dengan Win Rate tinggi belum tentu lebih baik daripada strategi dengan Win Rate rendah.</p>
+
+        <p>Kita harus melihat hubungan antara Win Rate, Risk Reward Ratio, dan Expectancy secara bersamaan.</p>
+
+        <h2>3. CARA KERJA</h2>
+
+        <h3>A. Memahami Win Rate</h3>
+
+        <p>Win Rate menunjukkan persentase transaksi yang menghasilkan profit dari seluruh transaksi yang sudah selesai.</p>
+
+        <p>Rumusnya:</p>
+
+        <div class="material-highlight">
+          <strong>Win Rate = (Jumlah Transaksi Profit / Total Transaksi) x 100%</strong>
         </div>
 
         <p>Contoh:</p>
 
         <ul>
-          <li>Total transaksi: 20 kali.</li>
-          <li>Transaksi profit: 12 kali.</li>
-          <li>Transaksi loss: 8 kali.</li>
+          <li>Total transaksi: 100 kali.</li>
+          <li>Transaksi profit: 60 kali.</li>
+          <li>Transaksi loss: 40 kali.</li>
         </ul>
 
-        <div class="formula-box">
-          Win Rate = (12 / 20) × 100%<br>
-          <strong>Win Rate = 60%</strong>
-        </div>
+        <p>Perhitungannya:</p>
 
-        <p>
-          Artinya, dari 20 transaksi yang dilakukan, 60% menghasilkan
-          profit dan 40% menghasilkan loss.
-        </p>
+        <p>60 / 100 x 100% = <strong>60%</strong></p>
 
-        <p>
-          Namun, Win Rate tidak menjelaskan berapa besar keuntungan
-          yang diperoleh ketika menang dan berapa besar kerugian
-          ketika mengalami loss.
-        </p>
+        <p>Artinya, dari 100 transaksi yang dilakukan, 60 transaksi menghasilkan profit dan 40 transaksi mengalami loss.</p>
 
-        <p>
-          Karena itu, kita perlu memahami Risk Reward Ratio.
-        </p>
+        <h3>B. Memahami Risk Reward Ratio</h3>
 
-        <h2>3. MEMAHAMI RISK REWARD RATIO</h2>
+        <p>Risk Reward Ratio atau RR digunakan untuk membandingkan risiko dengan potensi keuntungan yang direncanakan.</p>
 
-        <p>
-          Risk Reward Ratio atau RR adalah perbandingan antara risiko
-          yang direncanakan dengan target keuntungan dalam sebuah transaksi.
-        </p>
-
-        <p>Contoh:</p>
+        <p>Contohnya:</p>
 
         <ul>
-          <li>Risiko yang direncanakan: $10.</li>
-          <li>Target keuntungan: $20.</li>
+          <li>Risiko yang direncanakan: 10 Dolar.</li>
+          <li>Target keuntungan: 20 Dolar.</li>
         </ul>
 
-        <div class="formula-box">
-          Risk Reward Ratio = 10 : 20<br>
-          <strong>RR = 1 : 2</strong>
-        </div>
+        <p>Perbandingannya adalah 1:2.</p>
 
-        <p>
-          Artinya, trader merencanakan risiko sebesar 1 bagian untuk
-          mendapatkan potensi keuntungan sebesar 2 bagian.
-        </p>
+        <p>Artinya, kamu merencanakan risiko sebesar 1 bagian untuk mengejar potensi keuntungan sebesar 2 bagian.</p>
 
-        <p>Contoh perbandingan lainnya:</p>
+        <p>RR adalah perbandingan rencana, bukan jaminan bahwa target akan tercapai.</p>
+
+        <h3>C. Memahami Expectancy</h3>
+
+        <p>Expectancy membantu kita memperkirakan rata-rata hasil setiap transaksi berdasarkan statistik yang sudah dikumpulkan.</p>
+
+        <p>Untuk menghitungnya, kita perlu mengetahui:</p>
 
         <ul>
-          <li>RR 1:1 berarti risiko $10 untuk target $10.</li>
-          <li>RR 1:2 berarti risiko $10 untuk target $20.</li>
-          <li>RR 1:3 berarti risiko $10 untuk target $30.</li>
+          <li>Persentase Win Rate.</li>
+          <li>Rata-rata keuntungan setiap transaksi profit.</li>
+          <li>Persentase transaksi loss.</li>
+          <li>Rata-rata kerugian setiap transaksi loss.</li>
         </ul>
 
-        <div class="note-box">
-          <strong>Catatan penting:</strong>
-          RR yang direncanakan tidak selalu sama dengan hasil aktual.
-          Posisi bisa ditutup lebih awal, terkena slippage, atau
-          mengalami biaya transaksi. Karena itu, evaluasi sistem
-          juga harus melihat hasil transaksi yang benar-benar terjadi.
+        <p>Rumus sederhananya:</p>
+
+        <div class="material-highlight">
+          <strong>Expectancy = (Win Rate x Average Win) - (Loss Rate x Average Loss)</strong>
         </div>
 
-        <h2>4. MEMAHAMI EXPECTANCY</h2>
+        <p>Gunakan angka dalam satuan yang sama, misalnya semuanya dalam satuan R.</p>
 
-        <p>
-          Setelah memahami Win Rate dan Risk Reward Ratio, sekarang
-          kita masuk ke salah satu ukuran terpenting dalam evaluasi
-          sistem trading, yaitu Expectancy.
-        </p>
+        <h2>4. PENJELASAN MENDALAM</h2>
 
-        <p>
-          Expectancy adalah perkiraan rata-rata hasil yang dihasilkan
-          oleh sebuah sistem trading untuk setiap transaksi berdasarkan
-          data historis.
-        </p>
+        <h3>A. Apakah Win Rate Tinggi Selalu Bagus?</h3>
 
-        <div class="formula-box">
-          Expectancy = (Win Rate × Average Win) - (Loss Rate × Average Loss)
-        </div>
+        <p>Belum tentu.</p>
 
-        <p>Keterangan:</p>
+        <p>Bayangkan ada dua strategi trading XAUUSD.</p>
 
-        <ul>
-          <li>Win Rate: Persentase transaksi profit dalam bentuk desimal.</li>
-          <li>Loss Rate: Persentase transaksi loss dalam bentuk desimal.</li>
-          <li>Average Win: Rata-rata keuntungan transaksi yang profit.</li>
-          <li>Average Loss: Rata-rata kerugian transaksi yang loss.</li>
-        </ul>
-
-        <p>Contoh perhitungan:</p>
-
-        <ul>
-          <li>Win Rate: 60% atau 0,60.</li>
-          <li>Loss Rate: 40% atau 0,40.</li>
-          <li>Average Win: $20.</li>
-          <li>Average Loss: $10.</li>
-        </ul>
-
-        <div class="formula-box">
-          Expectancy = (0,60 × 20) - (0,40 × 10)<br>
-          Expectancy = 12 - 4<br>
-          <strong>Expectancy = +$8 per transaksi</strong>
-        </div>
-
-        <p>
-          Berdasarkan data tersebut, sistem memiliki estimasi hasil
-          rata-rata positif sebesar $8 untuk setiap transaksi sebelum
-          biaya transaksi diperhitungkan.
-        </p>
-
-        <p>
-          Angka tersebut bukan berarti setiap transaksi akan menghasilkan
-          $8. Ada transaksi yang profit lebih besar, ada yang profit lebih
-          kecil, dan ada juga transaksi yang mengalami kerugian.
-        </p>
-
-        <p>
-          Expectancy menggambarkan rata-rata hasil dari sekumpulan
-          transaksi, bukan hasil yang dijamin pada transaksi berikutnya.
-        </p>
-
-        <h2>5. WIN RATE TINGGI BELUM TENTU MENGUNTUNGKAN</h2>
-
-        <p>
-          Banyak trader terlalu fokus mengejar Win Rate tinggi.
-          Padahal, sistem dengan Win Rate tinggi tetap bisa mengalami
-          kerugian apabila rata-rata kerugiannya jauh lebih besar
-          daripada rata-rata keuntungannya.
-        </p>
-
-        <p><strong>Sistem A:</strong></p>
-
+        <p><strong>Strategi A:</strong></p>
         <ul>
           <li>Win Rate: 80%.</li>
-          <li>Loss Rate: 20%.</li>
-          <li>Average Win: $5.</li>
-          <li>Average Loss: $25.</li>
+          <li>Rata-rata profit: 1R.</li>
+          <li>Rata-rata loss: 4R.</li>
         </ul>
 
-        <div class="formula-box">
-          Expectancy = (0,80 × 5) - (0,20 × 25)<br>
-          Expectancy = 4 - 5<br>
-          <strong>Expectancy = -$1</strong>
-        </div>
+        <p>Expectancy:</p>
+        <p>(0,80 x 1R) - (0,20 x 4R) = 0R.</p>
 
-        <p>
-          Walaupun Win Rate mencapai 80%, sistem A memiliki
-          expectancy negatif.
-        </p>
+        <p><strong>Strategi B:</strong></p>
+        <ul>
+          <li>Win Rate: 45%.</li>
+          <li>Rata-rata profit: 2R.</li>
+          <li>Rata-rata loss: 1R.</li>
+        </ul>
 
-        <p><strong>Sistem B:</strong></p>
+        <p>Expectancy:</p>
+        <p>(0,45 x 2R) - (0,55 x 1R) = +0,35R.</p>
+
+        <p>Dari ilustrasi tersebut, Strategi B memiliki expectancy positif meskipun Win Rate-nya lebih rendah.</p>
+
+        <p>Inilah alasan kita tidak boleh menilai sistem hanya dari Win Rate.</p>
+
+        <h3>B. Apa Arti Expectancy Positif dan Negatif?</h3>
 
         <ul>
-          <li>Win Rate: 40%.</li>
-          <li>Loss Rate: 60%.</li>
-          <li>Average Win: $30.</li>
-          <li>Average Loss: $10.</li>
+          <li><strong>Expectancy positif:</strong> Rata-rata hasil historis per transaksi menunjukkan nilai positif.</li>
+          <li><strong>Expectancy negatif:</strong> Rata-rata hasil historis per transaksi menunjukkan nilai negatif.</li>
+          <li><strong>Expectancy nol:</strong> Rata-rata hasil sebelum biaya tambahan berada di sekitar titik impas.</li>
         </ul>
 
-        <div class="formula-box">
-          Expectancy = (0,40 × 30) - (0,60 × 10)<br>
-          Expectancy = 12 - 6<br>
-          <strong>Expectancy = +$6</strong>
-        </div>
+        <p>Hasil tersebut tetap dipengaruhi jumlah sampel, kualitas data, biaya transaksi, dan kondisi market.</p>
 
-        <p>
-          Walaupun Win Rate hanya 40%, sistem B memiliki expectancy positif.
-        </p>
+        <h3>C. Jangan Lupa Biaya Transaksi</h3>
 
-        <p>
-          Dari contoh tersebut kita bisa memahami bahwa Win Rate
-          tidak boleh dinilai sendirian. Kita harus melihat hubungan
-          antara tingkat kemenangan, rata-rata keuntungan, dan
-          rata-rata kerugian.
-        </p>
+        <p>Dalam trading XAUUSD, hasil transaksi tidak hanya dipengaruhi pergerakan harga.</p>
 
-        <h2>6. EXPECTANCY DAN BIAYA TRANSAKSI</h2>
-
-        <p>
-          Hasil perhitungan expectancy akan lebih berguna apabila
-          menggunakan data hasil bersih transaksi.
-        </p>
-
-        <p>
-          Dalam trading XAUUSD, hasil transaksi dapat dipengaruhi oleh:
-        </p>
+        <p>Ada beberapa biaya yang perlu diperhatikan:</p>
 
         <ul>
           <li>Spread.</li>
-          <li>Komisi broker jika berlaku.</li>
-          <li>Swap atau biaya menginap jika berlaku.</li>
-          <li>Slippage saat eksekusi.</li>
+          <li>Komisi.</li>
+          <li>Swap jika posisi menginap dan dikenakan biaya.</li>
+          <li>Slippage.</li>
         </ul>
 
-        <p>
-          Oleh karena itu, Average Win dan Average Loss sebaiknya
-          dihitung dari hasil bersih setelah biaya transaksi yang
-          relevan diperhitungkan.
-        </p>
+        <p>Jika biaya transaksi belum dimasukkan ke dalam perhitungan, hasil statistik bisa terlihat lebih baik daripada kondisi sebenarnya.</p>
 
-        <div class="note-box">
-          <strong>Ingat:</strong>
-          Sistem yang terlihat menguntungkan sebelum biaya transaksi
-          belum tentu tetap menguntungkan setelah seluruh biaya dihitung.
+        <h2>5. CONTOH NYATA</h2>
+
+        <div class="material-highlight">
+          Semua angka berikut adalah SIMULASI UNTUK BELAJAR, bukan hasil transaksi nyata atau jaminan keuntungan.
         </div>
 
-        <h2>7. HUBUNGAN WIN RATE, RR, DAN EXPECTANCY</h2>
-
-        <p>
-          Ketiga ukuran ini saling berhubungan dan harus dibaca
-          secara bersamaan.
-        </p>
+        <p>Anggap kamu sedang menguji strategi XAUUSD dengan 100 transaksi.</p>
 
         <ul>
-          <li>Win Rate menunjukkan seberapa sering sistem menghasilkan profit.</li>
-          <li>RR menunjukkan perbandingan risiko dan target keuntungan yang direncanakan.</li>
-          <li>Expectancy menunjukkan rata-rata hasil sistem berdasarkan transaksi aktual.</li>
+          <li>60 transaksi profit.</li>
+          <li>40 transaksi loss.</li>
+          <li>Rata-rata profit: 1,5R.</li>
+          <li>Rata-rata loss: 1R.</li>
         </ul>
 
-        <p>
-          Contohnya, seorang trader memiliki Win Rate 50%.
-          Apabila rata-rata keuntungan bersihnya $20 dan rata-rata
-          kerugiannya $10, expectancy-nya adalah:
-        </p>
+        <p>Win Rate = 60 / 100 x 100% = 60%.</p>
 
-        <div class="formula-box">
-          Expectancy = (0,50 × 20) - (0,50 × 10)<br>
-          Expectancy = 10 - 5<br>
-          <strong>Expectancy = +$5</strong>
-        </div>
+        <p>Expectancy:</p>
 
-        <p>
-          Dengan demikian, sistem tersebut memiliki estimasi
-          hasil rata-rata positif sebesar $5 per transaksi.
-        </p>
+        <p>(0,60 x 1,5R) - (0,40 x 1R)</p>
 
-        <h2>8. KESIMPULAN</h2>
+        <p>= 0,90R - 0,40R</p>
 
-        <p>
-          Pada materi pertama Level 5, kita sudah mempelajari tiga
-          dasar statistik untuk mengevaluasi kualitas sistem trading.
-        </p>
+        <p>= <strong>+0,50R per transaksi.</strong></p>
+
+        <p>Artinya, berdasarkan data simulasi tersebut, rata-rata hasil sistem adalah positif sebesar 0,50R per transaksi sebelum biaya yang belum dimasukkan.</p>
+
+        <h2>6. PENERAPAN</h2>
+
+        <p>Mulai sekarang, jangan hanya mencatat profit dan loss.</p>
+
+        <p>Catat juga:</p>
+
+        <ol>
+          <li>Total transaksi yang sudah selesai.</li>
+          <li>Jumlah transaksi profit.</li>
+          <li>Jumlah transaksi loss.</li>
+          <li>Rata-rata profit.</li>
+          <li>Rata-rata loss.</li>
+          <li>Risk Reward Ratio yang direncanakan dan hasil aktual.</li>
+          <li>Expectancy sistem.</li>
+        </ol>
+
+        <p>Gunakan data tersebut untuk mengevaluasi strategi secara berkala.</p>
+
+        <h2>7. KESALAHAN UMUM</h2>
+
+        <h3>1. Menganggap Win Rate Tinggi Pasti Menguntungkan</h3>
+        <p>Win Rate harus dilihat bersama rata-rata profit dan rata-rata loss.</p>
+
+        <h3>2. Menganggap RR 1:3 Pasti Menghasilkan Profit</h3>
+        <p>RR hanya menunjukkan perbandingan rencana. Harga belum tentu mencapai target.</p>
+
+        <h3>3. Menghitung Statistik dari Sedikit Transaksi</h3>
+        <p>Beberapa transaksi belum cukup untuk menggambarkan performa strategi secara menyeluruh.</p>
+
+        <h3>4. Tidak Memasukkan Biaya Transaksi</h3>
+        <p>Spread, komisi, swap, dan slippage dapat mengubah hasil akhir.</p>
+
+        <h2>8. TIPS CHOKY PINKY</h2>
+
+        <h3>Prinsip 1: Jangan Terpaku pada Win Rate</h3>
+        <p>Trader yang baik bukan hanya mencari kemenangan sebanyak mungkin. Pahami juga seberapa besar risiko dan hasil dari setiap transaksi.</p>
+
+        <h3>Prinsip 2: Pahami Angka Sebelum Mengambil Kesimpulan</h3>
+        <p>Jangan langsung menganggap strategi bagus hanya karena beberapa kali profit. Kumpulkan data dan evaluasi dengan tenang.</p>
+
+        <h3>Prinsip 3: Cari Sistem yang Bisa Kamu Jalankan</h3>
+        <p>Strategi harus sesuai dengan kemampuan, toleransi risiko, dan kedisiplinan kamu. Jangan hanya mengejar angka yang terlihat menarik.</p>
+
+        <h2>9. RANGKUMAN</h2>
 
         <ul>
-          <li>Win Rate mengukur persentase transaksi yang profit.</li>
-          <li>Risk Reward Ratio membandingkan risiko dengan target keuntungan.</li>
-          <li>Expectancy memperkirakan rata-rata hasil setiap transaksi berdasarkan data.</li>
+          <li>Win Rate mengukur persentase transaksi profit.</li>
+          <li>Risk Reward Ratio membandingkan risiko dengan potensi keuntungan.</li>
+          <li>Expectancy mengukur rata-rata hasil per transaksi berdasarkan data.</li>
+          <li>Win Rate tinggi tidak otomatis berarti sistem lebih menguntungkan.</li>
+          <li>Expectancy perlu dihitung dengan data yang memadai dan biaya transaksi yang realistis.</li>
+          <li>Evaluasi strategi harus menggunakan beberapa ukuran statistik secara bersamaan.</li>
         </ul>
-
-        <p>
-          Namun, mengetahui bahwa sistem memiliki expectancy positif
-          belum cukup. Kita juga harus mengetahui seberapa besar
-          penurunan modal yang mungkin terjadi ketika sistem mengalami
-          serangkaian kerugian.
-        </p>
-
-        <p>
-          Inilah alasan kita perlu melanjutkan pembelajaran ke materi
-          berikutnya, yaitu Drawdown dan Losing Streak.
-        </p>
-
-        <p>
-          <strong>
-            Trader yang baik tidak hanya mengukur seberapa sering
-            mendapatkan profit, tetapi juga memahami seberapa besar
-            risiko yang harus dihadapi untuk mendapatkan profit tersebut.
-          </strong>
-        </p>
       `
     },
 
@@ -339,316 +262,125 @@ export default {
       title: "Drawdown, Losing Streak, dan Mengukur Risiko Kerusakan Modal",
 
       content: `
-        <h2>1. HUBUNGAN EXPECTANCY DENGAN DRAWDOWN</h2>
+        <h2>1. PENGERTIAN</h2>
 
-        <p>
-          Pada materi sebelumnya, kita sudah mempelajari Win Rate,
-          Risk Reward Ratio, dan Expectancy untuk mengetahui apakah
-          sebuah sistem memiliki kecenderungan menghasilkan keuntungan
-          berdasarkan data historis.
-        </p>
+        <p>Dalam trading, kita tidak hanya perlu mengetahui berapa besar keuntungan yang bisa diperoleh.</p>
 
-        <p>
-          Namun, ada satu hal penting yang belum kita bahas:
-          bagaimana kondisi modal ketika sistem mengalami kerugian
-          secara berurutan?
-        </p>
+        <p>Kita juga harus memahami seberapa besar penurunan modal yang mungkin terjadi ketika strategi mengalami periode buruk.</p>
 
-        <p>
-          Sebuah sistem bisa memiliki expectancy positif, tetapi
-          tetap mengalami periode kerugian sebelum kembali menghasilkan
-          keuntungan.
-        </p>
+        <p>Di sinilah kita perlu mengenal Drawdown dan Losing Streak.</p>
 
-        <p>
-          Oleh karena itu, trader perlu memahami Drawdown dan
-          Losing Streak agar bisa mengukur risiko penurunan modal.
-        </p>
+        <h3>Apa Itu Drawdown?</h3>
 
-        <h2>2. APA ITU DRAWDOWN?</h2>
+        <p>Drawdown adalah penurunan nilai akun dari titik tertinggi sebelumnya menuju titik terendah berikutnya sebelum kembali membentuk titik tertinggi baru.</p>
 
-        <p>
-          Drawdown adalah penurunan nilai modal trading dari titik
-          tertinggi sebelumnya menuju nilai yang lebih rendah.
-        </p>
+        <h3>Apa Itu Losing Streak?</h3>
+
+        <p>Losing Streak adalah kondisi ketika trader mengalami beberapa transaksi loss secara berturut-turut.</p>
+
+        <p>Keduanya penting karena strategi yang terlihat menguntungkan tetap bisa mengalami periode kerugian.</p>
+
+        <h2>2. FUNGSI</h2>
+
+        <p>Kenapa kamu harus memahami Drawdown?</p>
+
+        <ol>
+          <li>Mengetahui seberapa besar penurunan modal yang pernah terjadi.</li>
+          <li>Mengukur kemampuan sistem menghadapi periode kerugian.</li>
+          <li>Membantu menentukan ukuran risiko yang lebih realistis.</li>
+          <li>Menghindari penggunaan lot terlalu besar.</li>
+          <li>Membantu menjaga kondisi psikologis saat menghadapi Losing Streak.</li>
+        </ol>
+
+        <h2>3. CARA KERJA</h2>
+
+        <h3>A. Menghitung Drawdown</h3>
+
+        <p>Rumus persentase Drawdown:</p>
+
+        <div class="material-highlight">
+          <strong>Drawdown = (Penurunan dari Peak / Nilai Peak) x 100%</strong>
+        </div>
+
+        <p>Peak adalah titik tertinggi nilai akun sebelum mengalami penurunan.</p>
 
         <p>Contoh:</p>
 
         <ul>
-          <li>Modal akun naik dari $1.000 menjadi $1.200.</li>
-          <li>Setelah itu akun mengalami kerugian.</li>
-          <li>Modal turun menjadi $1.080.</li>
+          <li>Nilai akun tertinggi: 1.000 Dolar.</li>
+          <li>Nilai akun terendah setelahnya: 800 Dolar.</li>
+          <li>Penurunan: 200 Dolar.</li>
         </ul>
 
-        <div class="formula-box">
-          Drawdown = Modal Tertinggi - Modal Saat Ini<br>
-          Drawdown = $1.200 - $1.080<br>
-          <strong>Drawdown = $120</strong>
-        </div>
+        <p>Drawdown = 200 / 1.000 x 100% = <strong>20%</strong>.</p>
 
-        <p>
-          Artinya, akun mengalami penurunan sebesar $120 dari
-          titik tertinggi sebelumnya.
-        </p>
+        <h3>B. Menghitung Losing Streak</h3>
 
-        <h2>3. CARA MENGHITUNG DRAWDOWN DALAM PERSENTASE</h2>
-
-        <p>
-          Selain menghitung nilai uang, drawdown juga perlu dihitung
-          dalam bentuk persentase agar bisa dibandingkan pada akun
-          dengan ukuran modal berbeda.
-        </p>
-
-        <div class="formula-box">
-          Drawdown (%) = (Penurunan Modal / Modal Tertinggi) × 100%
-        </div>
-
-        <p>Contoh:</p>
+        <p>Misalnya hasil 8 transaksi kamu adalah:</p>
 
         <ul>
-          <li>Modal tertinggi: $1.200.</li>
-          <li>Modal saat ini: $1.080.</li>
-          <li>Penurunan modal: $120.</li>
+          <li>Profit.</li>
+          <li>Loss.</li>
+          <li>Loss.</li>
+          <li>Loss.</li>
+          <li>Profit.</li>
+          <li>Loss.</li>
+          <li>Loss.</li>
+          <li>Profit.</li>
         </ul>
 
-        <div class="formula-box">
-          Drawdown = ($120 / $1.200) × 100%<br>
-          <strong>Drawdown = 10%</strong>
-        </div>
+        <p>Dari urutan tersebut, terdapat Losing Streak sebanyak 3 transaksi berturut-turut dan 2 transaksi berturut-turut.</p>
 
-        <p>
-          Artinya, akun mengalami penurunan sebesar 10% dari
-          titik modal tertinggi sebelumnya.
-        </p>
+        <p>Catat Losing Streak terpanjang, bukan hanya jumlah total transaksi loss.</p>
 
-        <h2>4. MEMAHAMI BALANCE DAN EQUITY</h2>
+        <h2>4. PENJELASAN MENDALAM</h2>
 
-        <p>
-          Untuk memahami drawdown dengan benar, kita perlu
-          membedakan Balance dan Equity.
-        </p>
+        <h3>A. Kenapa Drawdown Perlu Diperhatikan?</h3>
+
+        <p>Bayangkan modal trading kamu sebesar 1.000 Dolar.</p>
+
+        <p>Setelah beberapa transaksi, modal turun menjadi 800 Dolar.</p>
+
+        <p>Artinya, akun mengalami penurunan sebesar 20% dari titik tertinggi sebelumnya.</p>
+
+        <p>Untuk kembali dari 800 Dolar ke 1.000 Dolar, kamu membutuhkan kenaikan sebesar 25% dari modal yang tersisa.</p>
+
+        <p>Perhatikan bahwa persentase penurunan dan persentase pemulihan tidak sama.</p>
+
+        <h3>B. Hubungan Drawdown dengan Kerugian Beruntun</h3>
+
+        <p>Jika setiap transaksi menggunakan persentase risiko yang sama dari saldo berjalan, kerugian akan dihitung dari modal yang tersisa.</p>
+
+        <p>Contoh simulasi:</p>
 
         <ul>
-          <li>
-            <strong>Balance:</strong> Saldo akun berdasarkan transaksi
-            yang sudah ditutup.
-          </li>
-          <li>
-            <strong>Equity:</strong> Nilai akun saat ini setelah
-            memperhitungkan keuntungan atau kerugian dari posisi
-            yang masih terbuka.
-          </li>
+          <li>Modal awal: 1.000 Dolar.</li>
+          <li>Risiko setiap transaksi: 2% dari saldo berjalan.</li>
+          <li>Hasil: 5 kali loss berturut-turut.</li>
         </ul>
 
-        <p>
-          Contohnya, balance akun sebesar $1.000.
-          Trader sedang memiliki posisi terbuka dengan floating loss $50.
-        </p>
+        <p>Setelah setiap kerugian, saldo menjadi lebih kecil sehingga nominal risiko berikutnya juga ikut berubah.</p>
 
-        <div class="formula-box">
-          Equity = Balance + Floating Profit/Loss<br>
-          Equity = $1.000 - $50<br>
-          <strong>Equity = $950</strong>
-        </div>
+        <p>Perkiraan saldo akhir:</p>
 
-        <p>
-          Dari contoh tersebut, balance masih $1.000, tetapi
-          equity sudah turun menjadi $950.
-        </p>
+        <p>1.000 x 0,98 x 0,98 x 0,98 x 0,98 x 0,98</p>
 
-        <p>
-          Karena itu, kita mengenal dua pengukuran:
-        </p>
+        <p>Hasilnya sekitar 903,92 Dolar.</p>
 
-        <ul>
-          <li>
-            <strong>Balance Drawdown:</strong> Penurunan yang dihitung
-            berdasarkan balance akun.
-          </li>
-          <li>
-            <strong>Equity Drawdown:</strong> Penurunan yang dihitung
-            berdasarkan equity akun.
-          </li>
-        </ul>
+        <p>Penurunan modal sekitar 9,61%, bukan tepat 10% karena risiko dihitung dari saldo yang terus berubah.</p>
 
-        <div class="note-box">
-          <strong>Catatan:</strong>
-          Equity drawdown dapat menunjukkan tekanan risiko yang sedang
-          terjadi meskipun posisi trading belum ditutup.
-        </div>
+        <h3>C. Recovery Drawdown</h3>
 
-        <h2>5. APA ITU MAXIMUM DRAWDOWN?</h2>
-
-        <p>
-          Maximum Drawdown atau Max Drawdown adalah penurunan terbesar
-          dari titik tertinggi menuju titik terendah berikutnya
-          dalam periode pengamatan.
-        </p>
-
-        <p>Contoh perjalanan modal:</p>
-
-        <ul>
-          <li>Modal awal: $1.000.</li>
-          <li>Modal naik menjadi $1.300.</li>
-          <li>Modal turun menjadi $1.100.</li>
-          <li>Modal naik kembali menjadi $1.400.</li>
-          <li>Modal turun menjadi $1.200.</li>
-        </ul>
-
-        <p>
-          Penurunan pertama adalah $200 dari puncak $1.300.
-          Persentasenya sekitar 15,38%.
-        </p>
-
-        <p>
-          Penurunan kedua adalah $200 dari puncak $1.400.
-          Persentasenya sekitar 14,29%.
-        </p>
-
-        <div class="formula-box">
-          Max Drawdown = 15,38%
-        </div>
-
-        <p>
-          Jadi, Maximum Drawdown pada rangkaian data tersebut
-          adalah sekitar 15,38%.
-        </p>
-
-        <p>
-          Max Drawdown membantu trader memahami penurunan terburuk
-          yang pernah dialami sistem selama periode pengujian.
-        </p>
-
-        <h2>6. APA ITU LOSING STREAK?</h2>
-
-        <p>
-          Losing Streak adalah kondisi ketika trader mengalami
-          beberapa transaksi loss secara berurutan.
-        </p>
-
-        <p>Contoh:</p>
-
-        <ul>
-          <li>Transaksi pertama: Loss.</li>
-          <li>Transaksi kedua: Loss.</li>
-          <li>Transaksi ketiga: Loss.</li>
-          <li>Transaksi keempat: Loss.</li>
-          <li>Transaksi kelima: Win.</li>
-        </ul>
-
-        <p>
-          Pada contoh tersebut, trader mengalami empat kali loss
-          berturut-turut sebelum mendapatkan profit.
-        </p>
-
-        <p>
-          Losing Streak merupakan bagian yang mungkin terjadi
-          dalam sistem trading. Bahkan sistem yang memiliki
-          expectancy positif tetap bisa mengalami beberapa
-          kerugian secara berurutan.
-        </p>
-
-        <h2>7. MENGAPA LOSING STREAK HARUS DIPERHATIKAN?</h2>
-
-        <p>
-          Losing Streak penting karena dapat memberikan tekanan
-          terhadap modal dan psikologi trader.
-        </p>
-
-        <p>Beberapa dampaknya antara lain:</p>
-
-        <ul>
-          <li>Modal mengalami penurunan secara berturut-turut.</li>
-          <li>Trader mulai meragukan sistem yang digunakan.</li>
-          <li>Muncul keinginan menaikkan lot untuk mengejar kerugian.</li>
-          <li>Trader berpotensi melakukan revenge trading.</li>
-          <li>Disiplin terhadap trading plan mulai terganggu.</li>
-        </ul>
-
-        <p>
-          Hal yang perlu dipahami adalah losing streak tidak selalu
-          berarti sistem trading sudah rusak.
-        </p>
-
-        <p>
-          Namun, apabila rangkaian kerugian jauh lebih buruk daripada
-          hasil pengujian sebelumnya, trader perlu melakukan evaluasi
-          terhadap sistem dan kondisi market.
-        </p>
-
-        <h2>8. HUBUNGAN RISIKO PER TRANSAKSI DENGAN DRAWDOWN</h2>
-
-        <p>
-          Besarnya risiko setiap transaksi memiliki pengaruh langsung
-          terhadap penurunan modal ketika trader mengalami kerugian
-          berulang.
-        </p>
-
-        <p>
-          Misalnya, trader memiliki modal $1.000 dan menetapkan
-          risiko sebesar 1% dari modal awal untuk setiap transaksi.
-        </p>
-
-        <p>
-          Apabila terjadi lima kali loss berturut-turut dengan
-          risiko tetap $10 setiap transaksi, total kerugian
-          sebelum biaya adalah:
-        </p>
-
-        <div class="formula-box">
-          Total Kerugian = 5 × $10<br>
-          <strong>Total Kerugian = $50</strong><br><br>
-          Drawdown = ($50 / $1.000) × 100%<br>
-          <strong>Drawdown = 5%</strong>
-        </div>
-
-        <p>
-          Jika risiko dihitung ulang sebesar 1% dari equity
-          terbaru pada setiap transaksi, nilai kerugian akan
-          sedikit berbeda karena ukuran risiko terus menyesuaikan.
-        </p>
-
-        <p>
-          Contoh tersebut menunjukkan bahwa ukuran risiko
-          per transaksi berpengaruh terhadap besarnya drawdown.
-        </p>
-
-        <h2>9. MENGAPA PEMULIHAN MODAL MEMBUTUHKAN PERSENTASE LEBIH BESAR?</h2>
-
-        <p>
-          Salah satu hal penting dalam manajemen risiko adalah
-          memahami bahwa persentase kerugian dan persentase
-          pemulihan modal tidak memiliki nilai yang sama.
-        </p>
-
-        <p>Contoh:</p>
-
-        <ul>
-          <li>Modal awal: $1.000.</li>
-          <li>Modal turun 10% menjadi $900.</li>
-          <li>Untuk kembali ke $1.000, modal harus naik $100.</li>
-        </ul>
-
-        <div class="formula-box">
-          Persentase Pemulihan = ($100 / $900) × 100%<br>
-          <strong>Persentase Pemulihan = 11,11%</strong>
-        </div>
-
-        <p>
-          Artinya, setelah mengalami kerugian 10%, trader
-          membutuhkan keuntungan sebesar 11,11% dari modal
-          yang tersisa untuk kembali ke modal awal.
-        </p>
+        <p>Semakin besar Drawdown, semakin besar persentase keuntungan yang dibutuhkan untuk mengembalikan modal.</p>
 
         <table>
           <thead>
             <tr>
               <th>Drawdown</th>
-              <th>Keuntungan untuk Pulih</th>
+              <th>Kenaikan untuk Pulih</th>
             </tr>
           </thead>
           <tbody>
-            <tr><td>5%</td><td>5,26%</td></tr>
             <tr><td>10%</td><td>11,11%</td></tr>
             <tr><td>20%</td><td>25%</td></tr>
             <tr><td>30%</td><td>42,86%</td></tr>
@@ -657,123 +389,102 @@ export default {
           </tbody>
         </table>
 
-        <p>
-          Semakin besar drawdown, semakin besar pula persentase
-          keuntungan yang dibutuhkan untuk memulihkan modal.
-        </p>
+        <p>Karena itu, menjaga kerugian tetap terkendali merupakan bagian penting dari pengelolaan modal.</p>
 
-        <h2>10. CARA MENGENDALIKAN DRAWDOWN</h2>
+        <h3>D. Maximum Drawdown</h3>
 
-        <p>
-          Setelah memahami hubungan antara risiko, losing streak,
-          dan drawdown, sekarang kita perlu mengetahui cara
-          mengelolanya.
-        </p>
+        <p>Maximum Drawdown atau Max DD adalah penurunan terbesar dari puncak nilai akun menuju titik terendah berikutnya selama periode pengamatan.</p>
+
+        <p>Angka ini membantu kita melihat seberapa dalam penurunan yang pernah dialami strategi.</p>
+
+        <p>Perlu diperhatikan apakah perhitungan menggunakan Balance atau Equity.</p>
 
         <ul>
-          <li>
-            <strong>Gunakan risiko yang terukur.</strong>
-            Tentukan risiko sebelum membuka posisi berdasarkan
-            jarak Stop Loss dan spesifikasi kontrak broker.
-          </li>
-          <li>
-            <strong>Hindari menaikkan lot karena emosi.</strong>
-            Jangan memperbesar risiko hanya untuk mengejar
-            kerugian sebelumnya.
-          </li>
-          <li>
-            <strong>Tetapkan batas kerugian.</strong>
-            Tentukan batas kerugian harian atau mingguan
-            sesuai trading plan.
-          </li>
-          <li>
-            <strong>Evaluasi transaksi.</strong>
-            Periksa apakah kerugian terjadi karena variasi
-            normal sistem atau karena pelanggaran aturan.
-          </li>
-          <li>
-            <strong>Periksa kondisi market.</strong>
-            Pastikan strategi masih sesuai dengan kondisi
-            market yang sedang terjadi.
-          </li>
+          <li><strong>Balance:</strong> Nilai akun setelah transaksi ditutup.</li>
+          <li><strong>Equity:</strong> Nilai akun yang memperhitungkan posisi terbuka dan floating profit atau loss.</li>
         </ul>
 
-        <div class="note-box">
-          <strong>Catatan penting:</strong>
-          Batas drawdown bukan jaminan modal tidak akan mengalami
-          kerugian lebih besar. Slippage, gap harga, volatilitas,
-          dan kondisi eksekusi broker dapat memengaruhi hasil aktual.
+        <p>Equity Drawdown dapat menunjukkan risiko penurunan akun yang belum terlihat pada Balance.</p>
+
+        <h2>5. CONTOH NYATA</h2>
+
+        <div class="material-highlight">
+          Angka berikut adalah simulasi untuk belajar, bukan target atau batas risiko yang wajib digunakan.
         </div>
 
-        <h2>11. MENGHUBUNGKAN DRAWDOWN DENGAN EVALUASI SISTEM</h2>
+        <p>Anggap modal awal kamu 1.000 Dolar.</p>
 
-        <p>
-          Pada materi pertama kita belajar mengukur kualitas
-          sistem melalui expectancy. Pada materi kedua kita
-          belajar mengukur penurunan modal melalui drawdown.
-        </p>
-
-        <p>
-          Kedua ukuran tersebut harus dibaca secara bersamaan.
-        </p>
-
-        <p>Contoh:</p>
+        <p>Perkembangan akun:</p>
 
         <ul>
-          <li>Sistem A memiliki expectancy positif, tetapi Max Drawdown sangat besar.</li>
-          <li>Sistem B memiliki expectancy positif dengan Max Drawdown lebih kecil.</li>
+          <li>Hari pertama: 1.100 Dolar.</li>
+          <li>Hari kedua: 1.050 Dolar.</li>
+          <li>Hari ketiga: 1.000 Dolar.</li>
+          <li>Hari keempat: 950 Dolar.</li>
+          <li>Hari kelima: 1.080 Dolar.</li>
         </ul>
 
-        <p>
-          Sistem B mungkin lebih mudah dikelola dari sisi
-          penurunan modal, tetapi kita tetap perlu memeriksa
-          jumlah transaksi, konsistensi hasil, biaya, dan
-          kondisi pengujian sebelum mengambil kesimpulan.
-        </p>
+        <p>Titik tertinggi sebelumnya adalah 1.100 Dolar.</p>
 
-        <p>
-          Dengan kata lain, sistem trading yang baik tidak
-          hanya dinilai dari potensi keuntungan, tetapi juga
-          dari risiko penurunan modal yang menyertainya.
-        </p>
+        <p>Titik terendah setelahnya adalah 950 Dolar.</p>
 
-        <h2>12. KESIMPULAN</h2>
+        <p>Penurunan = 150 Dolar.</p>
 
-        <p>
-          Pada materi kedua Level 5, kita sudah mempelajari
-          cara mengukur penurunan modal dan memahami risiko
-          kerugian beruntun.
-        </p>
+        <p>Drawdown = 150 / 1.100 x 100% = sekitar <strong>13,64%</strong>.</p>
+
+        <p>Walaupun akun kembali naik menjadi 1.080 Dolar, akun belum kembali melewati puncak sebelumnya.</p>
+
+        <h2>6. PENERAPAN</h2>
+
+        <p>Tambahkan beberapa catatan berikut ke jurnal trading:</p>
+
+        <ol>
+          <li>Modal awal periode.</li>
+          <li>Nilai akun tertinggi.</li>
+          <li>Nilai akun terendah setelah puncak.</li>
+          <li>Maximum Drawdown.</li>
+          <li>Losing Streak terpanjang.</li>
+          <li>Jumlah risiko yang digunakan setiap transaksi.</li>
+          <li>Apakah kerugian terjadi sesuai rencana atau karena pelanggaran aturan.</li>
+        </ol>
+
+        <p>Jika Drawdown lebih besar daripada yang dapat kamu terima, evaluasi ukuran risiko dan karakter strategi.</p>
+
+        <h2>7. KESALAHAN UMUM</h2>
+
+        <h3>1. Menganggap Loss Beruntun Berarti Strategi Rusak</h3>
+        <p>Loss beruntun bisa terjadi meskipun strategi memiliki expectancy positif. Namun, kondisi tersebut tetap perlu dievaluasi.</p>
+
+        <h3>2. Mengabaikan Floating Loss</h3>
+        <p>Melihat Balance saja dapat membuat risiko posisi terbuka tidak terlihat secara utuh.</p>
+
+        <h3>3. Menaikkan Lot untuk Mengembalikan Modal</h3>
+        <p>Mengejar kerugian dengan memperbesar lot dapat memperburuk Drawdown.</p>
+
+        <h3>4. Tidak Mencatat Penurunan Modal</h3>
+        <p>Tanpa data, kamu akan kesulitan mengetahui seberapa besar risiko yang pernah dialami.</p>
+
+        <h2>8. TIPS CHOKY PINKY</h2>
+
+        <h3>Prinsip 1: Modal Harus Bertahan untuk Jangka Panjang</h3>
+        <p>Jangan mengorbankan modal hanya untuk mengejar satu transaksi. Kesempatan berikutnya tidak akan berguna jika kamu tidak lagi memiliki kemampuan mengambil risiko.</p>
+
+        <h3>Prinsip 2: Loss Beruntun Bukan Alasan untuk Balas Dendam</h3>
+        <p>Ketika mengalami beberapa loss, berhenti sejenak dan evaluasi. Jangan menjadikan emosi sebagai alasan membuka posisi baru.</p>
+
+        <h3>Prinsip 3: Ukur Risiko Sebelum Mengukur Target</h3>
+        <p>Trader perlu memahami kemungkinan penurunan modal sebelum memikirkan target keuntungan.</p>
+
+        <h2>9. RANGKUMAN</h2>
 
         <ul>
-          <li>Drawdown mengukur penurunan modal dari titik tertinggi.</li>
-          <li>Maximum Drawdown menunjukkan penurunan terbesar dalam periode pengamatan.</li>
-          <li>Balance dan Equity memiliki perbedaan dalam pengukuran modal.</li>
-          <li>Losing Streak adalah rangkaian transaksi loss secara berurutan.</li>
-          <li>Risiko per transaksi memengaruhi besarnya penurunan modal.</li>
-          <li>Semakin besar drawdown, semakin besar keuntungan yang dibutuhkan untuk pulih.</li>
+          <li>Drawdown mengukur penurunan akun dari titik tertinggi sebelumnya.</li>
+          <li>Losing Streak adalah beberapa transaksi loss yang terjadi berturut-turut.</li>
+          <li>Maximum Drawdown menunjukkan penurunan terbesar selama periode pengamatan.</li>
+          <li>Semakin besar Drawdown, semakin besar persentase pemulihan yang dibutuhkan.</li>
+          <li>Equity memperhitungkan posisi terbuka, sedangkan Balance tidak.</li>
+          <li>Catat kerugian beruntun dan evaluasi apakah sesuai dengan karakter sistem.</li>
         </ul>
-
-        <p>
-          Sekarang kita sudah memiliki dua kelompok informasi penting:
-          kualitas hasil sistem melalui Expectancy dan tingkat
-          penurunan modal melalui Drawdown.
-        </p>
-
-        <p>
-          Selanjutnya, kita akan mempelajari Profit Factor untuk
-          mengetahui perbandingan antara total keuntungan dan
-          total kerugian yang dihasilkan oleh sistem trading.
-        </p>
-
-        <p>
-          <strong>
-            Trader profesional tidak hanya memikirkan berapa banyak
-            keuntungan yang bisa didapatkan. Mereka juga memahami
-            seberapa besar penurunan modal yang harus dikelola
-            untuk menjalankan sistem tersebut.
-          </strong>
-        </p>
       `
     },
 
@@ -785,241 +496,171 @@ export default {
       title: "Profit Factor: Mengukur Kekuatan Sistem Trading",
 
       content: `
-        <h2>1. MENGAPA KITA PERLU MEMAHAMI PROFIT FACTOR?</h2>
+        <h2>1. PENGERTIAN</h2>
 
-        <p>
-          Pada materi sebelumnya, kita sudah mempelajari Expectancy
-          untuk mengukur rata-rata hasil setiap transaksi dan Drawdown
-          untuk mengetahui seberapa besar penurunan modal yang dialami.
-        </p>
+        <p>Pada materi sebelumnya, kita sudah belajar tentang Win Rate, Risk Reward Ratio, Expectancy, dan Drawdown.</p>
 
-        <p>
-          Sekarang kita akan mempelajari ukuran statistik berikutnya,
-          yaitu Profit Factor.
-        </p>
+        <p>Sekarang kita akan mengenal satu ukuran lain yang sering digunakan untuk mengevaluasi performa sistem trading, yaitu <strong>Profit Factor</strong>.</p>
 
-        <p>
-          Profit Factor membantu kita melihat perbandingan antara
-          total keuntungan dari seluruh transaksi profit dengan
-          total kerugian dari seluruh transaksi loss.
-        </p>
+        <p>Profit Factor adalah perbandingan antara total keuntungan kotor dari seluruh transaksi profit dengan total kerugian kotor dari seluruh transaksi loss.</p>
 
-        <h2>2. APA ITU PROFIT FACTOR?</h2>
-
-        <p>
-          Profit Factor adalah rasio yang membandingkan total
-          keuntungan kotor dari transaksi profit dengan total
-          kerugian kotor dari transaksi loss.
-        </p>
-
-        <div class="formula-box">
-          Profit Factor = Gross Profit / Gross Loss
+        <div class="material-highlight">
+          <strong>Profit Factor = Gross Profit / Gross Loss</strong>
         </div>
 
-        <p>Keterangan:</p>
+        <p>Gross Profit adalah jumlah seluruh keuntungan dari transaksi yang profit.</p>
+
+        <p>Gross Loss adalah jumlah seluruh kerugian dari transaksi yang loss, dihitung sebagai nilai positif dalam pembagian.</p>
+
+        <h2>2. FUNGSI</h2>
+
+        <p>Profit Factor membantu kita:</p>
+
+        <ol>
+          <li>Mengetahui perbandingan total profit dengan total loss.</li>
+          <li>Membandingkan performa beberapa strategi.</li>
+          <li>Melihat apakah keuntungan kotor lebih besar daripada kerugian kotor.</li>
+          <li>Mengevaluasi perubahan performa setelah aturan strategi diperbaiki.</li>
+        </ol>
+
+        <p>Namun, Profit Factor tidak boleh digunakan sendirian. Kita tetap harus melihat jumlah transaksi, Drawdown, Expectancy, dan biaya.</p>
+
+        <h2>3. CARA KERJA</h2>
+
+        <p>Untuk menghitung Profit Factor, kamu hanya membutuhkan dua data:</p>
 
         <ul>
-          <li><strong>Gross Profit:</strong> Total keuntungan dari seluruh transaksi profit.</li>
-          <li><strong>Gross Loss:</strong> Total nilai kerugian dari seluruh transaksi loss, dihitung sebagai angka positif.</li>
+          <li>Total Gross Profit.</li>
+          <li>Total Gross Loss.</li>
         </ul>
 
-        <h2>3. CONTOH PERHITUNGAN PROFIT FACTOR</h2>
-
-        <p>
-          Misalnya, seorang trader melakukan sejumlah transaksi
-          dan mendapatkan hasil berikut:
-        </p>
+        <p>Contoh:</p>
 
         <ul>
-          <li>Total Gross Profit: $600.</li>
-          <li>Total Gross Loss: $300.</li>
+          <li>Gross Profit: 1.500 Dolar.</li>
+          <li>Gross Loss: 1.000 Dolar.</li>
         </ul>
 
-        <div class="formula-box">
-          Profit Factor = 600 / 300<br>
-          <strong>Profit Factor = 2,00</strong>
+        <p>Profit Factor = 1.500 / 1.000 = <strong>1,50</strong>.</p>
+
+        <p>Artinya, dalam data tersebut, setiap 1 Dolar kerugian kotor berpasangan dengan 1,50 Dolar keuntungan kotor.</p>
+
+        <h2>4. PENJELASAN MENDALAM</h2>
+
+        <h3>A. Memahami Nilai Profit Factor</h3>
+
+        <ul>
+          <li><strong>Di bawah 1:</strong> Total kerugian kotor lebih besar daripada total keuntungan kotor.</li>
+          <li><strong>Sama dengan 1:</strong> Total keuntungan kotor dan kerugian kotor sama besar.</li>
+          <li><strong>Di atas 1:</strong> Total keuntungan kotor lebih besar daripada total kerugian kotor.</li>
+        </ul>
+
+        <p>Profit Factor di atas 1 belum otomatis berarti strategi siap digunakan pada akun real.</p>
+
+        <p>Kita tetap perlu melihat apakah data sudah cukup, biaya realistis, dan hasilnya konsisten pada kondisi market yang berbeda.</p>
+
+        <h3>B. Apakah Profit Factor Semakin Tinggi Semakin Baik?</h3>
+
+        <p>Tidak selalu sesederhana itu.</p>
+
+        <p>Profit Factor yang sangat tinggi dari 10 transaksi belum tentu lebih meyakinkan daripada Profit Factor yang lebih rendah dari ratusan transaksi yang diuji secara realistis.</p>
+
+        <p>Perhatikan juga apakah strategi hanya berhasil pada satu kondisi market tertentu.</p>
+
+        <h3>C. Profit Factor dan Biaya Transaksi</h3>
+
+        <p>Jika hasil transaksi belum memperhitungkan spread, komisi, swap, dan slippage, Profit Factor bisa terlihat lebih tinggi daripada hasil sebenarnya.</p>
+
+        <p>Karena itu, gunakan data bersih yang sudah memperhitungkan biaya sesuai kondisi broker dan jenis akun yang diuji.</p>
+
+        <h3>D. Profit Factor Tidak Menjelaskan Semuanya</h3>
+
+        <p>Dua strategi bisa memiliki Profit Factor yang sama, tetapi karakter risikonya berbeda.</p>
+
+        <p>Contohnya:</p>
+
+        <ul>
+          <li>Strategi A memiliki Drawdown kecil tetapi jumlah transaksi lebih sedikit.</li>
+          <li>Strategi B memiliki Drawdown lebih besar dan mengalami Losing Streak yang lebih panjang.</li>
+        </ul>
+
+        <p>Keduanya perlu dianalisis lebih jauh sebelum dibandingkan.</p>
+
+        <h2>5. CONTOH NYATA</h2>
+
+        <div class="material-highlight">
+          Angka berikut merupakan simulasi perhitungan, bukan hasil trading nyata.
         </div>
 
-        <p>
-          Artinya, berdasarkan data tersebut, setiap $1 kerugian
-          kotor berhubungan dengan $2 keuntungan kotor.
-        </p>
-
-        <p>
-          Angka ini menunjukkan perbandingan total hasil profit
-          dan loss, bukan berarti setiap transaksi menghasilkan
-          keuntungan dua kali lipat dari kerugiannya.
-        </p>
-
-        <h2>4. CARA MEMBACA NILAI PROFIT FACTOR</h2>
+        <p>Anggap kamu melakukan backtesting strategi XAUUSD dan mendapatkan data berikut:</p>
 
         <ul>
-          <li>
-            <strong>Profit Factor di bawah 1:</strong>
-            Total kerugian kotor lebih besar daripada total keuntungan kotor.
-          </li>
-          <li>
-            <strong>Profit Factor sama dengan 1:</strong>
-            Total keuntungan kotor sama dengan total kerugian kotor.
-          </li>
-          <li>
-            <strong>Profit Factor di atas 1:</strong>
-            Total keuntungan kotor lebih besar daripada total kerugian kotor.
-          </li>
+          <li>Gross Profit: 2.400 Dolar.</li>
+          <li>Gross Loss: 1.600 Dolar.</li>
         </ul>
 
-        <p>
-          Contoh perbandingan:
-        </p>
+        <p>Profit Factor = 2.400 / 1.600 = <strong>1,50</strong>.</p>
 
-        <table>
-          <thead>
-            <tr>
-              <th>Gross Profit</th>
-              <th>Gross Loss</th>
-              <th>Profit Factor</th>
-            </tr>
-          </thead>
-          <tbody>
-            <tr><td>$400</td><td>$500</td><td>0,80</td></tr>
-            <tr><td>$500</td><td>$500</td><td>1,00</td></tr>
-            <tr><td>$750</td><td>$500</td><td>1,50</td></tr>
-            <tr><td>$1.000</td><td>$500</td><td>2,00</td></tr>
-            <tr><td>$1.500</td><td>$500</td><td>3,00</td></tr>
-          </tbody>
-        </table>
-
-        <p>
-          Semakin tinggi Profit Factor, semakin besar perbandingan
-          total keuntungan kotor terhadap total kerugian kotor.
-        </p>
-
-        <div class="note-box">
-          <strong>Catatan:</strong>
-          Tidak ada satu angka Profit Factor yang otomatis
-          menjamin sistem layak digunakan. Nilainya harus dinilai
-          bersama jumlah transaksi, biaya, drawdown, dan kualitas data.
-        </div>
-
-        <h2>5. MEMBANDINGKAN DUA SISTEM TRADING</h2>
-
-        <p>
-          Sekarang kita coba membandingkan dua sistem yang memiliki
-          hasil berbeda.
-        </p>
-
-        <p><strong>Sistem A:</strong></p>
+        <p>Sekarang bandingkan dengan strategi lain:</p>
 
         <ul>
-          <li>Gross Profit: $800.</li>
-          <li>Gross Loss: $400.</li>
-          <li>Profit Factor: 2,00.</li>
+          <li>Gross Profit: 1.800 Dolar.</li>
+          <li>Gross Loss: 1.200 Dolar.</li>
         </ul>
 
-        <p><strong>Sistem B:</strong></p>
+        <p>Profit Factor = 1.800 / 1.200 = <strong>1,50</strong>.</p>
+
+        <p>Kedua strategi memiliki Profit Factor sama, tetapi belum tentu memiliki Win Rate, Drawdown, jumlah transaksi, dan karakter risiko yang sama.</p>
+
+        <h2>6. PENERAPAN</h2>
+
+        <p>Ketika mengevaluasi sistem trading, lakukan langkah berikut:</p>
+
+        <ol>
+          <li>Kumpulkan semua hasil transaksi yang sudah selesai.</li>
+          <li>Jumlahkan seluruh keuntungan kotor.</li>
+          <li>Jumlahkan seluruh kerugian kotor.</li>
+          <li>Bagi Gross Profit dengan Gross Loss.</li>
+          <li>Bandingkan hasilnya dengan Win Rate, Expectancy, dan Drawdown.</li>
+          <li>Pastikan biaya transaksi sudah diperhitungkan.</li>
+        </ol>
+
+        <p>Jangan mengubah strategi hanya karena satu angka terlihat kurang menarik. Cari tahu terlebih dahulu sumber masalahnya.</p>
+
+        <h2>7. KESALAHAN UMUM</h2>
+
+        <h3>1. Menganggap Profit Factor di Atas 1 Pasti Aman</h3>
+        <p>Profit Factor tidak mengukur seluruh risiko akun dan tidak menjamin hasil pada masa depan.</p>
+
+        <h3>2. Mengabaikan Jumlah Sampel</h3>
+        <p>Hasil dari sedikit transaksi bisa berubah drastis ketika jumlah sampel bertambah.</p>
+
+        <h3>3. Tidak Memperhitungkan Biaya</h3>
+        <p>Biaya transaksi dapat menurunkan Profit Factor secara signifikan.</p>
+
+        <h3>4. Membandingkan Strategi Tanpa Kondisi Pengujian yang Sama</h3>
+        <p>Perbandingan harus menggunakan periode, instrumen, dan asumsi biaya yang sebanding.</p>
+
+        <h2>8. TIPS CHOKY PINKY</h2>
+
+        <h3>Prinsip 1: Jangan Terpesona oleh Satu Angka</h3>
+        <p>Profit Factor hanyalah salah satu alat evaluasi. Lihat juga Drawdown, Expectancy, dan kestabilan hasil.</p>
+
+        <h3>Prinsip 2: Bandingkan dengan Data yang Adil</h3>
+        <p>Gunakan periode pengujian dan asumsi biaya yang sama ketika membandingkan dua strategi.</p>
+
+        <h3>Prinsip 3: Cari Tahu Penyebab Angka Berubah</h3>
+        <p>Jika Profit Factor menurun, periksa apakah penyebabnya berasal dari kondisi market, kualitas entry, ukuran risiko, atau biaya transaksi.</p>
+
+        <h2>9. RANGKUMAN</h2>
 
         <ul>
-          <li>Gross Profit: $900.</li>
-          <li>Gross Loss: $600.</li>
-          <li>Profit Factor: 1,50.</li>
+          <li>Profit Factor membandingkan Gross Profit dengan Gross Loss.</li>
+          <li>Profit Factor di atas 1 berarti total keuntungan kotor lebih besar daripada total kerugian kotor.</li>
+          <li>Profit Factor tidak menjamin strategi akan menguntungkan pada masa depan.</li>
+          <li>Jumlah transaksi dan biaya sangat memengaruhi hasil evaluasi.</li>
+          <li>Gunakan Profit Factor bersama statistik lainnya.</li>
         </ul>
-
-        <p>
-          Sistem B menghasilkan gross profit lebih besar.
-          Namun, sistem A memiliki Profit Factor lebih tinggi.
-        </p>
-
-        <p>
-          Ini menunjukkan bahwa total keuntungan saja belum cukup
-          untuk membandingkan kualitas dua sistem.
-        </p>
-
-        <h2>6. PROFIT FACTOR BUKAN JAMINAN KEUNTUNGAN</h2>
-
-        <p>
-          Kita harus berhati-hati ketika membaca Profit Factor.
-          Angka yang tinggi belum tentu menunjukkan sistem yang
-          benar-benar kuat.
-        </p>
-
-        <p>Beberapa hal yang perlu diperiksa:</p>
-
-        <ul>
-          <li>Apakah jumlah transaksi sudah cukup untuk dievaluasi?</li>
-          <li>Apakah hasil sudah memperhitungkan biaya transaksi?</li>
-          <li>Apakah pengujian menggunakan kondisi market yang beragam?</li>
-          <li>Apakah hasil terlalu bergantung pada satu atau dua transaksi besar?</li>
-          <li>Apakah sistem diuji pada data yang tidak digunakan untuk menyusun strategi?</li>
-        </ul>
-
-        <p>
-          Misalnya, sebuah sistem memiliki Profit Factor 3,00,
-          tetapi hanya berdasarkan lima transaksi. Angka tersebut
-          belum cukup kuat untuk menyimpulkan bahwa sistem memiliki
-          performa yang konsisten.
-        </p>
-
-        <h2>7. HUBUNGAN PROFIT FACTOR DENGAN EXPECTANCY</h2>
-
-        <p>
-          Profit Factor dan Expectancy sama-sama digunakan untuk
-          mengevaluasi sistem, tetapi keduanya mengukur hal yang berbeda.
-        </p>
-
-        <ul>
-          <li><strong>Expectancy:</strong> Mengukur rata-rata hasil per transaksi.</li>
-          <li><strong>Profit Factor:</strong> Mengukur perbandingan total keuntungan kotor dengan total kerugian kotor.</li>
-        </ul>
-
-        <p>
-          Sebuah sistem bisa memiliki Profit Factor di atas 1
-          dan expectancy positif pada data yang sama, tetapi
-          keduanya tetap perlu dibaca bersama ukuran risiko lainnya.
-        </p>
-
-        <h2>8. BIAYA TRANSAKSI DAN PROFIT FACTOR</h2>
-
-        <p>
-          Ketika menghitung Profit Factor, kita harus memahami
-          bagaimana platform atau laporan trading mencatat hasil.
-        </p>
-
-        <p>
-          Jika gross profit dan gross loss belum memasukkan
-          seluruh biaya, maka Profit Factor yang ditampilkan
-          belum menggambarkan hasil bersih secara lengkap.
-        </p>
-
-        <p>
-          Untuk evaluasi yang lebih realistis, catat spread,
-          komisi, swap, dan biaya lain yang relevan.
-        </p>
-
-        <h2>9. KESIMPULAN</h2>
-
-        <p>
-          Pada materi ini kita sudah mempelajari Profit Factor
-          sebagai salah satu alat untuk mengukur performa sistem.
-        </p>
-
-        <ul>
-          <li>Profit Factor membandingkan total gross profit dan gross loss.</li>
-          <li>Nilai di atas 1 menunjukkan gross profit lebih besar daripada gross loss.</li>
-          <li>Nilai di bawah 1 menunjukkan gross loss lebih besar daripada gross profit.</li>
-          <li>Profit Factor tidak boleh dinilai tanpa melihat jumlah transaksi dan risiko.</li>
-          <li>Biaya transaksi harus diperhitungkan dalam evaluasi hasil bersih.</li>
-        </ul>
-
-        <p>
-          Setelah memahami Profit Factor, kita perlu melihat lebih
-          dalam bagaimana rata-rata keuntungan dan kerugian terbentuk.
-        </p>
-
-        <p>
-          Pada materi berikutnya kita akan mempelajari Average Win
-          dan Average Loss agar kita bisa memahami kualitas setiap
-          hasil transaksi secara lebih detail.
-        </p>
       `
     },
 
@@ -1031,238 +672,200 @@ export default {
       title: "Average Win, Average Loss, dan Analisis Hasil Trading",
 
       content: `
-        <h2>1. MENGAPA RATA-RATA PROFIT DAN LOSS PENTING?</h2>
+        <h2>1. PENGERTIAN</h2>
 
-        <p>
-          Pada materi pertama kita sudah mengenal Win Rate,
-          Risk Reward Ratio, dan Expectancy. Pada materi ketiga,
-          kita juga sudah mempelajari Profit Factor.
-        </p>
+        <p>Ketika melihat hasil trading, banyak trader hanya memperhatikan total profit dan total loss.</p>
 
-        <p>
-          Sekarang kita akan membahas lebih detail bagaimana
-          hasil transaksi membentuk statistik sebuah sistem.
-        </p>
+        <p>Padahal, ada informasi lain yang tidak kalah penting, yaitu rata-rata keuntungan dan rata-rata kerugian.</p>
 
-        <p>
-          Dua ukuran yang penting adalah Average Win dan Average Loss.
-        </p>
+        <h3>Apa Itu Average Win?</h3>
 
-        <h2>2. APA ITU AVERAGE WIN?</h2>
+        <p>Average Win adalah rata-rata keuntungan dari seluruh transaksi yang menghasilkan profit.</p>
 
-        <p>
-          Average Win adalah rata-rata keuntungan dari seluruh
-          transaksi yang menghasilkan profit.
-        </p>
+        <h3>Apa Itu Average Loss?</h3>
 
-        <div class="formula-box">
-          Average Win = Total Keuntungan / Jumlah Transaksi Profit
+        <p>Average Loss adalah rata-rata besar kerugian dari seluruh transaksi yang mengalami loss.</p>
+
+        <p>Kedua angka ini membantu kita memahami bagaimana karakter hasil transaksi sebuah sistem.</p>
+
+        <h2>2. FUNGSI</h2>
+
+        <p>Kenapa Average Win dan Average Loss perlu dicatat?</p>
+
+        <ol>
+          <li>Mengetahui rata-rata hasil dari setiap transaksi profit.</li>
+          <li>Mengetahui rata-rata kerugian dari transaksi loss.</li>
+          <li>Mengevaluasi apakah keuntungan sebanding dengan kerugian.</li>
+          <li>Membantu menghitung Expectancy.</li>
+          <li>Mengetahui apakah strategi terlalu sering menghasilkan profit kecil tetapi mengalami loss besar.</li>
+        </ol>
+
+        <h2>3. CARA KERJA</h2>
+
+        <h3>A. Menghitung Average Win</h3>
+
+        <div class="material-highlight">
+          <strong>Average Win = Total Profit / Jumlah Transaksi Profit</strong>
         </div>
 
         <p>Contoh:</p>
 
         <ul>
-          <li>Transaksi profit pertama: $20.</li>
-          <li>Transaksi profit kedua: $30.</li>
-          <li>Transaksi profit ketiga: $10.</li>
-          <li>Transaksi profit keempat: $40.</li>
+          <li>Total profit: 600 Dolar.</li>
+          <li>Jumlah transaksi profit: 10 kali.</li>
         </ul>
 
-        <div class="formula-box">
-          Average Win = (20 + 30 + 10 + 40) / 4<br>
-          <strong>Average Win = $25</strong>
+        <p>Average Win = 600 / 10 = <strong>60 Dolar</strong>.</p>
+
+        <h3>B. Menghitung Average Loss</h3>
+
+        <div class="material-highlight">
+          <strong>Average Loss = Total Loss / Jumlah Transaksi Loss</strong>
         </div>
 
-        <p>
-          Artinya, rata-rata setiap transaksi yang profit
-          menghasilkan keuntungan sebesar $25.
-        </p>
-
-        <h2>3. APA ITU AVERAGE LOSS?</h2>
-
-        <p>
-          Average Loss adalah rata-rata nilai kerugian dari seluruh
-          transaksi yang mengalami loss.
-        </p>
-
-        <div class="formula-box">
-          Average Loss = Total Nilai Kerugian / Jumlah Transaksi Loss
-        </div>
+        <p>Gunakan nilai kerugian sebagai angka positif untuk perhitungan rata-rata.</p>
 
         <p>Contoh:</p>
 
         <ul>
-          <li>Transaksi loss pertama: $10.</li>
-          <li>Transaksi loss kedua: $15.</li>
-          <li>Transaksi loss ketiga: $5.</li>
-          <li>Transaksi loss keempat: $10.</li>
+          <li>Total kerugian: 400 Dolar.</li>
+          <li>Jumlah transaksi loss: 10 kali.</li>
         </ul>
 
-        <div class="formula-box">
-          Average Loss = (10 + 15 + 5 + 10) / 4<br>
-          <strong>Average Loss = $10</strong>
-        </div>
+        <p>Average Loss = 400 / 10 = <strong>40 Dolar</strong>.</p>
 
-        <p>
-          Artinya, rata-rata setiap transaksi yang loss
-          menghasilkan kerugian sebesar $10.
-        </p>
+        <h2>4. PENJELASAN MENDALAM</h2>
 
-        <h2>4. MEMBANDINGKAN AVERAGE WIN DAN AVERAGE LOSS</h2>
+        <h3>A. Mengapa Rata-Rata Profit dan Loss Penting?</h3>
 
-        <p>
-          Setelah mengetahui kedua nilai tersebut, kita bisa
-          melihat apakah rata-rata keuntungan lebih besar
-          atau lebih kecil daripada rata-rata kerugian.
-        </p>
+        <p>Bayangkan kamu memiliki strategi dengan 10 transaksi profit dan 10 transaksi loss.</p>
+
+        <p>Jika Average Win sebesar 60 Dolar dan Average Loss sebesar 40 Dolar, maka total hasil kotor adalah:</p>
+
+        <ul>
+          <li>Total profit: 10 x 60 = 600 Dolar.</li>
+          <li>Total loss: 10 x 40 = 400 Dolar.</li>
+          <li>Hasil bersih sebelum biaya yang belum dimasukkan: +200 Dolar.</li>
+        </ul>
+
+        <p>Dari sini kita dapat melihat bahwa jumlah kemenangan dan kekalahan bukan satu-satunya penentu hasil akhir.</p>
+
+        <h3>B. Membandingkan Average Win dan Average Loss</h3>
+
+        <p>Misalnya:</p>
+
+        <ul>
+          <li>Average Win: 100 Dolar.</li>
+          <li>Average Loss: 50 Dolar.</li>
+        </ul>
+
+        <p>Artinya, rata-rata keuntungan dua kali lebih besar daripada rata-rata kerugian.</p>
+
+        <p>Namun, kamu tetap harus melihat seberapa sering strategi menang dan kalah.</p>
+
+        <h3>C. Menggunakan R-Multiple</h3>
+
+        <p>Selain menggunakan Dolar, kita bisa menggunakan satuan R.</p>
+
+        <p>R adalah satuan risiko awal yang direncanakan pada sebuah transaksi.</p>
 
         <p>Contoh:</p>
 
         <ul>
-          <li>Average Win: $25.</li>
-          <li>Average Loss: $10.</li>
+          <li>Risiko awal: 20 Dolar = 1R.</li>
+          <li>Profit: 40 Dolar = +2R.</li>
+          <li>Loss: 20 Dolar = -1R.</li>
         </ul>
 
-        <div class="formula-box">
-          Perbandingan = 25 / 10<br>
-          <strong>Rasio Rata-rata = 2,5 : 1</strong>
+        <p>Dengan R-Multiple, hasil transaksi dapat dibandingkan tanpa terlalu bergantung pada besar kecilnya modal.</p>
+
+        <p>Pastikan risiko awal dicatat dengan benar dan hasil aktual memperhitungkan biaya transaksi.</p>
+
+        <h3>D. Perhatikan Perubahan Average Win dan Average Loss</h3>
+
+        <p>Jika Average Win semakin kecil, periksa apakah target terlalu cepat ditutup atau kondisi market berubah.</p>
+
+        <p>Jika Average Loss semakin besar, periksa apakah Stop Loss sering dilebarkan, terjadi slippage, atau ukuran posisi terlalu besar.</p>
+
+        <p>Jangan langsung mengubah aturan sebelum menemukan penyebabnya.</p>
+
+        <h2>5. CONTOH NYATA</h2>
+
+        <div class="material-highlight">
+          Contoh berikut adalah simulasi data transaksi XAUUSD untuk belajar.
         </div>
 
-        <p>
-          Artinya, rata-rata keuntungan dari transaksi profit
-          adalah 2,5 kali rata-rata kerugian dari transaksi loss.
-        </p>
-
-        <p>
-          Perbandingan ini berbeda dengan RR yang direncanakan
-          sebelum entry. Average Win dan Average Loss berasal
-          dari hasil transaksi yang benar-benar terjadi.
-        </p>
-
-        <h2>5. MENGAPA RR RENCANA BISA BERBEDA DENGAN HASIL AKTUAL?</h2>
-
-        <p>
-          Seorang trader mungkin selalu merencanakan RR 1:2.
-          Namun, hasil aktual belum tentu selalu menghasilkan
-          rasio yang sama.
-        </p>
-
-        <p>Beberapa penyebabnya:</p>
+        <p>Anggap kamu memiliki data 20 transaksi:</p>
 
         <ul>
-          <li>Posisi ditutup sebelum mencapai Take Profit.</li>
-          <li>Trader menggeser Stop Loss.</li>
-          <li>Terjadi slippage saat eksekusi.</li>
-          <li>Trader mengambil sebagian keuntungan.</li>
-          <li>Biaya transaksi mengurangi hasil bersih.</li>
+          <li>12 transaksi profit.</li>
+          <li>8 transaksi loss.</li>
+          <li>Total profit: 720 Dolar.</li>
+          <li>Total loss: 480 Dolar.</li>
         </ul>
 
-        <p>
-          Karena itu, jangan hanya mencatat RR yang direncanakan.
-          Catat juga hasil aktual setiap transaksi.
-        </p>
+        <p>Average Win = 720 / 12 = 60 Dolar.</p>
 
-        <h2>6. MENGHUBUNGKAN AVERAGE WIN DAN AVERAGE LOSS DENGAN EXPECTANCY</h2>
+        <p>Average Loss = 480 / 8 = 60 Dolar.</p>
 
-        <p>
-          Sekarang kita gabungkan materi sebelumnya.
-          Misalnya, seorang trader memiliki data berikut:
-        </p>
+        <p>Win Rate = 12 / 20 x 100% = 60%.</p>
 
-        <ul>
-          <li>Total transaksi: 100.</li>
-          <li>Transaksi profit: 50.</li>
-          <li>Transaksi loss: 50.</li>
-          <li>Average Win: $30.</li>
-          <li>Average Loss: $20.</li>
-        </ul>
+        <p>Expectancy dalam Dolar:</p>
 
-        <div class="formula-box">
-          Win Rate = 50 / 100 = 50%<br>
-          Loss Rate = 50 / 100 = 50%<br><br>
-          Expectancy = (0,50 × 30) - (0,50 × 20)<br>
-          Expectancy = 15 - 10<br>
-          <strong>Expectancy = +$5 per transaksi</strong>
-        </div>
+        <p>(0,60 x 60) - (0,40 x 60) = +12 Dolar per transaksi.</p>
 
-        <p>
-          Berdasarkan data tersebut, sistem memiliki estimasi
-          hasil rata-rata positif sebesar $5 per transaksi.
-        </p>
+        <p>Angka tersebut merupakan rata-rata berdasarkan simulasi, bukan jaminan setiap transaksi berikutnya akan menghasilkan 12 Dolar.</p>
 
-        <h2>7. JANGAN HANYA MELIHAT RATA-RATA</h2>
+        <h2>6. PENERAPAN</h2>
 
-        <p>
-          Average Win dan Average Loss sangat membantu, tetapi
-          nilai rata-rata dapat menyembunyikan perbedaan hasil
-          antartransaksi.
-        </p>
+        <p>Masukkan data berikut ke jurnal trading:</p>
 
-        <p>Contoh:</p>
+        <ol>
+          <li>Jumlah transaksi profit.</li>
+          <li>Jumlah transaksi loss.</li>
+          <li>Total profit.</li>
+          <li>Total loss.</li>
+          <li>Average Win.</li>
+          <li>Average Loss.</li>
+          <li>Hasil rata-rata dalam satuan R.</li>
+        </ol>
 
-        <ul>
-          <li>Sistem A memiliki beberapa keuntungan dengan ukuran yang relatif merata.</li>
-          <li>Sistem B mendapatkan sebagian besar profit dari satu transaksi yang sangat besar.</li>
-        </ul>
+        <p>Evaluasi data tersebut secara berkala. Bandingkan hasil mingguan dan bulanan tanpa terburu-buru mengubah sistem.</p>
 
-        <p>
-          Keduanya bisa memiliki Average Win yang sama,
-          tetapi pola hasilnya berbeda.
-        </p>
+        <h2>7. KESALAHAN UMUM</h2>
 
-        <p>
-          Karena itu, trader juga perlu melihat distribusi hasil,
-          transaksi terbesar, transaksi terkecil, dan apakah
-          performa terlalu bergantung pada sedikit transaksi.
-        </p>
+        <h3>1. Hanya Melihat Total Profit</h3>
+        <p>Total profit tidak menjelaskan seberapa besar risiko yang harus ditanggung untuk mendapatkannya.</p>
 
-        <h2>8. APA YANG PERLU DICATAT DALAM JURNAL?</h2>
+        <h3>2. Tidak Memisahkan Transaksi Profit dan Loss</h3>
+        <p>Tanpa pemisahan, kamu tidak dapat menghitung rata-rata dengan benar.</p>
 
-        <p>
-          Agar Average Win dan Average Loss bisa dihitung dengan benar,
-          jurnal trading sebaiknya mencatat:
-        </p>
+        <h3>3. Mengabaikan Transaksi yang Mengalami Slippage</h3>
+        <p>Hasil aktual bisa berbeda dari risiko atau target awal karena kondisi eksekusi.</p>
 
-        <ul>
-          <li>Tanggal dan waktu transaksi.</li>
-          <li>Instrumen yang diperdagangkan.</li>
-          <li>Alasan entry dan kondisi market.</li>
-          <li>Risiko yang direncanakan.</li>
-          <li>Hasil transaksi setelah posisi ditutup.</li>
-          <li>Biaya transaksi yang relevan.</li>
-          <li>Apakah transaksi sesuai trading plan.</li>
-        </ul>
+        <h3>4. Menganggap Semua Transaksi Harus Memiliki Nominal Sama</h3>
+        <p>Ukuran posisi dan risiko dapat berbeda. Karena itu, gunakan juga satuan R untuk membandingkan hasil.</p>
 
-        <p>
-          Catatan yang konsisten akan membantu kita membedakan
-          hasil sistem dengan kesalahan dalam menjalankan sistem.
-        </p>
+        <h2>8. TIPS CHOKY PINKY</h2>
 
-        <h2>9. KESIMPULAN</h2>
+        <h3>Prinsip 1: Kenali Karakter Keuntunganmu</h3>
+        <p>Ketahui apakah sistem menghasilkan profit kecil secara sering atau profit lebih besar dengan frekuensi kemenangan yang lebih rendah.</p>
+
+        <h3>Prinsip 2: Jangan Biarkan Loss Membesar Tanpa Alasan</h3>
+        <p>Jika rata-rata loss terus meningkat, periksa kembali disiplin Stop Loss dan ukuran posisi.</p>
+
+        <h3>Prinsip 3: Catat Hasil Aktual</h3>
+        <p>Jangan hanya mencatat angka yang direncanakan. Catat hasil yang benar-benar terjadi setelah posisi ditutup dan biaya diperhitungkan.</p>
+
+        <h2>9. RANGKUMAN</h2>
 
         <ul>
           <li>Average Win adalah rata-rata keuntungan transaksi profit.</li>
-          <li>Average Loss adalah rata-rata nilai kerugian transaksi loss.</li>
-          <li>Rasio keduanya menunjukkan perbandingan hasil aktual.</li>
-          <li>RR rencana belum tentu sama dengan rasio hasil aktual.</li>
-          <li>Rata-rata perlu dilengkapi dengan pemeriksaan distribusi hasil.</li>
+          <li>Average Loss adalah rata-rata kerugian transaksi loss.</li>
+          <li>Kedua angka membantu mengukur karakter hasil sistem.</li>
+          <li>R-Multiple membantu membandingkan hasil berdasarkan risiko awal.</li>
+          <li>Perubahan rata-rata profit dan loss perlu dievaluasi penyebabnya.</li>
         </ul>
-
-        <p>
-          Sekarang kita sudah memahami bagaimana hasil transaksi
-          membentuk expectancy dan Profit Factor.
-        </p>
-
-        <p>
-          Namun, ada pertanyaan berikutnya: apakah data dari
-          beberapa transaksi saja sudah cukup untuk menilai
-          kualitas sistem trading?
-        </p>
-
-        <p>
-          Untuk menjawabnya, kita perlu memahami Sample Size
-          pada materi berikutnya.
-        </p>
       `
     },
 
@@ -1274,256 +877,204 @@ export default {
       title: "Sample Size: Mengapa Jumlah Transaksi Penting dalam Evaluasi",
 
       content: `
-        <h2>1. MENGAPA JUMLAH TRANSAKSI PENTING?</h2>
+        <h2>1. PENGERTIAN</h2>
 
-        <p>
-          Pada materi sebelumnya, kita sudah belajar menghitung
-          Win Rate, Expectancy, Profit Factor, Average Win,
-          dan Average Loss.
-        </p>
+        <p>Bayangkan kamu mencoba sebuah strategi XAUUSD dan berhasil profit sebanyak 4 kali dari 5 transaksi.</p>
 
-        <p>
-          Namun, semua angka tersebut berasal dari data transaksi.
-          Karena itu, kualitas kesimpulan sangat dipengaruhi oleh
-          jumlah dan kualitas data yang digunakan.
-        </p>
+        <p>Apakah strategi tersebut sudah terbukti bagus?</p>
 
-        <p>
-          Di sinilah kita perlu memahami Sample Size atau ukuran sampel.
-        </p>
+        <p>Belum tentu.</p>
 
-        <h2>2. APA ITU SAMPLE SIZE?</h2>
+        <p>Kenapa? Karena jumlah transaksinya masih sangat sedikit.</p>
 
-        <p>
-          Sample Size adalah jumlah data pengamatan yang digunakan
-          untuk melakukan analisis atau evaluasi.
-        </p>
+        <p>Di sinilah kita perlu memahami <strong>Sample Size</strong>.</p>
 
-        <p>
-          Dalam trading, Sample Size biasanya mengacu pada jumlah
-          transaksi yang sudah selesai dan dicatat untuk menilai
-          performa suatu sistem.
-        </p>
+        <p>Sample Size adalah jumlah data atau jumlah pengamatan yang digunakan untuk melakukan evaluasi.</p>
 
-        <p>Contoh:</p>
+        <p>Dalam trading, Sample Size dapat berupa jumlah transaksi yang sudah diuji menggunakan aturan strategi yang sama.</p>
 
+        <h2>2. FUNGSI</h2>
+
+        <p>Kenapa Sample Size penting?</p>
+
+        <ol>
+          <li>Mengurangi risiko mengambil kesimpulan dari data yang terlalu sedikit.</li>
+          <li>Membantu menilai konsistensi hasil strategi.</li>
+          <li>Membantu membandingkan performa antarperiode.</li>
+          <li>Membantu mengetahui apakah hasil hanya muncul karena kebetulan.</li>
+          <li>Memberikan dasar evaluasi yang lebih kuat.</li>
+        </ol>
+
+        <h2>3. CARA KERJA</h2>
+
+        <p>Prinsipnya sederhana:</p>
+
+        <p>Semakin banyak data yang relevan dan dikumpulkan dengan cara yang konsisten, semakin baik dasar untuk mengevaluasi suatu strategi.</p>
+
+        <p>Namun, jumlah transaksi yang besar tidak otomatis menjamin hasil penelitian benar.</p>
+
+        <p>Data harus dikumpulkan menggunakan aturan yang jelas, tanpa memilih-milih transaksi yang menguntungkan saja.</p>
+
+        <h3>Contoh Perbandingan</h3>
+
+        <p><strong>Data A:</strong></p>
         <ul>
-          <li>Trader A mengevaluasi sistem berdasarkan 10 transaksi.</li>
-          <li>Trader B mengevaluasi sistem berdasarkan 100 transaksi.</li>
+          <li>Jumlah transaksi: 5.</li>
+          <li>Profit: 4 kali.</li>
+          <li>Win Rate: 80%.</li>
         </ul>
 
-        <p>
-          Hasil dari 10 transaksi bisa sangat dipengaruhi oleh
-          beberapa kejadian yang kebetulan terjadi.
-        </p>
-
-        <p>
-          Data 100 transaksi memberikan lebih banyak pengamatan,
-          meskipun belum otomatis menjamin bahwa hasilnya mewakili
-          seluruh kondisi market.
-        </p>
-
-        <h2>3. CONTOH WIN RATE DENGAN SAMPEL KECIL</h2>
-
-        <p>
-          Misalnya, seorang trader melakukan 10 transaksi.
-          Hasilnya adalah 8 kali profit dan 2 kali loss.
-        </p>
-
-        <div class="formula-box">
-          Win Rate = (8 / 10) × 100%<br>
-          <strong>Win Rate = 80%</strong>
-        </div>
-
-        <p>
-          Sekilas, sistem tersebut terlihat memiliki tingkat
-          kemenangan yang sangat tinggi.
-        </p>
-
-        <p>
-          Namun, karena hanya berdasarkan 10 transaksi,
-          kita belum memiliki cukup informasi untuk mengetahui
-          apakah hasil tersebut akan bertahan pada transaksi berikutnya.
-        </p>
-
-        <h2>4. CONTOH DENGAN SAMPEL YANG LEBIH BESAR</h2>
-
-        <p>
-          Sekarang kita bandingkan dengan sistem yang sudah
-          diuji menggunakan 100 transaksi.
-        </p>
-
+        <p><strong>Data B:</strong></p>
         <ul>
           <li>Jumlah transaksi: 100.</li>
-          <li>Transaksi profit: 55.</li>
-          <li>Transaksi loss: 45.</li>
+          <li>Profit: 55 kali.</li>
+          <li>Win Rate: 55%.</li>
         </ul>
 
-        <div class="formula-box">
-          Win Rate = (55 / 100) × 100%<br>
-          <strong>Win Rate = 55%</strong>
+        <p>Data A memiliki Win Rate lebih tinggi. Namun, Data B memberikan gambaran dari jumlah pengamatan yang lebih banyak.</p>
+
+        <p>Kita belum bisa menyimpulkan Data B pasti lebih baik. Kita tetap perlu melihat RR, Expectancy, Drawdown, biaya, dan kondisi pengujian.</p>
+
+        <h2>4. PENJELASAN MENDALAM</h2>
+
+        <h3>A. Kenapa 5 Transaksi Belum Cukup?</h3>
+
+        <p>Hasil dari 5 transaksi sangat mudah berubah.</p>
+
+        <p>Misalnya, kamu mendapatkan 4 kali profit dan 1 kali loss.</p>
+
+        <p>Win Rate terlihat 80%.</p>
+
+        <p>Namun, jika ada 5 transaksi berikutnya dan semuanya loss, Win Rate keseluruhan langsung berubah menjadi 40%.</p>
+
+        <p>Artinya, hasil awal belum cukup kuat untuk menggambarkan karakter strategi.</p>
+
+        <h3>B. Apakah 100 Transaksi Sudah Pasti Cukup?</h3>
+
+        <p>Tidak ada satu angka yang berlaku untuk semua strategi.</p>
+
+        <p>Kebutuhan sampel bergantung pada:</p>
+
+        <ul>
+          <li>Frekuensi munculnya setup.</li>
+          <li>Jenis strategi yang digunakan.</li>
+          <li>Variasi kondisi market.</li>
+          <li>Besarnya perubahan hasil antartransaksi.</li>
+          <li>Seberapa akurat data yang dikumpulkan.</li>
+        </ul>
+
+        <p>Strategi yang hanya menghasilkan beberapa setup setiap bulan tentu membutuhkan waktu pengujian berbeda dibandingkan strategi yang menghasilkan banyak setup setiap hari.</p>
+
+        <h3>C. Sample Size dan Kondisi Market</h3>
+
+        <p>Jangan hanya mengumpulkan banyak transaksi dari satu kondisi market.</p>
+
+        <p>Contohnya, strategi diuji hanya ketika XAUUSD sedang trending naik.</p>
+
+        <p>Hasilnya mungkin terlihat bagus, tetapi belum tentu memiliki performa yang sama ketika market sideways atau trending turun.</p>
+
+        <p>Karena itu, evaluasi juga perlu mempertimbangkan variasi kondisi market.</p>
+
+        <h3>D. Jangan Memilih Data yang Menguntungkan Saja</h3>
+
+        <p>Semua transaksi yang memenuhi aturan strategi harus dicatat, termasuk transaksi yang loss.</p>
+
+        <p>Jika hanya memilih contoh yang berhasil, hasil evaluasi akan menjadi bias dan tidak menggambarkan performa strategi secara jujur.</p>
+
+        <h3>E. Data Harus Menggunakan Aturan yang Konsisten</h3>
+
+        <p>Jika aturan entry berubah di tengah pengujian, kamu harus memisahkan hasilnya.</p>
+
+        <p>Jangan mencampurkan hasil dari dua versi strategi yang berbeda seolah-olah keduanya menggunakan aturan yang sama.</p>
+
+        <h2>5. CONTOH NYATA</h2>
+
+        <div class="material-highlight">
+          Angka berikut merupakan simulasi untuk memahami pengaruh jumlah sampel.
         </div>
 
-        <p>
-          Data yang lebih banyak memberi gambaran yang lebih luas
-          dibandingkan sampel 10 transaksi.
-        </p>
+        <p>Anggap kamu menguji strategi XAUUSD dalam dua kelompok data.</p>
 
-        <p>
-          Namun, 100 transaksi juga bukan angka ajaib yang
-          otomatis membuktikan sistem memiliki keunggulan.
-          Jumlah yang diperlukan bergantung pada strategi,
-          frekuensi transaksi, variasi kondisi market,
-          dan kestabilan hasil.
-        </p>
-
-        <h2>5. APAKAH SEMAKIN BANYAK TRANSAKSI SELALU LEBIH BAIK?</h2>
-
-        <p>
-          Jumlah transaksi yang lebih banyak dapat membantu
-          memberikan gambaran statistik yang lebih luas.
-          Namun, kualitas data tetap harus diperhatikan.
-        </p>
-
-        <p>Contohnya:</p>
+        <h3>Pengujian Pertama</h3>
 
         <ul>
-          <li>Data berasal dari strategi yang sama.</li>
-          <li>Aturan entry dan exit diterapkan secara konsisten.</li>
-          <li>Biaya transaksi diperhitungkan secara realistis.</li>
-          <li>Data mencakup kondisi market yang relevan.</li>
-          <li>Transaksi tidak dipilih hanya karena hasilnya bagus.</li>
+          <li>20 transaksi.</li>
+          <li>14 profit.</li>
+          <li>6 loss.</li>
+          <li>Win Rate: 70%.</li>
         </ul>
 
-        <p>
-          Jika aturan strategi berubah di tengah pengujian,
-          hasil dari periode yang berbeda mungkin tidak bisa
-          langsung digabungkan sebagai satu sistem yang sama.
-        </p>
-
-        <h2>6. SAMPLE SIZE DAN KONDISI MARKET</h2>
-
-        <p>
-          Salah satu kesalahan dalam pengujian adalah hanya
-          menggunakan data dari satu kondisi market.
-        </p>
-
-        <p>
-          Misalnya, strategi XAUUSD diuji ketika harga sedang
-          memiliki tren naik yang kuat.
-        </p>
-
-        <p>
-          Hasilnya mungkin terlihat bagus karena strategi tersebut
-          cocok dengan kondisi tren.
-        </p>
-
-        <p>
-          Namun, ketika market berubah menjadi sideways atau
-          volatilitas meningkat, hasilnya bisa berbeda.
-        </p>
-
-        <p>
-          Karena itu, pengujian sebaiknya mempertimbangkan
-          beberapa kondisi market yang relevan dengan strategi.
-        </p>
-
-        <h2>7. RISIKO SAMPLE YANG TERLALU KECIL</h2>
+        <h3>Pengujian Kedua</h3>
 
         <ul>
-          <li>
-            <strong>Kesimpulan terlalu cepat.</strong>
-            Trader bisa menganggap strategi bagus hanya karena
-            beberapa transaksi profit.
-          </li>
-          <li>
-            <strong>Pengaruh transaksi ekstrem.</strong>
-            Satu transaksi besar bisa mengubah statistik secara signifikan.
-          </li>
-          <li>
-            <strong>Variasi hasil belum terlihat.</strong>
-            Rangkaian losing streak dan drawdown mungkin belum muncul.
-          </li>
-          <li>
-            <strong>Perubahan market belum terwakili.</strong>
-            Sistem mungkin hanya diuji pada satu keadaan market.
-          </li>
+          <li>100 transaksi.</li>
+          <li>58 profit.</li>
+          <li>42 loss.</li>
+          <li>Win Rate: 58%.</li>
         </ul>
 
-        <h2>8. BACKTESTING, FORWARD TESTING, DAN SAMPLE SIZE</h2>
+        <p>Apakah ini berarti strategi mengalami penurunan kualitas?</p>
 
-        <p>
-          Sample Size juga berhubungan dengan metode pengujian
-          yang sudah kita pelajari pada level sebelumnya.
-        </p>
+        <p>Belum tentu.</p>
+
+        <p>Periksa apakah pengujian kedua mencakup kondisi market yang lebih beragam, biaya yang lebih realistis, dan semua setup yang memenuhi aturan.</p>
+
+        <p>Hasil yang berbeda perlu dianalisis, bukan langsung dianggap sebagai kegagalan.</p>
+
+        <h2>6. PENERAPAN</h2>
+
+        <p>Ketika melakukan backtesting, gunakan langkah berikut:</p>
+
+        <ol>
+          <li>Tentukan aturan strategi sebelum memulai pengujian.</li>
+          <li>Tentukan periode data yang akan diuji.</li>
+          <li>Catat semua setup yang memenuhi aturan.</li>
+          <li>Jangan menghapus transaksi loss dari catatan.</li>
+          <li>Catat kondisi market saat transaksi muncul.</li>
+          <li>Hitung statistik setelah jumlah data bertambah.</li>
+          <li>Bandingkan hasil antarperiode.</li>
+        </ol>
+
+        <p>Jumlah transaksi bukan satu-satunya ukuran kualitas pengujian. Kualitas dan keterwakilan data juga penting.</p>
+
+        <h2>7. KESALAHAN UMUM</h2>
+
+        <h3>1. Menyimpulkan Strategi dari Beberapa Transaksi</h3>
+        <p>Hasil awal bisa sangat dipengaruhi variasi acak.</p>
+
+        <h3>2. Menganggap 100 Transaksi Selalu Cukup</h3>
+        <p>Kebutuhan sampel berbeda untuk setiap strategi dan kondisi market.</p>
+
+        <h3>3. Hanya Mengambil Transaksi Profit</h3>
+        <p>Data menjadi tidak objektif jika transaksi loss sengaja dihilangkan.</p>
+
+        <h3>4. Mencampur Versi Strategi</h3>
+        <p>Perubahan aturan harus dicatat agar hasil pengujian dapat dibandingkan dengan benar.</p>
+
+        <h3>5. Menguji Strategi pada Satu Kondisi Market</h3>
+        <p>Strategi bisa terlihat bagus hanya karena cocok dengan kondisi tertentu.</p>
+
+        <h2>8. TIPS CHOKY PINKY</h2>
+
+        <h3>Prinsip 1: Jangan Terburu-Buru Mengklaim Strategi Berhasil</h3>
+        <p>Berikan waktu untuk mengumpulkan data yang cukup dan relevan sebelum mengambil kesimpulan.</p>
+
+        <h3>Prinsip 2: Catat Semua Transaksi dengan Jujur</h3>
+        <p>Data yang jujur jauh lebih berguna daripada statistik yang terlihat sempurna tetapi tidak menggambarkan kenyataan.</p>
+
+        <h3>Prinsip 3: Cari Konsistensi, Bukan Kesempurnaan</h3>
+        <p>Strategi tidak harus selalu profit. Yang perlu dipahami adalah bagaimana sistem bekerja dalam berbagai kondisi market.</p>
+
+        <h2>9. RANGKUMAN</h2>
 
         <ul>
-          <li>
-            <strong>Backtesting:</strong>
-            Menguji aturan strategi menggunakan data historis.
-          </li>
-          <li>
-            <strong>Forward Testing:</strong>
-            Menguji strategi pada pergerakan market berikutnya
-            secara berurutan, misalnya melalui akun demo.
-          </li>
+          <li>Sample Size adalah jumlah data yang digunakan dalam evaluasi.</li>
+          <li>Sampel yang terlalu sedikit dapat menghasilkan kesimpulan yang mudah berubah.</li>
+          <li>Tidak ada jumlah transaksi yang pasti cocok untuk semua strategi.</li>
+          <li>Data harus mencakup transaksi profit dan loss.</li>
+          <li>Pengujian perlu mencakup kondisi market yang beragam.</li>
+          <li>Gunakan aturan yang konsisten selama pengumpulan data.</li>
         </ul>
-
-        <p>
-          Backtesting membantu menguji strategi pada data masa lalu,
-          sedangkan forward testing membantu melihat bagaimana
-          strategi berjalan pada data yang belum digunakan dalam
-          penyusunan strategi.
-        </p>
-
-        <p>
-          Keduanya sebaiknya dilakukan dengan aturan yang konsisten
-          dan memperhitungkan biaya serta kondisi eksekusi.
-        </p>
-
-        <h2>9. HATI-HATI TERHADAP OVERFITTING</h2>
-
-        <p>
-          Overfitting adalah kondisi ketika strategi terlalu
-          disesuaikan dengan data historis tertentu sehingga
-          terlihat sangat bagus pada data pengujian, tetapi
-          hasilnya tidak bertahan pada data baru.
-        </p>
-
-        <p>
-          Contohnya, trader terus mengubah indikator, parameter,
-          atau aturan entry sampai hasil backtest terlihat sempurna.
-        </p>
-
-        <p>
-          Hasil yang terlalu cocok dengan data masa lalu belum
-          tentu mencerminkan kemampuan strategi menghadapi
-          pergerakan market yang belum pernah diuji.
-        </p>
-
-        <p>
-          Karena itu, sisihkan data untuk pengujian di luar
-          sampel pengembangan strategi dan hindari mengubah
-          aturan hanya demi mempercantik hasil backtest.
-        </p>
-
-        <h2>10. KESIMPULAN</h2>
-
-        <ul>
-          <li>Sample Size adalah jumlah data transaksi yang dianalisis.</li>
-          <li>Sampel kecil lebih mudah dipengaruhi oleh hasil beberapa transaksi.</li>
-          <li>Jumlah transaksi yang besar tetap harus didukung kualitas data.</li>
-          <li>Pengujian perlu mencakup kondisi market yang relevan.</li>
-          <li>Backtesting dan forward testing membantu menguji strategi dari sisi yang berbeda.</li>
-          <li>Overfitting dapat membuat hasil historis terlihat lebih baik daripada kemampuan strategi sebenarnya.</li>
-        </ul>
-
-        <p>
-          Setelah memahami pentingnya jumlah transaksi,
-          kita akan melanjutkan ke analisis yang lebih spesifik:
-          apakah performa sistem tetap sama pada sesi dan kondisi
-          market yang berbeda?
-        </p>
       `
     },
 
@@ -1535,267 +1086,201 @@ export default {
       title: "Analisis Performa Berdasarkan Sesi dan Kondisi Market",
 
       content: `
-        <h2>1. MENGAPA PERFORMA HARUS DIKELOMPOKKAN?</h2>
+        <h2>1. PENGERTIAN</h2>
 
-        <p>
-          Pada materi sebelumnya, kita sudah memahami bahwa
-          jumlah transaksi dan kualitas data sangat penting
-          dalam mengevaluasi sebuah sistem.
-        </p>
+        <p>Pernahkah kamu merasa strategi XAUUSD lebih sering berhasil pada waktu tertentu, tetapi kurang baik pada waktu lainnya?</p>
 
-        <p>
-          Sekarang kita akan belajar mengelompokkan data
-          berdasarkan waktu trading dan kondisi market.
-        </p>
+        <p>Atau mungkin strategi kamu bekerja cukup baik ketika market trending, tetapi sering mengalami loss ketika market sideways?</p>
 
-        <p>
-          Tujuannya adalah mengetahui apakah sistem memiliki
-          performa yang berbeda ketika digunakan pada sesi
-          atau keadaan market tertentu.
-        </p>
+        <p>Kondisi tersebut bisa dianalisis melalui pengelompokan hasil transaksi.</p>
 
-        <h2>2. MEMAHAMI SESI TRADING</h2>
+        <p>Analisis performa berdasarkan sesi dan kondisi market adalah proses memisahkan data trading berdasarkan waktu transaksi dan karakter pergerakan harga.</p>
 
-        <p>
-          Market forex dan XAUUSD aktif selama hari kerja
-          dengan aktivitas yang dipengaruhi oleh pusat-pusat
-          keuangan dunia.
-        </p>
+        <p>Tujuannya untuk mengetahui apakah hasil strategi berbeda pada kondisi tertentu.</p>
 
-        <p>Secara umum, trader sering mengamati:</p>
+        <h2>2. FUNGSI</h2>
+
+        <p>Analisis ini membantu kamu:</p>
+
+        <ol>
+          <li>Mengetahui performa strategi pada sesi perdagangan yang berbeda.</li>
+          <li>Mengetahui kondisi market yang paling sesuai dengan strategi.</li>
+          <li>Mengenali kondisi yang sering menghasilkan kerugian.</li>
+          <li>Membantu menyusun filter trading berdasarkan data.</li>
+          <li>Menghindari keputusan berdasarkan perasaan saja.</li>
+        </ol>
+
+        <h2>3. CARA KERJA</h2>
+
+        <h3>A. Kelompokkan Berdasarkan Sesi</h3>
+
+        <p>Untuk XAUUSD, kamu dapat mengelompokkan transaksi berdasarkan sesi perdagangan:</p>
 
         <ul>
           <li>Sesi Asia.</li>
-          <li>Sesi London.</li>
-          <li>Sesi New York.</li>
+          <li>Sesi London atau Eropa.</li>
+          <li>Sesi New York atau Amerika.</li>
+          <li>Periode overlap London dan New York.</li>
         </ul>
 
-        <p>
-          Setiap sesi bisa memiliki karakteristik aktivitas,
-          likuiditas, dan volatilitas yang berbeda.
-        </p>
+        <p>Gunakan waktu yang konsisten, misalnya WIB, dan perhatikan perubahan Daylight Saving Time.</p>
 
-        <p>
-          Namun, kondisi tersebut tidak selalu sama setiap hari.
-          Berita ekonomi, hari libur, perubahan aktivitas pasar,
-          dan peristiwa global juga dapat memengaruhi pergerakan harga.
-        </p>
+        <h3>B. Kelompokkan Berdasarkan Kondisi Market</h3>
 
-        <h2>3. MENGAPA XAUUSD PERLU DIANALISIS BERDASARKAN WAKTU?</h2>
+        <p>Kamu juga dapat memisahkan transaksi berdasarkan karakter market:</p>
 
-        <p>
-          XAUUSD dapat mengalami perubahan volatilitas pada
-          waktu-waktu tertentu, terutama ketika aktivitas pasar
-          meningkat atau terdapat rilis berita ekonomi penting.
-        </p>
+        <ul>
+          <li><strong>Trending:</strong> Harga menunjukkan pergerakan dengan arah yang relatif jelas.</li>
+          <li><strong>Sideways:</strong> Harga bergerak dalam rentang tertentu tanpa arah dominan yang jelas.</li>
+          <li><strong>Volatilitas tinggi:</strong> Harga mengalami perubahan yang relatif besar dalam waktu singkat.</li>
+          <li><strong>Volatilitas rendah:</strong> Pergerakan harga relatif lebih kecil pada periode pengamatan.</li>
+        </ul>
 
-        <p>
-          Misalnya, strategi yang menggunakan breakout mungkin
-          memiliki hasil berbeda ketika market bergerak aktif
-          dibandingkan ketika market bergerak dalam range sempit.
-        </p>
+        <p>Definisi setiap kondisi harus dibuat jelas agar pengelompokan data tidak berubah-ubah.</p>
 
-        <p>
-          Karena itu, trader perlu mencatat waktu transaksi
-          berdasarkan zona waktu yang konsisten.
-        </p>
+        <h2>4. PENJELASAN MENDALAM</h2>
 
-        <div class="note-box">
-          <strong>Catatan:</strong>
-          Jam sesi dapat bergeser pada kalender lokal tertentu
-          karena perubahan daylight saving time. Gunakan zona waktu
-          yang jelas saat mencatat transaksi.
+        <h3>A. Apakah Sesi London Selalu Lebih Baik?</h3>
+
+        <p>Tidak.</p>
+
+        <p>Sesi London sering memiliki aktivitas perdagangan yang tinggi, tetapi bukan berarti setiap strategi akan menghasilkan performa terbaik pada sesi tersebut.</p>
+
+        <p>Strategi tertentu mungkin bekerja lebih baik pada sesi Asia karena karakter pergerakan yang sesuai dengan aturannya.</p>
+
+        <p>Semua itu perlu dibuktikan melalui data.</p>
+
+        <h3>B. Mengapa Kondisi Market Perlu Dipisahkan?</h3>
+
+        <p>Setiap strategi memiliki karakter yang berbeda.</p>
+
+        <p>Contohnya:</p>
+
+        <ul>
+          <li>Strategi breakout dirancang untuk mencari pergerakan setelah harga keluar dari area tertentu.</li>
+          <li>Strategi range trading berfokus pada pergerakan harga di dalam rentang.</li>
+          <li>Strategi trend following mengikuti arah pergerakan yang sudah terbentuk.</li>
+        </ul>
+
+        <p>Jika strategi breakout digunakan ketika market tidak memiliki pergerakan yang mendukung, hasilnya bisa berbeda dibandingkan ketika market sedang mengalami ekspansi harga.</p>
+
+        <p>Namun, jangan menganggap setiap breakout pada market trending pasti berhasil.</p>
+
+        <h3>C. Mengukur Performa Setiap Kelompok</h3>
+
+        <p>Untuk setiap kelompok sesi atau kondisi market, catat:</p>
+
+        <ul>
+          <li>Jumlah transaksi.</li>
+          <li>Win Rate.</li>
+          <li>Average Win.</li>
+          <li>Average Loss.</li>
+          <li>Expectancy.</li>
+          <li>Profit Factor.</li>
+          <li>Drawdown.</li>
+        </ul>
+
+        <p>Pastikan jumlah sampel setiap kelompok cukup untuk dianalisis. Kelompok dengan transaksi sangat sedikit belum tentu memberikan kesimpulan yang kuat.</p>
+
+        <h3>D. Perhatikan Berita Ekonomi</h3>
+
+        <p>XAUUSD dapat mengalami perubahan volatilitas ketika ada berita ekonomi penting.</p>
+
+        <p>Karena itu, kamu juga dapat membuat kelompok khusus untuk transaksi:</p>
+
+        <ul>
+          <li>Sebelum berita berdampak tinggi.</li>
+          <li>Saat berita dirilis.</li>
+          <li>Setelah berita dirilis.</li>
+          <li>Di luar periode berita penting.</li>
+        </ul>
+
+        <p>Jangan mencampur semua kondisi tersebut jika strategi kamu memiliki aturan khusus terkait berita.</p>
+
+        <h2>5. CONTOH NYATA</h2>
+
+        <div class="material-highlight">
+          Data berikut adalah simulasi untuk belajar, bukan statistik pasar yang sebenarnya.
         </div>
 
-        <h2>4. CONTOH ANALISIS BERDASARKAN SESI</h2>
-
-        <p>
-          Misalnya, seorang trader mengelompokkan hasil
-          120 transaksi berdasarkan sesi.
-        </p>
+        <p>Anggap kamu menguji strategi XAUUSD dan memperoleh hasil berikut:</p>
 
         <table>
           <thead>
             <tr>
-              <th>Sesi</th>
+              <th>Kelompok</th>
               <th>Transaksi</th>
-              <th>Profit</th>
-              <th>Loss</th>
+              <th>Win Rate</th>
             </tr>
           </thead>
           <tbody>
-            <tr><td>Asia</td><td>40</td><td>22</td><td>18</td></tr>
-            <tr><td>London</td><td>40</td><td>25</td><td>15</td></tr>
-            <tr><td>New York</td><td>40</td><td>18</td><td>22</td></tr>
+            <tr><td>Asia</td><td>40</td><td>50%</td></tr>
+            <tr><td>London</td><td>50</td><td>62%</td></tr>
+            <tr><td>New York</td><td>45</td><td>55%</td></tr>
           </tbody>
         </table>
 
-        <p>
-          Dari data tersebut, kita bisa menghitung Win Rate
-          setiap sesi.
-        </p>
+        <p>Dari data simulasi tersebut, sesi London memiliki Win Rate tertinggi.</p>
 
-        <div class="formula-box">
-          Asia = (22 / 40) × 100% = 55%<br>
-          London = (25 / 40) × 100% = 62,5%<br>
-          New York = (18 / 40) × 100% = 45%
-        </div>
+        <p>Namun, apakah kita langsung menyimpulkan bahwa strategi hanya boleh digunakan pada sesi London?</p>
 
-        <p>
-          Dalam contoh ini, sesi London memiliki Win Rate
-          paling tinggi.
-        </p>
+        <p>Belum.</p>
 
-        <p>
-          Namun, kita belum boleh langsung menyimpulkan bahwa
-          sesi London adalah waktu terbaik untuk sistem tersebut.
-        </p>
+        <p>Kita masih perlu melihat Average Win, Average Loss, Expectancy, Drawdown, biaya, dan karakter kondisi market pada setiap kelompok.</p>
 
-        <p>
-          Kita masih perlu memeriksa Average Win, Average Loss,
-          Expectancy, Profit Factor, dan Drawdown setiap sesi.
-        </p>
+        <h2>6. PENERAPAN</h2>
 
-        <h2>5. MEMAHAMI KONDISI MARKET</h2>
+        <p>Mulai lakukan pengelompokan transaksi dalam jurnal:</p>
 
-        <p>
-          Selain waktu, performa strategi juga bisa dipengaruhi
-          oleh kondisi market.
-        </p>
+        <ol>
+          <li>Catat waktu entry.</li>
+          <li>Catat sesi perdagangan.</li>
+          <li>Catat kondisi market.</li>
+          <li>Catat apakah ada berita penting.</li>
+          <li>Catat hasil transaksi dalam satuan R.</li>
+          <li>Hitung statistik untuk setiap kelompok.</li>
+          <li>Bandingkan hasil dengan kelompok lainnya.</li>
+        </ol>
 
-        <p>Beberapa kondisi yang sering dianalisis:</p>
+        <p>Jika ditemukan kelompok dengan hasil kurang baik, periksa apakah aturan strategi memang tidak sesuai dengan kondisi tersebut.</p>
 
-        <ul>
-          <li>
-            <strong>Trending:</strong>
-            Harga bergerak dengan arah yang relatif jelas.
-          </li>
-          <li>
-            <strong>Sideways:</strong>
-            Harga bergerak dalam rentang tertentu tanpa arah dominan.
-          </li>
-          <li>
-            <strong>Volatilitas tinggi:</strong>
-            Harga mengalami perubahan yang relatif besar dalam waktu singkat.
-          </li>
-          <li>
-            <strong>Volatilitas rendah:</strong>
-            Pergerakan harga relatif terbatas.
-          </li>
-          <li>
-            <strong>News-driven market:</strong>
-            Pergerakan harga dipengaruhi kuat oleh rilis berita atau peristiwa tertentu.
-          </li>
-        </ul>
+        <h2>7. KESALAHAN UMUM</h2>
 
-        <h2>6. STRATEGI BERBEDA BISA MEMILIKI KONDISI TERBAIK YANG BERBEDA</h2>
+        <h3>1. Menganggap Satu Sesi Selalu Menguntungkan</h3>
+        <p>Karakter sesi dapat berubah dan tidak ada sesi yang menjamin profit.</p>
 
-        <p>
-          Tidak semua strategi cocok digunakan pada setiap kondisi market.
-        </p>
+        <h3>2. Mengubah Jadwal Hanya karena Beberapa Loss</h3>
+        <p>Gunakan data yang memadai sebelum memutuskan untuk mengubah waktu trading.</p>
 
-        <p>Contohnya:</p>
+        <h3>3. Tidak Memisahkan Kondisi Market</h3>
+        <p>Hasil strategi trending dan sideways bisa berbeda. Pengelompokan membantu memahami perbedaannya.</p>
+
+        <h3>4. Mengabaikan Berita Ekonomi</h3>
+        <p>Berita dapat mengubah volatilitas dan biaya eksekusi.</p>
+
+        <h3>5. Mengambil Kesimpulan dari Sampel Kecil</h3>
+        <p>Kelompok dengan sedikit transaksi dapat menghasilkan statistik yang mudah berubah.</p>
+
+        <h2>8. TIPS CHOKY PINKY</h2>
+
+        <h3>Prinsip 1: Kenali Waktu dan Karakter Strategimu</h3>
+        <p>Jangan mengikuti jam trading orang lain tanpa memahami apakah waktu tersebut sesuai dengan sistem kamu.</p>
+
+        <h3>Prinsip 2: Market Tidak Selalu Memiliki Kondisi yang Sama</h3>
+        <p>Strategi perlu dievaluasi berdasarkan kondisi market tempat strategi tersebut digunakan.</p>
+
+        <h3>Prinsip 3: Biarkan Data yang Berbicara</h3>
+        <p>Jangan memilih sesi hanya karena terlihat ramai atau sering dibicarakan. Periksa hasil pengujian sendiri.</p>
+
+        <h2>9. RANGKUMAN</h2>
 
         <ul>
-          <li>
-            Strategi trend following biasanya dirancang untuk
-            memanfaatkan pergerakan yang memiliki arah.
-          </li>
-          <li>
-            Strategi range trading dirancang untuk memanfaatkan
-            pergerakan di antara area support dan resistance.
-          </li>
-          <li>
-            Strategi breakout mencoba memanfaatkan pergerakan
-            ketika harga keluar dari area konsolidasi.
-          </li>
+          <li>Performa strategi dapat berbeda berdasarkan sesi perdagangan.</li>
+          <li>Karakter market seperti trending dan sideways perlu diperhatikan.</li>
+          <li>Berita ekonomi dapat memengaruhi volatilitas dan eksekusi.</li>
+          <li>Kelompokkan data agar kelemahan dan kekuatan strategi lebih mudah terlihat.</li>
+          <li>Gunakan jumlah sampel yang memadai sebelum mengubah aturan trading.</li>
         </ul>
-
-        <p>
-          Contoh tersebut bukan berarti strategi selalu berhasil
-          pada kondisi yang sesuai. Setiap strategi tetap memiliki
-          kemungkinan gagal dan harus diuji menggunakan data.
-        </p>
-
-        <h2>7. CARA MENGELOMPOKKAN HASIL TRADING</h2>
-
-        <p>
-          Untuk melakukan analisis, trader bisa membuat kategori
-          sederhana dalam jurnal.
-        </p>
-
-        <ul>
-          <li>Tanggal dan waktu entry.</li>
-          <li>Sesi trading.</li>
-          <li>Kondisi market ketika entry.</li>
-          <li>Jenis strategi yang digunakan.</li>
-          <li>Hasil transaksi bersih.</li>
-          <li>Apakah transaksi mengikuti trading plan.</li>
-        </ul>
-
-        <p>
-          Setelah data terkumpul, hitung statistik masing-masing
-          kelompok dan bandingkan hasilnya.
-        </p>
-
-        <h2>8. JANGAN SALAH MEMBACA HASIL KELOMPOK</h2>
-
-        <p>
-          Misalnya, sesi London memiliki Win Rate lebih tinggi.
-          Namun, jika rata-rata kerugian pada sesi tersebut jauh
-          lebih besar, hasil akhirnya belum tentu lebih baik.
-        </p>
-
-        <p>
-          Selain itu, jumlah transaksi antar kelompok harus
-          diperhatikan. Perbandingan antara kelompok dengan
-          jumlah transaksi sangat berbeda bisa menimbulkan
-          kesimpulan yang kurang kuat.
-        </p>
-
-        <p>
-          Hindari memilih sesi terbaik hanya berdasarkan
-          beberapa transaksi yang kebetulan menghasilkan profit.
-        </p>
-
-        <h2>9. HUBUNGAN ANALISIS SESI DENGAN TRADING PLAN</h2>
-
-        <p>
-          Setelah menemukan pola dari data, hasil analisis
-          bisa digunakan untuk memperbaiki trading plan.
-        </p>
-
-        <p>Contohnya:</p>
-
-        <ul>
-          <li>Menentukan waktu yang sesuai dengan karakter strategi.</li>
-          <li>Menghindari kondisi market yang tidak cocok dengan sistem.</li>
-          <li>Menyesuaikan aturan ketika volatilitas meningkat.</li>
-          <li>Menetapkan kondisi kapan trader sebaiknya tidak entry.</li>
-        </ul>
-
-        <p>
-          Perubahan aturan harus diuji kembali. Jangan mengubah
-          sistem hanya karena melihat satu kelompok data
-          memiliki hasil yang lebih baik.
-        </p>
-
-        <h2>10. KESIMPULAN</h2>
-
-        <ul>
-          <li>Performa strategi dapat berbeda pada sesi trading yang berbeda.</li>
-          <li>Kondisi trending, sideways, dan volatilitas dapat memengaruhi hasil.</li>
-          <li>Win Rate tidak cukup untuk menentukan sesi terbaik.</li>
-          <li>Periksa Expectancy, Profit Factor, Average Win, Average Loss, dan Drawdown.</li>
-          <li>Gunakan data yang cukup dan zona waktu yang konsisten.</li>
-          <li>Perubahan trading plan perlu diuji kembali.</li>
-        </ul>
-
-        <p>
-          Setelah mengetahui cara membaca performa berdasarkan
-          sesi dan kondisi market, sekarang kita akan menggabungkan
-          seluruh statistik untuk menemukan kelemahan sistem.
-        </p>
       `
     },
 
@@ -1807,260 +1292,198 @@ export default {
       title: "Membaca Statistik Trading dan Menentukan Kelemahan Sistem",
 
       content: `
-        <h2>1. MENGAPA STATISTIK HARUS DIBACA SECARA MENYELURUH?</h2>
+        <h2>1. PENGERTIAN</h2>
 
-        <p>
-          Pada enam materi sebelumnya, kita sudah mempelajari
-          berbagai ukuran statistik untuk mengevaluasi sistem trading.
-        </p>
+        <p>Sampai di sini, kita sudah mempelajari beberapa ukuran statistik trading.</p>
 
-        <p>
-          Sekarang kita akan menggabungkan semuanya agar trader
-          tidak hanya melihat satu angka, tetapi memahami hubungan
-          antarstatistik.
-        </p>
+        <p>Namun, memahami rumus saja belum cukup.</p>
 
-        <p>
-          Tujuannya adalah menemukan bagian mana dari sistem
-          yang sudah berjalan baik dan bagian mana yang masih
-          perlu diperbaiki.
-        </p>
+        <p>Kita juga harus bisa membaca hasilnya dan menemukan bagian mana dari sistem trading yang perlu diperbaiki.</p>
 
-        <h2>2. STATISTIK UTAMA YANG PERLU DIPERHATIKAN</h2>
+        <p>Analisis performa adalah proses mengevaluasi data transaksi untuk mengetahui kekuatan, kelemahan, dan karakter sistem trading.</p>
 
-        <ul>
-          <li><strong>Total transaksi:</strong> Jumlah transaksi yang sudah selesai.</li>
-          <li><strong>Win Rate:</strong> Persentase transaksi profit.</li>
-          <li><strong>Average Win:</strong> Rata-rata keuntungan transaksi profit.</li>
-          <li><strong>Average Loss:</strong> Rata-rata nilai kerugian transaksi loss.</li>
-          <li><strong>Expectancy:</strong> Rata-rata hasil per transaksi.</li>
-          <li><strong>Profit Factor:</strong> Perbandingan gross profit dan gross loss.</li>
-          <li><strong>Maximum Drawdown:</strong> Penurunan terbesar dari puncak ke titik terendah berikutnya.</li>
-          <li><strong>Longest Losing Streak:</strong> Rangkaian loss terpanjang dalam data.</li>
-        </ul>
+        <h2>2. FUNGSI</h2>
 
-        <h2>3. CONTOH MEMBACA DATA SISTEM TRADING</h2>
+        <p>Evaluasi statistik membantu kamu:</p>
 
-        <p>
-          Misalnya, seorang trader sudah mengumpulkan
-          100 transaksi dari strategi XAUUSD.
-        </p>
+        <ol>
+          <li>Mengetahui apakah sistem memiliki hasil historis yang positif atau negatif.</li>
+          <li>Menemukan bagian strategi yang paling sering menimbulkan masalah.</li>
+          <li>Mengetahui apakah kerugian berasal dari sistem atau pelanggaran aturan.</li>
+          <li>Mengurangi keputusan berdasarkan emosi.</li>
+          <li>Menentukan bagian yang perlu diuji ulang.</li>
+        </ol>
 
-        <table>
-          <thead>
-            <tr>
-              <th>Statistik</th>
-              <th>Hasil</th>
-            </tr>
-          </thead>
-          <tbody>
-            <tr><td>Total transaksi</td><td>100</td></tr>
-            <tr><td>Win Rate</td><td>55%</td></tr>
-            <tr><td>Average Win</td><td>$30</td></tr>
-            <tr><td>Average Loss</td><td>$20</td></tr>
-            <tr><td>Expectancy</td><td>+$7,50</td></tr>
-            <tr><td>Profit Factor</td><td>1,83</td></tr>
-            <tr><td>Maximum Drawdown</td><td>12%</td></tr>
-            <tr><td>Longest Losing Streak</td><td>6 transaksi</td></tr>
-          </tbody>
-        </table>
+        <h2>3. CARA KERJA</h2>
 
-        <p>
-          Dari data tersebut, kita bisa mulai memahami
-          karakter sistem.
-        </p>
-
-        <p>
-          Expectancy positif menunjukkan rata-rata hasil historis
-          per transaksi positif berdasarkan data yang digunakan.
-        </p>
-
-        <p>
-          Profit Factor 1,83 menunjukkan total gross profit
-          lebih besar daripada total gross loss.
-        </p>
-
-        <p>
-          Namun, Maximum Drawdown 12% dan losing streak enam
-          transaksi menunjukkan bahwa sistem tetap mengalami
-          periode penurunan modal yang harus mampu dikelola.
-        </p>
-
-        <h2>4. MENEMUKAN KELEMAHAN DARI WIN RATE</h2>
-
-        <p>
-          Win Rate dapat membantu kita memahami seberapa sering
-          strategi menghasilkan profit.
-        </p>
-
-        <p>
-          Jika Win Rate lebih rendah daripada yang diperkirakan,
-          periksa beberapa kemungkinan:
-        </p>
+        <p>Untuk membaca performa sistem secara lebih lengkap, gabungkan beberapa ukuran berikut:</p>
 
         <ul>
-          <li>Entry terlalu cepat sebelum ada konfirmasi.</li>
-          <li>Strategi digunakan pada kondisi market yang tidak sesuai.</li>
-          <li>Area entry kurang tepat.</li>
-          <li>Aturan entry tidak diterapkan secara konsisten.</li>
-          <li>Hasil pengujian sebelumnya belum mewakili kondisi market saat ini.</li>
+          <li>Win Rate.</li>
+          <li>Risk Reward Ratio.</li>
+          <li>Expectancy.</li>
+          <li>Profit Factor.</li>
+          <li>Average Win dan Average Loss.</li>
+          <li>Drawdown.</li>
+          <li>Losing Streak.</li>
+          <li>Jumlah transaksi atau Sample Size.</li>
         </ul>
 
-        <p>
-          Jangan langsung mengubah aturan hanya untuk menaikkan
-          Win Rate. Pastikan perubahan tidak merusak rasio
-          keuntungan dan kerugian.
-        </p>
+        <p>Jangan melihat angka satu per satu tanpa memahami hubungan di antara angka tersebut.</p>
 
-        <h2>5. MENEMUKAN KELEMAHAN DARI AVERAGE WIN DAN AVERAGE LOSS</h2>
+        <h2>4. PENJELASAN MENDALAM</h2>
 
-        <p>
-          Jika Average Win terlalu kecil dibandingkan Average Loss,
-          periksa bagaimana posisi dikelola.
-        </p>
+        <h3>A. Ketika Win Rate Tinggi tetapi Hasil Tetap Buruk</h3>
 
-        <p>Beberapa hal yang perlu diperiksa:</p>
+        <p>Misalnya, strategi kamu memiliki Win Rate 75%.</p>
+
+        <p>Namun, rata-rata profit hanya 0,5R dan rata-rata loss mencapai 2R.</p>
+
+        <p>Expectancy:</p>
+
+        <p>(0,75 x 0,5R) - (0,25 x 2R)</p>
+
+        <p>= 0,375R - 0,5R</p>
+
+        <p>= <strong>-0,125R.</strong></p>
+
+        <p>Artinya, meskipun sering menang, sistem tersebut memiliki expectancy negatif berdasarkan data simulasi.</p>
+
+        <p>Bagian yang perlu diperiksa adalah hubungan antara rata-rata profit dan kerugian.</p>
+
+        <h3>B. Ketika Win Rate Rendah tetapi Expectancy Positif</h3>
+
+        <p>Misalnya:</p>
 
         <ul>
-          <li>Apakah Take Profit terlalu dekat?</li>
-          <li>Apakah trader sering menutup posisi profit terlalu cepat?</li>
-          <li>Apakah Stop Loss sering diperlebar?</li>
-          <li>Apakah kerugian aktual lebih besar daripada risiko yang direncanakan?</li>
-          <li>Apakah biaya transaksi mengurangi keuntungan terlalu besar?</li>
+          <li>Win Rate: 40%.</li>
+          <li>Average Win: 2R.</li>
+          <li>Average Loss: 1R.</li>
         </ul>
 
-        <p>
-          Perhatikan juga bahwa memperbesar target profit
-          tidak otomatis memperbaiki sistem. Perubahan tersebut
-          bisa memengaruhi Win Rate dan hasil transaksi lainnya.
-        </p>
+        <p>Expectancy:</p>
 
-        <h2>6. MENEMUKAN KELEMAHAN DARI DRAWDOWN</h2>
+        <p>(0,40 x 2R) - (0,60 x 1R) = +0,20R.</p>
 
-        <p>
-          Drawdown yang besar dapat menjadi tanda bahwa sistem
-          memiliki periode penurunan modal yang berat.
-        </p>
+        <p>Strategi tersebut memiliki expectancy positif dalam simulasi, meskipun lebih sering mengalami loss daripada profit.</p>
 
-        <p>
-          Beberapa hal yang perlu dianalisis:
-        </p>
+        <p>Namun, kamu perlu memastikan apakah kamu mampu menjalankan strategi tersebut secara disiplin ketika mengalami Losing Streak.</p>
+
+        <h3>C. Ketika Profit Factor Bagus tetapi Drawdown Besar</h3>
+
+        <p>Profit Factor yang baik tidak otomatis berarti risiko akun terkendali.</p>
+
+        <p>Jika strategi mengalami Drawdown yang terlalu besar, kamu perlu mengevaluasi ukuran posisi, urutan kerugian, dan distribusi hasil transaksi.</p>
+
+        <p>Jangan hanya melihat total hasil akhir.</p>
+
+        <h3>D. Ketika Strategi Profit tetapi Banyak Pelanggaran Aturan</h3>
+
+        <p>Misalnya, kamu mendapatkan profit tetapi sering:</p>
 
         <ul>
-          <li>Apakah risiko per transaksi terlalu besar?</li>
-          <li>Apakah losing streak sering terjadi?</li>
-          <li>Apakah beberapa transaksi memiliki korelasi risiko yang tinggi?</li>
-          <li>Apakah strategi mengalami kerugian pada kondisi market tertentu?</li>
-          <li>Apakah trader melanggar aturan manajemen risiko?</li>
+          <li>Masuk tanpa konfirmasi yang ditentukan.</li>
+          <li>Menggeser Stop Loss tanpa alasan sistematis.</li>
+          <li>Menambah posisi karena emosi.</li>
+          <li>Entry di luar jam yang sudah ditetapkan.</li>
         </ul>
 
-        <p>
-          Drawdown harus diperiksa bersama urutan transaksi.
-          Dengan begitu, trader bisa mengetahui apakah penurunan
-          berasal dari variasi normal sistem atau kesalahan pelaksanaan.
-        </p>
+        <p>Hasil profit tersebut belum tentu menunjukkan bahwa sistem berjalan dengan baik.</p>
 
-        <h2>7. MEMBEDAKAN KESALAHAN TRADER DAN KELEMAHAN STRATEGI</h2>
+        <p>Kamu harus memisahkan performa strategi dari hasil transaksi yang terjadi karena pelanggaran aturan.</p>
 
-        <p>
-          Ini merupakan bagian yang sangat penting dalam evaluasi.
-        </p>
+        <h3>E. Bedakan Kesalahan Sistem dan Kesalahan Eksekusi</h3>
 
-        <p>
-          Tidak semua kerugian berarti strategi buruk.
-          Sebaliknya, tidak semua transaksi profit berarti
-          strategi sudah dijalankan dengan benar.
-        </p>
+        <p><strong>Kesalahan sistem:</strong></p>
+        <p>Aturan strategi memang menghasilkan performa yang kurang baik berdasarkan data pengujian.</p>
 
-        <p><strong>Contoh kesalahan pelaksanaan:</strong></p>
+        <p><strong>Kesalahan eksekusi:</strong></p>
+        <p>Strategi sebenarnya memiliki aturan yang jelas, tetapi trader tidak menjalankannya sesuai rencana.</p>
+
+        <p>Keduanya membutuhkan perbaikan yang berbeda.</p>
+
+        <h2>5. CONTOH NYATA</h2>
+
+        <div class="material-highlight">
+          Semua angka berikut adalah simulasi untuk belajar.
+        </div>
+
+        <p>Anggap kamu mengevaluasi 100 transaksi XAUUSD.</p>
 
         <ul>
-          <li>Entry tanpa memenuhi aturan strategi.</li>
-          <li>Menggeser Stop Loss karena takut terkena loss.</li>
-          <li>Menaikkan lot di luar rencana.</li>
-          <li>Entry karena FOMO.</li>
-          <li>Trading pada waktu yang dilarang dalam trading plan.</li>
+          <li>Win Rate: 55%.</li>
+          <li>Average Win: 1,5R.</li>
+          <li>Average Loss: 1R.</li>
+          <li>Expectancy: +0,375R.</li>
+          <li>Profit Factor: 1,83.</li>
+          <li>Maximum Drawdown: 18%.</li>
         </ul>
 
-        <p><strong>Contoh kemungkinan kelemahan strategi:</strong></p>
+        <p>Dari data tersebut, hasil rata-rata dan perbandingan profit terhadap loss terlihat positif.</p>
 
-        <ul>
-          <li>Strategi sering gagal pada kondisi market tertentu.</li>
-          <li>Hasil aktual terus berbeda dari asumsi backtest.</li>
-          <li>Expectancy menurun pada data baru.</li>
-          <li>Biaya transaksi membuat sistem kehilangan keunggulan.</li>
-          <li>Drawdown aktual jauh lebih buruk dari karakteristik pengujian sebelumnya.</li>
-        </ul>
+        <p>Namun, Drawdown 18% tetap perlu diperhatikan.</p>
 
-        <h2>8. MEMBUAT KATEGORI EVALUASI</h2>
+        <p>Selanjutnya kamu menemukan bahwa sebagian besar Drawdown terjadi ketika market sideways.</p>
 
-        <p>
-          Agar evaluasi lebih terarah, trader bisa mengelompokkan
-          masalah menjadi beberapa kategori.
-        </p>
+        <p>Temuan tersebut dapat menjadi bahan penelitian untuk mengetahui apakah sistem memerlukan filter kondisi market.</p>
 
-        <ul>
-          <li>
-            <strong>Masalah entry:</strong>
-            Apakah sinyal entry sudah sesuai aturan?
-          </li>
-          <li>
-            <strong>Masalah exit:</strong>
-            Apakah Stop Loss dan Take Profit diterapkan sesuai rencana?
-          </li>
-          <li>
-            <strong>Masalah risiko:</strong>
-            Apakah ukuran posisi sesuai risiko yang ditetapkan?
-          </li>
-          <li>
-            <strong>Masalah kondisi market:</strong>
-            Apakah strategi digunakan pada lingkungan market yang sesuai?
-          </li>
-          <li>
-            <strong>Masalah psikologi:</strong>
-            Apakah keputusan dipengaruhi emosi?
-          </li>
-        </ul>
+        <p>Jangan langsung menambahkan filter baru sebelum diuji. Perubahan tersebut harus dibuktikan menggunakan data yang berbeda.</p>
 
-        <h2>9. JANGAN TERLALU SERING MENGUBAH SISTEM</h2>
+        <h2>6. PENERAPAN</h2>
 
-        <p>
-          Salah satu kesalahan trader adalah terus mengubah
-          strategi setelah mengalami beberapa kali kerugian.
-        </p>
+        <p>Gunakan urutan evaluasi berikut:</p>
 
-        <p>
-          Padahal, losing streak bisa menjadi bagian dari
-          variasi normal suatu sistem.
-        </p>
+        <ol>
+          <li>Periksa apakah semua transaksi sudah dicatat.</li>
+          <li>Hitung Win Rate dan Risk Reward aktual.</li>
+          <li>Hitung Average Win dan Average Loss.</li>
+          <li>Hitung Expectancy dan Profit Factor.</li>
+          <li>Periksa Maximum Drawdown dan Losing Streak.</li>
+          <li>Kelompokkan hasil berdasarkan sesi dan kondisi market.</li>
+          <li>Periksa transaksi yang melanggar aturan.</li>
+          <li>Tentukan satu masalah utama yang perlu diuji.</li>
+        </ol>
 
-        <p>
-          Sebelum melakukan perubahan, bandingkan data aktual
-          dengan hasil backtesting dan forward testing.
-        </p>
+        <p>Hindari mengubah banyak aturan sekaligus karena kamu akan kesulitan mengetahui perubahan mana yang benar-benar memengaruhi hasil.</p>
 
-        <p>
-          Jika ditemukan kelemahan yang konsisten, buat perubahan
-          secara terukur lalu lakukan pengujian ulang.
-        </p>
+        <h2>7. KESALAHAN UMUM</h2>
 
-        <h2>10. KESIMPULAN</h2>
+        <h3>1. Hanya Melihat Statistik yang Bagus</h3>
+        <p>Jangan mengabaikan Drawdown atau Losing Streak hanya karena Win Rate terlihat tinggi.</p>
+
+        <h3>2. Menyalahkan Strategi untuk Semua Kerugian</h3>
+        <p>Periksa apakah transaksi dilakukan sesuai aturan sebelum menyimpulkan sistem bermasalah.</p>
+
+        <h3>3. Mengubah Banyak Aturan Sekaligus</h3>
+        <p>Perubahan yang terlalu banyak membuat hasil evaluasi sulit dipahami.</p>
+
+        <h3>4. Mengabaikan Data yang Tidak Sesuai Harapan</h3>
+        <p>Data yang tidak menyenangkan justru bisa membantu menemukan kelemahan sistem.</p>
+
+        <h3>5. Menganggap Hasil Historis sebagai Jaminan</h3>
+        <p>Performa masa lalu tidak menjamin hasil yang sama pada masa depan.</p>
+
+        <h2>8. TIPS CHOKY PINKY</h2>
+
+        <h3>Prinsip 1: Cari Penyebab, Bukan Kambing Hitam</h3>
+        <p>Ketika hasil menurun, jangan langsung menyalahkan market, broker, atau strategi. Periksa data dan cari penyebab yang dapat dibuktikan.</p>
+
+        <h3>Prinsip 2: Perbaiki Satu Masalah dalam Satu Waktu</h3>
+        <p>Dengan menguji perubahan secara terpisah, kamu bisa mengetahui apakah perbaikan benar-benar memberikan dampak.</p>
+
+        <h3>Prinsip 3: Jangan Menghapus Aturan Hanya karena Mengalami Loss</h3>
+        <p>Kerugian adalah bagian dari distribusi hasil trading. Evaluasi sistem menggunakan keseluruhan data, bukan hanya transaksi terakhir.</p>
+
+        <h2>9. RANGKUMAN</h2>
 
         <ul>
           <li>Statistik harus dibaca secara menyeluruh.</li>
-          <li>Win Rate, Expectancy, dan Profit Factor mengukur aspek hasil yang berbeda.</li>
-          <li>Average Win dan Average Loss membantu memahami kualitas hasil aktual.</li>
-          <li>Drawdown dan losing streak membantu mengukur tekanan risiko.</li>
-          <li>Kerugian akibat kesalahan trader harus dibedakan dari kelemahan strategi.</li>
-          <li>Perubahan sistem harus didasarkan pada bukti dan diuji ulang.</li>
+          <li>Win Rate, Expectancy, Profit Factor, dan Drawdown memiliki fungsi berbeda.</li>
+          <li>Strategi yang profit tetap bisa memiliki risiko Drawdown besar.</li>
+          <li>Bedakan kesalahan sistem dengan kesalahan eksekusi.</li>
+          <li>Gunakan data untuk menemukan kelemahan yang benar-benar terjadi.</li>
+          <li>Uji perubahan secara terpisah sebelum menerapkannya.</li>
         </ul>
-
-        <p>
-          Setelah mempelajari cara menemukan kelemahan sistem,
-          kita siap menggabungkan seluruh materi Level 5 untuk
-          menilai apakah sebuah sistem sudah cukup layak
-          digunakan secara disiplin.
-        </p>
       `
     },
 
@@ -2072,329 +1495,254 @@ export default {
       title: "Evaluasi Akhir: Mengukur Kelayakan Sistem Trading",
 
       content: `
-        <h2>1. MENGAPA SISTEM TRADING HARUS DIEVALUASI?</h2>
+        <h2>1. PENGERTIAN</h2>
 
-        <p>
-          Kita sudah mempelajari berbagai statistik yang
-          digunakan untuk mengukur performa sistem trading.
-        </p>
+        <p>Selamat, kamu sudah sampai pada materi terakhir Level 5.</p>
 
-        <p>
-          Sekarang kita akan menggabungkan seluruh pembelajaran
-          tersebut ke dalam satu proses evaluasi.
-        </p>
+        <p>Pada level ini kita telah mempelajari berbagai statistik yang membantu mengukur performa sistem trading.</p>
 
-        <p>
-          Tujuannya bukan untuk mencari sistem yang selalu
-          menghasilkan profit, karena tidak ada strategi yang
-          dapat menjamin setiap transaksi berakhir dengan keuntungan.
-        </p>
+        <p>Sekarang kita akan menggabungkan semuanya untuk memahami bagaimana melakukan evaluasi secara menyeluruh.</p>
 
-        <p>
-          Tujuannya adalah menilai apakah sistem memiliki
-          karakteristik hasil dan risiko yang dapat dipahami,
-          diuji, serta dijalankan secara konsisten.
-        </p>
+        <p>Evaluasi sistem trading adalah proses menilai hasil pengujian dan transaksi untuk mengetahui apakah suatu strategi memiliki karakteristik yang sesuai dengan tujuan serta batas risiko trader.</p>
 
-        <h2>2. PERIKSA ATURAN SISTEM TERLEBIH DAHULU</h2>
+        <p>Perlu diingat, tidak ada hasil evaluasi yang dapat menjamin strategi akan selalu menghasilkan profit pada masa depan.</p>
 
-        <p>
-          Sebelum membaca statistik, pastikan sistem trading
-          memiliki aturan yang jelas.
-        </p>
+        <h2>2. FUNGSI</h2>
 
-        <p>Beberapa hal yang harus ditentukan:</p>
+        <p>Evaluasi akhir membantu kamu:</p>
 
-        <ul>
-          <li>Instrumen yang digunakan, misalnya XAUUSD.</li>
-          <li>Timeframe untuk analisis dan entry.</li>
-          <li>Kondisi market yang sesuai untuk strategi.</li>
-          <li>Aturan entry dan konfirmasi.</li>
-          <li>Aturan Stop Loss dan Take Profit.</li>
-          <li>Aturan pengelolaan posisi.</li>
-          <li>Risiko yang direncanakan per transaksi.</li>
-          <li>Kondisi ketika trader tidak boleh entry.</li>
-        </ul>
+        <ol>
+          <li>Mengetahui performa strategi berdasarkan data.</li>
+          <li>Memahami hubungan antara keuntungan dan risiko.</li>
+          <li>Mengetahui kelemahan sistem.</li>
+          <li>Menentukan apakah strategi perlu diperbaiki atau diuji lebih lanjut.</li>
+          <li>Membangun kebiasaan mengambil keputusan berdasarkan catatan, bukan perasaan.</li>
+        </ol>
 
-        <p>
-          Aturan yang jelas diperlukan agar hasil pengujian
-          benar-benar menggambarkan satu sistem yang konsisten.
-        </p>
+        <h2>3. CARA KERJA</h2>
 
-        <h2>3. PERIKSA KUALITAS DATA PENGUJIAN</h2>
+        <p>Untuk mengevaluasi strategi, gunakan beberapa tahap berikut:</p>
 
-        <p>
-          Statistik hanya berguna apabila data yang digunakan
-          memiliki kualitas yang memadai.
-        </p>
+        <h3>Langkah 1: Kumpulkan Data</h3>
 
-        <p>Periksa beberapa hal berikut:</p>
+        <p>Pastikan semua transaksi yang mengikuti aturan strategi sudah dicatat.</p>
 
-        <ul>
-          <li>Apakah semua transaksi dicatat?</li>
-          <li>Apakah aturan strategi diterapkan secara konsisten?</li>
-          <li>Apakah biaya transaksi sudah diperhitungkan?</li>
-          <li>Apakah data berasal dari kondisi market yang relevan?</li>
-          <li>Apakah terdapat kesalahan pencatatan?</li>
-          <li>Apakah hasil diuji pada data di luar sampel pengembangan strategi?</li>
-        </ul>
+        <h3>Langkah 2: Hitung Statistik</h3>
 
-        <p>
-          Data yang tidak lengkap dapat menghasilkan kesimpulan
-          yang keliru meskipun perhitungan statistiknya benar.
-        </p>
+        <p>Hitung Win Rate, Average Win, Average Loss, Expectancy, Profit Factor, dan Drawdown.</p>
 
-        <h2>4. PERIKSA EXPECTANCY DAN PROFIT FACTOR</h2>
+        <h3>Langkah 3: Periksa Kondisi Market</h3>
 
-        <p>
-          Dua ukuran ini membantu menilai hubungan antara
-          keuntungan dan kerugian sistem.
-        </p>
+        <p>Lihat apakah strategi bekerja pada kondisi trending, sideways, volatilitas tinggi, dan kondisi lainnya.</p>
 
-        <ul>
-          <li>
-            Expectancy positif menunjukkan rata-rata hasil
-            historis per transaksi positif pada data yang dianalisis.
-          </li>
-          <li>
-            Profit Factor di atas 1 menunjukkan gross profit
-            lebih besar daripada gross loss.
-          </li>
-        </ul>
+        <h3>Langkah 4: Periksa Konsistensi Eksekusi</h3>
 
-        <p>
-          Namun, jangan berhenti pada kedua angka tersebut.
-          Pastikan hasilnya tidak hanya berasal dari sedikit
-          transaksi yang sangat besar.
-        </p>
+        <p>Pastikan hasil pengujian tidak tercampur dengan transaksi yang dilakukan di luar aturan.</p>
 
-        <h2>5. PERIKSA DRAWDOWN DAN RISIKO</h2>
+        <h3>Langkah 5: Tentukan Keputusan Evaluasi</h3>
 
-        <p>
-          Sistem yang memiliki potensi keuntungan tetap harus
-          dinilai berdasarkan penurunan modal yang mungkin terjadi.
-        </p>
+        <p>Hasil evaluasi dapat menjadi dasar untuk melanjutkan pengujian, memperbaiki aturan, atau menghentikan penggunaan strategi yang belum menunjukkan hasil memadai.</p>
 
-        <p>Periksa:</p>
+        <h2>4. PENJELASAN MENDALAM</h2>
 
-        <ul>
-          <li>Maximum Drawdown historis.</li>
-          <li>Longest Losing Streak.</li>
-          <li>Risiko rata-rata setiap transaksi.</li>
-          <li>Besarnya penurunan modal pada periode buruk.</li>
-          <li>Apakah risiko masih sesuai dengan batas yang direncanakan.</li>
-        </ul>
-
-        <p>
-          Trader juga perlu mempertimbangkan bahwa drawdown
-          di masa depan bisa berbeda dari drawdown historis.
-        </p>
-
-        <h2>6. CONTOH EVALUASI SISTEM SECARA MENYELURUH</h2>
-
-        <p>
-          Misalnya, seorang trader menguji strategi XAUUSD
-          menggunakan data berikut:
-        </p>
+        <h3>A. Statistik yang Perlu Diperiksa</h3>
 
         <table>
           <thead>
             <tr>
-              <th>Ukuran</th>
-              <th>Hasil Pengujian</th>
+              <th>Statistik</th>
+              <th>Hal yang Diukur</th>
             </tr>
           </thead>
           <tbody>
-            <tr><td>Total transaksi</td><td>200</td></tr>
-            <tr><td>Win Rate</td><td>52%</td></tr>
-            <tr><td>Average Win</td><td>$25</td></tr>
-            <tr><td>Average Loss</td><td>$15</td></tr>
-            <tr><td>Expectancy</td><td>+$5,80</td></tr>
-            <tr><td>Profit Factor</td><td>1,81</td></tr>
-            <tr><td>Maximum Drawdown</td><td>10%</td></tr>
-            <tr><td>Longest Losing Streak</td><td>7 transaksi</td></tr>
+            <tr><td>Win Rate</td><td>Persentase transaksi profit.</td></tr>
+            <tr><td>Risk Reward Ratio</td><td>Perbandingan risiko dan potensi keuntungan.</td></tr>
+            <tr><td>Expectancy</td><td>Rata-rata hasil per transaksi.</td></tr>
+            <tr><td>Profit Factor</td><td>Perbandingan Gross Profit dan Gross Loss.</td></tr>
+            <tr><td>Average Win</td><td>Rata-rata keuntungan.</td></tr>
+            <tr><td>Average Loss</td><td>Rata-rata kerugian.</td></tr>
+            <tr><td>Maximum Drawdown</td><td>Penurunan terbesar dari titik puncak.</td></tr>
+            <tr><td>Sample Size</td><td>Jumlah data yang diuji.</td></tr>
           </tbody>
         </table>
 
-        <p>
-          Mari kita periksa perhitungannya.
-        </p>
+        <h3>B. Jangan Hanya Menggunakan Satu Ukuran</h3>
 
-        <div class="formula-box">
-          Win Rate = 52%<br>
-          Loss Rate = 48%<br><br>
-          Expectancy = (0,52 × 25) - (0,48 × 15)<br>
-          Expectancy = 13 - 7,20<br>
-          <strong>Expectancy = +$5,80</strong>
-        </div>
+        <p>Setiap statistik memiliki keterbatasan.</p>
 
-        <p>
-          Profit Factor juga bisa dihitung berdasarkan total
-          keuntungan dan kerugian.
-        </p>
+        <p>Win Rate tidak menunjukkan besarnya profit dan loss. Profit Factor tidak menjelaskan urutan kerugian. Expectancy tidak menjamin hasil transaksi berikutnya.</p>
 
-        <div class="formula-box">
-          Gross Profit = 104 × $25 = $2.600<br>
-          Gross Loss = 96 × $15 = $1.440<br><br>
-          Profit Factor = 2.600 / 1.440<br>
-          <strong>Profit Factor ≈ 1,81</strong>
-        </div>
+        <p>Karena itu, semua ukuran perlu dibaca secara bersamaan.</p>
 
-        <p>
-          Berdasarkan contoh tersebut, sistem memiliki
-          expectancy positif dan Profit Factor di atas 1.
-        </p>
+        <h3>C. Periksa Biaya dan Kualitas Eksekusi</h3>
 
-        <p>
-          Namun, sistem juga pernah mengalami Maximum Drawdown
-          sebesar 10% dan tujuh kali loss berturut-turut.
-        </p>
+        <p>Dalam trading XAUUSD, biaya dan kualitas eksekusi dapat memengaruhi hasil strategi.</p>
 
-        <p>
-          Artinya, trader perlu memastikan bahwa ukuran risiko
-          dan kondisi psikologisnya mampu menghadapi penurunan
-          seperti yang terlihat dalam data pengujian.
-        </p>
-
-        <h2>7. JANGAN MENILAI SISTEM HANYA DARI BACKTEST</h2>
-
-        <p>
-          Backtesting merupakan langkah penting, tetapi hasil
-          historis tidak menjamin performa yang sama di masa depan.
-        </p>
-
-        <p>
-          Setelah backtesting, strategi perlu diuji pada data
-          baru melalui forward testing.
-        </p>
-
-        <p>
-          Forward testing dapat dilakukan menggunakan akun demo
-          sebelum mempertimbangkan penerapan pada akun real.
-        </p>
-
-        <p>
-          Bandingkan hasil forward testing dengan asumsi awal.
-          Jika terdapat perbedaan besar, cari penyebabnya sebelum
-          mengambil keputusan lebih lanjut.
-        </p>
-
-        <h2>8. MEMBUAT KESIMPULAN EVALUASI</h2>
-
-        <p>
-          Setelah semua data diperiksa, trader dapat mengelompokkan
-          hasil evaluasi menjadi beberapa kesimpulan.
-        </p>
+        <p>Pastikan pengujian mempertimbangkan:</p>
 
         <ul>
-          <li>
-            <strong>Sistem perlu diuji lebih lanjut:</strong>
-            Data belum cukup atau hasil belum konsisten.
-          </li>
-          <li>
-            <strong>Sistem perlu diperbaiki:</strong>
-            Terdapat kelemahan yang dapat diidentifikasi dan diuji ulang.
-          </li>
-          <li>
-            <strong>Sistem menunjukkan hasil historis yang menjanjikan:</strong>
-            Statistik mendukung, tetapi tetap membutuhkan pengujian
-            lanjutan dan pengelolaan risiko.
-          </li>
+          <li>Spread.</li>
+          <li>Komisi.</li>
+          <li>Swap.</li>
+          <li>Slippage.</li>
+          <li>Spesifikasi kontrak broker.</li>
         </ul>
 
-        <p>
-          Kesimpulan tersebut bukan jaminan bahwa sistem akan
-          menghasilkan profit pada masa mendatang.
-        </p>
+        <p>Backtest yang tidak memasukkan biaya secara realistis dapat menghasilkan gambaran performa yang terlalu optimistis.</p>
 
-        <h2>9. MEMBUAT LAPORAN PERFORMA TRADING</h2>
+        <h3>D. Evaluasi Berdasarkan Kondisi Market</h3>
 
-        <p>
-          Agar evaluasi tidak hanya dilakukan berdasarkan ingatan,
-          buat laporan performa secara berkala.
-        </p>
+        <p>Periksa apakah strategi hanya berhasil pada kondisi tertentu.</p>
 
-        <p>Isi laporan dapat mencakup:</p>
+        <p>Jika strategi bekerja pada market trending tetapi sering mengalami kerugian ketika sideways, hal tersebut perlu dicatat sebagai karakter strategi.</p>
+
+        <p>Jangan langsung menganggapnya sebagai kerusakan sistem. Pastikan terlebih dahulu apakah kondisi tersebut memang berada di luar aturan strategi.</p>
+
+        <h3>E. Bedakan Hasil Backtest dan Performa Nyata</h3>
+
+        <p>Backtesting menggunakan data historis untuk menguji aturan strategi.</p>
+
+        <p>Forward testing dilakukan pada data baru yang belum digunakan untuk menyusun atau mengoptimalkan strategi.</p>
+
+        <p>Keduanya memiliki fungsi berbeda.</p>
+
+        <p>Hasil backtest yang bagus belum tentu sama dengan hasil forward testing karena kondisi eksekusi dan market dapat berubah.</p>
+
+        <h3>F. Jangan Mengejar Statistik yang Terlihat Sempurna</h3>
+
+        <p>Strategi yang terlihat terlalu sempurna perlu diperiksa lebih dalam.</p>
+
+        <p>Pastikan pengujian tidak mengalami:</p>
 
         <ul>
-          <li>Periode evaluasi.</li>
-          <li>Jumlah transaksi.</li>
-          <li>Win Rate.</li>
-          <li>Average Win dan Average Loss.</li>
-          <li>Expectancy.</li>
+          <li>Penggunaan informasi masa depan atau Lookahead Bias.</li>
+          <li>Optimasi berlebihan atau Overfitting.</li>
+          <li>Penghapusan transaksi yang tidak menguntungkan.</li>
+          <li>Penggunaan biaya transaksi yang tidak realistis.</li>
+          <li>Pemilihan periode data yang hanya mendukung hasil strategi.</li>
+        </ul>
+
+        <p>Tujuan evaluasi bukan membuat statistik terlihat indah, tetapi memahami performa strategi secara jujur.</p>
+
+        <h2>5. CONTOH NYATA</h2>
+
+        <div class="material-highlight">
+          Seluruh data berikut merupakan SIMULASI UNTUK BELAJAR, bukan hasil trading nyata atau jaminan strategi akan menguntungkan.
+        </div>
+
+        <p>Anggap kamu melakukan pengujian strategi XAUUSD dan mendapatkan hasil berikut:</p>
+
+        <ul>
+          <li>Jumlah transaksi: 200.</li>
+          <li>Win Rate: 55%.</li>
+          <li>Average Win: 1,5R.</li>
+          <li>Average Loss: 1R.</li>
+          <li>Expectancy: +0,375R.</li>
+          <li>Profit Factor: sekitar 1,83.</li>
+          <li>Maximum Drawdown: 15%.</li>
+        </ul>
+
+        <p>Dari data tersebut, sistem menunjukkan expectancy positif dalam pengujian.</p>
+
+        <p>Namun, kita belum boleh langsung menyatakan sistem siap digunakan dengan modal besar.</p>
+
+        <p>Masih ada beberapa hal yang perlu diperiksa:</p>
+
+        <ol>
+          <li>Apakah biaya transaksi sudah dihitung?</li>
+          <li>Apakah data mencakup kondisi market yang beragam?</li>
+          <li>Apakah hasil tetap baik pada periode pengujian yang berbeda?</li>
+          <li>Apakah Drawdown sesuai dengan kemampuan menerima risiko?</li>
+          <li>Apakah aturan strategi dapat dijalankan secara konsisten?</li>
+          <li>Apakah hasil tetap masuk akal pada forward testing?</li>
+        </ol>
+
+        <p>Jika semua bagian tersebut belum diuji, berarti proses evaluasi belum selesai.</p>
+
+        <h2>6. PENERAPAN</h2>
+
+        <p>Gunakan urutan berikut ketika melakukan evaluasi sistem pribadi:</p>
+
+        <ol>
+          <li>Tentukan versi strategi yang sedang diuji.</li>
+          <li>Pastikan aturan entry dan exit sudah jelas.</li>
+          <li>Kumpulkan data transaksi yang relevan.</li>
+          <li>Hitung seluruh statistik utama.</li>
+          <li>Periksa biaya dan kualitas eksekusi.</li>
+          <li>Analisis performa berdasarkan sesi dan kondisi market.</li>
+          <li>Periksa Maximum Drawdown dan Losing Streak.</li>
+          <li>Lakukan pengujian pada data baru.</li>
+          <li>Catat setiap perubahan aturan strategi.</li>
+          <li>Evaluasi kembali setelah data bertambah.</li>
+        </ol>
+
+        <p>Jika ditemukan kelemahan, jangan langsung mengubah semuanya. Tentukan satu masalah, buat perubahan yang jelas, kemudian uji kembali.</p>
+
+        <h2>7. KESALAHAN UMUM</h2>
+
+        <h3>1. Menganggap Backtest Bagus Berarti Pasti Profit</h3>
+        <p>Backtest hanya menunjukkan hasil pada data historis dengan asumsi tertentu.</p>
+
+        <h3>2. Terlalu Sering Mengubah Strategi</h3>
+        <p>Perubahan tanpa pengujian yang jelas dapat membuat sistem sulit dievaluasi.</p>
+
+        <h3>3. Mengejar Win Rate Tinggi</h3>
+        <p>Win Rate bukan satu-satunya ukuran kualitas strategi.</p>
+
+        <h3>4. Mengabaikan Drawdown</h3>
+        <p>Strategi dengan hasil positif tetap dapat memiliki penurunan modal yang besar.</p>
+
+        <h3>5. Tidak Melakukan Forward Testing</h3>
+        <p>Hasil historis perlu dibandingkan dengan pengujian pada data baru.</p>
+
+        <h3>6. Menggunakan Modal Besar Sebelum Memahami Risiko</h3>
+        <p>Jangan terburu-buru meningkatkan ukuran posisi sebelum memahami karakter dan risiko sistem.</p>
+
+        <h2>8. TIPS CHOKY PINKY</h2>
+
+        <h3>Prinsip 1: Statistik adalah Alat Evaluasi, Bukan Ramalan</h3>
+        <p>Angka membantu kita memahami apa yang sudah terjadi. Angka tidak bisa memastikan apa yang akan terjadi pada transaksi berikutnya.</p>
+
+        <h3>Prinsip 2: Jangan Memaksakan Strategi untuk Selalu Profit</h3>
+        <p>Strategi yang baik tetap bisa mengalami kerugian. Yang penting adalah memahami risiko dan menjalankan aturan secara disiplin.</p>
+
+        <h3>Prinsip 3: Kejujuran terhadap Data Lebih Penting daripada Statistik Sempurna</h3>
+        <p>Jangan menyembunyikan loss atau mengubah catatan agar hasil terlihat bagus. Evaluasi hanya akan bermanfaat jika datanya jujur.</p>
+
+        <h3>Prinsip 4: Jangan Terburu-Buru Naik Ukuran Modal</h3>
+        <p>Pelajari dulu performa strategi, biaya transaksi, Drawdown, dan kemampuan kamu menjalankan sistem sebelum mempertimbangkan peningkatan risiko.</p>
+
+        <h2>9. RANGKUMAN AKHIR LEVEL 5</h2>
+
+        <p>Selamat, kamu sudah menyelesaikan Level 5: Statistik Trading dan Analisis Performa.</p>
+
+        <p>Dalam level ini kita telah mempelajari:</p>
+
+        <ul>
+          <li>Win Rate, Risk Reward Ratio, dan Expectancy.</li>
+          <li>Drawdown dan Losing Streak.</li>
           <li>Profit Factor.</li>
-          <li>Maximum Drawdown.</li>
-          <li>Longest Losing Streak.</li>
-          <li>Performa berdasarkan sesi dan kondisi market.</li>
-          <li>Kesalahan pelaksanaan yang ditemukan.</li>
-          <li>Perubahan sistem yang akan diuji.</li>
+          <li>Average Win dan Average Loss.</li>
+          <li>Sample Size dan pentingnya jumlah transaksi.</li>
+          <li>Analisis performa berdasarkan sesi dan kondisi market.</li>
+          <li>Cara membaca statistik dan menemukan kelemahan sistem.</li>
+          <li>Cara melakukan evaluasi sistem trading secara menyeluruh.</li>
         </ul>
 
-        <p>
-          Dengan laporan tersebut, trader bisa melihat perkembangan
-          sistem dari waktu ke waktu dan tidak hanya berfokus pada
-          hasil transaksi terakhir.
-        </p>
-
-        <h2>10. KESIMPULAN AKHIR LEVEL 5</h2>
-
-        <p>
-          Selamat, kita sudah menyelesaikan pembelajaran Level 5
-          tentang Statistik Trading dan Analisis Performa.
-        </p>
-
-        <p>
-          Pada level ini kita telah mempelajari:
-        </p>
-
-        <ul>
-          <li>Win Rate untuk mengukur persentase transaksi profit.</li>
-          <li>Risk Reward Ratio untuk memahami perbandingan risiko dan target keuntungan.</li>
-          <li>Expectancy untuk mengukur rata-rata hasil per transaksi.</li>
-          <li>Drawdown dan Losing Streak untuk memahami risiko penurunan modal.</li>
-          <li>Profit Factor untuk membandingkan total keuntungan dan kerugian.</li>
-          <li>Average Win dan Average Loss untuk menganalisis hasil aktual transaksi.</li>
-          <li>Sample Size untuk memahami pentingnya jumlah dan kualitas data.</li>
-          <li>Analisis sesi dan kondisi market untuk menemukan karakteristik performa strategi.</li>
-          <li>Evaluasi statistik untuk mengidentifikasi kelemahan sistem trading.</li>
-        </ul>
-
-        <p>
-          Sekarang kita memahami bahwa sistem trading tidak
-          cukup dinilai hanya dari berapa kali profit atau
-          seberapa besar keuntungan yang pernah didapatkan.
-        </p>
-
-        <p>
-          Kita juga harus mengetahui bagaimana sistem menghasilkan
-          profit, seberapa besar kerugian yang menyertainya,
-          bagaimana performanya pada kondisi market berbeda,
-          dan apakah hasil pengujian didukung data yang memadai.
-        </p>
-
-        <div class="note-box">
-          <strong>Pesan penting:</strong>
-          Statistik bukan alat untuk meramal hasil transaksi
-          berikutnya. Statistik adalah alat untuk memahami
-          karakter sistem berdasarkan data dan membantu trader
-          mengambil keputusan evaluasi secara lebih objektif.
+        <div class="material-highlight">
+          <strong>Pesan Choky Pinky:</strong>
+          <p>Jangan hanya melihat berapa kali kamu menang. Pelajari juga berapa besar keuntungan, berapa besar kerugian, seberapa dalam Drawdown, dan apakah sistem dapat dijalankan secara konsisten.</p>
         </div>
 
-        <p>
-          Pada level berikutnya, kita akan masuk lebih dalam
-          ke Market Structure Lanjutan, Price Action, dan Liquidity.
-          Kita akan mempelajari bagaimana memahami pergerakan harga
-          dengan lebih detail serta menghubungkan struktur market
-          dengan pengambilan keputusan trading.
-        </p>
+        <p>Trading bukan tentang mencari strategi yang tidak pernah loss.</p>
 
-        <p>
-          <strong>
-            Jangan hanya mencari strategi yang terlihat menghasilkan
-            profit. Bangun sistem yang bisa diuji, diukur, dievaluasi,
-            dan dijalankan dengan disiplin.
-          </strong>
-        </p>
+        <p>Trading adalah proses memahami risiko, menguji aturan, membaca hasil, dan terus memperbaiki keputusan berdasarkan data.</p>
+
+        <p>Ingat satu hal:</p>
+
+        <p><strong>Jangan hanya percaya bahwa strategi kamu bagus. Kumpulkan data, lakukan pengujian, dan biarkan hasil evaluasi membantu kamu mengambil keputusan.</strong></p>
+
+        <p>Setelah memahami statistik trading, kamu memiliki dasar yang lebih kuat untuk mempelajari Market Structure Lanjutan, Price Action, dan Liquidity pada Level 6.</p>
       `
     }
 
