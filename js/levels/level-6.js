@@ -1,2160 +1,1311 @@
 
 export default {
-  title: "MARKET STRUCTURE LANJUTAN, PRICE ACTION, & LIQUIDITY",
-
+  title: "MARKET STRUCTURE LANJUTAN, PRICE ACTION, DAN LIQUIDITY",
   description:
-    "Memahami struktur market tingkat lanjut, BOS, CHoCH, MSS, Price Action, Liquidity, Liquidity Sweep, Fair Value Gap, Premium dan Discount, serta menggabungkan semuanya untuk menganalisis pergerakan XAUUSD.",
+    "Di level ini, kamu akan belajar membaca pergerakan harga lebih dalam. Kita akan memahami struktur market, BOS, CHoCH, price action, liquidity, liquidity sweep, Fair Value Gap, serta Premium dan Discount. Tujuannya bukan mencari sinyal BUY atau SELL sebanyak mungkin, tetapi melatih cara berpikir agar kamu bisa membaca kondisi market dengan lebih terarah.",
 
   lessons: [
-
-    // ==================================================
-    // MATERI 1
-    // ==================================================
-
     {
-      title: "Memahami Market Structure Lanjutan: External Structure dan Internal Structure",
+      title:
+        "1. Memahami Market Structure Lanjutan: External Structure dan Internal Structure",
 
       content: `
-        <h2>1. MENGAPA KITA PERLU MEMAHAMI MARKET STRUCTURE LEBIH DALAM?</h2>
+        <h2>1. MEMAHAMI MARKET STRUCTURE LANJUTAN</h2>
+        <h3>External Structure dan Internal Structure</h3>
 
-        <p>
-          Pada level sebelumnya, kita sudah mempelajari dasar Market Structure,
-          seperti Higher High (HH), Higher Low (HL), Lower High (LH), dan
-          Lower Low (LL).
-        </p>
+        <p>Selamat datang di Level 6!</p>
 
-        <p>
-          Kita juga sudah belajar bahwa struktur market membantu trader
-          memahami apakah harga sedang bergerak naik, turun, atau sideways.
-        </p>
+        <p>Di level sebelumnya, kamu sudah belajar mengenali arah trend, membaca Higher High (HH), Higher Low (HL), Lower High (LH), dan Lower Low (LL).</p>
 
-        <p>
-          Namun, ketika kita mulai menganalisis chart XAUUSD dengan lebih detail,
-          sering kali kita menemukan kondisi seperti ini:
-        </p>
+        <p>Sekarang kita akan naik satu tingkat lebih dalam. Kita akan belajar memahami bahwa pergerakan market tidak hanya memiliki satu struktur. Dalam sebuah trend besar, sering kali terdapat pergerakan-pergerakan kecil yang membentuk struktur di dalamnya.</p>
+
+        <p>Inilah yang disebut <strong>External Structure</strong> dan <strong>Internal Structure</strong>.</p>
+
+        <h3>A. Apa Itu Market Structure?</h3>
+
+        <p>Market Structure adalah pola pergerakan harga yang terbentuk dari rangkaian titik tertinggi dan titik terendah pada chart.</p>
+
+        <p>Sederhananya, market structure membantu kamu memahami:</p>
 
         <ul>
-          <li>Timeframe H4 masih menunjukkan tren naik.</li>
-          <li>Namun, pada timeframe M15 harga sedang membentuk tren turun.</li>
-          <li>Harga terlihat mengalami perubahan arah pada struktur kecil.</li>
-          <li>Tetapi struktur besarnya belum benar-benar berubah.</li>
+          <li>Apakah harga sedang bergerak naik?</li>
+          <li>Apakah harga sedang bergerak turun?</li>
+          <li>Apakah harga sedang bergerak sideways?</li>
+          <li>Apakah struktur sebelumnya mulai berubah?</li>
         </ul>
 
-        <p>
-          Apakah ini berarti tren utama sudah berbalik?
-          Belum tentu.
-        </p>
+        <p>Dengan memahami struktur market, kamu tidak hanya melihat candle yang bergerak naik dan turun. Kamu mulai memahami hubungan antara satu pergerakan dengan pergerakan berikutnya.</p>
 
-        <p>
-          Untuk memahami kondisi tersebut, kita perlu mengenal dua jenis
-          struktur market, yaitu External Structure dan Internal Structure.
-        </p>
+        <h3>B. Apa Itu External Structure?</h3>
 
-        <h2>2. APA ITU EXTERNAL STRUCTURE?</h2>
+        <p><strong>External Structure</strong> adalah struktur utama yang menggambarkan pergerakan harga dalam skala lebih besar.</p>
 
-        <p>
-          External Structure adalah struktur utama yang menggambarkan
-          pergerakan harga dalam cakupan yang lebih besar.
-        </p>
+        <p>Struktur ini biasanya dibentuk oleh swing high dan swing low yang lebih jelas dan memiliki pengaruh lebih besar terhadap arah market.</p>
 
-        <p>
-          Struktur ini biasanya terlihat lebih jelas pada timeframe
-          yang lebih tinggi, seperti H4 atau D1, tergantung gaya trading
-          dan periode analisis yang digunakan.
-        </p>
-
-        <p>Contoh External Structure bullish:</p>
+        <p>Contohnya pada chart XAUUSD:</p>
 
         <ul>
           <li>Harga membentuk Higher High.</li>
-          <li>Harga mengalami koreksi dan membentuk Higher Low.</li>
-          <li>Harga kembali naik dan membentuk Higher High berikutnya.</li>
+          <li>Kemudian harga mengalami penurunan dan membentuk Higher Low.</li>
+          <li>Setelah itu harga kembali naik dan membentuk Higher High baru.</li>
         </ul>
 
-        <p>
-          Selama rangkaian struktur penting tersebut masih terjaga,
-          market dapat dikategorikan memiliki struktur bullish.
-        </p>
+        <p>Rangkaian tersebut menunjukkan bahwa struktur utama masih cenderung bullish.</p>
 
-        <p>Contoh External Structure bearish:</p>
+        <p>Kalau rangkaian pergerakannya membentuk Lower Low dan Lower High, struktur utamanya cenderung bearish.</p>
+
+        <h3>C. Apa Itu Internal Structure?</h3>
+
+        <p><strong>Internal Structure</strong> adalah struktur pergerakan yang lebih kecil dan terbentuk di dalam pergerakan struktur utama.</p>
+
+        <p>Misalnya, XAUUSD sedang bergerak naik pada timeframe H4. Namun, ketika kamu melihat timeframe M15, harga justru terlihat sedang turun.</p>
+
+        <p>Apakah itu berarti trend H4 langsung berubah menjadi bearish?</p>
+
+        <p>Belum tentu.</p>
+
+        <p>Penurunan pada M15 bisa saja hanya merupakan koreksi kecil di dalam pergerakan bullish yang lebih besar.</p>
+
+        <p>Inilah alasan mengapa kamu perlu membedakan struktur utama dan struktur internal.</p>
+
+        <h3>D. Contoh Sederhana pada XAUUSD</h3>
+
+        <p>Bayangkan XAUUSD sedang menunjukkan kondisi berikut:</p>
 
         <ul>
-          <li>Harga membentuk Lower Low.</li>
-          <li>Harga mengalami koreksi dan membentuk Lower High.</li>
-          <li>Harga kembali turun dan membentuk Lower Low berikutnya.</li>
+          <li>H4 membentuk Higher High dan Higher Low.</li>
+          <li>Harga kemudian mengalami koreksi turun.</li>
+          <li>Pada M15, harga membentuk Lower High dan Lower Low.</li>
         </ul>
 
-        <p>
-          Rangkaian tersebut menunjukkan struktur bearish.
-        </p>
+        <p>Jika hanya melihat M15, kamu mungkin menganggap market sedang bearish.</p>
 
-        <h2>3. APA ITU INTERNAL STRUCTURE?</h2>
+        <p>Namun, ketika melihat H4, penurunan tersebut masih bisa menjadi bagian dari koreksi dalam struktur bullish yang lebih besar.</p>
 
-        <p>
-          Internal Structure adalah pergerakan struktur yang lebih kecil
-          di dalam pergerakan struktur utama.
-        </p>
+        <p>Jadi, jangan terburu-buru menyimpulkan arah market hanya dari satu timeframe.</p>
 
-        <p>
-          Misalnya, pada timeframe H4 XAUUSD masih membentuk struktur bullish.
-          Namun, ketika harga mengalami koreksi, timeframe M15 bisa
-          menunjukkan struktur bearish sementara.
-        </p>
+        <h3>E. Bagaimana Cara Menggunakannya?</h3>
 
-        <p>
-          Pergerakan bearish pada M15 tersebut dapat menjadi bagian
-          dari koreksi terhadap tren bullish H4.
-        </p>
+        <ol>
+          <li>Buka chart XAUUSD pada timeframe H4 atau H1.</li>
+          <li>Tandai swing high dan swing low yang terlihat jelas.</li>
+          <li>Amati apakah struktur utamanya bullish, bearish, atau sideways.</li>
+          <li>Turun ke timeframe yang lebih kecil, misalnya M15.</li>
+          <li>Perhatikan bagaimana harga bergerak di dalam struktur utama tersebut.</li>
+          <li>Jangan langsung menganggap pergerakan kecil sebagai perubahan trend besar.</li>
+        </ol>
 
-        <p>
-          Jadi, tidak semua perubahan struktur kecil berarti
-          perubahan tren utama.
-        </p>
-
-        <h2>4. MEMBEDAKAN EXTERNAL DAN INTERNAL STRUCTURE</h2>
-
-        <table>
-          <thead>
-            <tr>
-              <th>External Structure</th>
-              <th>Internal Structure</th>
-            </tr>
-          </thead>
-          <tbody>
-            <tr>
-              <td>Struktur utama.</td>
-              <td>Struktur yang lebih kecil.</td>
-            </tr>
-            <tr>
-              <td>Menunjukkan arah pergerakan yang lebih luas.</td>
-              <td>Menunjukkan pergerakan di dalam struktur utama.</td>
-            </tr>
-            <tr>
-              <td>Biasanya dianalisis pada timeframe lebih tinggi.</td>
-              <td>Biasanya dianalisis pada timeframe lebih rendah.</td>
-            </tr>
-            <tr>
-              <td>Membantu menentukan arah analisis utama.</td>
-              <td>Membantu membaca detail pergerakan harga.</td>
-            </tr>
-          </tbody>
-        </table>
-
-        <h2>5. CONTOH PADA XAUUSD</h2>
-
-        <p>
-          Misalnya, harga emas pada H4 membentuk rangkaian:
-        </p>
+        <h3>F. Kesalahan yang Sering Dilakukan</h3>
 
         <ul>
-          <li>Higher High.</li>
-          <li>Higher Low.</li>
-          <li>Higher High.</li>
+          <li>Menganggap setiap penurunan kecil sebagai perubahan trend.</li>
+          <li>Mengabaikan arah struktur pada timeframe yang lebih besar.</li>
+          <li>Terlalu banyak menandai swing sampai chart menjadi penuh garis.</li>
+          <li>Menganggap semua timeframe harus menunjukkan arah yang sama.</li>
         </ul>
 
-        <p>
-          Kemudian harga mengalami penurunan pada M15 dan membentuk
-          Lower High serta Lower Low.
-        </p>
+        <h3>TIPS CHOKY PINKY</h3>
 
-        <p>
-          Dalam kondisi ini, kita tidak boleh langsung menyimpulkan
-          bahwa tren H4 sudah berubah menjadi bearish.
-        </p>
+        <p>Jangan hanya bertanya, "Harga sekarang sedang naik atau turun?"</p>
 
-        <p>
-          Bisa saja penurunan pada M15 hanya merupakan koreksi
-          sebelum harga melanjutkan pergerakan bullish.
-        </p>
+        <p>Coba biasakan bertanya:</p>
 
-        <p>
-          Kita perlu mengamati apakah harga mampu kembali bullish
-          dan bagaimana responsnya terhadap struktur penting.
-        </p>
+        <p><strong>"Pergerakan ini sedang membentuk struktur utama atau hanya pergerakan kecil di dalam struktur yang lebih besar?"</strong></p>
 
-        <h2>6. INTERNAL STRUCTURE BISA MEMBERIKAN INFORMASI LEBIH AWAL</h2>
+        <p>Pertanyaan sederhana ini bisa membantu kamu menghindari kesalahan membaca koreksi sebagai pembalikan arah trend.</p>
 
-        <p>
-          Perubahan struktur kecil terkadang muncul sebelum perubahan
-          struktur besar terlihat jelas.
-        </p>
-
-        <p>
-          Misalnya:
-        </p>
+        <h3>RANGKUMAN</h3>
 
         <ul>
-          <li>External Structure masih bearish.</li>
-          <li>Harga berhenti membuat Lower Low baru.</li>
-          <li>Internal Structure mulai membentuk Higher High.</li>
-          <li>Harga kemudian membentuk Higher Low.</li>
+          <li>External Structure adalah struktur utama dalam pergerakan harga.</li>
+          <li>Internal Structure adalah struktur yang lebih kecil di dalam pergerakan utama.</li>
+          <li>Penurunan pada timeframe kecil belum tentu mengubah trend timeframe besar.</li>
+          <li>Gunakan beberapa timeframe untuk mendapatkan gambaran market yang lebih lengkap.</li>
         </ul>
 
-        <p>
-          Kondisi tersebut dapat menjadi tanda awal bahwa tekanan jual
-          mulai melemah.
-        </p>
-
-        <p>
-          Namun, perubahan struktur internal saja belum cukup untuk
-          memastikan bahwa tren utama sudah berubah.
-        </p>
-
-        <h2>7. KESALAHAN YANG SERING TERJADI</h2>
-
-        <ul>
-          <li>Menganggap setiap BOS pada timeframe kecil sebagai perubahan tren utama.</li>
-          <li>Tidak memperhatikan struktur timeframe yang lebih tinggi.</li>
-          <li>Terlalu sering berpindah timeframe hingga kehilangan arah analisis.</li>
-          <li>Menganggap setiap koreksi sebagai pembalikan tren.</li>
-          <li>Mengabaikan swing high dan swing low yang benar-benar penting.</li>
-        </ul>
-
-        <h2>8. KESIMPULAN</h2>
-
-        <p>
-          External Structure membantu kita memahami arah pergerakan utama,
-          sedangkan Internal Structure membantu membaca pergerakan kecil
-          di dalamnya.
-        </p>
-
-        <p>
-          Keduanya saling berhubungan dan tidak boleh dibaca secara terpisah.
-        </p>
-
-        <p>
-          Setelah memahami struktur utama dan struktur internal,
-          kita akan melanjutkan ke materi berikutnya, yaitu BOS,
-          CHoCH, dan MSS untuk memahami bagaimana struktur market
-          mengalami kelanjutan atau perubahan.
-        </p>
-
-        <p>
-          <strong>
-            Jangan hanya melihat ke mana harga bergerak.
-            Pahami struktur mana yang sedang bergerak dan struktur mana
-            yang benar-benar sedang mengalami perubahan.
-          </strong>
-        </p>
+        <p><strong>Ingat:</strong> Pahami struktur besarnya terlebih dahulu sebelum sibuk mencari entry kecil.</p>
       `
     },
 
-    // ==================================================
-    // MATERI 2
-    // ==================================================
-
     {
-      title: "Break of Structure (BOS), Change of Character (CHoCH), dan Market Structure Shift (MSS)",
+      title:
+        "2. Break of Structure (BOS), Change of Character (CHoCH), dan Market Structure Shift (MSS)",
 
       content: `
-        <h2>1. HUBUNGAN STRUKTUR MARKET DENGAN PERUBAHAN ARAH</h2>
+        <h2>2. BOS, CHoCH, DAN MSS</h2>
 
-        <p>
-          Pada materi sebelumnya, kita sudah memahami External Structure
-          dan Internal Structure.
-        </p>
+        <p>Pada pelajaran sebelumnya, kamu sudah belajar mengenali struktur utama dan struktur kecil dalam market.</p>
 
-        <p>
-          Sekarang kita akan mempelajari bagaimana membaca perubahan
-          struktur melalui tiga istilah yang sering digunakan dalam
-          analisis Price Action:
-        </p>
+        <p>Sekarang kita akan membahas tiga istilah yang sering digunakan dalam analisis market structure, yaitu <strong>Break of Structure (BOS)</strong>, <strong>Change of Character (CHoCH)</strong>, dan <strong>Market Structure Shift (MSS)</strong>.</p>
 
-        <ul>
-          <li>Break of Structure atau BOS.</li>
-          <li>Change of Character atau CHoCH.</li>
-          <li>Market Structure Shift atau MSS.</li>
-        </ul>
+        <p>Ketiganya sering dianggap sama, padahal dalam banyak pendekatan analisis, masing-masing memiliki penekanan yang berbeda.</p>
 
-        <p>
-          Ketiga istilah tersebut sering digunakan oleh trader untuk
-          menjelaskan perilaku harga ketika struktur sebelumnya
-          ditembus atau mulai berubah.
-        </p>
+        <h3>A. Apa Itu Break of Structure (BOS)?</h3>
 
-        <h2>2. APA ITU BREAK OF STRUCTURE (BOS)?</h2>
+        <p>Break of Structure atau BOS adalah kondisi ketika harga menembus titik struktur sebelumnya yang dianggap penting.</p>
 
-        <p>
-          Break of Structure adalah kondisi ketika harga menembus
-          swing penting yang menjadi bagian dari struktur market.
-        </p>
+        <p>Dalam pendekatan trend-following, BOS sering digunakan untuk melihat apakah pergerakan searah trend masih berlanjut.</p>
 
-        <p>
-          Dalam penggunaan umum, BOS sering digunakan untuk
-          menggambarkan kelanjutan arah struktur yang sedang berjalan.
-        </p>
-
-        <p>Contoh BOS bullish:</p>
+        <p><strong>Contoh BOS bullish:</strong></p>
 
         <ul>
           <li>Harga membentuk Higher High.</li>
-          <li>Harga mengalami koreksi membentuk Higher Low.</li>
+          <li>Kemudian turun membentuk Higher Low.</li>
           <li>Harga kembali naik dan menembus Higher High sebelumnya.</li>
         </ul>
 
-        <p>
-          Penembusan swing high tersebut dapat dibaca sebagai
-          BOS bullish.
-        </p>
+        <p>Penembusan tersebut dapat dibaca sebagai BOS bullish.</p>
 
-        <p>Contoh BOS bearish:</p>
+        <p><strong>Contoh BOS bearish:</strong></p>
 
         <ul>
           <li>Harga membentuk Lower Low.</li>
-          <li>Harga mengalami koreksi membentuk Lower High.</li>
+          <li>Kemudian naik membentuk Lower High.</li>
           <li>Harga kembali turun dan menembus Lower Low sebelumnya.</li>
         </ul>
 
-        <p>
-          Penembusan swing low tersebut dapat dibaca sebagai
-          BOS bearish.
-        </p>
+        <p>Penembusan tersebut dapat dibaca sebagai BOS bearish.</p>
 
-        <h2>3. APA ITU CHANGE OF CHARACTER (CHOCH)?</h2>
+        <h3>B. Apa Itu Change of Character (CHoCH)?</h3>
 
-        <p>
-          Change of Character adalah istilah yang digunakan untuk
-          menggambarkan indikasi awal bahwa perilaku atau struktur
-          pergerakan harga mulai berubah.
-        </p>
+        <p>Change of Character atau CHoCH adalah istilah yang digunakan untuk menggambarkan perubahan perilaku struktur harga.</p>
 
-        <p>Contoh perubahan dari bearish menuju bullish:</p>
+        <p>CHoCH sering diperhatikan ketika market yang sebelumnya bergerak dalam satu arah mulai menunjukkan tanda-tanda perubahan.</p>
+
+        <p><strong>Contoh perubahan dari bullish menuju bearish:</strong></p>
 
         <ul>
-          <li>Market sebelumnya membentuk Lower High dan Lower Low.</li>
-          <li>Harga kemudian gagal membuat Lower Low baru.</li>
-          <li>Harga naik dan menembus Lower High penting sebelumnya.</li>
+          <li>Harga sebelumnya membentuk Higher High dan Higher Low.</li>
+          <li>Kemudian harga gagal melanjutkan kenaikan.</li>
+          <li>Harga menembus Higher Low yang dianggap penting.</li>
         </ul>
 
-        <p>
-          Penembusan Lower High tersebut dapat dibaca sebagai
-          indikasi awal perubahan karakter market.
-        </p>
+        <p>Penembusan tersebut dapat dianggap sebagai indikasi awal perubahan karakter market dari bullish menuju bearish.</p>
 
-        <p>
-          Sebaliknya, pada market bullish, penembusan Higher Low
-          penting dapat menjadi indikasi awal perubahan karakter
-          menuju bearish.
-        </p>
+        <p>Namun, satu penembusan belum menjamin trend sudah benar-benar berubah. Harga masih bisa kembali bergerak naik.</p>
 
-        <div class="note-box">
-          <strong>Catatan penting:</strong>
-          CHoCH bukan jaminan bahwa tren sudah berbalik.
-          Harga masih bisa melanjutkan tren sebelumnya atau
-          membentuk perubahan struktur yang gagal.
-        </div>
+        <h3>C. Apa Itu Market Structure Shift (MSS)?</h3>
 
-        <h2>4. APA ITU MARKET STRUCTURE SHIFT (MSS)?</h2>
+        <p>Market Structure Shift atau MSS adalah istilah untuk perubahan struktur market dari satu arah ke arah lainnya.</p>
 
-        <p>
-          Market Structure Shift adalah istilah yang digunakan
-          sebagian trader untuk menggambarkan perubahan struktur
-          market yang lebih jelas dari arah sebelumnya.
-        </p>
+        <p>Dalam beberapa metode, MSS digunakan untuk menggambarkan perubahan yang disertai pergerakan harga kuat atau impulsif setelah sebuah titik struktur ditembus.</p>
 
-        <p>
-          Dalam praktik analisis, definisi MSS bisa berbeda
-          antara satu metode trading dengan metode lainnya.
-        </p>
+        <p>Contohnya:</p>
 
-        <p>
-          Ada trader yang menggunakan MSS untuk menyebut
-          penembusan struktur penting yang disertai momentum kuat.
-        </p>
+        <ul>
+          <li>Market sebelumnya bergerak bearish.</li>
+          <li>Harga mulai menunjukkan penolakan terhadap penurunan.</li>
+          <li>Kemudian harga naik dengan momentum kuat.</li>
+          <li>Harga menembus swing high yang penting.</li>
+        </ul>
 
-        <p>
-          Ada juga trader yang menggunakan istilah MSS untuk
-          menjelaskan rangkaian perubahan struktur yang sudah
-          mulai membentuk arah baru.
-        </p>
+        <p>Pergerakan tersebut dapat dianalisis sebagai kemungkinan perubahan struktur menuju bullish.</p>
 
-        <p>
-          Karena itu, trader harus memiliki definisi MSS yang jelas
-          di dalam trading plan agar hasil analisis konsisten.
-        </p>
-
-        <h2>5. MEMBEDAKAN BOS, CHOCH, DAN MSS</h2>
+        <h3>D. Apa Perbedaan BOS, CHoCH, dan MSS?</h3>
 
         <table>
           <thead>
             <tr>
               <th>Istilah</th>
-              <th>Penggunaan Umum</th>
+              <th>Fokus Utama</th>
             </tr>
           </thead>
           <tbody>
             <tr>
               <td>BOS</td>
-              <td>Penembusan struktur yang sering digunakan untuk membaca kelanjutan arah.</td>
+              <td>Penembusan struktur yang sering digunakan untuk membaca kelanjutan arah market.</td>
             </tr>
             <tr>
               <td>CHoCH</td>
-              <td>Indikasi awal perubahan karakter struktur.</td>
+              <td>Perubahan karakter atau perilaku struktur harga.</td>
             </tr>
             <tr>
               <td>MSS</td>
-              <td>Perubahan struktur yang sering dikaitkan dengan pergeseran arah market.</td>
+              <td>Perubahan struktur market, sering disertai pergerakan impulsif.</td>
             </tr>
           </tbody>
         </table>
 
-        <p>
-          Perlu diingat bahwa penggunaan istilah tersebut tidak
-          sepenuhnya seragam di seluruh komunitas trading.
-        </p>
+        <p><strong>Catatan penting:</strong> Definisi BOS, CHoCH, dan MSS tidak selalu sama di setiap metode trading. Ada trader yang menggunakan CHoCH dan MSS dengan arti hampir sama. Karena itu, kamu harus memahami aturan definisi yang digunakan dalam sistem analisismu sendiri.</p>
 
-        <h2>6. APAKAH SETIAP PENEMBUSAN STRUKTUR ADALAH BOS?</h2>
+        <h3>E. Apakah Setiap Penembusan Termasuk BOS?</h3>
 
-        <p>
-          Tidak semua pergerakan harga yang melewati swing high
-          atau swing low otomatis memiliki makna yang sama.
-        </p>
+        <p>Tidak selalu.</p>
 
-        <p>
-          Trader perlu memperhatikan:
-        </p>
+        <p>Harga bisa menembus sebuah level hanya dengan ekor candle, kemudian kembali masuk ke area sebelumnya.</p>
+
+        <p>Karena itu, sebelum menyimpulkan adanya perubahan struktur, perhatikan beberapa hal:</p>
 
         <ul>
-          <li>Apakah swing yang ditembus benar-benar penting?</li>
-          <li>Apakah penembusan terjadi melalui body candle atau hanya wick?</li>
-          <li>Apakah ada momentum yang mendukung penembusan?</li>
-          <li>Apakah harga mampu bertahan di luar area sebelumnya?</li>
-          <li>Apakah penembusan searah dengan struktur timeframe lebih tinggi?</li>
+          <li>Apakah level yang ditembus merupakan swing yang penting?</li>
+          <li>Apakah candle benar-benar ditutup melewati level tersebut?</li>
+          <li>Apakah penembusan didukung momentum yang cukup jelas?</li>
+          <li>Bagaimana posisi harga terhadap struktur timeframe yang lebih besar?</li>
+          <li>Apakah harga mampu mempertahankan area setelah penembusan?</li>
         </ul>
 
-        <p>
-          Penutupan candle di luar sebuah level dapat memberikan
-          konfirmasi tambahan, tetapi tidak menjamin harga akan
-          terus bergerak ke arah tersebut.
-        </p>
+        <p>Penutupan candle di luar level bisa menjadi salah satu filter, tetapi bukan jaminan bahwa penembusan tersebut akan berhasil.</p>
 
-        <h2>7. CONTOH PERUBAHAN STRUKTUR PADA XAUUSD</h2>
+        <h3>F. Contoh Penerapan pada XAUUSD</h3>
 
-        <p>
-          Misalnya, XAUUSD pada H1 sedang membentuk struktur bearish.
-        </p>
+        <p>Misalnya XAUUSD sedang membentuk struktur bearish pada H1.</p>
+
+        <p>Kemudian harga berhenti membuat Lower Low. Setelah itu, harga naik dan menembus Lower High sebelumnya dengan candle bullish yang kuat.</p>
+
+        <p>Kondisi tersebut dapat menjadi tanda awal bahwa tekanan bearish mulai melemah dan kemungkinan perubahan struktur sedang terbentuk.</p>
+
+        <p>Namun, kamu tetap perlu mengamati reaksi harga berikutnya. Jangan langsung BUY hanya karena melihat satu candle menembus struktur.</p>
+
+        <h3>G. Kesalahan yang Harus Dihindari</h3>
 
         <ul>
-          <li>Harga membentuk Lower High.</li>
-          <li>Harga membentuk Lower Low.</li>
-          <li>Harga kembali naik dan menembus Lower High penting.</li>
+          <li>Menganggap setiap garis yang ditembus sebagai BOS.</li>
+          <li>Memaksakan label CHoCH pada setiap pergerakan harga.</li>
+          <li>Menganggap MSS pasti menghasilkan pembalikan trend.</li>
+          <li>Entry terlalu cepat sebelum ada konfirmasi sesuai trading plan.</li>
+          <li>Mengabaikan struktur timeframe yang lebih besar.</li>
         </ul>
 
-        <p>
-          Kondisi tersebut bisa menjadi indikasi awal perubahan
-          struktur menuju bullish.
-        </p>
+        <h3>TIPS CHOKY PINKY</h3>
 
-        <p>
-          Namun, trader tetap perlu melihat bagaimana harga
-          bereaksi setelah penembusan.
-        </p>
+        <p>Jangan menjadikan istilah BOS, CHoCH, dan MSS sebagai alasan untuk langsung masuk market.</p>
 
-        <p>
-          Apabila harga membentuk Higher Low dan kemudian
-          melanjutkan kenaikan, bukti perubahan struktur menjadi
-          lebih kuat dibandingkan hanya melihat satu candle
-          yang menembus level.
-        </p>
+        <p>Gunakan istilah tersebut untuk membaca perubahan kondisi harga. Setelah itu, periksa lokasi harga, momentum, risiko, dan aturan entry yang sudah kamu uji.</p>
 
-        <h2>8. BODY BREAK DAN WICK BREAK</h2>
-
-        <p>
-          Ketika harga menembus swing penting, trader sering
-          membedakan penembusan berdasarkan bagian candle.
-        </p>
+        <h3>RANGKUMAN</h3>
 
         <ul>
-          <li>
-            <strong>Body Break:</strong>
-            Body candle melewati level struktur.
-          </li>
-          <li>
-            <strong>Wick Break:</strong>
-            Hanya ekor candle yang melewati level, sementara
-            body kembali berada di dalam area sebelumnya.
-          </li>
+          <li>BOS sering digunakan untuk membaca kelanjutan struktur.</li>
+          <li>CHoCH menunjukkan perubahan karakter pergerakan harga.</li>
+          <li>MSS menggambarkan perubahan struktur, sering disertai momentum kuat.</li>
+          <li>Definisi setiap istilah dapat berbeda antar-metode.</li>
+          <li>Tidak ada satu pola penembusan yang menjamin arah harga berikutnya.</li>
         </ul>
-
-        <p>
-          Wick break bisa menunjukkan penolakan harga,
-          tetapi tidak otomatis berarti liquidity sweep.
-          Kita tetap harus membaca konteks pergerakannya.
-        </p>
-
-        <h2>9. KESALAHAN YANG HARUS DIHINDARI</h2>
-
-        <ul>
-          <li>Menganggap setiap candle besar sebagai perubahan struktur.</li>
-          <li>Menggunakan swing yang terlalu kecil sebagai patokan utama.</li>
-          <li>Menganggap CHoCH sebagai kepastian reversal.</li>
-          <li>Mengabaikan struktur timeframe yang lebih tinggi.</li>
-          <li>Menggunakan istilah BOS dan MSS tanpa aturan yang konsisten.</li>
-        </ul>
-
-        <h2>10. KESIMPULAN</h2>
-
-        <p>
-          BOS, CHoCH, dan MSS membantu kita menjelaskan
-          bagaimana struktur market mengalami penembusan
-          dan perubahan perilaku.
-        </p>
-
-        <p>
-          Setelah memahami ketiganya, kita perlu belajar
-          membaca kualitas pergerakan harga itu sendiri.
-        </p>
-
-        <p>
-          Pada materi berikutnya kita akan mempelajari
-          Impulse, Correction, dan Rejection sebagai bagian
-          dari analisis Price Action.
-        </p>
       `
     },
 
-    // ==================================================
-    // MATERI 3
-    // ==================================================
-
     {
-      title: "Membaca Price Action: Impulse, Correction, dan Rejection",
+      title:
+        "3. Membaca Price Action: Impulse, Correction, dan Rejection",
 
       content: `
-        <h2>1. APA ITU PRICE ACTION?</h2>
+        <h2>3. MEMBACA PRICE ACTION</h2>
+        <h3>Impulse, Correction, dan Rejection</h3>
 
-        <p>
-          Price Action adalah pendekatan analisis yang mempelajari
-          pergerakan harga melalui chart, tanpa harus bergantung
-          sepenuhnya pada indikator teknikal.
-        </p>
+        <p>Sekarang kita masuk ke salah satu bagian penting dalam membaca pergerakan harga, yaitu Price Action.</p>
 
-        <p>
-          Trader mengamati bagaimana harga bergerak, membentuk
-          swing, menembus level, mengalami koreksi, dan bereaksi
-          terhadap area tertentu.
-        </p>
+        <p>Price Action adalah cara menganalisis pergerakan harga melalui chart, terutama dari bentuk candle, struktur, momentum, dan reaksi harga terhadap area tertentu.</p>
 
-        <p>
-          Pada level sebelumnya kita sudah belajar struktur market.
-          Sekarang kita akan memahami perilaku harga yang membentuk
-          struktur tersebut.
-        </p>
+        <p>Sederhananya, kita belajar membaca apa yang sedang dilakukan harga, bukan hanya mengandalkan indikator.</p>
 
-        <h2>2. MEMAHAMI IMPULSE</h2>
+        <h3>A. Apa Itu Impulse?</h3>
 
-        <p>
-          Impulse adalah pergerakan harga yang relatif kuat
-          dan terarah dalam satu sisi.
-        </p>
+        <p>Impulse adalah pergerakan harga yang relatif kuat dan terarah dalam satu sisi.</p>
 
-        <p>
-          Contoh impulse bullish:
-        </p>
+        <p>Contohnya, XAUUSD bergerak naik dengan beberapa candle bullish yang memiliki body cukup besar dan jarak pergerakan yang jelas.</p>
+
+        <p>Kondisi tersebut menunjukkan adanya dorongan kenaikan yang kuat pada periode tersebut.</p>
+
+        <p>Ciri-ciri impulse yang sering terlihat:</p>
 
         <ul>
-          <li>Harga bergerak naik dengan dorongan yang kuat.</li>
-          <li>Beberapa candle bullish memiliki body relatif besar.</li>
-          <li>Harga mampu menembus area struktur sebelumnya.</li>
+          <li>Harga bergerak relatif cepat ke satu arah.</li>
+          <li>Beberapa candle memiliki body yang cukup besar.</li>
+          <li>Pergerakan terlihat lebih kuat dibandingkan candle sebelumnya.</li>
+          <li>Harga dapat menembus struktur atau area penting.</li>
         </ul>
 
-        <p>
-          Contoh impulse bearish:
-        </p>
+        <p>Namun, candle besar tidak selalu berarti impulse yang berkualitas. Perhatikan juga posisi harga, kondisi volatilitas, dan konteks market.</p>
+
+        <h3>B. Apa Itu Correction?</h3>
+
+        <p>Correction adalah pergerakan sementara yang berlawanan dengan arah pergerakan sebelumnya.</p>
+
+        <p>Misalnya XAUUSD bergerak naik dengan kuat. Setelah itu, harga turun untuk sementara sebelum mencoba melanjutkan kenaikan.</p>
+
+        <p>Penurunan tersebut bisa menjadi koreksi dalam struktur bullish.</p>
+
+        <p>Begitu juga sebaliknya. Dalam struktur bearish, harga bisa mengalami kenaikan sementara sebelum melanjutkan penurunan.</p>
+
+        <p>Ciri-ciri correction yang sering ditemukan:</p>
 
         <ul>
-          <li>Harga bergerak turun dengan dorongan yang kuat.</li>
-          <li>Beberapa candle bearish menunjukkan pergerakan dominan.</li>
-          <li>Harga mampu menembus swing low sebelumnya.</li>
+          <li>Pergerakan berlawanan dengan impulse sebelumnya.</li>
+          <li>Momentum bisa terlihat lebih lemah.</li>
+          <li>Harga bergerak kembali menuju area tertentu.</li>
+          <li>Struktur utama belum tentu berubah.</li>
         </ul>
 
-        <p>
-          Impulse menunjukkan bahwa pada periode tersebut
-          pergerakan harga lebih dominan ke satu arah.
-        </p>
+        <p>Ingat, koreksi tidak selalu bergerak perlahan. Terkadang koreksi juga bisa berlangsung cukup kuat.</p>
 
-        <h2>3. MEMAHAMI CORRECTION</h2>
+        <h3>C. Apa Itu Rejection?</h3>
 
-        <p>
-          Correction adalah pergerakan sementara yang berlawanan
-          dengan arah pergerakan sebelumnya.
-        </p>
+        <p>Rejection adalah kondisi ketika harga mencoba bergerak ke suatu area, tetapi mendapatkan penolakan sehingga harga kembali menjauh dari area tersebut.</p>
 
-        <p>
-          Misalnya, harga sedang membentuk tren bullish.
-          Setelah naik, harga mengalami penurunan sebelum
-          melanjutkan kenaikan.
-        </p>
+        <p>Contohnya, XAUUSD naik menuju area resistance. Harga sempat bergerak lebih tinggi, tetapi kemudian turun dan meninggalkan ekor candle di bagian atas.</p>
 
-        <p>
-          Penurunan tersebut bisa menjadi bagian dari koreksi.
-        </p>
+        <p>Kondisi tersebut bisa menunjukkan adanya penolakan terhadap harga yang lebih tinggi pada periode candle tersebut.</p>
 
-        <p>
-          Beberapa karakteristik koreksi yang sering diamati:
-        </p>
+        <p>Rejection dapat terlihat melalui:</p>
 
         <ul>
-          <li>Pergerakan cenderung lebih lambat dibandingkan impulse sebelumnya.</li>
-          <li>Harga bergerak berlawanan dengan arah dominan sebelumnya.</li>
-          <li>Harga menguji area struktur atau area teknikal tertentu.</li>
-          <li>Momentum pergerakan bisa terlihat melemah.</li>
+          <li>Ekor candle yang relatif panjang.</li>
+          <li>Harga gagal mempertahankan posisi di area tertentu.</li>
+          <li>Pergerakan kembali menjauh dari support atau resistance.</li>
+          <li>Perubahan momentum setelah menyentuh suatu area.</li>
         </ul>
 
-        <p>
-          Namun, koreksi tidak selalu bergerak lambat.
-          Dalam kondisi tertentu, koreksi bisa berlangsung
-          cukup agresif.
-        </p>
+        <p>Namun, satu candle rejection tidak otomatis menjadi sinyal pembalikan. Kamu tetap perlu melihat struktur dan konfirmasi berikutnya.</p>
 
-        <h2>4. MEMBEDAKAN IMPULSE DAN CORRECTION</h2>
+        <h3>D. Memahami Hubungan Ketiganya</h3>
 
-        <table>
-          <thead>
-            <tr>
-              <th>Impulse</th>
-              <th>Correction</th>
-            </tr>
-          </thead>
-          <tbody>
-            <tr>
-              <td>Pergerakan dominan satu arah.</td>
-              <td>Pergerakan sementara berlawanan arah.</td>
-            </tr>
-            <tr>
-              <td>Sering menunjukkan momentum kuat.</td>
-              <td>Sering menunjukkan pergerakan yang lebih terbatas.</td>
-            </tr>
-            <tr>
-              <td>Dapat membentuk penembusan struktur.</td>
-              <td>Dapat menguji struktur atau area sebelumnya.</td>
-            </tr>
-          </tbody>
-        </table>
+        <p>Impulse, correction, dan rejection bisa muncul dalam satu rangkaian pergerakan market.</p>
 
-        <h2>5. MEMAHAMI REJECTION</h2>
+        <p>Contoh sederhana:</p>
 
-        <p>
-          Rejection adalah kondisi ketika harga mencoba bergerak
-          ke suatu arah, tetapi kemudian mendapat respons yang
-          mendorong harga kembali menjauh dari area tersebut.
-        </p>
+        <ol>
+          <li>XAUUSD bergerak naik dengan kuat. Ini disebut impulse bullish.</li>
+          <li>Harga kemudian turun sementara. Ini bisa disebut correction.</li>
+          <li>Harga menyentuh area support dan menunjukkan rejection.</li>
+          <li>Harga kembali naik, tetapi kelanjutan pergerakannya tetap harus diamati.</li>
+        </ol>
 
-        <p>
-          Rejection dapat terlihat melalui:
-        </p>
+        <p>Dengan membaca rangkaian tersebut, kamu bisa memahami kondisi market dengan lebih baik daripada hanya melihat satu candle secara terpisah.</p>
+
+        <h3>E. Cara Mengamati pada Chart XAUUSD</h3>
+
+        <ol>
+          <li>Buka chart XAUUSD pada timeframe H1.</li>
+          <li>Cari pergerakan yang terlihat kuat dan terarah.</li>
+          <li>Tandai area ketika harga mulai bergerak berlawanan.</li>
+          <li>Perhatikan apakah harga sedang melakukan koreksi atau mulai membentuk struktur baru.</li>
+          <li>Amati reaksi harga ketika menyentuh area support atau resistance.</li>
+          <li>Bandingkan dengan timeframe yang lebih kecil untuk melihat detail pergerakan.</li>
+        </ol>
+
+        <h3>F. Contoh Skenario</h3>
+
+        <p>Misalnya XAUUSD bergerak dari area 2.600 menuju 2.620. Setelah itu, harga turun menuju 2.612.</p>
+
+        <p>Harga kemudian membentuk candle dengan ekor bawah yang cukup panjang di sekitar area tersebut.</p>
+
+        <p>Kamu bisa membaca kondisi ini sebagai:</p>
 
         <ul>
-          <li>Wick candle yang relatif panjang.</li>
-          <li>Harga gagal bertahan di atas atau di bawah level tertentu.</li>
-          <li>Body candle ditutup menjauh dari area yang diuji.</li>
-          <li>Terjadi perubahan perilaku harga setelah pengujian area.</li>
+          <li>Pergerakan awal merupakan impulse bullish.</li>
+          <li>Penurunan berikutnya merupakan kemungkinan correction.</li>
+          <li>Ekor bawah dapat menunjukkan rejection terhadap harga yang lebih rendah.</li>
         </ul>
 
-        <p>
-          Rejection tidak selalu berarti reversal.
-          Harga bisa saja mengalami penolakan sementara
-          sebelum kembali melanjutkan arah sebelumnya.
-        </p>
+        <p>Angka tersebut hanya contoh ilustrasi, bukan harga pasar saat ini dan bukan rekomendasi entry.</p>
 
-        <h2>6. MEMAHAMI HUBUNGAN IMPULSE, CORRECTION, DAN REJECTION</h2>
+        <p>Apakah harga pasti naik setelah rejection? Tidak. Harga masih bisa menembus area tersebut dan melanjutkan penurunan.</p>
 
-        <p>
-          Ketiga konsep ini saling berhubungan.
-        </p>
-
-        <p>Contoh pada kondisi bullish:</p>
+        <h3>G. Kesalahan Umum</h3>
 
         <ul>
-          <li>Harga membentuk impulse naik.</li>
-          <li>Harga kemudian mengalami correction.</li>
-          <li>Harga menguji area tertentu.</li>
-          <li>Muncul rejection yang menunjukkan respons beli.</li>
-          <li>Harga berpotensi melanjutkan impulse naik.</li>
+          <li>Menganggap semua candle besar sebagai tanda trend baru.</li>
+          <li>Menganggap setiap penurunan dalam trend bullish sebagai peluang BUY.</li>
+          <li>Menganggap ekor candle panjang pasti menjadi sinyal reversal.</li>
+          <li>Membaca candle tanpa memperhatikan lokasi dan struktur market.</li>
         </ul>
 
-        <p>
-          Urutan tersebut merupakan salah satu pola perilaku
-          harga yang bisa diamati.
-        </p>
+        <h3>TIPS CHOKY PINKY</h3>
 
-        <p>
-          Namun, tidak semua rejection akan diikuti kelanjutan
-          tren. Karena itu, kita tetap perlu melihat struktur
-          dan konteks market.
-        </p>
+        <p>Jangan hanya melihat candle satu per satu. Coba lihat ceritanya.</p>
 
-        <h2>7. MEMBACA KEKUATAN PERGERAKAN HARGA</h2>
+        <p><strong>Harga sedang didorong ke mana? Sedang melakukan koreksi atau mulai kehilangan arah? Bagaimana reaksinya ketika menyentuh area penting?</strong></p>
 
-        <p>
-          Saat membaca Price Action, jangan hanya melihat
-          warna candle.
-        </p>
+        <p>Semakin sering kamu melatih cara membaca rangkaian pergerakan harga, semakin baik kemampuan analisismu berkembang.</p>
 
-        <p>Perhatikan beberapa hal berikut:</p>
+        <h3>RANGKUMAN</h3>
 
         <ul>
-          <li>Ukuran body candle.</li>
-          <li>Panjang wick.</li>
-          <li>Posisi penutupan candle.</li>
-          <li>Kecepatan pergerakan harga.</li>
-          <li>Hubungan dengan swing high dan swing low.</li>
-          <li>Apakah harga sedang berada di area penting.</li>
+          <li>Impulse adalah pergerakan harga yang relatif kuat dan terarah.</li>
+          <li>Correction adalah pergerakan sementara yang berlawanan dengan arah sebelumnya.</li>
+          <li>Rejection adalah reaksi penolakan harga pada suatu area.</li>
+          <li>Ketiganya harus dibaca bersama struktur dan lokasi harga.</li>
+          <li>Tidak ada satu pola candle yang menjamin arah market berikutnya.</li>
         </ul>
-
-        <p>
-          Candle besar tidak otomatis berarti buyer atau seller
-          akan terus mendominasi. Pergerakan berikutnya tetap
-          harus diamati.
-        </p>
-
-        <h2>8. CONTOH ANALISIS XAUUSD</h2>
-
-        <p>
-          Misalnya, XAUUSD sedang berada dalam struktur bullish H1.
-        </p>
-
-        <ul>
-          <li>Harga mengalami impulse naik.</li>
-          <li>Kemudian harga mengalami correction menuju area Higher Low.</li>
-          <li>Pada area tersebut muncul candle rejection.</li>
-          <li>Harga mulai bergerak naik kembali.</li>
-        </ul>
-
-        <p>
-          Trader dapat menggunakan informasi tersebut untuk
-          memahami bahwa area tersebut mendapatkan respons beli.
-        </p>
-
-        <p>
-          Namun, keputusan entry tetap harus mengikuti aturan
-          trading plan, termasuk konfirmasi, Stop Loss,
-          dan perhitungan risiko.
-        </p>
-
-        <h2>9. KESALAHAN DALAM MEMBACA PRICE ACTION</h2>
-
-        <ul>
-          <li>Menganggap satu candle rejection sebagai sinyal pasti reversal.</li>
-          <li>Menganggap semua candle besar sebagai impulse yang valid.</li>
-          <li>Tidak membandingkan pergerakan dengan struktur sebelumnya.</li>
-          <li>Mengabaikan posisi harga terhadap area penting.</li>
-          <li>Memaksakan pola candle meskipun konteks market tidak mendukung.</li>
-        </ul>
-
-        <h2>10. KESIMPULAN</h2>
-
-        <p>
-          Impulse menggambarkan pergerakan dominan,
-          correction menggambarkan pergerakan sementara yang berlawanan,
-          sedangkan rejection menggambarkan respons harga terhadap
-          area tertentu.
-        </p>
-
-        <p>
-          Ketika ketiganya dibaca bersama struktur market,
-          trader dapat memahami pergerakan harga dengan lebih baik.
-        </p>
-
-        <p>
-          Selanjutnya kita akan mempelajari Liquidity,
-          yaitu area yang sering menjadi perhatian trader
-          karena berkaitan dengan penempatan order dan
-          kemungkinan aktivitas transaksi.
-        </p>
       `
     },
 
-    // ==================================================
-    // MATERI 4
-    // ==================================================
-
     {
-      title: "Liquidity: Equal High, Equal Low, Swing High, dan Swing Low",
+      title:
+        "4. Liquidity: Equal High, Equal Low, Swing High, dan Swing Low",
 
       content: `
-        <h2>1. APA ITU LIQUIDITY DALAM TRADING?</h2>
+        <h2>4. MEMAHAMI LIQUIDITY</h2>
+        <h3>Equal High, Equal Low, Swing High, dan Swing Low</h3>
 
-        <p>
-          Liquidity atau likuiditas dalam konteks market adalah
-          kemampuan untuk melakukan transaksi tanpa menyebabkan
-          perubahan harga yang terlalu besar.
-        </p>
+        <p>Dalam trading, kamu mungkin sering mendengar istilah Liquidity atau likuiditas.</p>
 
-        <p>
-          Dalam analisis Price Action, trader sering menggunakan
-          istilah liquidity untuk membahas area harga yang
-          diperkirakan memiliki kumpulan order.
-        </p>
+        <p>Istilah ini cukup sering digunakan dalam analisis XAUUSD, terutama ketika trader membahas area tempat harga berpotensi bergerak untuk mencari likuiditas.</p>
 
-        <p>
-          Area tersebut dapat berada di sekitar swing high,
-          swing low, equal high, equal low, dan level penting lainnya.
-        </p>
+        <p>Sebelum membahas lebih jauh, kita perlu memahami satu hal terlebih dahulu.</p>
 
-        <p>
-          Penting untuk dipahami bahwa chart tidak memperlihatkan
-          seluruh order yang benar-benar tersedia di market.
-          Karena itu, area liquidity yang kita tandai merupakan
-          perkiraan berdasarkan perilaku harga, bukan data pasti
-          mengenai seluruh posisi trader.
-        </p>
+        <p><strong>Liquidity bukan berarti kita bisa melihat seluruh kumpulan order yang ada di market hanya dari chart.</strong></p>
 
-        <h2>2. APA ITU BUY-SIDE LIQUIDITY?</h2>
+        <p>Dalam analisis teknikal, trader biasanya memperkirakan area likuiditas berdasarkan struktur harga dan level-level yang terlihat penting.</p>
 
-        <p>
-          Buy-Side Liquidity atau BSL biasanya digunakan untuk
-          menggambarkan area di atas swing high atau level
-          tertinggi yang berpotensi menjadi tempat berkumpulnya
-          buy stop order.
-        </p>
+        <h3>A. Apa Itu Liquidity?</h3>
 
-        <p>
-          Contohnya:
-        </p>
+        <p>Liquidity atau likuiditas adalah kemampuan suatu instrumen untuk diperdagangkan dengan relatif mudah tanpa menyebabkan perubahan harga yang terlalu besar.</p>
+
+        <p>Dalam konteks analisis chart, istilah liquidity sering digunakan untuk membahas area harga yang diperkirakan memiliki kumpulan order, seperti stop loss atau pending order.</p>
+
+        <p>Contohnya, banyak trader mungkin menempatkan stop loss di atas resistance yang terlihat jelas.</p>
+
+        <p>Area tersebut kemudian menjadi salah satu lokasi yang diperhatikan dalam analisis likuiditas.</p>
+
+        <h3>B. Apa Itu Swing High?</h3>
+
+        <p>Swing High adalah titik puncak lokal ketika harga naik, kemudian berbalik turun.</p>
+
+        <p>Contoh sederhana:</p>
 
         <ul>
-          <li>Harga membentuk swing high pada level tertentu.</li>
-          <li>Trader lain melihat area tersebut sebagai resistance.</li>
-          <li>Sebagian trader menempatkan Stop Loss posisi SELL di atasnya.</li>
-          <li>Trader breakout mungkin menempatkan buy stop di atas level tersebut.</li>
+          <li>Harga bergerak naik.</li>
+          <li>Kemudian mencapai titik tertinggi sementara.</li>
+          <li>Setelah itu harga bergerak turun.</li>
         </ul>
 
-        <p>
-          Karena itu, area di atas swing high dapat menjadi
-          area yang menarik untuk diamati.
-        </p>
+        <p>Titik puncak tersebut dapat disebut Swing High.</p>
 
-        <h2>3. APA ITU SELL-SIDE LIQUIDITY?</h2>
+        <p>Swing High yang terlihat jelas sering menjadi area perhatian trader karena sebagian pelaku pasar mungkin menempatkan stop loss atau order lain di sekitarnya.</p>
 
-        <p>
-          Sell-Side Liquidity atau SSL biasanya digunakan untuk
-          menggambarkan area di bawah swing low atau level
-          terendah yang berpotensi memiliki kumpulan sell stop order.
-        </p>
+        <h3>C. Apa Itu Swing Low?</h3>
+
+        <p>Swing Low adalah titik lembah lokal ketika harga turun, kemudian berbalik naik.</p>
 
         <p>Contohnya:</p>
 
         <ul>
-          <li>Harga membentuk swing low.</li>
-          <li>Trader menempatkan Stop Loss posisi BUY di bawah swing low.</li>
-          <li>Trader breakout mungkin menempatkan sell stop di bawah level tersebut.</li>
+          <li>Harga bergerak turun.</li>
+          <li>Kemudian mencapai titik terendah sementara.</li>
+          <li>Setelah itu harga bergerak naik.</li>
         </ul>
 
-        <p>
-          Karena itu, area di bawah swing low sering diamati
-          sebagai area potensi liquidity.
-        </p>
+        <p>Titik lembah tersebut dapat disebut Swing Low.</p>
 
-        <h2>4. MEMAHAMI SWING HIGH DAN SWING LOW</h2>
+        <p>Area di bawah Swing Low yang terlihat jelas juga sering diperhatikan sebagai kemungkinan area likuiditas.</p>
 
-        <p>
-          Swing High adalah titik puncak lokal ketika harga
-          mengalami kenaikan kemudian bergerak turun.
-        </p>
+        <h3>D. Apa Itu Equal High?</h3>
 
-        <p>
-          Swing Low adalah titik dasar lokal ketika harga
-          mengalami penurunan kemudian bergerak naik.
-        </p>
+        <p>Equal High adalah kondisi ketika harga membentuk dua atau lebih puncak yang berada pada area harga yang hampir sama.</p>
 
-        <p>
-          Swing high dan swing low penting karena membantu trader
-          menentukan struktur market dan area yang mungkin
-          diperhatikan oleh pelaku pasar lainnya.
-        </p>
-
-        <h2>5. APA ITU EQUAL HIGH?</h2>
-
-        <p>
-          Equal High adalah kondisi ketika harga membentuk
-          dua atau lebih puncak pada level yang relatif sama.
-        </p>
-
-        <p>
-          Contohnya:
-        </p>
+        <p>Misalnya:</p>
 
         <ul>
-          <li>Harga naik menuju area 2.650.</li>
-          <li>Harga turun setelah menyentuh area tersebut.</li>
-          <li>Harga naik kembali dan mendekati area 2.650.</li>
+          <li>Harga naik dan tertahan di sekitar 2.650.</li>
+          <li>Harga turun sementara.</li>
+          <li>Kemudian naik lagi dan tertahan di sekitar 2.650.</li>
         </ul>
 
-        <p>
-          Terbentuk dua puncak yang berada pada area harga
-          relatif sama.
-        </p>
+        <p>Dua puncak tersebut dapat membentuk Equal High.</p>
 
-        <p>
-          Area tersebut sering diamati sebagai potensi
-          Buy-Side Liquidity.
-        </p>
+        <p>Area di atas Equal High sering menjadi perhatian karena sebagian trader mungkin menempatkan stop loss posisi SELL di atas puncak tersebut.</p>
 
-        <h2>6. APA ITU EQUAL LOW?</h2>
+        <h3>E. Apa Itu Equal Low?</h3>
 
-        <p>
-          Equal Low adalah kondisi ketika harga membentuk
-          dua atau lebih dasar pada level yang relatif sama.
-        </p>
+        <p>Equal Low adalah kondisi ketika harga membentuk dua atau lebih lembah yang berada pada area harga yang hampir sama.</p>
 
-        <p>
-          Contohnya:
-        </p>
+        <p>Contohnya:</p>
 
         <ul>
-          <li>Harga turun menuju area 2.600.</li>
-          <li>Harga kemudian naik.</li>
-          <li>Harga kembali turun mendekati area 2.600.</li>
+          <li>Harga turun dan tertahan di sekitar 2.620.</li>
+          <li>Harga naik sementara.</li>
+          <li>Kemudian turun lagi dan tertahan di sekitar 2.620.</li>
         </ul>
 
-        <p>
-          Terbentuk dua dasar yang berada pada area harga
-          relatif sama.
-        </p>
+        <p>Dua lembah tersebut dapat membentuk Equal Low.</p>
 
-        <p>
-          Area tersebut sering diamati sebagai potensi
-          Sell-Side Liquidity.
-        </p>
+        <p>Area di bawah Equal Low sering menjadi perhatian karena sebagian trader mungkin menempatkan stop loss posisi BUY di bawah area tersebut.</p>
 
-        <h2>7. MENGAPA EQUAL HIGH DAN EQUAL LOW MENARIK?</h2>
+        <h3>F. Perbedaan Swing High, Swing Low, Equal High, dan Equal Low</h3>
 
-        <p>
-          Area equal high dan equal low sering terlihat jelas
-          pada chart sehingga bisa menjadi referensi bagi
-          berbagai pelaku pasar.
-        </p>
+        <table>
+          <thead>
+            <tr>
+              <th>Istilah</th>
+              <th>Penjelasan</th>
+            </tr>
+          </thead>
+          <tbody>
+            <tr>
+              <td>Swing High</td>
+              <td>Titik puncak lokal pada pergerakan harga.</td>
+            </tr>
+            <tr>
+              <td>Swing Low</td>
+              <td>Titik lembah lokal pada pergerakan harga.</td>
+            </tr>
+            <tr>
+              <td>Equal High</td>
+              <td>Dua atau lebih puncak pada area harga yang hampir sama.</td>
+            </tr>
+            <tr>
+              <td>Equal Low</td>
+              <td>Dua atau lebih lembah pada area harga yang hampir sama.</td>
+            </tr>
+          </tbody>
+        </table>
 
-        <p>
-          Beberapa kemungkinan aktivitas di area tersebut:
-        </p>
+        <h3>G. Cara Menandai Area Liquidity</h3>
+
+        <ol>
+          <li>Buka chart XAUUSD pada timeframe H1 atau H4.</li>
+          <li>Cari swing high dan swing low yang terlihat jelas.</li>
+          <li>Perhatikan apakah terdapat beberapa puncak pada area yang hampir sama.</li>
+          <li>Perhatikan apakah terdapat beberapa lembah pada area yang hampir sama.</li>
+          <li>Tandai area tersebut menggunakan garis atau zona horizontal.</li>
+          <li>Amati reaksi harga ketika kembali mendekati area tersebut.</li>
+        </ol>
+
+        <h3>H. Apakah Harga Selalu Mengambil Liquidity?</h3>
+
+        <p>Tidak.</p>
+
+        <p>Area Equal High, Equal Low, Swing High, dan Swing Low hanya membantu kita memperkirakan area yang mungkin menarik perhatian pelaku pasar.</p>
+
+        <p>Harga bisa menyentuh area tersebut, menembusnya, atau justru berbalik sebelum mencapainya.</p>
+
+        <p>Kita juga tidak bisa memastikan jumlah order yang benar-benar berada di sana hanya dengan melihat chart.</p>
+
+        <h3>TIPS CHOKY PINKY</h3>
+
+        <p>Jangan menandai semua puncak dan lembah yang kamu temukan.</p>
+
+        <p>Prioritaskan area yang terlihat jelas dan mudah dikenali oleh banyak pelaku pasar.</p>
+
+        <p>Semakin sederhana chart yang kamu baca, semakin mudah kamu memahami area penting tanpa membuat analisis menjadi berantakan.</p>
+
+        <h3>RANGKUMAN</h3>
 
         <ul>
-          <li>Stop Loss posisi yang berlawanan arah.</li>
-          <li>Pending order breakout.</li>
-          <li>Order dari trader yang menunggu penembusan level.</li>
-          <li>Order lain yang tidak terlihat langsung pada chart.</li>
+          <li>Liquidity adalah likuiditas atau kemudahan suatu instrumen untuk diperdagangkan.</li>
+          <li>Dalam analisis chart, liquidity sering dikaitkan dengan area perkiraan kumpulan order.</li>
+          <li>Swing High adalah titik puncak lokal.</li>
+          <li>Swing Low adalah titik lembah lokal.</li>
+          <li>Equal High adalah beberapa puncak pada area yang hampir sama.</li>
+          <li>Equal Low adalah beberapa lembah pada area yang hampir sama.</li>
+          <li>Area tersebut merupakan perkiraan, bukan bukti pasti adanya kumpulan order.</li>
         </ul>
-
-        <p>
-          Namun, kita tidak bisa memastikan jumlah maupun
-          jenis order yang benar-benar berada di sana
-          hanya berdasarkan tampilan chart.
-        </p>
-
-        <h2>8. MEMBEDAKAN EQUAL HIGH DAN RESISTANCE</h2>
-
-        <p>
-          Equal High sering terbentuk di sekitar area resistance,
-          tetapi keduanya bukan istilah yang sama.
-        </p>
-
-        <ul>
-          <li>
-            <strong>Resistance:</strong>
-            Area harga yang sebelumnya mengalami tekanan jual
-            atau kesulitan bergerak lebih tinggi.
-          </li>
-          <li>
-            <strong>Equal High:</strong>
-            Dua atau lebih puncak yang terbentuk pada area harga
-            relatif sama.
-          </li>
-        </ul>
-
-        <p>
-          Sebuah resistance bisa memiliki equal high,
-          tetapi tidak semua resistance harus memiliki
-          bentuk equal high.
-        </p>
-
-        <h2>9. MEMBUAT PETA LIQUIDITY PADA XAUUSD</h2>
-
-        <p>
-          Sebelum melakukan analisis entry, trader dapat
-          menandai beberapa area:
-        </p>
-
-        <ul>
-          <li>Swing high penting.</li>
-          <li>Swing low penting.</li>
-          <li>Equal high.</li>
-          <li>Equal low.</li>
-          <li>High dan low dari range yang sedang terbentuk.</li>
-        </ul>
-
-        <p>
-          Setelah itu, amati bagaimana harga bergerak menuju
-          area tersebut dan bagaimana responsnya ketika area diuji.
-        </p>
-
-        <h2>10. KESIMPULAN</h2>
-
-        <p>
-          Liquidity membantu trader memahami area yang berpotensi
-          memiliki kumpulan order.
-        </p>
-
-        <ul>
-          <li>Buy-Side Liquidity sering diamati di atas swing high.</li>
-          <li>Sell-Side Liquidity sering diamati di bawah swing low.</li>
-          <li>Equal High merupakan beberapa puncak pada level relatif sama.</li>
-          <li>Equal Low merupakan beberapa dasar pada level relatif sama.</li>
-          <li>Area liquidity merupakan perkiraan analisis, bukan kepastian posisi order.</li>
-        </ul>
-
-        <p>
-          Setelah memahami lokasi liquidity, kita akan mempelajari
-          apa yang terjadi ketika harga menembus area tersebut.
-          Materi berikutnya membahas Liquidity Sweep dan Stop Run.
-        </p>
       `
     },
 
-    // ==================================================
-    // MATERI 5
-    // ==================================================
-
     {
-      title: "Liquidity Sweep dan Stop Run: Membedakan Pengambilan Likuiditas dan Breakout",
+      title:
+        "5. Liquidity Sweep dan Stop Run: Membedakan Pengambilan Likuiditas dan Breakout",
 
       content: `
-        <h2>1. HUBUNGAN LIQUIDITY DENGAN PERGERAKAN HARGA</h2>
+        <h2>5. LIQUIDITY SWEEP DAN STOP RUN</h2>
 
-        <p>
-          Pada materi sebelumnya, kita sudah mempelajari
-          Buy-Side Liquidity, Sell-Side Liquidity, Equal High,
-          Equal Low, Swing High, dan Swing Low.
-        </p>
+        <p>Pada pelajaran sebelumnya, kamu sudah memahami Equal High, Equal Low, Swing High, dan Swing Low.</p>
 
-        <p>
-          Sekarang kita akan membahas bagaimana harga bereaksi
-          ketika bergerak menuju area-area tersebut.
-        </p>
+        <p>Sekarang kita akan belajar apa yang bisa terjadi ketika harga mendekati dan menembus area-area tersebut.</p>
 
-        <p>
-          Salah satu istilah yang sering digunakan adalah
-          Liquidity Sweep.
-        </p>
+        <p>Dua istilah yang sering muncul dalam pembahasan ini adalah <strong>Liquidity Sweep</strong> dan <strong>Stop Run</strong>.</p>
 
-        <h2>2. APA ITU LIQUIDITY SWEEP?</h2>
+        <h3>A. Apa Itu Liquidity Sweep?</h3>
 
-        <p>
-          Liquidity Sweep adalah istilah analisis yang digunakan
-          ketika harga menembus area yang diperkirakan memiliki
-          kumpulan order, kemudian kembali bergerak ke area
-          sebelumnya.
-        </p>
+        <p>Liquidity Sweep adalah istilah yang digunakan trader ketika harga bergerak melewati area yang diperkirakan memiliki kumpulan order, kemudian kembali masuk ke area sebelumnya.</p>
 
-        <p>
-          Contoh:
-        </p>
+        <p>Contohnya:</p>
 
         <ul>
-          <li>Harga membentuk Equal High.</li>
-          <li>Harga kemudian naik melewati area Equal High.</li>
-          <li>Setelah itu harga kembali turun ke bawah area tersebut.</li>
+          <li>XAUUSD membentuk Equal High di sekitar 2.650.</li>
+          <li>Harga kemudian naik menembus area tersebut.</li>
+          <li>Namun, harga tidak mampu bertahan di atasnya.</li>
+          <li>Candle berikutnya kembali turun ke bawah area 2.650.</li>
         </ul>
 
-        <p>
-          Pergerakan tersebut sering disebut sebagai
-          Buy-Side Liquidity Sweep.
-        </p>
+        <p>Pergerakan tersebut dapat dianalisis sebagai kemungkinan Liquidity Sweep di atas Equal High.</p>
 
-        <p>
-          Sebaliknya, ketika harga menembus Equal Low lalu
-          kembali naik ke atas area tersebut, trader sering
-          menyebutnya Sell-Side Liquidity Sweep.
-        </p>
+        <p>Dalam pendekatan tertentu, kondisi ini juga sering disebut sebagai pengambilan likuiditas di atas high sebelumnya.</p>
 
-        <h2>3. APA ITU STOP RUN?</h2>
+        <h3>B. Apa Itu Stop Run?</h3>
 
-        <p>
-          Stop Run adalah istilah yang digunakan untuk
-          menggambarkan pergerakan harga yang melewati area
-          tempat Stop Loss berpotensi terkumpul.
-        </p>
+        <p>Stop Run adalah istilah yang digunakan untuk menggambarkan pergerakan harga yang melewati area tertentu sehingga dapat memicu order stop yang berada di sekitar area tersebut.</p>
 
-        <p>
-          Ketika Stop Loss tertentu terpicu, order tersebut
-          dapat masuk ke market dan berkontribusi terhadap
-          aktivitas transaksi.
-        </p>
+        <p>Misalnya, banyak trader menempatkan stop loss posisi SELL di atas resistance yang terlihat jelas.</p>
 
-        <p>
-          Namun, kita tidak boleh langsung menganggap bahwa
-          setiap penembusan swing high atau swing low merupakan
-          tindakan sengaja dari pihak tertentu untuk mengambil
-          Stop Loss trader.
-        </p>
+        <p>Ketika harga naik melewati area tersebut, sebagian stop loss dapat terpicu dan berubah menjadi order beli untuk menutup posisi SELL.</p>
 
-        <p>
-          Pergerakan tersebut juga dapat terjadi karena
-          aktivitas transaksi normal, perubahan permintaan
-          dan penawaran, atau reaksi terhadap informasi baru.
-        </p>
+        <p>Namun, perlu dipahami bahwa kita tidak bisa memastikan semua stop loss berada di satu level atau mengetahui seluruh order hanya dari chart.</p>
 
-        <h2>4. MEMBEDAKAN LIQUIDITY SWEEP DAN BREAKOUT</h2>
+        <h3>C. Apa Itu Breakout?</h3>
 
-        <p>
-          Salah satu tantangan trader adalah membedakan
-          penembusan yang berlanjut dengan penembusan yang
-          kemudian kembali masuk ke range sebelumnya.
-        </p>
+        <p>Breakout adalah kondisi ketika harga menembus area support, resistance, atau level struktur yang sebelumnya menjadi batas pergerakan harga.</p>
+
+        <p>Contoh breakout bullish:</p>
+
+        <ul>
+          <li>XAUUSD bergerak sideways di bawah resistance.</li>
+          <li>Harga naik dan menembus resistance.</li>
+          <li>Candle ditutup di atas area resistance.</li>
+          <li>Harga kemudian mencoba bertahan di atas area tersebut.</li>
+        </ul>
+
+        <p>Kondisi ini dapat menjadi indikasi breakout bullish.</p>
+
+        <p>Namun, breakout tetap memiliki risiko gagal. Harga yang terlihat berhasil menembus resistance masih bisa kembali turun.</p>
+
+        <h3>D. Bagaimana Membedakan Liquidity Sweep dan Breakout?</h3>
 
         <table>
           <thead>
             <tr>
               <th>Liquidity Sweep</th>
-              <th>Breakout Berkelanjutan</th>
+              <th>Breakout</th>
             </tr>
           </thead>
           <tbody>
             <tr>
-              <td>Harga menembus area penting lalu kembali masuk.</td>
-              <td>Harga menembus area penting dan mampu bertahan di luar area.</td>
+              <td>Harga melewati area penting lalu kembali masuk ke area sebelumnya.</td>
+              <td>Harga menembus area penting dan berusaha mempertahankan posisi di luar area tersebut.</td>
             </tr>
             <tr>
-              <td>Sering menunjukkan penolakan setelah penembusan.</td>
-              <td>Dapat menunjukkan penerimaan harga di area baru.</td>
+              <td>Sering terlihat sebagai penolakan setelah penembusan.</td>
+              <td>Sering terlihat melalui penutupan candle di luar area.</td>
             </tr>
             <tr>
-              <td>Berpotensi diikuti pergerakan kembali ke dalam range.</td>
-              <td>Berpotensi diikuti kelanjutan pergerakan ke arah breakout.</td>
+              <td>Dapat menjadi bagian dari pergerakan reversal atau kelanjutan trend.</td>
+              <td>Dapat menjadi awal pergerakan lanjutan atau breakout yang akhirnya gagal.</td>
             </tr>
           </tbody>
         </table>
 
-        <p>
-          Tabel tersebut menjelaskan karakter umum, bukan
-          aturan yang selalu terjadi.
-        </p>
+        <p>Perbedaan tersebut tidak selalu bisa diketahui hanya dari satu candle. Terkadang kita perlu menunggu beberapa candle berikutnya untuk melihat apakah harga mampu bertahan atau justru kembali masuk ke area sebelumnya.</p>
 
-        <h2>5. CONTOH BUY-SIDE LIQUIDITY SWEEP</h2>
+        <h3>E. Contoh Liquidity Sweep pada XAUUSD</h3>
 
-        <p>
-          Misalnya, XAUUSD memiliki Equal High pada area 2.650.
-        </p>
+        <p>Misalnya XAUUSD memiliki Equal Low di sekitar 2.620.</p>
 
-        <ul>
-          <li>Harga beberapa kali gagal melewati 2.650.</li>
-          <li>Harga kemudian naik melewati level tersebut.</li>
-          <li>Candle berikutnya menunjukkan penolakan.</li>
-          <li>Harga kembali ditutup di bawah area 2.650.</li>
-        </ul>
+        <p>Harga kemudian turun menembus 2.620 hingga 2.616, tetapi tidak lama setelah itu bergerak naik kembali dan candle ditutup di atas 2.620.</p>
 
-        <p>
-          Kondisi ini dapat menjadi indikasi Buy-Side Liquidity Sweep.
-        </p>
+        <p>Dalam analisis teknikal, pergerakan tersebut dapat dianggap sebagai kemungkinan Liquidity Sweep di bawah Equal Low.</p>
 
-        <p>
-          Namun, trader masih perlu melihat struktur setelahnya.
-          Apabila harga kemudian membentuk Lower Low pada timeframe
-          yang digunakan, indikasi perubahan arah bisa menjadi lebih kuat.
-        </p>
-
-        <h2>6. CONTOH SELL-SIDE LIQUIDITY SWEEP</h2>
-
-        <p>
-          Sekarang kita gunakan contoh sebaliknya.
-        </p>
+        <p>Apa yang perlu kamu perhatikan setelahnya?</p>
 
         <ul>
-          <li>XAUUSD membentuk Equal Low pada area 2.600.</li>
-          <li>Harga kemudian turun melewati area tersebut.</li>
-          <li>Harga menunjukkan penolakan di bawah level.</li>
-          <li>Harga kembali ditutup di atas area 2.600.</li>
+          <li>Apakah harga mampu bertahan di atas 2.620?</li>
+          <li>Apakah terbentuk rejection yang jelas?</li>
+          <li>Apakah ada perubahan struktur pada timeframe kecil?</li>
+          <li>Apakah struktur timeframe besar mendukung skenario tersebut?</li>
         </ul>
 
-        <p>
-          Kondisi ini dapat menjadi indikasi Sell-Side Liquidity Sweep.
-        </p>
+        <p>Jangan langsung BUY hanya karena harga menyentuh area di bawah Equal Low. Tunggu kondisi sesuai aturan trading plan yang sudah kamu uji.</p>
 
-        <p>
-          Trader selanjutnya mengamati apakah harga mampu
-          membentuk struktur bullish atau justru kembali turun.
-        </p>
+        <h3>F. Apakah Liquidity Sweep Selalu Menghasilkan Reversal?</h3>
 
-        <h2>7. MENGAPA SWEEP BELUM TENTU MENJADI SINYAL ENTRY?</h2>
+        <p>Tidak.</p>
 
-        <p>
-          Banyak trader melakukan kesalahan dengan langsung
-          membuka posisi setelah melihat harga menyapu liquidity.
-        </p>
+        <p>Ini salah satu kesalahpahaman yang sering terjadi.</p>
 
-        <p>
-          Padahal, sweep hanya menjelaskan salah satu bentuk
-          perilaku harga.
-        </p>
+        <p>Harga yang mengambil area liquidity bisa saja langsung berbalik. Namun, harga juga bisa melanjutkan pergerakan ke arah yang sama.</p>
 
-        <p>
-          Setelah sweep, harga masih bisa:
-        </p>
+        <p>Karena itu, Liquidity Sweep bukan sinyal BUY atau SELL otomatis.</p>
+
+        <h3>G. Cara Menggunakan dalam Analisis</h3>
+
+        <ol>
+          <li>Tandai Equal High, Equal Low, Swing High, atau Swing Low yang jelas.</li>
+          <li>Tunggu harga mendekati area tersebut.</li>
+          <li>Amati apakah harga hanya menyentuh, menembus, atau kembali masuk ke area sebelumnya.</li>
+          <li>Periksa penutupan candle dan perubahan struktur.</li>
+          <li>Bandingkan dengan arah market pada timeframe lebih besar.</li>
+          <li>Jika tidak ada konfirmasi sesuai sistem, tidak perlu memaksakan entry.</li>
+        </ol>
+
+        <h3>H. Kesalahan yang Sering Dilakukan</h3>
 
         <ul>
-          <li>Berbalik arah.</li>
-          <li>Melanjutkan tren sebelumnya.</li>
-          <li>Bergerak sideways.</li>
-          <li>Membentuk sweep tambahan pada area lain.</li>
+          <li>Menganggap setiap penembusan level sebagai Liquidity Sweep.</li>
+          <li>Menganggap setiap Liquidity Sweep pasti menjadi reversal.</li>
+          <li>Masuk posisi terlalu cepat sebelum harga menunjukkan reaksi yang jelas.</li>
+          <li>Mengabaikan kemungkinan breakout yang valid.</li>
+          <li>Menganggap kita bisa mengetahui seluruh stop loss pelaku pasar.</li>
         </ul>
 
-        <p>
-          Karena itu, trader sebaiknya menunggu informasi
-          tambahan dari struktur market dan Price Action.
-        </p>
+        <h3>TIPS CHOKY PINKY</h3>
 
-        <h2>8. MENGGABUNGKAN SWEEP DENGAN MARKET STRUCTURE</h2>
+        <p>Ketika harga menembus Equal High atau Equal Low, jangan buru-buru mengambil keputusan.</p>
 
-        <p>
-          Contoh alur analisis:
-        </p>
+        <p>Amati dulu apa yang dilakukan harga setelah penembusan.</p>
+
+        <p><strong>Apakah harga mampu bertahan di luar area, atau justru kembali masuk ke area sebelumnya?</strong></p>
+
+        <p>Fokus pada reaksi harga, bukan sekadar kejadian bahwa sebuah level sudah ditembus.</p>
+
+        <h3>RANGKUMAN</h3>
 
         <ul>
-          <li>Market H1 sedang berada pada area support penting.</li>
-          <li>Harga menembus swing low dan kembali naik.</li>
-          <li>Terbentuk indikasi Sell-Side Liquidity Sweep.</li>
-          <li>Pada M15, harga kemudian menembus Lower High penting.</li>
-          <li>Harga membentuk Higher Low.</li>
+          <li>Liquidity Sweep menggambarkan penembusan area yang diperkirakan memiliki likuiditas, lalu harga kembali masuk ke area sebelumnya.</li>
+          <li>Stop Run berkaitan dengan pergerakan yang dapat memicu order stop.</li>
+          <li>Breakout adalah penembusan area penting yang berusaha dipertahankan oleh harga.</li>
+          <li>Liquidity Sweep tidak selalu menghasilkan reversal.</li>
+          <li>Breakout juga tidak selalu berhasil.</li>
+          <li>Amati reaksi harga dan struktur sebelum mengambil keputusan.</li>
         </ul>
-
-        <p>
-          Kombinasi tersebut memberikan informasi yang lebih
-          lengkap daripada hanya melihat sweep saja.
-        </p>
-
-        <p>
-          Meski demikian, semua konfirmasi tersebut tetap
-          memiliki kemungkinan gagal.
-        </p>
-
-        <h2>9. PENTINGNYA KONTEKS BERITA DAN VOLATILITAS</h2>
-
-        <p>
-          Pada XAUUSD, pergerakan harga bisa menjadi sangat cepat
-          ketika terdapat berita ekonomi penting.
-        </p>
-
-        <p>
-          Dalam kondisi seperti itu, harga bisa menembus beberapa
-          level sekaligus sebelum membentuk arah yang lebih jelas.
-        </p>
-
-        <p>
-          Karena itu, jangan menganggap semua pergerakan cepat
-          sebagai liquidity sweep.
-        </p>
-
-        <p>
-          Perhatikan juga kalender ekonomi, spread, slippage,
-          dan kondisi eksekusi broker.
-        </p>
-
-        <h2>10. KESIMPULAN</h2>
-
-        <ul>
-          <li>Liquidity Sweep menggambarkan penembusan area liquidity yang diikuti pergerakan kembali.</li>
-          <li>Stop Run berkaitan dengan pergerakan harga melalui area Stop Loss yang berpotensi terkumpul.</li>
-          <li>Breakout dapat berlanjut jika harga mampu bertahan di luar area sebelumnya.</li>
-          <li>Sweep bukan jaminan reversal.</li>
-          <li>Konfirmasi struktur dan Price Action membantu memperjelas analisis.</li>
-        </ul>
-
-        <p>
-          Setelah memahami Liquidity Sweep, kita akan melanjutkan
-          ke Fair Value Gap dan Imbalance untuk mempelajari
-          ketidakseimbangan pergerakan harga.
-        </p>
       `
     },
 
-    // ==================================================
-    // MATERI 6
-    // ==================================================
-
     {
-      title: "Fair Value Gap (FVG) dan Imbalance: Memahami Ketidakseimbangan Pergerakan Harga",
+      title:
+        "6. Fair Value Gap (FVG) dan Imbalance: Memahami Ketidakseimbangan Pergerakan Harga",
 
       content: `
-        <h2>1. APA ITU IMBALANCE?</h2>
+        <h2>6. FAIR VALUE GAP (FVG) DAN IMBALANCE</h2>
 
-        <p>
-          Dalam analisis Price Action, Imbalance digunakan
-          untuk menggambarkan kondisi ketika harga bergerak
-          dengan dorongan kuat sehingga pergerakannya terlihat
-          tidak seimbang.
-        </p>
+        <p>Selanjutnya kita akan mengenal istilah Fair Value Gap atau FVG.</p>
 
-        <p>
-          Kondisi tersebut sering terlihat ketika harga
-          bergerak cepat dan meninggalkan area yang relatif
-          sedikit mengalami perdagangan dua arah.
-        </p>
+        <p>Konsep ini sering digunakan dalam pendekatan Smart Money Concepts (SMC) untuk mengamati area ketika harga bergerak dengan cepat dan meninggalkan ketidakseimbangan pada susunan candle.</p>
 
-        <p>
-          Imbalance dapat muncul pada pergerakan bullish
-          maupun bearish.
-        </p>
+        <p>Supaya tidak bingung, kita mulai dari pengertiannya terlebih dahulu.</p>
 
-        <h2>2. APA ITU FAIR VALUE GAP?</h2>
+        <h3>A. Apa Itu Imbalance?</h3>
 
-        <p>
-          Fair Value Gap atau FVG adalah pola tiga candle
-          yang digunakan sebagian trader untuk mengidentifikasi
-          area ketidakseimbangan harga.
-        </p>
+        <p>Imbalance adalah kondisi ketika pergerakan harga menunjukkan ketidakseimbangan antara tekanan beli dan tekanan jual dalam suatu periode.</p>
 
-        <p>
-          FVG biasanya diidentifikasi dengan membandingkan
-          wick candle pertama dan candle ketiga.
-        </p>
+        <p>Contohnya, XAUUSD bergerak naik dengan cepat dan membentuk candle bullish yang besar.</p>
 
-        <h2>3. BULLISH FAIR VALUE GAP</h2>
+        <p>Pergerakan tersebut menunjukkan adanya dorongan kenaikan yang kuat pada periode tersebut.</p>
 
-        <p>
-          Bullish FVG terbentuk ketika:
-        </p>
+        <p>Dalam analisis price action, kondisi seperti ini sering diperhatikan sebagai area pergerakan yang tidak seimbang.</p>
+
+        <h3>B. Apa Itu Fair Value Gap?</h3>
+
+        <p>Fair Value Gap atau FVG adalah pola tiga candle yang menunjukkan adanya area harga yang tidak saling tumpang tindih antara bagian tertentu dari candle pertama dan candle ketiga.</p>
+
+        <p>FVG sering digunakan untuk menandai area yang terbentuk setelah pergerakan harga yang relatif kuat.</p>
+
+        <h3>C. Cara Mengenali Bullish FVG</h3>
+
+        <p>Bullish FVG terbentuk ketika:</p>
 
         <ul>
-          <li>Harga bergerak naik dengan candle pertama.</li>
-          <li>Candle kedua menunjukkan dorongan bullish yang kuat.</li>
-          <li>Low candle ketiga berada di atas high candle pertama.</li>
+          <li>Harga tertinggi candle pertama berada di bawah harga terendah candle ketiga.</li>
+          <li>Di antara keduanya terdapat ruang harga yang tidak tertutupi oleh wick candle pertama dan ketiga.</li>
         </ul>
 
-        <p>
-          Dengan kata lain, terdapat celah harga antara
-          high candle pertama dan low candle ketiga.
-        </p>
+        <p>Area di antara harga tertinggi candle pertama dan harga terendah candle ketiga itulah yang biasanya ditandai sebagai Bullish FVG.</p>
 
-        <div class="formula-box">
-          Bullish FVG:<br>
-          Low Candle 3 > High Candle 1
-        </div>
+        <p>Secara sederhana, pola ini muncul setelah harga bergerak naik dengan cukup kuat.</p>
 
-        <p>
-          Area di antara kedua level tersebut biasanya
-          ditandai sebagai Bullish FVG.
-        </p>
+        <h3>D. Cara Mengenali Bearish FVG</h3>
 
-        <h2>4. BEARISH FAIR VALUE GAP</h2>
-
-        <p>
-          Bearish FVG terbentuk ketika:
-        </p>
+        <p>Bearish FVG terbentuk ketika:</p>
 
         <ul>
-          <li>Harga bergerak turun.</li>
-          <li>Candle kedua menunjukkan dorongan bearish yang kuat.</li>
-          <li>High candle ketiga berada di bawah low candle pertama.</li>
+          <li>Harga terendah candle pertama berada di atas harga tertinggi candle ketiga.</li>
+          <li>Di antara keduanya terdapat ruang harga yang tidak tertutupi oleh wick candle pertama dan ketiga.</li>
         </ul>
 
-        <div class="formula-box">
-          Bearish FVG:<br>
-          High Candle 3 < Low Candle 1
-        </div>
+        <p>Area di antara kedua batas tersebut biasanya ditandai sebagai Bearish FVG.</p>
 
-        <p>
-          Area di antara low candle pertama dan high candle
-          ketiga biasanya ditandai sebagai Bearish FVG.
-        </p>
+        <p>Pola ini sering muncul setelah harga bergerak turun dengan kuat.</p>
 
-        <h2>5. MENGAPA FVG TERBENTUK?</h2>
+        <h3>E. Contoh Sederhana</h3>
 
-        <p>
-          FVG terbentuk dari pola pergerakan tiga candle
-          ketika harga bergerak dengan momentum yang cukup kuat.
-        </p>
+        <p>Bayangkan terdapat tiga candle pada chart XAUUSD.</p>
 
-        <p>
-          Pola tersebut dapat mencerminkan kondisi ketika
-          pergerakan harga didominasi tekanan beli atau jual.
-        </p>
-
-        <p>
-          Namun, FVG bukan bukti bahwa tidak ada transaksi
-          yang terjadi pada area tersebut.
-        </p>
-
-        <p>
-          FVG adalah pola yang terlihat pada chart berdasarkan
-          hubungan harga antar-candle, bukan catatan lengkap
-          mengenai seluruh transaksi di market.
-        </p>
-
-        <h2>6. APA ITU FVG MITIGATION?</h2>
-
-        <p>
-          Mitigation adalah istilah yang sering digunakan
-          trader ketika harga kembali mengunjungi area FVG
-          setelah area tersebut terbentuk.
-        </p>
-
-        <p>
-          Contoh bullish:
-        </p>
+        <p><strong>Bullish FVG:</strong></p>
 
         <ul>
-          <li>Harga membentuk Bullish FVG.</li>
-          <li>Harga melanjutkan kenaikan.</li>
-          <li>Harga kemudian mengalami koreksi.</li>
-          <li>Harga kembali memasuki area FVG.</li>
+          <li>Candle pertama memiliki high di 2.600.</li>
+          <li>Candle kedua bergerak naik dengan kuat.</li>
+          <li>Candle ketiga memiliki low di 2.605.</li>
         </ul>
 
-        <p>
-          Trader dapat mengamati respons harga di area tersebut.
-        </p>
+        <p>Karena low candle ketiga berada di atas high candle pertama, terdapat area antara 2.600 sampai 2.605 yang dapat ditandai sebagai Bullish FVG.</p>
 
-        <p>
-          Namun, tidak ada jaminan bahwa harga akan selalu
-          memantul dari FVG.
-        </p>
+        <p>Angka tersebut hanya contoh untuk menjelaskan cara mengenali pola.</p>
 
-        <h2>7. APAKAH FVG HARUS SELALU TERISI?</h2>
+        <h3>F. Mengapa FVG Diperhatikan Trader?</h3>
 
-        <p>
-          Tidak.
-        </p>
+        <p>Dalam beberapa metode trading, FVG diperhatikan karena harga terkadang kembali mengunjungi area tersebut setelah terjadi pergerakan impulsif.</p>
 
-        <p>
-          Salah satu kesalahpahaman yang sering terjadi adalah
-          menganggap setiap FVG pasti akan dikunjungi kembali.
-        </p>
+        <p>Trader kemudian mengamati apakah harga menunjukkan reaksi ketika kembali ke area FVG.</p>
 
-        <p>
-          Dalam kenyataannya:
-        </p>
+        <p>Namun, perlu kamu pahami bahwa FVG bukan magnet yang wajib dikunjungi harga.</p>
 
-        <ul>
-          <li>Ada FVG yang dikunjungi kembali.</li>
-          <li>Ada FVG yang hanya disentuh sebagian.</li>
-          <li>Ada FVG yang tidak dikunjungi dalam periode pengamatan.</li>
-          <li>Ada FVG yang ditembus dan tidak memberikan respons berarti.</li>
-        </ul>
+        <p>Harga bisa kembali mengisi sebagian area, seluruh area, atau tidak pernah kembali ke area tersebut.</p>
 
-        <p>
-          Karena itu, FVG harus digunakan sebagai area analisis,
-          bukan sebagai kepastian arah harga.
-        </p>
+        <h3>G. Apakah FVG Berarti Tidak Ada Transaksi di Area Itu?</h3>
 
-        <h2>8. FVG DAN MARKET STRUCTURE</h2>
+        <p>Tidak.</p>
 
-        <p>
-          FVG menjadi lebih berguna ketika dianalisis bersama
-          struktur market.
-        </p>
+        <p>Ini penting untuk dipahami.</p>
 
-        <p>Contoh:</p>
+        <p>FVG adalah pola yang terbentuk dari hubungan harga antara tiga candle. FVG tidak membuktikan bahwa tidak ada transaksi sama sekali pada area tersebut.</p>
+
+        <p>Karena itu, lebih tepat memahami FVG sebagai pola ketidakseimbangan harga dalam pendekatan analisis teknikal, bukan sebagai bukti adanya area kosong tanpa transaksi.</p>
+
+        <h3>H. Cara Menggunakan FVG dalam Analisis XAUUSD</h3>
+
+        <ol>
+          <li>Buka chart XAUUSD pada timeframe H1 atau M15.</li>
+          <li>Cari pergerakan harga yang relatif kuat.</li>
+          <li>Periksa apakah terbentuk pola tiga candle yang memenuhi aturan FVG.</li>
+          <li>Tandai area FVG menggunakan kotak.</li>
+          <li>Amati apakah harga kembali ke area tersebut.</li>
+          <li>Perhatikan reaksi harga dan struktur market sebelum mempertimbangkan entry.</li>
+        </ol>
+
+        <p>FVG sebaiknya tidak digunakan sendirian. Kamu bisa menggabungkannya dengan market structure, area support dan resistance, serta analisis liquidity.</p>
+
+        <h3>I. Kesalahan Umum</h3>
 
         <ul>
-          <li>External Structure pada H1 sedang bullish.</li>
-          <li>Harga membentuk BOS bullish.</li>
-          <li>Pergerakan naik meninggalkan Bullish FVG.</li>
-          <li>Harga kemudian mengalami koreksi menuju FVG.</li>
-          <li>Trader mengamati apakah struktur internal kembali bullish.</li>
-        </ul>
-
-        <p>
-          Dengan cara tersebut, FVG tidak berdiri sendiri,
-          melainkan menjadi bagian dari rangkaian analisis.
-        </p>
-
-        <h2>9. FVG DAN LIQUIDITY SWEEP</h2>
-
-        <p>
-          Sebagian trader menggabungkan Liquidity Sweep dan FVG
-          dalam satu model analisis.
-        </p>
-
-        <p>Contoh alur bullish:</p>
-
-        <ul>
-          <li>Harga menyapu Sell-Side Liquidity.</li>
-          <li>Harga menunjukkan perubahan struktur ke bullish.</li>
-          <li>Pergerakan naik meninggalkan Bullish FVG.</li>
-          <li>Harga kembali menguji area FVG.</li>
-          <li>Trader mengamati respons harga sebelum mempertimbangkan entry.</li>
-        </ul>
-
-        <p>
-          Kombinasi tersebut dapat membantu menyusun skenario
-          analisis, tetapi bukan jaminan transaksi akan berhasil.
-        </p>
-
-        <h2>10. KESALAHAN DALAM MENGGUNAKAN FVG</h2>
-
-        <ul>
-          <li>Menganggap semua FVG memiliki kualitas yang sama.</li>
-          <li>Membuka posisi hanya karena harga menyentuh FVG.</li>
+          <li>Menandai setiap celah atau perbedaan harga sebagai FVG.</li>
+          <li>Menganggap semua FVG pasti akan disentuh kembali.</li>
+          <li>Langsung entry ketika harga masuk ke area FVG.</li>
           <li>Mengabaikan arah struktur market.</li>
-          <li>Tidak memperhatikan momentum saat FVG terbentuk.</li>
-          <li>Menganggap FVG pasti akan terisi.</li>
-          <li>Menggunakan area FVG tanpa batas risiko yang jelas.</li>
+          <li>Menganggap FVG sebagai bukti bahwa tidak ada transaksi di area tersebut.</li>
         </ul>
 
-        <h2>11. KESIMPULAN</h2>
+        <h3>TIPS CHOKY PINKY</h3>
 
-        <p>
-          FVG adalah pola tiga candle yang digunakan untuk
-          menandai area ketidakseimbangan harga.
-        </p>
+        <p>Jangan terlalu banyak menandai FVG di chart.</p>
+
+        <p>Prioritaskan FVG yang terbentuk dari pergerakan jelas dan sesuai dengan konteks struktur market yang sedang kamu analisis.</p>
+
+        <p>Ingat, sebuah area bukan alasan untuk entry. Reaksi harga di area tersebutlah yang perlu kamu pelajari.</p>
+
+        <h3>RANGKUMAN</h3>
 
         <ul>
-          <li>Bullish FVG terbentuk ketika Low candle ketiga berada di atas High candle pertama.</li>
-          <li>Bearish FVG terbentuk ketika High candle ketiga berada di bawah Low candle pertama.</li>
-          <li>Harga dapat kembali mengunjungi area FVG.</li>
-          <li>FVG tidak selalu terisi atau menghasilkan pantulan.</li>
-          <li>FVG sebaiknya dianalisis bersama Market Structure dan Liquidity.</li>
+          <li>Imbalance menggambarkan ketidakseimbangan pergerakan harga.</li>
+          <li>FVG merupakan pola tiga candle.</li>
+          <li>Bullish FVG terbentuk ketika low candle ketiga berada di atas high candle pertama.</li>
+          <li>Bearish FVG terbentuk ketika high candle ketiga berada di bawah low candle pertama.</li>
+          <li>Harga tidak wajib kembali ke area FVG.</li>
+          <li>FVG bukan bukti bahwa tidak ada transaksi pada area tersebut.</li>
+          <li>Gunakan FVG bersama struktur market dan konfirmasi lainnya.</li>
         </ul>
-
-        <p>
-          Setelah memahami FVG, kita akan melanjutkan ke
-          Premium, Discount, dan Equilibrium untuk mempelajari
-          posisi harga di dalam sebuah range.
-        </p>
       `
     },
 
-    // ==================================================
-    // MATERI 7
-    // ==================================================
-
     {
-      title: "Premium, Discount, dan Equilibrium: Membaca Posisi Harga dalam Sebuah Range",
+      title:
+        "7. Premium, Discount, dan Equilibrium: Membaca Posisi Harga dalam Sebuah Range",
 
       content: `
-        <h2>1. MENGAPA POSISI HARGA DALAM RANGE PENTING?</h2>
+        <h2>7. PREMIUM, DISCOUNT, DAN EQUILIBRIUM</h2>
 
-        <p>
-          Pada materi sebelumnya, kita sudah mempelajari
-          struktur market, Liquidity, Liquidity Sweep,
-          dan Fair Value Gap.
-        </p>
+        <p>Pada pelajaran ini, kita akan belajar memahami posisi harga di dalam sebuah range.</p>
 
-        <p>
-          Sekarang kita akan mempelajari bagaimana menentukan
-          posisi harga relatif terhadap rentang pergerakan
-          tertentu atau dealing range.
-        </p>
+        <p>Konsep Premium, Discount, dan Equilibrium sering digunakan dalam pendekatan Smart Money Concepts untuk membantu trader melihat apakah harga sedang berada di bagian atas, bawah, atau tengah dari suatu range.</p>
 
-        <p>
-          Konsep yang akan kita pelajari adalah:
-        </p>
+        <h3>A. Apa Itu Range?</h3>
+
+        <p>Range adalah rentang pergerakan harga yang dibatasi oleh titik tertinggi dan titik terendah tertentu.</p>
+
+        <p>Contohnya, XAUUSD bergerak di antara:</p>
 
         <ul>
-          <li>Premium.</li>
-          <li>Discount.</li>
-          <li>Equilibrium.</li>
+          <li>High: 2.650.</li>
+          <li>Low: 2.600.</li>
         </ul>
 
-        <h2>2. APA ITU DEALING RANGE?</h2>
+        <p>Rentang antara 2.600 sampai 2.650 tersebut dapat digunakan sebagai range analisis.</p>
 
-        <p>
-          Dealing Range adalah rentang harga yang dibatasi
-          oleh dua titik penting, biasanya swing high dan swing low.
-        </p>
+        <p>Untuk menggunakan konsep Premium dan Discount, kamu perlu menentukan dua batas range terlebih dahulu.</p>
 
-        <p>
-          Misalnya:
-        </p>
+        <h3>B. Apa Itu Equilibrium?</h3>
 
-        <ul>
-          <li>Swing Low berada pada 2.600.</li>
-          <li>Swing High berada pada 2.700.</li>
-        </ul>
+        <p>Equilibrium adalah titik tengah dari sebuah range.</p>
 
-        <p>
-          Maka rentang pergerakan tersebut adalah 100 poin
-          berdasarkan satuan harga yang digunakan.
-        </p>
+        <p>Cara menghitungnya sederhana:</p>
 
-        <h2>3. APA ITU EQUILIBRIUM?</h2>
-
-        <p>
-          Equilibrium adalah titik tengah dari sebuah dealing range.
-        </p>
-
-        <div class="formula-box">
-          Equilibrium = (Swing High + Swing Low) / 2
-        </div>
+        <p><strong>Equilibrium = (High + Low) / 2</strong></p>
 
         <p>Contoh:</p>
 
-        <div class="formula-box">
-          Equilibrium = (2.700 + 2.600) / 2<br>
-          <strong>Equilibrium = 2.650</strong>
-        </div>
+        <ul>
+          <li>High = 2.650.</li>
+          <li>Low = 2.600.</li>
+          <li>Equilibrium = 2.625.</li>
+        </ul>
 
-        <p>
-          Artinya, titik tengah dari range tersebut berada
-          pada harga 2.650.
-        </p>
+        <p>Jadi, titik tengah range tersebut berada di 2.625.</p>
 
-        <h2>4. APA ITU PREMIUM?</h2>
+        <p>Dalam banyak pendekatan SMC, titik ini juga dikenal sebagai level 50% atau midpoint.</p>
 
-        <p>
-          Premium adalah bagian atas dari dealing range,
-          yaitu area di atas titik Equilibrium.
-        </p>
+        <h3>C. Apa Itu Premium?</h3>
 
-        <p>
-          Dalam pendekatan tertentu, area Premium sering
-          diamati sebagai area harga yang relatif tinggi
-          dibandingkan rentang yang sedang dianalisis.
-        </p>
+        <p>Premium adalah bagian atas dari sebuah range, yaitu area yang berada di atas Equilibrium.</p>
 
-        <p>
-          Namun, Premium bukan berarti harga pasti akan turun.
-        </p>
+        <p>Jika range XAUUSD berada di antara 2.600 sampai 2.650, maka area di atas 2.625 termasuk bagian Premium.</p>
 
-        <h2>5. APA ITU DISCOUNT?</h2>
+        <p>Dalam pendekatan tertentu, trader lebih tertarik mencari peluang SELL ketika harga berada di Premium dan struktur market mendukung skenario bearish.</p>
 
-        <p>
-          Discount adalah bagian bawah dari dealing range,
-          yaitu area di bawah titik Equilibrium.
-        </p>
+        <p>Namun, berada di Premium bukan berarti harga pasti turun.</p>
 
-        <p>
-          Dalam pendekatan tertentu, area Discount sering
-          diamati sebagai area harga yang relatif rendah
-          dibandingkan rentang yang sedang dianalisis.
-        </p>
+        <h3>D. Apa Itu Discount?</h3>
 
-        <p>
-          Namun, Discount bukan berarti harga pasti akan naik.
-        </p>
+        <p>Discount adalah bagian bawah dari sebuah range, yaitu area yang berada di bawah Equilibrium.</p>
 
-        <h2>6. MEMBAGI RANGE MENJADI TIGA BAGIAN</h2>
+        <p>Jika range XAUUSD berada di antara 2.600 sampai 2.650, maka area di bawah 2.625 termasuk bagian Discount.</p>
 
-        <p>
-          Jika kita menggunakan dealing range dari 2.600
-          hingga 2.700, maka pembagiannya adalah:
-        </p>
+        <p>Dalam pendekatan tertentu, trader lebih tertarik mencari peluang BUY ketika harga berada di Discount dan struktur market mendukung skenario bullish.</p>
+
+        <p>Namun, berada di Discount bukan berarti harga pasti naik.</p>
+
+        <h3>E. Memahami Ketiganya dengan Mudah</h3>
 
         <table>
           <thead>
             <tr>
               <th>Area</th>
-              <th>Posisi</th>
+              <th>Posisi dalam Range</th>
             </tr>
           </thead>
           <tbody>
             <tr>
               <td>Premium</td>
-              <td>Di atas 2.650 sampai 2.700</td>
+              <td>Bagian atas, di atas 50%.</td>
             </tr>
             <tr>
               <td>Equilibrium</td>
-              <td>Sekitar 2.650</td>
+              <td>Titik tengah, sekitar 50%.</td>
             </tr>
             <tr>
               <td>Discount</td>
-              <td>Di bawah 2.650 sampai 2.600</td>
+              <td>Bagian bawah, di bawah 50%.</td>
             </tr>
           </tbody>
         </table>
 
-        <p>
-          Pembagian ini menggunakan titik tengah 50%.
-          Trader juga bisa menggunakan pembagian tambahan
-          seperti 25%, 75%, atau level Fibonacci sesuai
-          metode analisis yang digunakan.
-        </p>
+        <h3>F. Cara Menentukan Premium dan Discount di Chart</h3>
 
-        <h2>7. BAGAIMANA PREMIUM DAN DISCOUNT DIGUNAKAN?</h2>
+        <ol>
+          <li>Tentukan swing high dan swing low yang relevan.</li>
+          <li>Pastikan kedua titik tersebut membentuk range yang masuk akal untuk dianalisis.</li>
+          <li>Tarik Fibonacci Retracement dari low ke high pada range bullish, atau gunakan alat pengukuran yang sesuai.</li>
+          <li>Perhatikan level 50% sebagai Equilibrium.</li>
+          <li>Area di atas 50% adalah Premium.</li>
+          <li>Area di bawah 50% adalah Discount.</li>
+        </ol>
 
-        <p>
-          Sebagian trader menggunakan Premium dan Discount
-          untuk membantu menentukan lokasi analisis.
-        </p>
+        <p>Pastikan kamu konsisten menentukan range. Jika titik high dan low yang dipilih berubah-ubah tanpa alasan, hasil analisis Premium dan Discount juga akan berubah.</p>
 
-        <p>
-          Contoh pada struktur bullish:
-        </p>
+        <h3>G. Contoh Penerapan pada XAUUSD</h3>
 
-        <ul>
-          <li>Market memiliki struktur utama bullish.</li>
-          <li>Trader menentukan dealing range dari swing low ke swing high.</li>
-          <li>Trader mengamati koreksi menuju area Discount.</li>
-          <li>Trader mencari konfirmasi struktur dan Price Action.</li>
-        </ul>
+        <p>Misalnya XAUUSD sedang menunjukkan struktur bullish pada H4.</p>
 
-        <p>
-          Pada struktur bearish, trader dapat mengamati
-          area Premium sebagai lokasi untuk mencari respons
-          bearish sesuai aturan sistemnya.
-        </p>
+        <p>Kamu menentukan range dari low 2.600 sampai high 2.650. Titik Equilibrium berada di 2.625.</p>
 
-        <p>
-          Ini merupakan pendekatan analisis, bukan aturan
-          bahwa BUY harus selalu dilakukan di Discount
-          atau SELL harus selalu dilakukan di Premium.
-        </p>
+        <p>Harga kemudian mengalami koreksi turun menuju area 2.618.</p>
 
-        <h2>8. PENTINGNYA MEMILIH SWING YANG TEPAT</h2>
+        <p>Karena 2.618 berada di bawah Equilibrium, harga sedang berada di area Discount dari range yang kamu gunakan.</p>
 
-        <p>
-          Salah satu kesalahan yang sering terjadi adalah
-          memilih dealing range secara sembarangan.
-        </p>
+        <p>Apakah kamu harus langsung BUY?</p>
 
-        <p>
-          Jika swing high dan swing low yang digunakan
-          tidak relevan, pembagian Premium dan Discount
-          juga bisa menjadi tidak tepat.
-        </p>
+        <p>Tidak.</p>
 
-        <p>
-          Karena itu, gunakan swing yang sesuai dengan
-          struktur dan timeframe analisis.
-        </p>
+        <p>Kamu tetap perlu memeriksa apakah struktur bullish masih valid, bagaimana reaksi harga, apakah ada area support atau FVG yang relevan, serta bagaimana risiko entry tersebut.</p>
 
-        <h2>9. MENGGABUNGKAN PREMIUM, DISCOUNT, DAN LIQUIDITY</h2>
+        <h3>H. Menggabungkan Premium dan Discount dengan Struktur Market</h3>
 
-        <p>
-          Sekarang kita gabungkan konsep yang sudah dipelajari.
-        </p>
+        <p>Konsep ini akan lebih berguna jika digabungkan dengan analisis lain.</p>
 
         <p>Contoh skenario bullish:</p>
 
         <ul>
-          <li>Struktur H4 menunjukkan kecenderungan bullish.</li>
-          <li>Trader menentukan dealing range yang relevan.</li>
-          <li>Harga bergerak menuju area Discount.</li>
-          <li>Di area tersebut terdapat Sell-Side Liquidity.</li>
-          <li>Harga menyapu area liquidity dan kembali naik.</li>
-          <li>Struktur internal menunjukkan perubahan bullish.</li>
+          <li>Struktur H4 masih menunjukkan kecenderungan bullish.</li>
+          <li>Harga mengalami koreksi menuju Discount.</li>
+          <li>Harga mendekati area support atau area penting lainnya.</li>
+          <li>Timeframe kecil menunjukkan reaksi yang sesuai dengan rencana.</li>
         </ul>
 
-        <p>
-          Kombinasi tersebut memberikan beberapa alasan
-          untuk mengamati peluang bullish.
-        </p>
+        <p>Rangkaian tersebut dapat menjadi bahan pertimbangan untuk mencari peluang BUY sesuai trading plan.</p>
 
-        <p>
-          Namun, trader tetap perlu menguji apakah model
-          analisis tersebut memiliki hasil yang memadai.
-        </p>
+        <p>Untuk skenario bearish, logikanya dapat dibalik. Namun, semua kondisi tetap perlu diuji dan tidak menjamin hasil tertentu.</p>
 
-        <h2>10. KESALAHAN DALAM MEMBACA PREMIUM DAN DISCOUNT</h2>
+        <h3>I. Kesalahan yang Sering Terjadi</h3>
 
         <ul>
-          <li>Menganggap Discount selalu menjadi area BUY.</li>
-          <li>Menganggap Premium selalu menjadi area SELL.</li>
-          <li>Menentukan dealing range dari swing yang tidak relevan.</li>
-          <li>Mengabaikan arah struktur market.</li>
-          <li>Menganggap harga harus kembali ke Equilibrium.</li>
-          <li>Menggunakan konsep ini tanpa konfirmasi tambahan.</li>
+          <li>Menganggap Discount pasti menjadi area BUY.</li>
+          <li>Menganggap Premium pasti menjadi area SELL.</li>
+          <li>Menentukan range secara sembarangan.</li>
+          <li>Mengubah titik high dan low hanya agar sesuai dengan keinginan analisis.</li>
+          <li>Mengabaikan trend dan struktur market yang lebih besar.</li>
         </ul>
 
-        <h2>11. KESIMPULAN</h2>
+        <h3>TIPS CHOKY PINKY</h3>
 
-        <p>
-          Premium, Discount, dan Equilibrium membantu kita
-          memahami posisi harga di dalam sebuah dealing range.
-        </p>
+        <p>Premium dan Discount bukan alat untuk menebak harga tertinggi atau terendah.</p>
+
+        <p>Gunakan konsep ini untuk memahami posisi harga di dalam sebuah range.</p>
+
+        <p><strong>Jangan hanya bertanya, "Harga sedang Discount atau Premium?"</strong></p>
+
+        <p>Coba lanjutkan dengan pertanyaan, "Apakah posisi harga ini sesuai dengan struktur market dan rencana trading saya?"</p>
+
+        <h3>RANGKUMAN</h3>
 
         <ul>
-          <li>Premium berada di atas Equilibrium.</li>
-          <li>Discount berada di bawah Equilibrium.</li>
-          <li>Equilibrium merupakan titik tengah range.</li>
-          <li>Dealing range harus ditentukan berdasarkan swing yang relevan.</li>
-          <li>Posisi harga tidak menjamin arah pergerakan berikutnya.</li>
+          <li>Range adalah rentang antara high dan low yang dipilih.</li>
+          <li>Equilibrium adalah titik tengah range atau level 50%.</li>
+          <li>Premium adalah bagian atas range.</li>
+          <li>Discount adalah bagian bawah range.</li>
+          <li>Premium dan Discount harus dianalisis bersama struktur market.</li>
+          <li>Lokasi harga tidak menjamin arah pergerakan berikutnya.</li>
         </ul>
-
-        <p>
-          Sekarang kita sudah memiliki berbagai komponen
-          analisis. Pada materi terakhir, kita akan menggabungkan
-          Market Structure, Price Action, dan Liquidity
-          menjadi satu alur analisis XAUUSD.
-        </p>
       `
     },
 
-    // ==================================================
-    // MATERI 8
-    // ==================================================
-
     {
-      title: "Menggabungkan Market Structure, Price Action, dan Liquidity untuk Analisis XAUUSD",
+      title:
+        "8. Menggabungkan Market Structure, Price Action, dan Liquidity untuk Analisis XAUUSD",
 
       content: `
-        <h2>1. MENGAPA SEMUA MATERI HARUS DIGABUNGKAN?</h2>
+        <h2>8. MENGGABUNGKAN MARKET STRUCTURE, PRICE ACTION, DAN LIQUIDITY</h2>
 
-        <p>
-          Kita sudah mempelajari berbagai konsep dalam Level 6:
-        </p>
+        <p>Selamat! Kamu sudah sampai pada pelajaran terakhir di Level 6.</p>
+
+        <p>Sejauh ini, kita sudah mempelajari beberapa konsep penting:</p>
 
         <ul>
           <li>External Structure dan Internal Structure.</li>
           <li>BOS, CHoCH, dan MSS.</li>
           <li>Impulse, Correction, dan Rejection.</li>
-          <li>Buy-Side Liquidity dan Sell-Side Liquidity.</li>
+          <li>Liquidity, Equal High, Equal Low, Swing High, dan Swing Low.</li>
+          <li>Liquidity Sweep dan Stop Run.</li>
+          <li>Fair Value Gap dan Imbalance.</li>
+          <li>Premium, Discount, dan Equilibrium.</li>
+        </ul>
+
+        <p>Sekarang kita akan belajar menggabungkan semuanya menjadi satu proses analisis yang lebih terarah.</p>
+
+        <h3>A. Mengapa Semua Materi Ini Perlu Digabungkan?</h3>
+
+        <p>Dalam trading, satu konsep biasanya tidak cukup untuk menjelaskan seluruh kondisi market.</p>
+
+        <p>Misalnya, kamu menemukan Bullish FVG pada chart M15.</p>
+
+        <p>Apakah itu berarti kamu harus langsung BUY?</p>
+
+        <p>Belum tentu.</p>
+
+        <p>Kamu perlu mengetahui apakah struktur market mendukung kenaikan, apakah harga sedang berada di area yang relevan, dan bagaimana reaksi harga ketika menyentuh area tersebut.</p>
+
+        <p>Itulah alasan kita menggabungkan beberapa konsep agar analisis tidak bergantung pada satu tanda saja.</p>
+
+        <h3>B. Langkah Pertama: Baca Struktur Market Besar</h3>
+
+        <p>Mulailah dari timeframe yang lebih besar, misalnya H4 atau H1.</p>
+
+        <p>Perhatikan:</p>
+
+        <ul>
+          <li>Apakah struktur market cenderung bullish?</li>
+          <li>Apakah struktur market cenderung bearish?</li>
+          <li>Apakah harga sedang sideways?</li>
+          <li>Di mana swing high dan swing low yang penting?</li>
+        </ul>
+
+        <p>Tujuannya adalah mendapatkan gambaran umum sebelum masuk ke timeframe yang lebih kecil.</p>
+
+        <h3>C. Langkah Kedua: Tandai Area Penting</h3>
+
+        <p>Setelah memahami struktur, tandai beberapa area yang relevan.</p>
+
+        <ul>
+          <li>Support dan resistance.</li>
           <li>Equal High dan Equal Low.</li>
-          <li>Liquidity Sweep dan Stop Run.</li>
-          <li>Fair Value Gap dan Imbalance.</li>
-          <li>Premium, Discount, dan Equilibrium.</li>
+          <li>Swing High dan Swing Low.</li>
+          <li>Area FVG yang terbentuk dengan jelas.</li>
+          <li>Premium dan Discount dari range yang kamu pilih.</li>
         </ul>
 
-        <p>
-          Sekarang kita perlu memahami bagaimana seluruh
-          konsep tersebut digunakan secara berurutan.
-        </p>
+        <p>Jangan menandai terlalu banyak area. Pilih yang benar-benar membantu menjelaskan kondisi harga.</p>
 
-        <p>
-          Tujuannya adalah membangun alur analisis yang jelas,
-          bukan menggunakan semua istilah tersebut secara
-          bersamaan tanpa alasan.
-        </p>
+        <h3>D. Langkah Ketiga: Tunggu Harga Mendekati Area</h3>
 
-        <h2>2. LANGKAH PERTAMA: TENTUKAN EXTERNAL STRUCTURE</h2>
+        <p>Setelah area penting ditandai, kamu tidak perlu terus-menerus mengejar harga.</p>
 
-        <p>
-          Mulailah analisis dari timeframe yang lebih tinggi
-          sesuai gaya trading.
-        </p>
+        <p>Biarkan harga bergerak menuju area yang sudah kamu rencanakan.</p>
 
-        <p>Contohnya:</p>
+        <p>Misalnya:</p>
 
         <ul>
-          <li>Gunakan D1 untuk melihat konteks pergerakan yang lebih luas.</li>
-          <li>Gunakan H4 untuk membaca struktur utama.</li>
-          <li>Gunakan H1 untuk melihat struktur perantara.</li>
-          <li>Gunakan M15 untuk mengamati detail entry jika sesuai dengan sistem.</li>
+          <li>Struktur H4 cenderung bullish.</li>
+          <li>Harga sedang mengalami correction.</li>
+          <li>Kamu sudah menandai area Discount dan support.</li>
+          <li>Kamu menunggu apakah harga bereaksi di area tersebut.</li>
         </ul>
 
-        <p>
-          Perhatikan apakah struktur utama sedang bullish,
-          bearish, atau sideways.
-        </p>
+        <p>Menunggu adalah bagian dari proses analisis, bukan tanda bahwa kamu tidak melakukan apa-apa.</p>
 
-        <p>
-          Jangan langsung mencari entry sebelum memahami
-          kondisi market yang lebih luas.
-        </p>
+        <h3>E. Langkah Keempat: Amati Price Action</h3>
 
-        <h2>3. LANGKAH KEDUA: TANDAI AREA PENTING</h2>
+        <p>Ketika harga tiba di area yang sudah ditandai, perhatikan perilakunya.</p>
 
-        <p>
-          Setelah mengetahui struktur utama, tandai area
-          yang relevan untuk analisis.
-        </p>
+        <p>Apakah harga:</p>
 
         <ul>
-          <li>Swing high dan swing low.</li>
-          <li>Support dan resistance penting.</li>
-          <li>Equal high dan equal low.</li>
-          <li>Area Buy-Side Liquidity dan Sell-Side Liquidity.</li>
-          <li>Dealing range untuk membaca Premium dan Discount.</li>
+          <li>Menunjukkan rejection?</li>
+          <li>Membentuk impulse baru?</li>
+          <li>Melanjutkan correction?</li>
+          <li>Menembus struktur sebelumnya?</li>
+          <li>Menunjukkan perubahan karakter market?</li>
         </ul>
 
-        <p>
-          Tidak perlu memenuhi chart dengan terlalu banyak garis.
-          Pilih area yang benar-benar memiliki hubungan dengan
-          struktur saat ini.
-        </p>
+        <p>Di tahap ini, kamu bisa menggunakan konsep BOS, CHoCH, atau MSS untuk membaca perubahan struktur pada timeframe yang lebih kecil.</p>
 
-        <h2>4. LANGKAH KETIGA: TUNGGU HARGA MENUJU AREA PENTING</h2>
+        <h3>F. Langkah Kelima: Periksa Liquidity</h3>
 
-        <p>
-          Setelah area ditentukan, biarkan harga bergerak
-          menuju area tersebut.
-        </p>
+        <p>Perhatikan apakah harga bergerak melewati Equal High, Equal Low, atau swing penting.</p>
 
-        <p>
-          Misalnya, market sedang berada dalam struktur bullish.
-          Harga kemudian mengalami koreksi menuju area Discount.
-        </p>
+        <p>Jika harga menembus suatu area lalu kembali masuk, kamu bisa mengamati kemungkinan Liquidity Sweep.</p>
 
-        <p>
-          Pada area tersebut, trader bisa mengamati apakah
-          terdapat Sell-Side Liquidity atau area struktur
-          yang relevan.
-        </p>
+        <p>Namun, jangan langsung menganggap kondisi tersebut sebagai sinyal pembalikan.</p>
 
-        <p>
-          Ingat, harga yang sudah sampai di area Discount
-          belum otomatis menjadi alasan untuk BUY.
-        </p>
+        <p>Periksa kembali struktur dan reaksi harga setelahnya.</p>
 
-        <h2>5. LANGKAH KEEMPAT: AMATI LIQUIDITY SWEEP</h2>
+        <h3>G. Langkah Keenam: Susun Rencana Entry dan Risiko</h3>
 
-        <p>
-          Ketika harga memasuki area penting, perhatikan
-          bagaimana harga bereaksi.
-        </p>
+        <p>Setelah semua analisis dilakukan, barulah kamu memeriksa apakah ada peluang yang sesuai dengan trading plan.</p>
 
-        <p>
-          Contohnya:
-        </p>
+        <p>Rencana tersebut harus mencakup:</p>
 
         <ul>
-          <li>Harga menembus swing low sebelumnya.</li>
-          <li>Harga kembali masuk ke atas area tersebut.</li>
-          <li>Muncul respons beli.</li>
+          <li>Alasan entry yang jelas.</li>
+          <li>Area entry yang direncanakan.</li>
+          <li>Stop Loss berdasarkan titik invalidasi analisis.</li>
+          <li>Take Profit berdasarkan target yang masuk akal.</li>
+          <li>Ukuran lot sesuai batas risiko akun.</li>
+          <li>Kondisi yang membuat kamu membatalkan rencana.</li>
         </ul>
 
-        <p>
-          Kondisi tersebut dapat menjadi indikasi
-          Sell-Side Liquidity Sweep.
-        </p>
+        <p>Jangan lupa memperhitungkan spread, komisi, kemungkinan slippage, dan spesifikasi kontrak broker.</p>
 
-        <p>
-          Namun, jangan terburu-buru membuka posisi.
-          Kita masih perlu melihat apakah struktur
-          mulai menunjukkan perubahan.
-        </p>
+        <p>Stop Loss juga tidak menjamin posisi selalu ditutup tepat pada harga yang ditentukan, terutama ketika terjadi pergerakan cepat atau gap.</p>
 
-        <h2>6. LANGKAH KELIMA: AMATI PERUBAHAN INTERNAL STRUCTURE</h2>
+        <h3>H. Contoh Skenario Analisis XAUUSD</h3>
 
-        <p>
-          Setelah sweep, perhatikan apakah struktur
-          timeframe lebih rendah mulai berubah.
-        </p>
+        <p>Bayangkan kamu sedang menganalisis XAUUSD dengan kondisi berikut:</p>
 
-        <p>Contoh:</p>
+        <ol>
+          <li>Timeframe H4 menunjukkan struktur yang cenderung bullish.</li>
+          <li>Harga mengalami koreksi menuju area Discount.</li>
+          <li>Di sekitar area tersebut terdapat support yang sebelumnya sudah ditandai.</li>
+          <li>Harga sempat turun melewati Swing Low, kemudian kembali naik ke atas area tersebut.</li>
+          <li>Pada timeframe M15, harga mulai membentuk perubahan struktur yang dapat diamati.</li>
+          <li>Harga kemudian membentuk dorongan bullish dan meninggalkan FVG.</li>
+        </ol>
+
+        <p>Dari kondisi tersebut, kamu memiliki beberapa informasi untuk dianalisis:</p>
 
         <ul>
-          <li>Harga sebelumnya membentuk Lower High dan Lower Low.</li>
-          <li>Setelah sweep, harga naik dan menembus Lower High penting.</li>
-          <li>Harga membentuk Higher Low.</li>
+          <li>Struktur besar memberikan gambaran arah market.</li>
+          <li>Discount dan support memberikan konteks lokasi harga.</li>
+          <li>Pergerakan di bawah Swing Low dapat diamati sebagai kemungkinan Liquidity Sweep.</li>
+          <li>Perubahan struktur pada M15 membantu membaca perilaku harga yang lebih kecil.</li>
+          <li>FVG menjadi salah satu area yang bisa diamati lebih lanjut.</li>
         </ul>
 
-        <p>
-          Perubahan tersebut dapat memberikan indikasi
-          bahwa tekanan bullish mulai meningkat.
-        </p>
+        <p>Apakah semua kondisi tersebut menjamin harga akan naik?</p>
 
-        <p>
-          Namun, trader tetap harus memperhatikan apakah
-          perubahan tersebut hanya terjadi pada struktur
-          internal atau sudah memengaruhi struktur utama.
-        </p>
+        <p>Tidak.</p>
 
-        <h2>7. LANGKAH KEENAM: AMATI IMPULSE DAN FVG</h2>
+        <p>Ini hanyalah contoh rangkaian analisis. Harga tetap bisa bergerak berlawanan dengan skenario yang sudah kamu susun.</p>
 
-        <p>
-          Jika terjadi pergerakan bullish yang kuat setelah
-          sweep, perhatikan apakah pergerakan tersebut
-          meninggalkan Bullish FVG.
-        </p>
+        <p>Karena itu, setiap rencana harus memiliki batas risiko dan titik invalidasi yang jelas.</p>
 
-        <p>
-          FVG dapat digunakan sebagai area untuk mengamati
-          koreksi berikutnya.
-        </p>
+        <h3>I. Contoh Skenario Bearish</h3>
 
-        <p>
-          Ketika harga kembali menguji area tersebut,
-          perhatikan respons harga dan struktur internal.
-        </p>
+        <p>Sekarang bayangkan kondisi sebaliknya:</p>
 
-        <p>
-          Jangan menganggap setiap FVG sebagai tempat entry
-          otomatis. Tetap gunakan aturan konfirmasi dan risiko.
-        </p>
+        <ol>
+          <li>Struktur H4 menunjukkan kecenderungan bearish.</li>
+          <li>Harga mengalami koreksi naik menuju area Premium.</li>
+          <li>Di sekitar area tersebut terdapat resistance yang sudah ditandai.</li>
+          <li>Harga bergerak melewati Swing High, kemudian kembali turun.</li>
+          <li>Pada M15, harga mulai menunjukkan perubahan struktur ke arah bearish.</li>
+          <li>Harga membentuk dorongan turun dan meninggalkan Bearish FVG.</li>
+        </ol>
 
-        <h2>8. LANGKAH KETUJUH: SUSUN SKENARIO DAN BATAS RISIKO</h2>
+        <p>Rangkaian tersebut dapat menjadi bahan analisis untuk mencari peluang bearish sesuai trading plan.</p>
 
-        <p>
-          Sebelum entry, trader harus memiliki skenario
-          yang jelas.
-        </p>
+        <p>Namun, tetap tidak ada jaminan bahwa harga akan terus turun.</p>
 
-        <p>Contoh skenario bullish:</p>
+        <h3>J. Checklist Analisis Choky Pinky</h3>
+
+        <p>Sebelum mengambil keputusan, biasakan memeriksa hal-hal berikut:</p>
 
         <ul>
-          <li>External Structure menunjukkan bullish.</li>
-          <li>Harga mengalami koreksi menuju Discount.</li>
-          <li>Terjadi indikasi Sell-Side Liquidity Sweep.</li>
-          <li>Internal Structure menunjukkan perubahan bullish.</li>
-          <li>Harga membentuk impulse dan FVG bullish.</li>
-          <li>Harga kembali menguji area yang dianalisis.</li>
+          <li>Apakah saya sudah memahami struktur market timeframe besar?</li>
+          <li>Apakah saya sudah menandai area penting dengan jelas?</li>
+          <li>Apakah posisi harga sesuai dengan skenario yang saya rencanakan?</li>
+          <li>Apakah ada reaksi price action yang mendukung analisis?</li>
+          <li>Apakah saya sudah memahami kondisi liquidity di sekitar area tersebut?</li>
+          <li>Apakah ada konfirmasi struktur yang sesuai dengan metode saya?</li>
+          <li>Apakah Stop Loss dan risiko sudah dihitung?</li>
+          <li>Apakah ada alasan yang jelas untuk membatalkan entry?</li>
         </ul>
 
-        <p>
-          Setelah itu, trader menentukan:
-        </p>
+        <p>Jika informasi belum cukup, kamu tidak harus memaksakan transaksi.</p>
+
+        <h3>K. Kesalahan yang Harus Dihindari</h3>
 
         <ul>
-          <li>Area entry sesuai aturan sistem.</li>
-          <li>Level invalidasi analisis.</li>
-          <li>Stop Loss berdasarkan struktur dan risiko.</li>
-          <li>Target yang realistis berdasarkan area harga berikutnya.</li>
-          <li>Ukuran lot berdasarkan risiko yang direncanakan.</li>
+          <li>Menggunakan terlalu banyak konsep tanpa aturan yang jelas.</li>
+          <li>Mencari pembenaran agar bisa masuk market.</li>
+          <li>Menganggap semua FVG harus menjadi area entry.</li>
+          <li>Menganggap Liquidity Sweep pasti menghasilkan reversal.</li>
+          <li>Mengabaikan struktur timeframe besar.</li>
+          <li>Mengambil risiko terlalu besar hanya karena merasa analisis sudah lengkap.</li>
         </ul>
 
-        <p>
-          Stop Loss dan ukuran lot harus disesuaikan dengan
-          spesifikasi kontrak XAUUSD pada broker yang digunakan.
-        </p>
+        <h3>TIPS CHOKY PINKY</h3>
 
-        <h2>9. CONTOH ALUR ANALISIS BEARISH</h2>
+        <p>Ingat, tujuan kita belajar banyak konsep bukan untuk membuat chart semakin penuh garis dan kotak.</p>
 
-        <p>
-          Sekarang kita gunakan skenario sebaliknya.
-        </p>
+        <p>Tujuan kita adalah memahami market dengan lebih baik.</p>
+
+        <p>Gunakan konsep yang benar-benar kamu pahami. Susun aturan yang jelas, lalu uji menggunakan data historis dan forward testing dengan risiko terkendali.</p>
+
+        <p><strong>Trader yang baik bukan trader yang selalu punya posisi. Trader yang baik tahu alasan untuk masuk, alasan untuk keluar, dan alasan untuk menunggu.</strong></p>
+
+        <h3>RANGKUMAN AKHIR LEVEL 6</h3>
+
+        <p>Di Level 6, kamu sudah mempelajari cara membaca market dari beberapa sudut pandang:</p>
 
         <ul>
-          <li>External Structure H4 menunjukkan bearish.</li>
-          <li>Harga mengalami koreksi menuju area Premium.</li>
-          <li>Di atas harga terdapat Buy-Side Liquidity.</li>
-          <li>Harga menembus swing high lalu kembali turun.</li>
-          <li>Terjadi indikasi Buy-Side Liquidity Sweep.</li>
-          <li>Internal Structure mulai menunjukkan perubahan bearish.</li>
-          <li>Harga membentuk impulse bearish dan kemungkinan FVG bearish.</li>
-          <li>Trader mengamati koreksi sebelum mempertimbangkan SELL.</li>
+          <li>Market Structure membantu memahami arah dan perubahan struktur harga.</li>
+          <li>Price Action membantu membaca perilaku pergerakan candle.</li>
+          <li>Liquidity membantu memperkirakan area yang mungkin menjadi perhatian pelaku pasar.</li>
+          <li>Liquidity Sweep membantu menganalisis penembusan yang kembali masuk ke area sebelumnya.</li>
+          <li>FVG membantu menandai pola ketidakseimbangan harga.</li>
+          <li>Premium dan Discount membantu memahami posisi harga dalam sebuah range.</li>
         </ul>
 
-        <p>
-          Alur tersebut membantu trader menyusun skenario
-          berdasarkan konteks market, bukan sekadar menebak
-          arah candle berikutnya.
-        </p>
+        <p>Semua konsep tersebut dapat saling melengkapi, tetapi tidak ada yang bisa menjamin hasil transaksi.</p>
 
-        <h2>10. KAPAN KITA HARUS TIDAK ENTRY?</h2>
+        <h3>PENUTUP LEVEL 6</h3>
 
-        <p>
-          Salah satu bagian penting dari analisis profesional
-          adalah mengetahui kapan tidak perlu melakukan transaksi.
-        </p>
+        <p>Selamat, kamu sudah menyelesaikan Level 6 Choky Pinky!</p>
 
-        <p>
-          Hindari memaksakan entry ketika:
-        </p>
+        <p>Sekarang kamu sudah memiliki bekal yang lebih luas untuk membaca struktur market, price action, dan liquidity pada XAUUSD.</p>
 
-        <ul>
-          <li>External Structure belum jelas.</li>
-          <li>Harga berada di tengah range tanpa alasan analisis yang kuat.</li>
-          <li>Belum ada respons harga yang mendukung skenario.</li>
-          <li>Struktur internal dan eksternal memberikan informasi yang bertentangan.</li>
-          <li>Spread atau volatilitas sedang tidak sesuai dengan sistem.</li>
-          <li>Stop Loss yang dibutuhkan membuat risiko terlalu besar.</li>
-          <li>Berita penting berpotensi mengganggu kondisi eksekusi.</li>
-        </ul>
+        <p>Tetapi jangan merasa harus langsung menguasai semuanya dalam satu hari.</p>
 
-        <p>
-          Tidak melakukan transaksi juga merupakan bagian
-          dari keputusan trading.
-        </p>
+        <p>Pelajari satu konsep, buka chart, amati contoh pergerakannya, dan catat apa yang kamu temukan. Ulangi proses tersebut sampai kamu benar-benar memahami cara kerjanya.</p>
 
-        <h2>11. JANGAN MENGANGGAP BANYAK KONFIRMASI SEBAGAI JAMINAN</h2>
+        <p>Jangan hanya menghafal istilah BOS, CHoCH, MSS, FVG, atau Liquidity Sweep. Yang lebih penting adalah memahami kapan sebuah konsep relevan dan kapan konsep tersebut tidak bisa digunakan.</p>
 
-        <p>
-          Menggabungkan Market Structure, Liquidity, FVG,
-          dan Price Action memang dapat membuat analisis
-          menjadi lebih terstruktur.
-        </p>
+        <p><strong>Pesan Choky Pinky:</strong></p>
 
-        <p>
-          Namun, semakin banyak konsep yang digunakan
-          bukan berarti peluang keberhasilan otomatis
-          menjadi lebih tinggi.
-        </p>
+        <p>"Jangan belajar trading hanya untuk mencari tahu di mana harus BUY dan SELL. Belajarlah memahami apa yang sedang dilakukan market, mengapa kamu mengambil keputusan, dan kapan lebih baik menunggu."</p>
 
-        <p>
-          Beberapa konsep tersebut bisa saja menggambarkan
-          informasi harga yang sama dari sudut pandang berbeda.
-        </p>
+        <p>Terus belajar, terus berlatih, dan jangan lupa menjaga risiko.</p>
 
-        <p>
-          Karena itu, trader harus menguji model analisis
-          menggunakan backtesting dan forward testing.
-        </p>
-
-        <h2>12. HUBUNGAN LEVEL 6 DENGAN LEVEL SEBELUMNYA</h2>
-
-        <p>
-          Pada Level 2 kita mempelajari Support dan Resistance,
-          Trend, Candle Konfirmasi, serta Manajemen Risiko.
-        </p>
-
-        <p>
-          Pada Level 3 kita mempelajari Multi Timeframe,
-          Breakout, Retest, Liquidity, dan Trading Plan.
-        </p>
-
-        <p>
-          Pada Level 4 kita belajar membangun sistem trading
-          pribadi dan mengelola posisi.
-        </p>
-
-        <p>
-          Pada Level 5 kita belajar mengukur performa sistem
-          melalui statistik.
-        </p>
-
-        <p>
-          Sekarang pada Level 6, seluruh pengetahuan tersebut
-          mulai dihubungkan dengan pembacaan struktur market
-          dan perilaku harga yang lebih mendalam.
-        </p>
-
-        <h2>13. KESIMPULAN AKHIR LEVEL 6</h2>
-
-        <p>
-          Selamat, kita sudah menyelesaikan Level 6:
-          Market Structure Lanjutan, Price Action, dan Liquidity.
-        </p>
-
-        <p>
-          Pada level ini kita telah mempelajari:
-        </p>
-
-        <ul>
-          <li>External Structure dan Internal Structure.</li>
-          <li>BOS, CHoCH, dan MSS.</li>
-          <li>Impulse, Correction, dan Rejection.</li>
-          <li>Buy-Side Liquidity dan Sell-Side Liquidity.</li>
-          <li>Equal High, Equal Low, Swing High, dan Swing Low.</li>
-          <li>Liquidity Sweep dan Stop Run.</li>
-          <li>Fair Value Gap dan Imbalance.</li>
-          <li>Premium, Discount, dan Equilibrium.</li>
-          <li>Menggabungkan seluruh konsep untuk analisis XAUUSD.</li>
-        </ul>
-
-        <p>
-          Hal terpenting dari Level 6 adalah memahami bahwa
-          market memiliki struktur dan perilaku yang dapat
-          diamati, tetapi tidak ada satu pola pun yang
-          menjamin arah harga berikutnya.
-        </p>
-
-        <p>
-          Gunakan seluruh konsep sebagai alat analisis.
-          Jangan menjadikannya alasan untuk memaksakan entry.
-        </p>
-
-        <div class="note-box">
-          <strong>Pesan dari Choky Pinky:</strong>
-          Jangan hanya mencari area entry.
-          Belajarlah memahami struktur market, alasan harga
-          bergerak, area yang sedang diuji, dan kondisi
-          yang membuat analisismu tidak lagi valid.
-        </div>
-
-        <p>
-          Pada Level 7 kita akan melanjutkan perjalanan
-          dengan materi Pengembangan Strategi, Backtesting,
-          dan Optimasi Sistem.
-        </p>
-
-        <p>
-          Di sana kita akan mulai menyusun konsep analisis
-          menjadi aturan strategi yang lebih terukur,
-          menguji hasilnya, dan mengevaluasi apakah strategi
-          tersebut benar-benar memiliki keunggulan berdasarkan data.
-        </p>
-
-        <p>
-          <strong>
-            Pahami market terlebih dahulu, bangun strategi
-            berdasarkan aturan, lalu buktikan kualitasnya
-            melalui pengujian. Jangan membangun keputusan
-            hanya berdasarkan asumsi.
-          </strong>
-        </p>
+        <p><strong>Selamat melanjutkan perjalanan ke Level 7!</strong></p>
       `
     }
-
   ]
 };
