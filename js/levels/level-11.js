@@ -1,6 +1,6 @@
 
 export default {
-  title: "Level 11 — News & Fundamental Masterclass XAUUSD",
+  title: "NEWS & FUNDAMENTAL TERHADAP XAUUSD",
   description:
     "Masterclass analisis fundamental XAUUSD. Pelajari Economic Calendar, NFP, CPI, PCE, FOMC, The Fed, DXY, Treasury Yield, dan cara menyusun skenario sebelum serta sesudah berita ekonomi.",
 
