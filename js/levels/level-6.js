@@ -7,7 +7,7 @@ export default {
   lessons: [
     {
       title:
-        "1. Memahami Market Structure Lanjutan: External Structure dan Internal Structure",
+        "Memahami Market Structure Lanjutan: External Structure dan Internal Structure",
 
       content: `
         <h2>1. MEMAHAMI MARKET STRUCTURE LANJUTAN</h2>
@@ -129,7 +129,7 @@ export default {
 
     {
       title:
-        "2. Break of Structure (BOS), Change of Character (CHoCH), dan Market Structure Shift (MSS)",
+        "Break of Structure (BOS), Change of Character (CHoCH), dan Market Structure Shift (MSS)",
 
       content: `
         <h2>2. BOS, CHoCH, DAN MSS</h2>
@@ -286,7 +286,7 @@ export default {
 
     {
       title:
-        "3. Membaca Price Action: Impulse, Correction, dan Rejection",
+        "Membaca Price Action: Impulse, Correction, dan Rejection",
 
       content: `
         <h2>3. MEMBACA PRICE ACTION</h2>
@@ -432,7 +432,7 @@ export default {
 
     {
       title:
-        "4. Liquidity: Equal High, Equal Low, Swing High, dan Swing Low",
+        "Liquidity: Equal High, Equal Low, Swing High, dan Swing Low",
 
       content: `
         <h2>4. MEMAHAMI LIQUIDITY</h2>
@@ -596,7 +596,7 @@ export default {
 
     {
       title:
-        "5. Liquidity Sweep dan Stop Run: Membedakan Pengambilan Likuiditas dan Breakout",
+        "Liquidity Sweep dan Stop Run: Membedakan Pengambilan Likuiditas dan Breakout",
 
       content: `
         <h2>5. LIQUIDITY SWEEP DAN STOP RUN</h2>
@@ -753,7 +753,7 @@ export default {
 
     {
       title:
-        "6. Fair Value Gap (FVG) dan Imbalance: Memahami Ketidakseimbangan Pergerakan Harga",
+        "Fair Value Gap (FVG) dan Imbalance: Memahami Ketidakseimbangan Pergerakan Harga",
 
       content: `
         <h2>6. FAIR VALUE GAP (FVG) DAN IMBALANCE</h2>
@@ -889,7 +889,7 @@ export default {
 
     {
       title:
-        "7. Premium, Discount, dan Equilibrium: Membaca Posisi Harga dalam Sebuah Range",
+        "Premium, Discount, dan Equilibrium: Membaca Posisi Harga dalam Sebuah Range",
 
       content: `
         <h2>7. PREMIUM, DISCOUNT, DAN EQUILIBRIUM</h2>
@@ -1059,7 +1059,7 @@ export default {
 
     {
       title:
-        "8. Menggabungkan Market Structure, Price Action, dan Liquidity untuk Analisis XAUUSD",
+        "Menggabungkan Market Structure, Price Action, dan Liquidity untuk Analisis XAUUSD",
 
       content: `
         <h2>8. MENGGABUNGKAN MARKET STRUCTURE, PRICE ACTION, DAN LIQUIDITY</h2>
