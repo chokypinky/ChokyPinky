@@ -1,6 +1,6 @@
 
 export default {
-  title: "LEVEL 5 - STATISTIK TRADING DAN ANALISIS PERFORMA",
+  title: "STATISTIK TRADING DAN ANALISIS PERFORMA",
 
   description:
     "Belajar membaca hasil trading melalui Win Rate, Risk Reward Ratio, Expectancy, Drawdown, Profit Factor, Sample Size, dan evaluasi performa untuk mengetahui kekuatan serta kelemahan sistem trading.",
