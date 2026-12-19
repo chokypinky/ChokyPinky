@@ -25,5 +25,6 @@ export const levels = [
   level8,
   level9,
   level10,
-  level11
+  level11,
+  level12
 ];
