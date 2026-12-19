@@ -1,6 +1,6 @@
 
 export default {
-  title: "Level 6 - Market Structure Lanjutan, Price Action, dan Liquidity",
+  title: "MARKET STRUCTURE LANJUTAN, PRICE ACTION, & LIQUIDITY",
 
   description:
     "Memahami struktur market tingkat lanjut, BOS, CHoCH, MSS, Price Action, Liquidity, Liquidity Sweep, Fair Value Gap, Premium dan Discount, serta menggabungkan semuanya untuk menganalisis pergerakan XAUUSD.",
