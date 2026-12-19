@@ -304,6 +304,349 @@ export const level5 = {
           </strong>
         </p>
       `
-    }
+    },
+    
+{
+  title: "Drawdown, Losing Streak, dan Mengukur Risiko Kerusakan Modal",
+  content: `
+    <h2>1. APA ITU DRAWDOWN?</h2>
+
+    <p>
+      Drawdown adalah penurunan nilai modal trading dari titik tertinggi
+      sebelumnya menuju titik yang lebih rendah.
+    </p>
+
+    <p>
+      Dalam trading, drawdown digunakan untuk mengukur seberapa besar
+      penurunan modal yang dialami akun selama menjalankan suatu sistem.
+    </p>
+
+    <p>
+      Contohnya, modal akun meningkat dari $1.000 menjadi $1.200.
+      Setelah itu, akun mengalami kerugian dan turun menjadi $1.080.
+    </p>
+
+    <p>Berarti penurunan modal dari titik tertinggi adalah:</p>
+
+    <div class="formula-box">
+      Drawdown = Modal Tertinggi - Modal Saat Ini<br>
+      Drawdown = $1.200 - $1.080<br>
+      <strong>Drawdown = $120</strong>
+    </div>
+
+    <p>
+      Drawdown tersebut menunjukkan bahwa akun mengalami penurunan
+      sebesar $120 dari titik tertinggi sebelumnya.
+    </p>
+
+    <h2>2. CARA MENGHITUNG DRAWDOWN DALAM PERSENTASE</h2>
+
+    <p>
+      Selain menghitung nilai uang, drawdown juga perlu dihitung dalam
+      bentuk persentase agar kita bisa membandingkan penurunan modal
+      pada akun dengan ukuran yang berbeda.
+    </p>
+
+    <div class="formula-box">
+      Drawdown (%) = (Penurunan Modal / Modal Tertinggi) × 100%
+    </div>
+
+    <p>Contoh:</p>
+
+    <ul>
+      <li>Modal tertinggi: $1.200.</li>
+      <li>Modal saat ini: $1.080.</li>
+      <li>Penurunan modal: $120.</li>
+    </ul>
+
+    <div class="formula-box">
+      Drawdown = ($120 / $1.200) × 100%<br>
+      <strong>Drawdown = 10%</strong>
+    </div>
+
+    <p>
+      Artinya, akun mengalami penurunan sebesar 10% dari titik modal
+      tertinggi sebelumnya.
+    </p>
+
+    <h2>3. MEMAHAMI PEAK EQUITY DAN EQUITY</h2>
+
+    <p>
+      Untuk memahami drawdown dengan benar, kita perlu mengenal dua istilah:
+    </p>
+
+    <ul>
+      <li>
+        <strong>Peak Equity:</strong> Nilai equity tertinggi yang pernah
+        dicapai akun sebelum mengalami penurunan.
+      </li>
+      <li>
+        <strong>Current Equity:</strong> Nilai equity akun saat ini.
+      </li>
+    </ul>
+
+    <p>
+      Equity berbeda dengan balance. Balance adalah saldo setelah posisi
+      yang sudah ditutup diperhitungkan. Equity juga memperhitungkan
+      keuntungan atau kerugian dari posisi yang masih terbuka.
+    </p>
+
+    <p>
+      Karena itu, kita perlu membedakan:
+    </p>
+
+    <ul>
+      <li>
+        <strong>Balance Drawdown:</strong> Penurunan yang dihitung
+        berdasarkan balance akun.
+      </li>
+      <li>
+        <strong>Equity Drawdown:</strong> Penurunan yang dihitung
+        berdasarkan equity akun, termasuk floating profit atau loss.
+      </li>
+    </ul>
+
+    <div class="note-box">
+      <strong>Catatan:</strong>
+      Equity drawdown dapat menunjukkan tekanan risiko yang sedang
+      terjadi ketika posisi masih terbuka, meskipun transaksi tersebut
+      belum ditutup.
+    </div>
+
+    <h2>4. APA ITU MAXIMUM DRAWDOWN?</h2>
+
+    <p>
+      Maximum Drawdown atau Max Drawdown adalah penurunan terbesar
+      dari titik tertinggi ke titik terendah berikutnya dalam periode
+      pengamatan tertentu.
+    </p>
+
+    <p>Contoh perjalanan modal:</p>
+
+    <ul>
+      <li>Modal awal: $1.000.</li>
+      <li>Modal naik menjadi $1.300.</li>
+      <li>Modal turun menjadi $1.100.</li>
+      <li>Modal naik kembali menjadi $1.400.</li>
+      <li>Modal turun menjadi $1.200.</li>
+    </ul>
+
+    <p>
+      Penurunan pertama adalah $200 dari puncak $1.300.
+      Persentasenya sekitar 15,38%.
+    </p>
+
+    <p>
+      Penurunan kedua adalah $200 dari puncak $1.400.
+      Persentasenya sekitar 14,29%.
+    </p>
+
+    <p>
+      Jadi, Maximum Drawdown pada rangkaian data tersebut adalah
+      sekitar 15,38%.
+    </p>
+
+    <div class="note-box">
+      Maximum Drawdown harus dihitung dari puncak sebelumnya menuju
+      titik terendah sesudahnya. Jangan hanya mengambil selisih
+      modal awal dan modal akhir.
+    </div>
+
+    <h2>5. APA ITU LOSING STREAK?</h2>
+
+    <p>
+      Losing Streak adalah kondisi ketika trader mengalami beberapa
+      transaksi loss secara berurutan.
+    </p>
+
+    <p>Contoh:</p>
+
+    <ul>
+      <li>Transaksi pertama: Loss.</li>
+      <li>Transaksi kedua: Loss.</li>
+      <li>Transaksi ketiga: Loss.</li>
+      <li>Transaksi keempat: Loss.</li>
+      <li>Transaksi kelima: Win.</li>
+    </ul>
+
+    <p>
+      Pada contoh tersebut, trader mengalami empat kali loss berturut-turut
+      sebelum mendapatkan profit.
+    </p>
+
+    <p>
+      Losing Streak merupakan bagian yang mungkin terjadi dalam sistem
+      trading. Bahkan sistem yang memiliki expectancy positif tetap bisa
+      mengalami beberapa kerugian secara berurutan.
+    </p>
+
+    <h2>6. MENGAPA LOSING STREAK HARUS DIPERHATIKAN?</h2>
+
+    <p>
+      Losing Streak penting karena dapat memberikan tekanan terhadap
+      modal dan psikologi trader.
+    </p>
+
+    <p>Beberapa dampaknya antara lain:</p>
+
+    <ul>
+      <li>Modal mengalami penurunan secara berturut-turut.</li>
+      <li>Trader mulai meragukan sistem yang digunakan.</li>
+      <li>Muncul keinginan menaikkan lot untuk mengejar kerugian.</li>
+      <li>Trader berpotensi melakukan revenge trading.</li>
+      <li>Disiplin terhadap trading plan mulai terganggu.</li>
+    </ul>
+
+    <p>
+      Hal yang perlu dipahami adalah losing streak tidak selalu berarti
+      sistem trading sudah rusak. Namun, rangkaian kerugian yang lebih
+      buruk dari perkiraan dapat menjadi alasan untuk melakukan evaluasi.
+    </p>
+
+    <h2>7. BAGAIMANA RISIKO PER TRANSAKSI MEMENGARUHI DRAWDOWN?</h2>
+
+    <p>
+      Besarnya risiko setiap transaksi memiliki pengaruh langsung
+      terhadap penurunan modal ketika trader mengalami kerugian berulang.
+    </p>
+
+    <p>
+      Misalnya, trader memiliki modal $1.000 dan menggunakan risiko
+      sebesar 1% dari modal awal untuk setiap transaksi.
+    </p>
+
+    <p>
+      Jika terjadi lima kali loss berturut-turut dengan risiko tetap
+      $10 setiap transaksi, total kerugian sebelum biaya adalah:
+    </p>
+
+    <div class="formula-box">
+      Total Kerugian = 5 × $10<br>
+      <strong>Total Kerugian = $50</strong><br><br>
+      Drawdown = ($50 / $1.000) × 100%<br>
+      <strong>Drawdown = 5%</strong>
+    </div>
+
+    <p>
+      Jika risiko dihitung berdasarkan equity terbaru dan selalu sebesar
+      1% dari modal yang tersisa, hasilnya sedikit berbeda karena nilai
+      risiko setiap transaksi ikut menyesuaikan.
+    </p>
+
+    <h2>8. MENGAPA PEMULIHAN MODAL MEMBUTUHKAN PERSENTASE LEBIH BESAR?</h2>
+
+    <p>
+      Salah satu hal penting dalam manajemen risiko adalah memahami
+      bahwa persentase kerugian dan persentase pemulihan modal
+      tidak memiliki nilai yang sama.
+    </p>
+
+    <p>Perhatikan contoh berikut:</p>
+
+    <ul>
+      <li>Modal awal: $1.000.</li>
+      <li>Modal turun 10% menjadi $900.</li>
+      <li>Untuk kembali ke $1.000, modal harus naik $100.</li>
+    </ul>
+
+    <div class="formula-box">
+      Persentase Pemulihan = ($100 / $900) × 100%<br>
+      <strong>Persentase Pemulihan = 11,11%</strong>
+    </div>
+
+    <p>
+      Jadi, setelah mengalami kerugian 10%, trader membutuhkan
+      keuntungan sebesar 11,11% dari modal yang tersisa untuk
+      kembali ke modal awal.
+    </p>
+
+    <p>Berikut gambaran hubungan drawdown dan pemulihan modal:</p>
+
+    <table>
+      <thead>
+        <tr>
+          <th>Drawdown</th>
+          <th>Keuntungan untuk Pulih</th>
+        </tr>
+      </thead>
+      <tbody>
+        <tr><td>5%</td><td>5,26%</td></tr>
+        <tr><td>10%</td><td>11,11%</td></tr>
+        <tr><td>20%</td><td>25%</td></tr>
+        <tr><td>30%</td><td>42,86%</td></tr>
+        <tr><td>40%</td><td>66,67%</td></tr>
+        <tr><td>50%</td><td>100%</td></tr>
+      </tbody>
+    </table>
+
+    <p>
+      Semakin besar drawdown, semakin besar pula persentase keuntungan
+      yang dibutuhkan untuk memulihkan modal.
+    </p>
+
+    <h2>9. CARA MENGENDALIKAN DRAWDOWN</h2>
+
+    <p>
+      Trader perlu memiliki aturan untuk mengendalikan risiko ketika
+      sistem sedang mengalami periode kerugian.
+    </p>
+
+    <ul>
+      <li>
+        <strong>Gunakan risiko yang terukur.</strong>
+        Tentukan risiko sebelum membuka posisi berdasarkan jarak Stop Loss
+        dan spesifikasi kontrak broker.
+      </li>
+      <li>
+        <strong>Hindari menaikkan lot karena emosi.</strong>
+        Jangan memperbesar risiko hanya untuk mengejar kerugian sebelumnya.
+      </li>
+      <li>
+        <strong>Tetapkan batas kerugian.</strong>
+        Tentukan batas kerugian harian atau mingguan sesuai trading plan.
+      </li>
+      <li>
+        <strong>Evaluasi transaksi.</strong>
+        Periksa apakah kerugian terjadi karena variasi normal sistem
+        atau karena pelanggaran aturan.
+      </li>
+      <li>
+        <strong>Periksa kondisi market.</strong>
+        Pastikan strategi masih sesuai dengan kondisi market yang sedang terjadi.
+      </li>
+    </ul>
+
+    <div class="note-box">
+      <strong>Catatan penting:</strong>
+      Batas drawdown bukan jaminan modal tidak akan mengalami kerugian
+      lebih besar. Eksekusi, slippage, gap harga, dan kondisi broker
+      dapat memengaruhi hasil aktual.
+    </div>
+
+    <h2>10. KESIMPULAN</h2>
+
+    <p>
+      Pada materi ini, kita sudah mempelajari bagaimana mengukur
+      penurunan modal dan memahami risiko kerugian beruntun.
+    </p>
+
+    <ul>
+      <li>Drawdown mengukur penurunan modal dari titik tertinggi.</li>
+      <li>Maximum Drawdown menunjukkan penurunan terbesar dalam periode pengamatan.</li>
+      <li>Losing Streak adalah rangkaian transaksi loss secara berurutan.</li>
+      <li>Risiko per transaksi memengaruhi besarnya penurunan modal.</li>
+      <li>Semakin besar drawdown, semakin besar keuntungan yang dibutuhkan untuk pulih.</li>
+    </ul>
+
+    <p>
+      <strong>
+        Trader profesional tidak hanya memikirkan berapa banyak keuntungan
+        yang bisa didapatkan, tetapi juga memahami seberapa besar penurunan
+        modal yang sanggup dikelola oleh sistem tradingnya.
+      </strong>
+    </p>
+  `
+}
+
   ]
 };
