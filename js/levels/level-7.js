@@ -4,7 +4,7 @@ export default {
   description: "Belajar membangun strategi trading yang terukur, menguji aturan entry dan exit, membaca hasil backtesting, serta mengembangkan sistem trading tanpa terjebak optimasi berlebihan.",
   lessons: [
     {
-      title: "1. Mengubah Analisis Menjadi Aturan Strategi yang Terukur",
+      title: "Mengubah Analisis Menjadi Aturan Strategi yang Terukur",
       content: `
         <h2>MENGUBAH ANALISIS MENJADI ATURAN STRATEGI YANG TERUKUR</h2>
 
@@ -92,7 +92,7 @@ export default {
       `
     },
     {
-      title: "2. Menentukan Entry, Exit, Stop Loss, Take Profit, dan Invalidasi",
+      title: "Menentukan Entry, Exit, Stop Loss, Take Profit, dan Invalidasi",
       content: `
         <h2>MENENTUKAN ENTRY, EXIT, STOP LOSS, TAKE PROFIT, DAN INVALIDASI</h2>
 
@@ -175,7 +175,7 @@ export default {
       `
     },
     {
-      title: "3. Membangun Trading Model Berbasis Market Structure, Liquidity, dan Price Action",
+      title: "Membangun Trading Model Berbasis Market Structure, Liquidity, dan Price Action",
       content: `
         <h2>MEMBANGUN TRADING MODEL BERBASIS MARKET STRUCTURE, LIQUIDITY, DAN PRICE ACTION</h2>
 
@@ -262,7 +262,7 @@ export default {
       `
     },
     {
-      title: "4. Menyusun Checklist dan Filter Kondisi Market",
+      title: "Menyusun Checklist dan Filter Kondisi Market",
       content: `
         <h2>MENYUSUN CHECKLIST DAN FILTER KONDISI MARKET</h2>
 
@@ -347,7 +347,7 @@ export default {
       `
     },
     {
-      title: "5. Backtesting Manual: Prosedur dan Pencatatan Data",
+      title: "Backtesting Manual: Prosedur dan Pencatatan Data",
       content: `
         <h2>BACKTESTING MANUAL: PROSEDUR DAN PENCATATAN DATA</h2>
 
@@ -427,7 +427,7 @@ export default {
       `
     },
     {
-      title: "6. Mengukur Hasil Backtest: Win Rate, Expectancy, Drawdown, dan Profit Factor",
+      title: "Mengukur Hasil Backtest: Win Rate, Expectancy, Drawdown, dan Profit Factor",
       content: `
         <h2>MENGUKUR HASIL BACKTEST: WIN RATE, EXPECTANCY, DRAWDOWN, DAN PROFIT FACTOR</h2>
 
@@ -520,7 +520,7 @@ export default {
       `
     },
     {
-      title: "7. Menghindari Overfitting dan Melakukan Out-of-Sample serta Forward Test",
+      title: "Menghindari Overfitting dan Melakukan Out-of-Sample serta Forward Test",
       content: `
         <h2>MENGHINDARI OVERFITTING DAN MELAKUKAN OUT-OF-SAMPLE SERTA FORWARD TEST</h2>
 
@@ -602,7 +602,7 @@ export default {
       `
     },
     {
-      title: "8. Optimasi Sistem Secara Bertanggung Jawab dan Evaluasi Akhir Level 7",
+      title: "Optimasi Sistem Secara Bertanggung Jawab dan Evaluasi Akhir Level 7",
       content: `
         <h2>OPTIMASI SISTEM SECARA BERTANGGUNG JAWAB DAN EVALUASI AKHIR LEVEL 7</h2>
 
