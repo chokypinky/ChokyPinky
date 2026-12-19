@@ -10,11 +10,7 @@ export default {
         "MENGAPA BERITA EKONOMI BISA MENGGERAKKAN XAUUSD",
 
       content: `
-        <h2>SELAMAT DATANG DI LEVEL 11!</h2>
-
-        <p>Selamat datang di Level 11 Choky Pinky!</p>
-
-        <p>Di level sebelumnya, kamu sudah mempelajari berbagai hal tentang market structure, liquidity, price action, statistik trading, pengembangan strategi, dan manajemen risiko.</p>
+     <p>Di level sebelumnya, kamu sudah mempelajari berbagai hal tentang market structure, liquidity, price action, statistik trading, pengembangan strategi, dan manajemen risiko.</p>
 
         <p>Sekarang kita akan masuk ke pembahasan yang lebih dalam, yaitu <strong>News dan Fundamental Analysis</strong>.</p>
 
@@ -416,16 +412,6 @@ export default {
           <strong>CHOKY PINKY:</strong><br>
           Jangan hanya belajar bagaimana cara masuk ke market. Belajarlah memahami mengapa kamu harus masuk, kapan harus menunggu, dan kapan harus memilih untuk tidak melakukan apa pun.
         </blockquote>
-
-        <h3>REFERENSI BELAJAR</h3>
-
-        <ul>
-          <li><a href="https://www.federalreserve.gov/monetarypolicy/monetary-policy-what-are-its-goals-how-does-it-work.htm" target="_blank" rel="noopener noreferrer">Federal Reserve - Tujuan dan cara kerja kebijakan moneter</a></li>
-          <li><a href="https://www.federalreserve.gov/monetarypolicy.htm" target="_blank" rel="noopener noreferrer">Federal Reserve - Kebijakan moneter</a></li>
-          <li><a href="https://www.gold.org/goldhub/research" target="_blank" rel="noopener noreferrer">World Gold Council - Riset dan faktor penggerak emas</a></li>
-          <li><a href="https://www.bls.gov/" target="_blank" rel="noopener noreferrer">Bureau of Labor Statistics - Data ekonomi dan ketenagakerjaan Amerika</a></li>
-          <li><a href="https://www.bea.gov/" target="_blank" rel="noopener noreferrer">Bureau of Economic Analysis - Data PCE dan ekonomi Amerika</a></li>
-        </ul>
       `
     }
   ]
