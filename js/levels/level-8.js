@@ -1,6 +1,6 @@
 
 export default {
-  title: "Manajemen Portofolio, Risiko Lanjutan, dan Psikologi",
+  title: "MANAJEMEN PORTOFOLIO, RISIKO LANJUTAN, DAN PSIKOLOGIS",
   description: "Belajar mengelola risiko secara menyeluruh, memahami eksposur portofolio, menjaga modal, menghadapi tekanan psikologis, dan membangun kebiasaan trading yang lebih profesional.",
   lessons: [
     {
