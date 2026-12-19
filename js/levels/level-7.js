@@ -1,6 +1,6 @@
 
 export default {
-  title: "Pengembangan Strategi, Backtesting, dan Optimasi Sistem",
+  title: "PENGEMBANGAN STRATEGI, BACKTESTING, DAN OPTIMASI SISTEM",
   description: "Belajar membangun strategi trading yang terukur, menguji aturan entry dan exit, membaca hasil backtesting, serta mengembangkan sistem trading tanpa terjebak optimasi berlebihan.",
   lessons: [
     {
