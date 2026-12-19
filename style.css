@@ -1,6 +1,10 @@
 
 @import url('https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Playfair+Display:wght@600;700&display=swap');
 
+/* =================================
+   CHOKY PINKY - GLOBAL STYLE
+================================= */
+
 :root {
   --bg: #0b0d12;
   --panel: #12151d;
@@ -10,6 +14,8 @@
   --gold-light: #f0d49b;
   --text: #f4f1e9;
   --muted: #969ba8;
+  --green: #54c99a;
+  --red: #e47d82;
 }
 
 * {
@@ -38,7 +44,15 @@ button {
   font: inherit;
 }
 
-/* TOPBAR */
+h1,
+h2,
+h3 {
+  line-height: 1.25;
+}
+
+/* =================================
+   TOPBAR
+================================= */
 
 .topbar {
   height: 70px;
@@ -82,14 +96,18 @@ button {
   cursor: pointer;
 }
 
-/* LAYOUT */
+/* =================================
+   LAYOUT
+================================= */
 
 .app-layout {
   display: flex;
   min-height: calc(100vh - 70px);
 }
 
-/* SIDEBAR */
+/* =================================
+   SIDEBAR
+================================= */
 
 .sidebar {
   width: 250px;
@@ -156,7 +174,9 @@ button {
   padding-top: 18px;
 }
 
-/* MAIN CONTENT */
+/* =================================
+   MAIN CONTENT
+================================= */
 
 .main-content {
   width: 100%;
@@ -164,8 +184,6 @@ button {
   padding: 38px clamp(18px, 4vw, 55px);
   margin: 0 auto;
 }
-
-/* PAGE NAVIGATION */
 
 .page-section {
   display: none;
@@ -188,7 +206,9 @@ button {
   }
 }
 
-/* DASHBOARD */
+/* =================================
+   DASHBOARD
+================================= */
 
 .welcome-card {
   min-height: 370px;
@@ -210,12 +230,6 @@ button {
   max-width: 650px;
   position: relative;
   z-index: 1;
-}
-
-h1,
-h2,
-h3 {
-  line-height: 1.25;
 }
 
 .welcome-card h1,
@@ -252,7 +266,9 @@ h3 {
   transform: translateY(-2px);
 }
 
-/* STATISTIK */
+/* =================================
+   STATISTIK
+================================= */
 
 .stats-grid {
   display: grid;
@@ -296,7 +312,9 @@ h3 {
   margin-top: 5px;
 }
 
-/* ROADMAP */
+/* =================================
+   ROADMAP
+================================= */
 
 .page-heading {
   margin-bottom: 28px;
@@ -382,7 +400,7 @@ h3 {
 }
 
 /* =================================
-   PROFILE TRADER - REDESIGNED
+   PROFILE TRADER
 ================================= */
 
 #profile .page-heading {
@@ -545,7 +563,9 @@ h3 {
   font-size: 13px;
 }
 
-/* HALAMAN MATERI */
+/* =================================
+   HALAMAN MATERI
+================================= */
 
 .lesson-page {
   animation: fadeIn .3s ease;
@@ -592,6 +612,7 @@ h3 {
   border-radius: 12px;
   margin-bottom: 14px;
   overflow: hidden;
+  scroll-margin-top: 90px;
 }
 
 .lesson-title {
@@ -607,6 +628,7 @@ h3 {
   gap: 15px;
   cursor: pointer;
   font-weight: 700;
+  line-height: 1.5;
 }
 
 .lesson-title:hover {
@@ -616,12 +638,29 @@ h3 {
 .lesson-toggle {
   color: var(--gold);
   font-size: 20px;
+  flex: 0 0 auto;
 }
 
 .lesson-body {
+  min-width: 0;
   padding: 5px 22px 22px;
   color: #c5c8d0;
   font-size: 14px;
+  overflow-wrap: anywhere;
+}
+
+/* =================================
+   MATERI CONTENT
+================================= */
+
+.material-content {
+  width: 100%;
+  min-width: 0;
+  overflow-wrap: anywhere;
+}
+
+.material-content > :first-child {
+  margin-top: 0;
 }
 
 .material-content h2,
@@ -630,19 +669,160 @@ h3 {
   margin: 20px 0 9px;
 }
 
+.material-content h2 {
+  font-size: clamp(19px, 3vw, 24px);
+  line-height: 1.4;
+}
+
+.material-content h3 {
+  font-size: clamp(16px, 2.5vw, 19px);
+  line-height: 1.45;
+}
+
+.material-content h4 {
+  color: var(--gold-light);
+  font-size: 15px;
+  line-height: 1.5;
+  margin: 18px 0 8px;
+}
+
 .material-content p {
+  color: #c5c8d0;
   margin: 10px 0;
+  line-height: 1.85;
+}
+
+.material-content strong {
+  color: var(--gold-light);
+  font-weight: 700;
+}
+
+.material-content a {
+  color: var(--gold-light);
+  text-decoration: underline;
+  text-underline-offset: 3px;
+}
+
+.material-content a:hover {
+  color: var(--gold);
 }
 
 .material-content ul,
 .material-content ol {
-  padding-left: 23px;
+  padding-left: 24px;
   margin: 10px 0;
 }
 
 .material-content li {
+  padding-left: 3px;
   margin: 6px 0;
+  line-height: 1.8;
 }
+
+.material-content hr {
+  border: 0;
+  border-top: 1px solid var(--border);
+  margin: 24px 0;
+}
+
+.material-content img {
+  display: block;
+  max-width: 100%;
+  height: auto;
+  margin: 18px auto;
+  border-radius: 10px;
+}
+
+/* =================================
+   CHART DAN ILUSTRASI CANDLE
+================================= */
+
+.material-content figure,
+.material-content .chart-figure,
+.material-content .chart-wrap,
+.material-content .candle-chart,
+.material-content .diagram-wrap {
+  width: 100%;
+  max-width: 100%;
+  margin: 20px 0;
+  padding: 14px;
+  overflow: hidden;
+  border: 1px solid var(--border);
+  border-radius: 12px;
+  background: #0e1118;
+}
+
+.material-content figure svg,
+.material-content .chart-figure svg,
+.material-content .chart-wrap svg,
+.material-content .candle-chart svg,
+.material-content .diagram-wrap svg,
+.material-content > svg {
+  display: block;
+  width: 100%;
+  max-width: 100%;
+  height: auto;
+  margin: 0 auto;
+}
+
+.material-content figcaption,
+.material-content .chart-caption,
+.material-content .diagram-caption {
+  color: var(--muted);
+  font-size: 12px;
+  line-height: 1.7;
+  text-align: center;
+  margin-top: 10px;
+}
+
+.material-content .chart-legend,
+.material-content .diagram-legend {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 10px 18px;
+  margin-top: 12px;
+  color: var(--muted);
+  font-size: 12px;
+}
+
+.material-content .legend-item {
+  display: inline-flex;
+  align-items: center;
+  gap: 7px;
+}
+
+.material-content .legend-dot {
+  width: 9px;
+  height: 9px;
+  flex: 0 0 9px;
+  border-radius: 50%;
+  display: inline-block;
+}
+
+.material-content .candle-up {
+  color: var(--green);
+}
+
+.material-content .candle-down {
+  color: var(--red);
+}
+
+.material-content .chart-label,
+.material-content .tag {
+  display: inline-block;
+  padding: 4px 8px;
+  border: 1px solid var(--border);
+  border-radius: 5px;
+  color: var(--gold-light);
+  background: #171a22;
+  font-size: 11px;
+  font-weight: 700;
+}
+
+/* =================================
+   KOTAK PENJELASAN MATERI
+================================= */
 
 .material-highlight {
   border-left: 3px solid var(--gold);
@@ -650,6 +830,162 @@ h3 {
   padding: 13px 16px;
   margin: 16px 0;
   border-radius: 0 8px 8px 0;
+}
+
+.material-content .material-highlight {
+  color: #e7e0d2;
+  line-height: 1.85;
+}
+
+.material-content .material-highlight strong {
+  color: var(--gold-light);
+}
+
+.material-content .material-note,
+.material-content .chart-note,
+.material-content .warning-note,
+.material-content .example-box,
+.material-content .tip-box {
+  margin: 17px 0;
+  padding: 15px 17px;
+  border: 1px solid var(--border);
+  border-radius: 10px;
+  background: var(--panel2);
+  color: #c9ccd4;
+  line-height: 1.8;
+}
+
+.material-content .tip-box {
+  border-left: 3px solid var(--gold);
+  background: rgba(215, 173, 98, 0.07);
+}
+
+.material-content .warning-note {
+  border-left: 3px solid #c78363;
+  background: rgba(199, 131, 99, 0.08);
+}
+
+.material-content .example-box {
+  border-left: 3px solid #7f9cbd;
+  background: rgba(127, 156, 189, 0.08);
+}
+
+.material-content .chart-note {
+  font-size: 13px;
+}
+
+/* =================================
+   TABEL MATERI
+================================= */
+
+.material-content table {
+  width: 100%;
+  border-collapse: collapse;
+  margin: 18px 0;
+  font-size: 13px;
+  background: #10131a;
+  border: 1px solid var(--border);
+}
+
+.material-content th,
+.material-content td {
+  padding: 11px 13px;
+  border: 1px solid var(--border);
+  text-align: left;
+  vertical-align: top;
+  line-height: 1.7;
+}
+
+.material-content th {
+  color: var(--gold-light);
+  background: #1c202a;
+  font-weight: 700;
+}
+
+.material-content td {
+  color: #c5c8d0;
+}
+
+.material-content blockquote {
+  margin: 18px 0;
+  padding: 15px 18px;
+  border-left: 3px solid var(--gold);
+  border-radius: 0 9px 9px 0;
+  background: rgba(215, 173, 98, 0.07);
+  color: var(--gold-light);
+  line-height: 1.85;
+}
+
+.material-content code {
+  color: var(--gold-light);
+  background: #0b0d12;
+  border: 1px solid var(--border);
+  border-radius: 5px;
+  padding: 2px 6px;
+  font-size: .92em;
+  overflow-wrap: anywhere;
+}
+
+/* =================================
+   KARTU PERBANDINGAN
+================================= */
+
+.material-content .two-column,
+.material-content .comparison-grid {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 14px;
+  margin: 18px 0;
+}
+
+.material-content .info-card,
+.material-content .comparison-card {
+  min-width: 0;
+  padding: 16px;
+  border: 1px solid var(--border);
+  border-radius: 10px;
+  background: var(--panel2);
+}
+
+.material-content .info-card h3,
+.material-content .comparison-card h3 {
+  margin-top: 0;
+}
+
+/* =================================
+   LANGKAH-LANGKAH MATERI
+================================= */
+
+.material-content .step-list {
+  counter-reset: material-step;
+  list-style: none;
+  padding: 0;
+}
+
+.material-content .step-list li {
+  position: relative;
+  padding: 12px 14px 12px 48px;
+  margin: 10px 0;
+  border: 1px solid var(--border);
+  border-radius: 9px;
+  background: var(--panel2);
+}
+
+.material-content .step-list li::before {
+  counter-increment: material-step;
+  content: counter(material-step);
+  position: absolute;
+  left: 13px;
+  top: 12px;
+  width: 24px;
+  height: 24px;
+  display: grid;
+  place-items: center;
+  border-radius: 50%;
+  color: #17130d;
+  background: var(--gold);
+  font-size: 12px;
+  font-weight: 700;
 }
 
 /* =================================
@@ -872,7 +1208,9 @@ h3 {
   line-height: 1.8;
 }
 
-/* FOOTER */
+/* =================================
+   FOOTER
+================================= */
 
 .footer {
   border-top: 1px solid var(--border);
@@ -885,7 +1223,9 @@ h3 {
   font-size: 12px;
 }
 
-/* RESPONSIVE TABLET */
+/* =================================
+   RESPONSIVE TABLET
+================================= */
 
 @media (max-width: 1000px) {
   .broker-grid {
@@ -893,10 +1233,11 @@ h3 {
   }
 }
 
-/* RESPONSIVE HP */
+/* =================================
+   RESPONSIVE HP
+================================= */
 
 @media (max-width: 800px) {
-
   .menu-toggle {
     display: block;
   }
@@ -964,8 +1305,11 @@ h3 {
   }
 }
 
-@media (max-width: 600px) {
+/* =================================
+   RESPONSIVE HP KECIL
+================================= */
 
+@media (max-width: 600px) {
   .broker-grid {
     grid-template-columns: 1fr;
   }
@@ -977,8 +1321,6 @@ h3 {
   .broker-card {
     padding: 22px;
   }
-
-  /* PROFILE MOBILE */
 
   #profile .page-heading {
     margin-bottom: 24px;
@@ -1037,12 +1379,59 @@ h3 {
     font-size: 14px;
     line-height: 1.9;
   }
+
+  .lesson-body {
+    padding: 5px 16px 19px;
+    font-size: 13px;
+  }
+
+  .material-content h2 {
+    margin-top: 18px;
+  }
+
+  .material-content figure,
+  .material-content .chart-figure,
+  .material-content .chart-wrap,
+  .material-content .candle-chart,
+  .material-content .diagram-wrap {
+    padding: 9px;
+    margin: 16px 0;
+  }
+
+  .material-content .two-column,
+  .material-content .comparison-grid {
+    grid-template-columns: 1fr;
+  }
+
+  .material-content table {
+    display: block;
+    overflow-x: auto;
+    white-space: normal;
+    -webkit-overflow-scrolling: touch;
+  }
+
+  .material-content th,
+  .material-content td {
+    min-width: 115px;
+    padding: 9px 10px;
+    font-size: 12px;
+  }
+
+  .material-content .material-highlight,
+  .material-content .material-note,
+  .material-content .chart-note,
+  .material-content .warning-note,
+  .material-content .example-box,
+  .material-content .tip-box {
+    padding: 12px 13px;
+  }
 }
 
-/* RESPONSIVE HP KECIL */
+/* =================================
+   RESPONSIVE HP SANGAT KECIL
+================================= */
 
 @media (max-width: 420px) {
-
   .welcome-card {
     padding: 25px 20px;
   }
@@ -1072,5 +1461,23 @@ h3 {
 
   #profile .profile-bio h3 {
     font-size: 19px;
+  }
+}
+
+/* =================================
+   AKSESIBILITAS
+================================= */
+
+@media (prefers-reduced-motion: reduce) {
+  html {
+    scroll-behavior: auto;
+  }
+
+  *,
+  *::before,
+  *::after {
+    animation-duration: 0.01ms !important;
+    animation-iteration-count: 1 !important;
+    transition-duration: 0.01ms !important;
   }
 }
