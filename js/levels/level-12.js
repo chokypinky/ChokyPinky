@@ -1,104 +1,251 @@
+
 // ============================================================
 // CHOKY PINKY
 // LEVEL 12 — PRICE ACTION MASTERCLASS XAUUSD
 // Pelajaran 1 — Price Action, Market Auction & Price Behavior
 //
-// Ilustrasi menggunakan candlestick OHLC:
-// - Bullish candle : hijau
-// - Bearish candle : merah
-// - Wick            : garis high-low
-// - Body            : area open-close
-// - Harga           : simulasi, bukan harga live
+// REALISTIC XAUUSD CANDLESTICK CHART
+// - Candle lebih rapat dan lebih banyak
+// - Bullish hijau, bearish merah
+// - Body dan wick bervariasi
+// - Pullback, spike, konsolidasi, dan volatility
+// - Skala harga di sisi kanan
+// - Waktu simulasi di sisi bawah
+// - Semua harga adalah simulasi edukasi
 // ============================================================
 
 
 // ============================================================
-// FUNGSI PEMBUAT CHART CANDLESTICK
+// 1. PEMBUAT DATA CANDLESTICK SIMULASI
+// ============================================================
+
+// Membuat candle dari rangkaian titik harga.
+// Pergerakan dibuat dengan variasi kecil agar tidak terlihat
+// seperti garis lurus atau tangga yang terlalu sempurna.
+
+function createRealisticCandles(anchors, count = 48, volatility = 1) {
+  const candles = [];
+
+  for (let i = 0; i < count; i++) {
+    const position = (i / (count - 1)) * (anchors.length - 1);
+    const segment = Math.floor(position);
+    const fraction = position - segment;
+
+    const start = anchors[segment];
+    const end = anchors[Math.min(segment + 1, anchors.length - 1)];
+
+    const base = start + (end - start) * fraction;
+
+    // Variasi deterministik agar setiap candle tidak seragam.
+    const wave =
+      Math.sin(i * 2.17) * 0.42 +
+      Math.sin(i * 0.83) * 0.31 +
+      Math.cos(i * 1.39) * 0.19;
+
+    const previousWave =
+      Math.sin((i - 1) * 2.17) * 0.42 +
+      Math.sin((i - 1) * 0.83) * 0.31 +
+      Math.cos((i - 1) * 1.39) * 0.19;
+
+    const openBase = i === 0
+      ? base - wave * volatility * 0.45
+      : candles[i - 1].c;
+
+    const close = base + wave * volatility;
+    const open = openBase + previousWave * volatility * 0.16;
+
+    const body = Math.abs(close - open);
+
+    const upperWick =
+      (0.18 + Math.abs(Math.sin(i * 1.73)) * 0.72) *
+      volatility +
+      body * 0.12;
+
+    const lowerWick =
+      (0.16 + Math.abs(Math.cos(i * 1.21)) * 0.68) *
+      volatility +
+      body * 0.12;
+
+    // Beberapa candle diberi wick lebih panjang untuk
+    // menggambarkan spike dan penolakan harga.
+    const spike = i % 13 === 5 || i % 17 === 9;
+
+    const high = Math.max(open, close) +
+      upperWick * (spike ? 2.0 : 1);
+
+    const low = Math.min(open, close) -
+      lowerWick * (spike ? 1.8 : 1);
+
+    candles.push({
+      o: Number(open.toFixed(2)),
+      h: Number(high.toFixed(2)),
+      l: Number(low.toFixed(2)),
+      c: Number(close.toFixed(2))
+    });
+  }
+
+  return candles;
+}
+
+
+// ============================================================
+// 2. PEMBUAT CHART CANDLESTICK PROFESIONAL
 // ============================================================
 
 function candlestickChart({
-  id,
   title,
   description,
   candles,
   levels = [],
   zones = [],
-  annotations = []
+  annotations = [],
+  timeLabel = "M15"
 }) {
-  const width = 760;
-  const height = 350;
-  const left = 65;
-  const right = 710;
+  const width = 820;
+  const height = 390;
+
+  const left = 48;
+  const right = 748;
   const top = 48;
-  const bottom = 280;
+  const bottom = 310;
+
+  const chartWidth = right - left;
+  const chartHeight = bottom - top;
 
   const allPrices = candles.flatMap(c => [c.h, c.l]);
 
-  levels.forEach(level => allPrices.push(level.price));
+  levels.forEach(item => allPrices.push(item.price));
 
-  zones.forEach(zone => {
-    allPrices.push(zone.top, zone.bottom);
+  zones.forEach(item => {
+    allPrices.push(item.top, item.bottom);
   });
 
   let minPrice = Math.min(...allPrices);
   let maxPrice = Math.max(...allPrices);
 
-  const padding = (maxPrice - minPrice) * 0.15 || 1;
+  const padding = (maxPrice - minPrice) * 0.13 || 1;
+
   minPrice -= padding;
   maxPrice += padding;
 
+  const priceRange = maxPrice - minPrice;
+
   const priceToY = price =>
-    bottom - ((price - minPrice) / (maxPrice - minPrice)) * (bottom - top);
+    bottom - ((price - minPrice) / priceRange) * chartHeight;
 
-  const chartWidth = right - left;
   const step = chartWidth / candles.length;
-  const candleWidth = Math.min(18, step * 0.58);
+  const candleWidth = Math.max(4, Math.min(9, step * 0.68));
 
-  const grid = [];
+  // Grid harga dan label sisi kanan.
+  const gridMarkup = [];
 
-  for (let i = 0; i <= 4; i++) {
-    const y = top + ((bottom - top) / 4) * i;
-    const price = maxPrice - ((maxPrice - minPrice) / 4) * i;
+  for (let i = 0; i <= 5; i++) {
+    const y = top + (chartHeight / 5) * i;
+    const price = maxPrice - (priceRange / 5) * i;
 
-    grid.push(`
-      <line x1="${left}" y1="${y}" x2="${right}" y2="${y}"
-        stroke="#334155" stroke-width="1" stroke-dasharray="4 5"/>
-      <text x="8" y="${y + 4}" fill="#94a3b8"
-        font-size="11">${price.toFixed(2)}</text>
+    gridMarkup.push(`
+      <line
+        x1="${left}"
+        y1="${y}"
+        x2="${right}"
+        y2="${y}"
+        stroke="#263548"
+        stroke-width="0.8"
+      />
+
+      <text
+        x="756"
+        y="${y + 4}"
+        fill="#a7b3c5"
+        font-size="11"
+        text-anchor="start"
+      >${price.toFixed(2)}</text>
     `);
   }
 
+  // Garis vertikal tipis.
+  const verticalGrid = [];
+
+  for (let i = 0; i <= 8; i++) {
+    const x = left + (chartWidth / 8) * i;
+
+    verticalGrid.push(`
+      <line
+        x1="${x}"
+        y1="${top}"
+        x2="${x}"
+        y2="${bottom}"
+        stroke="#1e2b3c"
+        stroke-width="0.7"
+      />
+    `);
+  }
+
+  // Zona harga.
   const zoneMarkup = zones.map(zone => {
-    const y1 = priceToY(zone.top);
-    const y2 = priceToY(zone.bottom);
+    const yTop = priceToY(zone.top);
+    const yBottom = priceToY(zone.bottom);
     const color = zone.color || "#f59e0b";
 
     return `
-      <rect x="${left}" y="${Math.min(y1, y2)}"
-        width="${chartWidth}" height="${Math.abs(y2 - y1)}"
-        fill="${color}" opacity="0.13"/>
-      <line x1="${left}" y1="${y1}" x2="${right}" y2="${y1}"
-        stroke="${color}" stroke-dasharray="5 4" opacity="0.8"/>
-      <text x="${right - 5}" y="${Math.min(y1, y2) + 14}"
-        text-anchor="end" fill="${color}" font-size="11"
-        font-weight="bold">${zone.label}</text>
+      <rect
+        x="${left}"
+        y="${Math.min(yTop, yBottom)}"
+        width="${chartWidth}"
+        height="${Math.max(2, Math.abs(yBottom - yTop))}"
+        fill="${color}"
+        opacity="0.13"
+      />
+
+      <line
+        x1="${left}"
+        y1="${yTop}"
+        x2="${right}"
+        y2="${yTop}"
+        stroke="${color}"
+        stroke-width="1"
+        stroke-dasharray="4 4"
+      />
+
+      <text
+        x="${right - 7}"
+        y="${Math.min(yTop, yBottom) + 13}"
+        text-anchor="end"
+        fill="${color}"
+        font-size="10"
+        font-weight="bold"
+      >${zone.label}</text>
     `;
   }).join("");
 
+  // Level harga.
   const levelMarkup = levels.map(level => {
     const y = priceToY(level.price);
     const color = level.color || "#38bdf8";
 
     return `
-      <line x1="${left}" y1="${y}" x2="${right}" y2="${y}"
-        stroke="${color}" stroke-width="1.5"
-        stroke-dasharray="7 4"/>
-      <text x="${right - 5}" y="${y - 6}"
-        text-anchor="end" fill="${color}" font-size="11"
-        font-weight="bold">${level.label} (${level.price.toFixed(2)})</text>
+      <line
+        x1="${left}"
+        y1="${y}"
+        x2="${right}"
+        y2="${y}"
+        stroke="${color}"
+        stroke-width="1.2"
+        stroke-dasharray="6 4"
+      />
+
+      <text
+        x="${right - 6}"
+        y="${y - 5}"
+        text-anchor="end"
+        fill="${color}"
+        font-size="10"
+        font-weight="bold"
+      >${level.label}</text>
     `;
   }).join("");
 
+  // Candlestick.
   const candleMarkup = candles.map((candle, index) => {
     const x = left + step * index + step / 2;
 
@@ -108,48 +255,95 @@ function candlestickChart({
     const lowY = priceToY(candle.l);
 
     const bullish = candle.c >= candle.o;
-    const color = bullish ? "#22c55e" : "#ef4444";
+    const color = bullish ? "#16c784" : "#ea3943";
 
     const bodyTop = Math.min(openY, closeY);
-    const bodyHeight = Math.max(2, Math.abs(closeY - openY));
+    const bodyHeight = Math.max(1.5, Math.abs(closeY - openY));
 
     return `
       <g>
-        <line x1="${x}" y1="${highY}" x2="${x}" y2="${lowY}"
-          stroke="${color}" stroke-width="2"/>
-        <rect x="${x - candleWidth / 2}" y="${bodyTop}"
-          width="${candleWidth}" height="${bodyHeight}"
-          fill="${color}" stroke="${color}" rx="1"/>
+        <line
+          x1="${x}"
+          y1="${highY}"
+          x2="${x}"
+          y2="${lowY}"
+          stroke="${color}"
+          stroke-width="1.25"
+        />
+
+        <rect
+          x="${x - candleWidth / 2}"
+          y="${bodyTop}"
+          width="${candleWidth}"
+          height="${bodyHeight}"
+          fill="${color}"
+          stroke="${color}"
+          stroke-width="0.6"
+          rx="0.35"
+        />
       </g>
     `;
   }).join("");
 
+  // Anotasi.
   const annotationMarkup = annotations.map(item => {
-    const x = left + step * item.index + step / 2;
-    const y = priceToY(item.price);
+    const index = Math.max(0, Math.min(candles.length - 1, item.index));
+    const candle = candles[index];
+
+    const x = left + step * index + step / 2;
+    const y = priceToY(item.price ?? candle.c);
     const color = item.color || "#facc15";
-    const labelY = item.labelY || y - 24;
+    const labelY = item.labelY || Math.max(25, y - 28);
 
     return `
       <g>
-        <line x1="${x}" y1="${labelY + 5}" x2="${x}" y2="${y - 5}"
-          stroke="${color}" stroke-width="1.5"/>
-        <circle cx="${x}" cy="${y}" r="3" fill="${color}"/>
-        <text x="${x}" y="${labelY}" text-anchor="middle"
-          fill="${color}" font-size="11" font-weight="bold">
-          ${item.text}
-        </text>
+        <line
+          x1="${x}"
+          y1="${labelY + 5}"
+          x2="${x}"
+          y2="${y - 4}"
+          stroke="${color}"
+          stroke-width="1"
+        />
+
+        <circle
+          cx="${x}"
+          cy="${y}"
+          r="2.8"
+          fill="${color}"
+        />
+
+        <text
+          x="${x}"
+          y="${labelY}"
+          text-anchor="middle"
+          fill="${color}"
+          font-size="10"
+          font-weight="bold"
+          paint-order="stroke"
+          stroke="#0b1220"
+          stroke-width="3"
+          stroke-linejoin="round"
+        >${item.text}</text>
       </g>
     `;
   }).join("");
 
-  const xLabels = [
-    { x: left, text: "Awal" },
-    { x: left + chartWidth * 0.5, text: "Pergerakan" },
-    { x: right, text: "Akhir" }
+  // Label waktu.
+  const timeMarkup = [
+    { x: left, label: "09:00" },
+    { x: left + chartWidth * 0.25, label: "10:00" },
+    { x: left + chartWidth * 0.5, label: "11:00" },
+    { x: left + chartWidth * 0.75, label: "12:00" },
+    { x: right, label: "13:00" }
   ].map(item => `
-    <text x="${item.x}" y="310" text-anchor="middle"
-      fill="#94a3b8" font-size="11">${item.text}</text>
+    <text
+      x="${item.x}"
+      y="334"
+      text-anchor="middle"
+      fill="#8493a8"
+      font-size="10"
+    >${item.label}</text>
   `).join("");
 
   return `
@@ -158,41 +352,102 @@ function candlestickChart({
       <p>${description}</p>
 
       <div style="width:100%;overflow-x:auto;">
-        <svg viewBox="0 0 ${width} ${height}"
+        <svg
+          viewBox="0 0 ${width} ${height}"
           role="img"
           aria-label="${title}"
-          style="width:100%;min-width:320px;height:auto;
-          background:#0f172a;border-radius:12px;">
+          style="
+            width:100%;
+            min-width:340px;
+            height:auto;
+            display:block;
+            background:#0b1220;
+            border:1px solid #263548;
+            border-radius:10px;
+          "
+        >
+          <defs>
+            <clipPath id="clip-${title.replace(/[^a-z0-9]/gi, "")}">
+              <rect
+                x="${left}"
+                y="${top}"
+                width="${chartWidth}"
+                height="${chartHeight}"
+              />
+            </clipPath>
+          </defs>
 
-          <text x="${left}" y="25" fill="#e2e8f0"
-            font-size="12" font-weight="bold">
-            XAUUSD — SIMULASI CANDLESTICK
-          </text>
+          <text
+            x="${left}"
+            y="23"
+            fill="#e5edf7"
+            font-size="13"
+            font-weight="bold"
+          >XAUUSD</text>
 
-          ${grid.join("")}
-          ${zoneMarkup}
-          ${levelMarkup}
-          ${candleMarkup}
-          ${annotationMarkup}
-          ${xLabels}
+          <text
+            x="${left + 57}"
+            y="23"
+            fill="#91a0b5"
+            font-size="10"
+          >${timeLabel} · SIMULASI</text>
 
-          <rect x="${left}" y="${top}" width="${chartWidth}"
-            height="${bottom - top}" fill="none"
-            stroke="#475569" stroke-width="1"/>
+          ${gridMarkup.join("")}
+          ${verticalGrid.join("")}
+
+          <g clip-path="url(#clip-${title.replace(/[^a-z0-9]/gi, "")})">
+            ${zoneMarkup}
+            ${levelMarkup}
+            ${candleMarkup}
+            ${annotationMarkup}
+          </g>
+
+          ${timeMarkup}
+
+          <text
+            x="${left}"
+            y="365"
+            fill="#64748b"
+            font-size="10"
+          >Waktu simulasi</text>
+
+          <text
+            x="${right}"
+            y="365"
+            fill="#64748b"
+            font-size="10"
+            text-anchor="end"
+          >Harga USD</text>
+
+          <rect
+            x="${left}"
+            y="${top}"
+            width="${chartWidth}"
+            height="${chartHeight}"
+            fill="none"
+            stroke="#3b4b60"
+            stroke-width="0.8"
+          />
         </svg>
       </div>
 
-      <div style="display:flex;gap:16px;flex-wrap:wrap;
-        margin-top:10px;font-size:12px;color:#cbd5e1;">
-        <span><span style="color:#22c55e;">■</span> Bullish</span>
-        <span><span style="color:#ef4444;">■</span> Bearish</span>
+      <div style="
+        display:flex;
+        flex-wrap:wrap;
+        gap:14px;
+        margin-top:10px;
+        color:#cbd5e1;
+        font-size:11px;
+      ">
+        <span><span style="color:#16c784;">■</span> Bullish</span>
+        <span><span style="color:#ea3943;">■</span> Bearish</span>
         <span><span style="color:#38bdf8;">━</span> Level harga</span>
-        <span><span style="color:#f59e0b;">━</span> Area penting</span>
+        <span><span style="color:#f59e0b;">━</span> Zona penting</span>
       </div>
 
       <p class="cp-caption">
-        Ilustrasi edukasi. Angka harga dan bentuk pergerakan
-        merupakan simulasi, bukan data pasar langsung.
+        Chart candlestick simulasi untuk pembelajaran.
+        Harga bukan data live atau data historis broker.
       </p>
     </div>
   `;
@@ -200,119 +455,89 @@ function candlestickChart({
 
 
 // ============================================================
-// DATA CANDLESTICK SIMULASI
-// Format: { o: Open, h: High, l: Low, c: Close }
+// 3. DATA ANCHOR PERILAKU HARGA
+// Setiap rangkaian memiliki karakter berbeda.
 // ============================================================
 
-const balanceCandles = [
-  { o: 2650, h: 2655, l: 2644, c: 2648 },
-  { o: 2648, h: 2652, l: 2642, c: 2650 },
-  { o: 2650, h: 2654, l: 2645, c: 2647 },
-  { o: 2647, h: 2651, l: 2641, c: 2649 },
-  { o: 2649, h: 2653, l: 2644, c: 2646 },
-  { o: 2646, h: 2650, l: 2640, c: 2648 },
-  { o: 2648, h: 2652, l: 2643, c: 2645 },
-  { o: 2645, h: 2651, l: 2642, c: 2649 },
-  { o: 2649, h: 2653, l: 2644, c: 2647 },
-  { o: 2647, h: 2650, l: 2641, c: 2645 },
-  { o: 2645, h: 2652, l: 2643, c: 2650 },
-  { o: 2650, h: 2654, l: 2646, c: 2648 },
-  { o: 2648, h: 2652, l: 2642, c: 2646 },
-  { o: 2646, h: 2651, l: 2641, c: 2649 }
-];
+const balanceCandles = createRealisticCandles(
+  [
+    2650, 2647, 2652, 2645, 2651, 2646,
+    2650, 2644, 2649, 2653, 2647, 2651,
+    2645, 2649, 2644, 2650, 2646, 2651
+  ],
+  54,
+  1.7
+);
 
-const imbalanceCandles = [
-  { o: 2650, h: 2654, l: 2647, c: 2652 },
-  { o: 2652, h: 2658, l: 2650, c: 2657 },
-  { o: 2657, h: 2665, l: 2656, c: 2663 },
-  { o: 2663, h: 2672, l: 2661, c: 2670 },
-  { o: 2670, h: 2678, l: 2668, c: 2676 },
-  { o: 2676, h: 2684, l: 2674, c: 2682 },
-  { o: 2682, h: 2687, l: 2679, c: 2684 },
-  { o: 2684, h: 2689, l: 2680, c: 2686 },
-  { o: 2686, h: 2692, l: 2683, c: 2690 },
-  { o: 2690, h: 2694, l: 2686, c: 2691 }
-];
+const imbalanceCandles = createRealisticCandles(
+  [
+    2650, 2652, 2651, 2655, 2658, 2656,
+    2662, 2660, 2666, 2670, 2667, 2674,
+    2678, 2675, 2681, 2685, 2682, 2689
+  ],
+  54,
+  2.0
+);
 
-const acceptanceCandles = [
-  { o: 2650, h: 2654, l: 2647, c: 2652 },
-  { o: 2652, h: 2658, l: 2650, c: 2656 },
-  { o: 2656, h: 2662, l: 2654, c: 2660 },
-  { o: 2660, h: 2668, l: 2659, c: 2666 },
-  { o: 2666, h: 2672, l: 2664, c: 2670 },
-  { o: 2670, h: 2675, l: 2667, c: 2672 },
-  { o: 2672, h: 2676, l: 2669, c: 2671 },
-  { o: 2671, h: 2677, l: 2668, c: 2674 },
-  { o: 2674, h: 2679, l: 2671, c: 2676 },
-  { o: 2676, h: 2682, l: 2673, c: 2680 },
-  { o: 2680, h: 2685, l: 2677, c: 2682 }
-];
+const acceptanceCandles = createRealisticCandles(
+  [
+    2650, 2653, 2657, 2655, 2660, 2663,
+    2661, 2665, 2668, 2666, 2670, 2673,
+    2670, 2675, 2678, 2676, 2680, 2683
+  ],
+  54,
+  1.45
+);
 
-const rejectionCandles = [
-  { o: 2660, h: 2665, l: 2655, c: 2662 },
-  { o: 2662, h: 2670, l: 2660, c: 2668 },
-  { o: 2668, h: 2676, l: 2666, c: 2674 },
-  { o: 2674, h: 2680, l: 2671, c: 2677 },
-  { o: 2677, h: 2684, l: 2674, c: 2678 },
-  { o: 2678, h: 2687, l: 2675, c: 2677 },
-  { o: 2677, h: 2682, l: 2668, c: 2670 },
-  { o: 2670, h: 2673, l: 2662, c: 2665 },
-  { o: 2665, h: 2669, l: 2658, c: 2661 },
-  { o: 2661, h: 2665, l: 2652, c: 2655 },
-  { o: 2655, h: 2660, l: 2648, c: 2651 }
-];
+const rejectionCandles = createRealisticCandles(
+  [
+    2660, 2663, 2667, 2670, 2673, 2676,
+    2679, 2681, 2677, 2673, 2670, 2667,
+    2664, 2660, 2658, 2655, 2652, 2650
+  ],
+  54,
+  1.8
+);
 
-const failedAuctionCandles = [
-  { o: 2650, h: 2655, l: 2647, c: 2653 },
-  { o: 2653, h: 2660, l: 2651, c: 2658 },
-  { o: 2658, h: 2665, l: 2656, c: 2662 },
-  { o: 2662, h: 2669, l: 2660, c: 2667 },
-  { o: 2667, h: 2676, l: 2665, c: 2673 },
-  { o: 2673, h: 2681, l: 2671, c: 2678 },
-  { o: 2678, h: 2688, l: 2675, c: 2680 },
-  { o: 2680, h: 2691, l: 2677, c: 2679 },
-  { o: 2679, h: 2684, l: 2670, c: 2673 },
-  { o: 2673, h: 2677, l: 2664, c: 2667 },
-  { o: 2667, h: 2670, l: 2658, c: 2661 },
-  { o: 2661, h: 2665, l: 2652, c: 2656 }
-];
+const failedAuctionCandles = createRealisticCandles(
+  [
+    2650, 2653, 2656, 2659, 2662, 2665,
+    2668, 2670, 2674, 2678, 2682, 2679,
+    2675, 2671, 2668, 2663, 2660, 2657
+  ],
+  54,
+  1.9
+);
 
-const expansionCandles = [
-  { o: 2650, h: 2653, l: 2647, c: 2651 },
-  { o: 2651, h: 2655, l: 2649, c: 2653 },
-  { o: 2653, h: 2656, l: 2650, c: 2652 },
-  { o: 2652, h: 2657, l: 2651, c: 2655 },
-  { o: 2655, h: 2662, l: 2654, c: 2660 },
-  { o: 2660, h: 2670, l: 2658, c: 2668 },
-  { o: 2668, h: 2680, l: 2666, c: 2678 },
-  { o: 2678, h: 2690, l: 2675, c: 2687 },
-  { o: 2687, h: 2697, l: 2684, c: 2694 },
-  { o: 2694, h: 2700, l: 2690, c: 2697 }
-];
+const expansionCandles = createRealisticCandles(
+  [
+    2650, 2651, 2652, 2651, 2653, 2655,
+    2659, 2662, 2667, 2671, 2677, 2681,
+    2686, 2690, 2694, 2691, 2697, 2701
+  ],
+  54,
+  2.2
+);
 
-const contractionCandles = [
-  { o: 2670, h: 2684, l: 2665, c: 2678 },
-  { o: 2678, h: 2683, l: 2670, c: 2674 },
-  { o: 2674, h: 2680, l: 2668, c: 2676 },
-  { o: 2676, h: 2680, l: 2671, c: 2675 },
-  { o: 2675, h: 2679, l: 2672, c: 2676 },
-  { o: 2676, h: 2679, l: 2673, c: 2675 },
-  { o: 2675, h: 2678, l: 2673, c: 2676 },
-  { o: 2676, h: 2679, l: 2674, c: 2677 },
-  { o: 2677, h: 2680, l: 2675, c: 2678 },
-  { o: 2678, h: 2681, l: 2676, c: 2679 }
-];
+const contractionCandles = createRealisticCandles(
+  [
+    2670, 2678, 2673, 2677, 2674, 2676,
+    2675, 2677, 2676, 2678, 2677, 2679,
+    2678, 2679, 2678, 2680, 2679, 2680
+  ],
+  54,
+  0.8
+);
 
 
 // ============================================================
-// CHART YANG DIGUNAKAN DALAM PELAJARAN
+// 4. CHART PELAJARAN
 // ============================================================
 
 const balanceChart = candlestickChart({
-  id: "balance",
   title: "Gambar 1 — Market Balance",
   description:
-    "Harga bergerak bolak-balik dalam rentang yang relatif sama. Candle menunjukkan aktivitas dua arah.",
+    "Harga bergerak bolak-balik dalam range. Candle saling tumpang tindih dan belum menunjukkan dominasi arah yang konsisten.",
   candles: balanceCandles,
   levels: [
     { price: 2654, label: "Batas atas", color: "#f59e0b" },
@@ -321,87 +546,81 @@ const balanceChart = candlestickChart({
 });
 
 const imbalanceChart = candlestickChart({
-  id: "imbalance",
   title: "Gambar 2 — Market Imbalance",
   description:
-    "Dorongan bullish terlihat melalui candle yang relatif besar dan penutupan yang bergerak naik.",
+    "Dorongan bullish membawa harga bergerak lebih jauh. Tetap terlihat koreksi kecil di antara candle yang kuat.",
   candles: imbalanceCandles,
   annotations: [
-    { index: 3, price: 2670, text: "Dorongan kuat", labelY: 80 },
-    { index: 7, price: 2686, text: "Kelanjutan", labelY: 125 }
+    { index: 24, text: "Dorongan kuat", labelY: 70 },
+    { index: 43, text: "Kelanjutan", labelY: 115 }
   ]
 });
 
 const acceptanceChart = candlestickChart({
-  id: "acceptance",
-  title: "Gambar 3 — Acceptance di Atas Level",
+  title: "Gambar 3 — Acceptance",
   description:
-    "Harga melewati area penting lalu beberapa candle berikutnya tetap mampu bertahan di atasnya.",
+    "Harga menembus level, kemudian beberapa candle berikutnya tetap beraktivitas di atas area tersebut.",
   candles: acceptanceCandles,
   levels: [
     { price: 2660, label: "Level yang ditembus", color: "#38bdf8" }
   ],
   zones: [
-    { top: 2663, bottom: 2658, label: "Area penerimaan", color: "#22c55e" }
+    { top: 2665, bottom: 2658, label: "Area pengujian", color: "#22c55e" }
   ]
 });
 
 const rejectionChart = candlestickChart({
-  id: "rejection",
-  title: "Gambar 4 — Rejection dari Area Atas",
+  title: "Gambar 4 — Rejection",
   description:
-    "Harga sempat naik ke area atas, tetapi gagal mempertahankan posisi dan kemudian bergerak turun.",
+    "Harga mencoba naik ke area atas, tetapi gagal mempertahankan posisinya dan mulai bergerak turun.",
   candles: rejectionCandles,
   levels: [
     { price: 2680, label: "Area penolakan", color: "#f59e0b" }
   ],
   annotations: [
-    { index: 5, price: 2687, text: "Gagal bertahan", labelY: 75 }
+    { index: 28, text: "Gagal bertahan", labelY: 70 }
   ]
 });
 
 const failedAuctionChart = candlestickChart({
-  id: "failed-auction",
   title: "Gambar 5 — Failed Auction",
   description:
-    "Harga mencoba keluar dari batas atas, tetapi tidak mampu bertahan dan kembali masuk ke area sebelumnya.",
+    "Harga mencoba keluar dari range, tetapi tidak mampu bertahan dan kembali ke area sebelumnya.",
   candles: failedAuctionCandles,
   levels: [
     { price: 2676, label: "Batas range", color: "#f59e0b" }
   ],
   annotations: [
-    { index: 7, price: 2691, text: "Percobaan breakout", labelY: 75 },
-    { index: 10, price: 2661, text: "Kembali turun", labelY: 190 }
+    { index: 32, text: "Percobaan breakout", labelY: 70 },
+    { index: 46, text: "Kembali turun", labelY: 210 }
   ]
 });
 
 const expansionChart = candlestickChart({
-  id: "expansion",
   title: "Gambar 6 — Range Expansion",
   description:
-    "Rentang pergerakan candle membesar. Harga mulai bergerak lebih jauh dibandingkan candle sebelumnya.",
+    "Rentang candle semakin besar. Harga bergerak lebih jauh dibandingkan fase awal yang relatif tenang.",
   candles: expansionCandles,
   annotations: [
-    { index: 1, price: 2653, text: "Range kecil", labelY: 205 },
-    { index: 7, price: 2687, text: "Range membesar", labelY: 75 }
+    { index: 8, text: "Range kecil", labelY: 205 },
+    { index: 42, text: "Range membesar", labelY: 65 }
   ]
 });
 
 const contractionChart = candlestickChart({
-  id: "contraction",
   title: "Gambar 7 — Range Contraction",
   description:
-    "Ukuran candle dan rentang high-low mengecil. Pergerakan harga terlihat semakin rapat.",
+    "Rentang pergerakan mengecil. Candle menjadi lebih rapat setelah fase pergerakan yang lebih lebar.",
   candles: contractionCandles,
   annotations: [
-    { index: 0, price: 2678, text: "Range lebar", labelY: 80 },
-    { index: 8, price: 2678, text: "Range mengecil", labelY: 170 }
+    { index: 5, text: "Range lebar", labelY: 70 },
+    { index: 44, text: "Range mengecil", labelY: 190 }
   ]
 });
 
 
 // ============================================================
-// ISI PELAJARAN
+// 5. MATERI PELAJARAN
 // ============================================================
 
 const lessonContent = `
@@ -413,23 +632,23 @@ const lessonContent = `
     <h2>Pelajaran 1 — Price Action, Market Auction &amp; Price Behavior</h2>
 
     <p>
-      Di level ini, kamu akan belajar
+      Selamat datang di Level 12. Di level ini, kamu akan belajar
       membaca pergerakan harga dengan lebih mendalam. Kita tidak
       hanya melihat bentuk candle, tetapi juga memahami apa yang
       sedang dilakukan harga di dalam pasar.
     </p>
 
     <p>
-      Materi ini menggunakan contoh candlestick XAUUSD agar kamu
-      bisa memahami hubungan antara candle, area harga, tekanan
-      beli, tekanan jual, dan perubahan perilaku pasar.
+      Materi ini menggunakan contoh candlestick XAUUSD dengan
+      karakter pergerakan yang lebih bervariasi. Kamu akan melihat
+      candle kecil, candle besar, wick, spike, pullback, dan
+      konsolidasi seperti yang sering dijumpai pada chart Gold.
     </p>
 
     <div class="cp-note">
       <strong>Catatan penting:</strong>
-      Seluruh angka harga dan chart pada materi ini merupakan
-      simulasi untuk pembelajaran. Bukan harga XAUUSD saat ini
-      dan bukan sinyal BUY atau SELL.
+      Semua harga dan chart dalam pelajaran ini adalah simulasi
+      edukasi. Bukan harga XAUUSD live dan bukan sinyal BUY atau SELL.
     </div>
   </div>
 
@@ -541,22 +760,16 @@ const lessonContent = `
     di tengah rentang.
   </p>
 
-  <p>
-    Perhatikan chart berikut. Candle bergerak naik dan turun
-    di dalam rentang yang relatif sama.
-  </p>
-
   ${balanceChart}
 
-  <p>
-    Hal yang perlu kamu amati:
-  </p>
+  <p>Hal yang perlu kamu amati:</p>
 
   <ul>
     <li>Harga beberapa kali bergerak menuju batas atas.</li>
     <li>Harga juga beberapa kali bergerak menuju batas bawah.</li>
     <li>Belum ada pergerakan satu arah yang konsisten.</li>
     <li>Body candle cenderung saling tumpang tindih.</li>
+    <li>Wick dapat muncul di kedua sisi candle.</li>
   </ul>
 
   <p>
@@ -591,15 +804,14 @@ const lessonContent = `
 
   ${imbalanceChart}
 
-  <p>
-    Ciri yang bisa kamu amati:
-  </p>
+  <p>Ciri yang bisa kamu amati:</p>
 
   <ul>
     <li>Harga bergerak lebih jauh dalam satu arah.</li>
     <li>Body candle relatif besar dibandingkan candle sebelumnya.</li>
     <li>Penutupan candle cenderung berada dekat ujung pergerakan.</li>
     <li>Harga tidak terlalu lama berhenti di area yang sama.</li>
+    <li>Masih mungkin terjadi pullback di antara dorongan kuat.</li>
   </ul>
 
   <p>
@@ -653,9 +865,7 @@ const lessonContent = `
     candle-candle setelahnya.
   </p>
 
-  <p>
-    Beberapa pertanyaan yang perlu kamu perhatikan:
-  </p>
+  <p>Beberapa pertanyaan yang perlu kamu perhatikan:</p>
 
   <ul>
     <li>Apakah candle berhasil ditutup di atas level?</li>
@@ -687,9 +897,7 @@ const lessonContent = `
 
   ${rejectionChart}
 
-  <p>
-    Hal yang perlu diperhatikan:
-  </p>
+  <p>Hal yang perlu diperhatikan:</p>
 
   <ul>
     <li>Harga mencoba memasuki area atas.</li>
@@ -826,9 +1034,7 @@ const lessonContent = `
     tingkat harga yang berbeda dari sebelumnya.
   </p>
 
-  <p>
-    Dalam pembacaan chart, kamu dapat mengamati:
-  </p>
+  <p>Dalam pembacaan chart, kamu dapat mengamati:</p>
 
   <ul>
     <li>Apakah harga berhasil melewati area sebelumnya?</li>
@@ -968,10 +1174,7 @@ const lessonContent = `
     berdasarkan kondisi pasar secara keseluruhan.
   </p>
 
-  <p>
-    Sebuah candle bullish besar dapat memiliki arti berbeda
-    tergantung lokasinya:
-  </p>
+  <p>Sebuah candle bullish besar dapat memiliki arti berbeda:</p>
 
   <ul>
     <li>
@@ -1013,9 +1216,7 @@ const lessonContent = `
     harga pasti akan terus naik.
   </p>
 
-  <p>
-    Kamu mengamati beberapa hal:
-  </p>
+  <p>Kamu mengamati beberapa hal:</p>
 
   <ol>
     <li>Apakah candle berhasil ditutup di atas batas range?</li>
@@ -1044,30 +1245,14 @@ const lessonContent = `
   <h3>19. Kesalahan Umum Saat Membaca Price Action</h3>
 
   <ul>
-    <li>
-      Menganggap satu candle bullish sebagai jaminan harga akan naik.
-    </li>
-    <li>
-      Menganggap satu candle bearish sebagai jaminan harga akan turun.
-    </li>
-    <li>
-      Menganggap setiap wick panjang sebagai manipulasi.
-    </li>
-    <li>
-      Menganggap setiap breakout pasti valid.
-    </li>
-    <li>
-      Menganggap setiap rejection pasti menghasilkan reversal.
-    </li>
-    <li>
-      Mengabaikan struktur dan lokasi harga.
-    </li>
-    <li>
-      Memaksakan entry ketika pasar masih berada di tengah range.
-    </li>
-    <li>
-      Menganggap volatilitas tinggi selalu berarti peluang lebih baik.
-    </li>
+    <li>Menganggap satu candle bullish sebagai jaminan harga akan naik.</li>
+    <li>Menganggap satu candle bearish sebagai jaminan harga akan turun.</li>
+    <li>Menganggap setiap wick panjang sebagai manipulasi.</li>
+    <li>Menganggap setiap breakout pasti valid.</li>
+    <li>Menganggap setiap rejection pasti menghasilkan reversal.</li>
+    <li>Mengabaikan struktur dan lokasi harga.</li>
+    <li>Memaksakan entry ketika pasar masih berada di tengah range.</li>
+    <li>Menganggap volatilitas tinggi selalu berarti peluang lebih baik.</li>
   </ul>
 
   <div class="cp-tip">
@@ -1187,7 +1372,7 @@ const lessonContent = `
 
 
 // ============================================================
-// EXPORT LEVEL 12
+// 6. EXPORT LEVEL 12
 // ============================================================
 
 const level12 = {
