@@ -14,6 +14,7 @@ import level11 from "./level-11.js";
 import level12 from "./level-12.js";
 import level13 from "./level-13.js";
 import level14 from "./level-14.js";
+import level15 from "./level-15.js";
 
 
 export const levels = [
@@ -31,5 +32,6 @@ export const levels = [
   level11,
   level12,
   level13,
-  level14
+  level14,
+  level15
 ];
