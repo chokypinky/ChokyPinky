@@ -1414,40 +1414,40 @@ const part8 = `
 `;
 
 const level14 = {
-  title: "Level 14 — Trading Psychology Masterclass",
+  title: "TRADING PSYCHOLOGY",
   description:
     "Pendalaman psikologi trading XAUUSD secara menyeluruh: memahami emosi, bias kognitif, FOMO, revenge trading, overtrading, penerimaan loss dan profit, disiplin, drawdown, pengendalian tekanan, serta membangun mental trader yang mandiri.",
   lessons: [
     {
-      title: "Bagian 1 — Memahami Psikologi Trading",
+      title: "Memahami Psikologi Trading",
       content: part1
     },
     {
-      title: "Bagian 2 — Mengenali dan Mengendalikan Emosi Trading",
+      title: "Mengenali dan Mengendalikan Emosi Trading",
       content: part2
     },
     {
-      title: "Bagian 3 — Bias Psikologis dan Kesalahan Berpikir Trader",
+      title: "Bias Psikologis dan Kesalahan Berpikir Trader",
       content: part3
     },
     {
-      title: "Bagian 4 — FOMO, Revenge Trading, Overtrading, dan Impulsivitas",
+      title: "FOMO, Revenge Trading, Overtrading, dan Impulsivitas",
       content: part4
     },
     {
-      title: "Bagian 5 — Menerima Loss, Profit, dan Ketidakpastian",
+      title: "Menerima Loss, Profit, dan Ketidakpastian",
       content: part5
     },
     {
-      title: "Bagian 6 — Disiplin, Konsistensi, dan Kepercayaan terhadap Sistem",
+      title: "Disiplin, Konsistensi, dan Kepercayaan terhadap Sistem",
       content: part6
     },
     {
-      title: "Bagian 7 — Mental Trader dalam Menghadapi Tekanan dan Drawdown",
+      title: "Mental Trader dalam Menghadapi Tekanan dan Drawdown",
       content: part7
     },
     {
-      title: "Bagian 8 — Membangun Mental Trader yang Matang dan Mandiri",
+      title: "Membangun Mental Trader yang Matang dan Mandiri",
       content: part8
     }
   ]
