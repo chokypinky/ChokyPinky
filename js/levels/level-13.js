@@ -1566,40 +1566,40 @@ ${xauChart({
 // ======================================================
 
 const level13 = {
-  title: "Level 13 — Advanced Trading System & Market Execution",
+  title: "Advanced Trading System & Market Execution",
   description:
     "Membangun sistem trading XAUUSD yang terukur melalui klasifikasi market, sesi perdagangan, integrasi fundamental, manajemen risiko, backtesting, statistik, psikologi eksekusi, dan evaluasi sistem secara mandiri.",
   lessons: [
     {
-      title: "Bagian 1 — Market Condition Classification",
+      title: "Market Condition Classification",
       content: part1
     },
     {
-      title: "Bagian 2 — Trading Session & Market Behavior",
+      title: "Trading Session & Market Behavior",
       content: part2
     },
     {
-      title: "Bagian 3 — Fundamental Integration",
+      title: "Fundamental Integration",
       content: part3
     },
     {
-      title: "Bagian 4 — Advanced Risk & Position Management",
+      title: "Advanced Risk & Position Management",
       content: part4
     },
     {
-      title: "Bagian 5 — Strategy Development & Backtesting",
+      title: "Strategy Development & Backtesting",
       content: part5
     },
     {
-      title: "Bagian 6 — Trading Statistics & Performance Analysis",
+      title: "Trading Statistics & Performance Analysis",
       content: part6
     },
     {
-      title: "Bagian 7 — Execution Psychology & Decision Making",
+      title: "Execution Psychology & Decision Making",
       content: part7
     },
     {
-      title: "Bagian 8 — Building a Complete XAUUSD Trading System",
+      title: "Building a Complete XAUUSD Trading System",
       content: part8
     }
   ]
