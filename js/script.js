@@ -13,6 +13,59 @@ function renderDashboard() {
   $("totalLessons").textContent = totalLessonCount();
 }
 
+function escapeHTML(value = "") {
+  return String(value).replace(/[&<>"']/g, char => ({
+    "&": "&amp;",
+    "<": "&lt;",
+    ">": "&gt;",
+    '"': "&quot;",
+    "'": "&#039;"
+  })[char]);
+}
+
+/* ============================================================
+   NAVIGASI RIWAYAT HALAMAN
+   ============================================================ */
+
+function navigateTo(pageId) {
+  if (!document.getElementById(pageId)) return;
+
+  history.pushState(
+    { appNavigation: true, page: pageId },
+    "",
+    `#${pageId}`
+  );
+
+  showPage(pageId);
+
+  if (pageId === "trading-growth") {
+    renderTradingDashboard();
+  }
+}
+
+function showPage(pageId) {
+  $("lessonPage").classList.add("hidden");
+
+  document.querySelectorAll(".page-section").forEach(section => {
+    section.classList.toggle("active", section.id === pageId);
+  });
+
+  document.querySelectorAll(".nav-link").forEach(link => {
+    link.classList.toggle("active", link.dataset.page === pageId);
+  });
+
+  $("sidebar").classList.remove("open");
+
+  window.scrollTo({
+    top: 0,
+    behavior: "smooth"
+  });
+}
+
+/* ============================================================
+   ROADMAP
+   ============================================================ */
+
 function renderRoadmap() {
   const container = $("roadmapGrid");
 
@@ -42,10 +95,26 @@ function renderRoadmap() {
   });
 }
 
-function openLevel(levelIndex, openLessonIndex = null) {
+/* ============================================================
+   MEMBUKA MATERI
+   ============================================================ */
+
+function openLevel(levelIndex, openLessonIndex = null, addHistory = true) {
   const level = levels[levelIndex];
 
   if (!level) return;
+
+  if (addHistory) {
+    history.pushState(
+      {
+        appNavigation: true,
+        page: "lesson",
+        levelIndex
+      },
+      "",
+      `#lesson-${levelIndex}`
+    );
+  }
 
   document.querySelectorAll(".page-section").forEach(section => {
     section.classList.remove("active");
@@ -113,44 +182,52 @@ function openLevel(levelIndex, openLessonIndex = null) {
 
   $("sidebar").classList.remove("open");
 
-  history.replaceState(null, "", "#roadmap");
-
   window.scrollTo({
     top: 0,
     behavior: "smooth"
   });
 }
 
-function showPage(pageId) {
-  $("lessonPage").classList.add("hidden");
+/* ============================================================
+   MEMBACA HALAMAN DARI RIWAYAT BROWSER
+   ============================================================ */
 
-  document.querySelectorAll(".page-section").forEach(section => {
-    section.classList.toggle("active", section.id === pageId);
-  });
+function restorePageFromHistory() {
+  const hash = location.hash.replace("#", "");
 
-  document.querySelectorAll(".nav-link").forEach(link => {
-    link.classList.toggle("active", link.dataset.page === pageId);
-  });
+  // Jika sedang berada di halaman materi
+  const lessonMatch = hash.match(/^lesson-(\d+)$/);
 
-  $("sidebar").classList.remove("open");
+  if (lessonMatch) {
+    openLevel(Number(lessonMatch[1]), null, false);
+    return;
+  }
 
-  window.scrollTo({
-    top: 0,
-    behavior: "smooth"
-  });
+  // Jika sedang berada di halaman website biasa
+  const validPages = [
+    "dashboard",
+    "roadmap",
+    "brokers",
+    "profile",
+    "trading-growth"
+  ];
+
+  if (validPages.includes(hash)) {
+    showPage(hash);
+
+    if (hash === "trading-growth") {
+      renderTradingDashboard();
+    }
+
+    return;
+  }
+
+  showPage("dashboard");
 }
 
-function escapeHTML(value = "") {
-  return String(value).replace(/[&<>"']/g, char => ({
-    "&": "&amp;",
-    "<": "&lt;",
-    ">": "&gt;",
-    '"': "&quot;",
-    "'": "&#039;"
-  })[char]);
-}
-
-/* NAVIGASI SIDEBAR */
+/* ============================================================
+   KLIK NAVIGASI
+   ============================================================ */
 
 document.querySelectorAll(".nav-link").forEach(link => {
   link.addEventListener("click", event => {
@@ -158,55 +235,88 @@ document.querySelectorAll(".nav-link").forEach(link => {
 
     const page = link.dataset.page;
 
-    showPage(page);
-
-    if (page === "trading-growth") {
-      renderTradingDashboard();
+    if (page) {
+      navigateTo(page);
     }
-
-    history.replaceState(null, "", `#${page}`);
   });
 });
 
-/* TOMBOL KEMBALI KE ROADMAP */
+/* ============================================================
+   TOMBOL KEMBALI DI HALAMAN MATERI
+   ============================================================ */
 
 $("backButton").addEventListener("click", () => {
-  showPage("roadmap");
-
-  history.replaceState(null, "", "#roadmap");
+  history.back();
 });
 
-/* MENU MOBILE */
+/* ============================================================
+   TOMBOL MENU MOBILE
+   ============================================================ */
 
 $("menuToggle").addEventListener("click", () => {
   $("sidebar").classList.toggle("open");
 });
 
-/* TAHUN FOOTER */
+/* ============================================================
+   TOMBOL BACK HP / BROWSER
+   ============================================================ */
+
+window.addEventListener("popstate", () => {
+  restorePageFromHistory();
+});
+
+/* ============================================================
+   TAHUN FOOTER
+   ============================================================ */
 
 $("currentYear").textContent = new Date().getFullYear();
 
-/* RENDER AWAL */
+/* ============================================================
+   RENDER AWAL
+   ============================================================ */
 
 renderDashboard();
 renderRoadmap();
 
-/* HALAMAN AWAL BERDASARKAN URL */
+/* ============================================================
+   HALAMAN AWAL
+   ============================================================ */
 
-const initialPage = location.hash.replace("#", "");
+const initialHash = location.hash.replace("#", "");
 
-if ([
-  "dashboard",
-  "roadmap",
-  "brokers",
-  "profile",
-  "trading-growth"
-].includes(initialPage)) {
+const initialLesson = initialHash.match(/^lesson-(\d+)$/);
+
+if (initialLesson) {
+  history.replaceState(
+    { appNavigation: true, page: "lesson", levelIndex: Number(initialLesson[1]) },
+    "",
+    location.href
+  );
+
+  openLevel(Number(initialLesson[1]), null, false);
+
+} else {
+  const validPages = [
+    "dashboard",
+    "roadmap",
+    "brokers",
+    "profile",
+    "trading-growth"
+  ];
+
+  const initialPage = validPages.includes(initialHash)
+    ? initialHash
+    : "dashboard";
+
+  history.replaceState(
+    { appNavigation: true, page: initialPage },
+    "",
+    `#${initialPage}`
+  );
+
   showPage(initialPage);
 
   if (initialPage === "trading-growth") {
     renderTradingDashboard();
   }
-} else {
-  showPage("dashboard");
 }
