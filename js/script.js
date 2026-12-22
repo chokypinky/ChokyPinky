@@ -160,25 +160,13 @@ document.querySelectorAll(".nav-link").forEach(link => {
 
     showPage(page);
 
-    if (page === "trading-growth") renderTradingDashboard();
+    if (page === "trading-growth") {
+      renderTradingDashboard();
+    }
 
     history.replaceState(null, "", `#${page}`);
   });
 });
-
-/* TOMBOL MULAI BELAJAR */
-
-const startButton = document.querySelector(".primary-button");
-
-if (startButton) {
-  startButton.addEventListener("click", event => {
-    event.preventDefault();
-
-    showPage("roadmap");
-
-    history.replaceState(null, "", "#roadmap");
-  });
-}
 
 /* TOMBOL KEMBALI KE ROADMAP */
 
@@ -207,9 +195,18 @@ renderRoadmap();
 
 const initialPage = location.hash.replace("#", "");
 
-if (["dashboard", "roadmap", "brokers", "profile", "trading-growth"].includes(initialPage)) {
+if ([
+  "dashboard",
+  "roadmap",
+  "brokers",
+  "profile",
+  "trading-growth"
+].includes(initialPage)) {
   showPage(initialPage);
-  if (initialPage === "trading-growth") renderTradingDashboard();
+
+  if (initialPage === "trading-growth") {
+    renderTradingDashboard();
+  }
 } else {
   showPage("dashboard");
 }
