@@ -1,4 +1,3 @@
-
 import { tradingData } from "./trading-data.js";
 
 const $ = (id) => document.getElementById(id);
@@ -105,6 +104,23 @@ function getAccountSummary() {
 
   const net = profits - losses;
 
+  const now = new Date();
+  const currentMonth = `${now.getFullYear()}-${String(now.getMonth() + 1).padStart(2, "0")}`;
+
+  const monthlyTransactions = transactions.filter(item =>
+    String(item.date || "").slice(0, 7) === currentMonth
+  );
+
+  const monthlyProfit = monthlyTransactions
+    .filter(item => item.type === "profit")
+    .reduce((sum, item) => sum + Number(item.amount), 0);
+
+  const monthlyLoss = monthlyTransactions
+    .filter(item => item.type === "loss")
+    .reduce((sum, item) => sum + Number(item.amount), 0);
+
+  const monthlyNet = monthlyProfit - monthlyLoss;
+
   const growth = initial > 0
     ? (net / initial) * 100
     : 0;
@@ -119,6 +135,8 @@ function getAccountSummary() {
     losses,
     net,
     growth,
+    monthlyNet,
+    monthlyTransactionCount: monthlyTransactions.length,
     history
   };
 }
@@ -568,10 +586,56 @@ export function renderTradingDashboard() {
     rupiah(s.deposits)
   );
 
+  const monthlyNode = $("growthMonthlyPerformance");
+
+  if (monthlyNode) {
+    monthlyNode.textContent =
+      `${s.monthlyNet >= 0 ? "+" : "−"}${rupiah(Math.abs(s.monthlyNet))}`;
+
+    monthlyNode.classList.toggle(
+      "growth-negative",
+      s.monthlyNet < 0
+    );
+
+    monthlyNode.classList.toggle(
+      "growth-positive",
+      s.monthlyNet >= 0
+    );
+  }
+
+  setText(
+    "growthMonthlyCaption",
+    s.monthlyTransactionCount
+      ? `${s.monthlyTransactionCount} transaksi bulan ini (profit − loss)`
+      : "Belum ada transaksi bulan ini"
+  );
+
   setText(
     "growthTransactionCount",
     `${s.transactions.length} TRANSAKSI`
   );
+
+  /* ANIMASI KEMUNCULAN ANGKA */
+
+  [
+    "growthCurrentBalance",
+    "growthTotalProfit",
+    "growthTotalLoss",
+    "growthTotalWithdrawal",
+    "growthInitialBalance",
+    "growthNetProfit",
+    "growthPercentage",
+    "growthTotalDeposit",
+    "growthMonthlyPerformance"
+  ].forEach(id => {
+    const node = $(id);
+
+    if (!node) return;
+
+    node.classList.remove("metric-reveal");
+    void node.offsetWidth;
+    node.classList.add("metric-reveal");
+  });
 
   /* WARNA NET PROFIT / LOSS */
 
