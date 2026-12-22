@@ -1,23 +1,81 @@
 // ============================================================
 // DATA PERTUMBUHAN AKUN TRADING CHOKY PINKY
-// EDIT FILE INI SAJA UNTUK MEMPERBARUI ANGKA DI WEBSITE.
-// Semua nominal ditulis dalam Rupiah (angka utuh, tanpa "Rp").
-// Jenis transaksi: "deposit", "withdrawal", "profit", "loss".
+// Semua nominal menggunakan Rupiah (angka utuh).
+//
+// Jenis transaksi:
+// "deposit"    = menambah modal
+// "profit"     = keuntungan trading
+// "loss"       = kerugian trading
+// "withdrawal" = penarikan dana
 // ============================================================
 
 export const tradingData = {
   currency: "IDR",
 
-  // Modal awal akun pada tanggal mulai pencatatan.
+  // Modal awal akun
   initialBalance: 10000000,
+
+  // Tanggal mulai pencatatan
   startDate: "2026-12-01",
 
-  // Tambahkan transaksi terbaru di bagian bawah daftar ini.
-  // Profit menambah saldo, loss dan withdrawal mengurangi saldo.
-  // Deposit menambah saldo tetapi tidak dihitung sebagai profit trading.
+  // Riwayat seluruh transaksi
   transactions: [
-    // Contoh format (hapus tanda // untuk mengaktifkan dan ubah nilainya):
-    // { date: "2026-12-20", type: "profit", amount: 500000, note: "Profit trading" },
-    // { date: "2026-12-21", type: "withdrawal", amount: 200000, note: "Penarikan dana" },
+
+    // 1. DEPOSIT
+    {
+      date: "2026-12-02",
+      type: "deposit",
+      amount: 2000000,
+      note: "Deposit tambahan modal"
+    },
+
+    // 2. PROFIT
+    {
+      date: "2026-12-03",
+      type: "profit",
+      amount: 500000,
+      note: "Profit trading XAUUSD"
+    },
+
+    // 3. LOSS
+    {
+      date: "2026-12-04",
+      type: "loss",
+      amount: 150000,
+      note: "Loss trading XAUUSD"
+    },
+
+    // 4. PROFIT
+    {
+      date: "2026-12-05",
+      type: "profit",
+      amount: 750000,
+      note: "Profit trading XAUUSD"
+    },
+
+    // 5. WITHDRAWAL
+    {
+      date: "2026-12-06",
+      type: "withdrawal",
+      amount: 1000000,
+      note: "Withdrawal ke rekening bank"
+    },
+
+    // 6. LOSS
+    {
+      date: "2026-12-07",
+      type: "loss",
+      amount: 200000,
+      note: "Loss trading XAUUSD"
+    },
+
+    // 7. PROFIT
+    {
+      date: "2026-12-08",
+      type: "profit",
+      amount: 400000,
+      note: "Profit trading XAUUSD"
+    }
+
   ]
 };
