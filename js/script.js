@@ -1,6 +1,6 @@
-
 import { levels } from "./levels/index.js";
 import { renderTradingDashboard } from "./trading.js";
+import { renderTradingJournal } from "./journal.js";
 
 const $ = (id) => document.getElementById(id);
 
@@ -24,6 +24,86 @@ function escapeHTML(value = "") {
 }
 
 /* ============================================================
+   FITUR TAMBAHAN: JOURNAL & POLISH DASHBOARD
+   Dibangun dari JavaScript agar index.html dan style.css lama
+   tidak perlu diganti.
+   ============================================================ */
+function installJournalPage() {
+  if (!document.querySelector('link[data-journal-style]')) {
+    const stylesheet = document.createElement("link");
+    stylesheet.rel = "stylesheet";
+    stylesheet.href = "./journal.css";
+    stylesheet.dataset.journalStyle = "true";
+    document.head.appendChild(stylesheet);
+  }
+
+  const navigation = document.querySelector(".navigation");
+  if (navigation && !document.querySelector('[data-page="trading-journal"]')) {
+    const link = document.createElement("a");
+    link.href = "#trading-journal";
+    link.className = "nav-link";
+    link.dataset.page = "trading-journal";
+    link.textContent = "▣ Trading Journal";
+    navigation.appendChild(link);
+  }
+
+  const main = document.querySelector(".main-content");
+  const profile = $("profile");
+  if (main && profile && !$("trading-journal")) {
+    const section = document.createElement("section");
+    section.className = "page-section";
+    section.id = "trading-journal";
+    section.innerHTML = `
+      <div class="page-heading journal-heading">
+        <span class="eyebrow">TRADING JOURNAL • PROCESS &amp; PROGRESS</span>
+        <h1>Trading <span class="gold-text">Journal</span></h1>
+        <p>Catatan evaluasi, kesalahan, dan pelajaran dari setiap proses trading.</p>
+      </div>
+      <div class="journal-intro">
+        <span class="journal-mark">✦</span>
+        <div><h2>Proses juga bagian dari hasil.</h2>
+        <p>Jurnal ini menjadi ruang dokumentasi untuk melihat perkembangan pola pikir, disiplin, dan konsistensi dalam trading.</p></div>
+      </div>
+      <div class="journal-overview" id="journalOverview"></div>
+      <div class="journal-section-block">
+        <div class="section-heading journal-section-heading">
+          <div><span class="eyebrow">RECENT NOTES</span><h2>Catatan Perjalanan</h2></div>
+          <span class="journal-total" id="journalEntryCount">0 CATATAN</span>
+        </div>
+        <div class="journal-list" id="journalEntries"></div>
+      </div>`;
+    main.insertBefore(section, profile);
+  }
+
+  const hero = document.querySelector("#dashboard .hero-content");
+  if (hero && !$("dashboardGreeting")) {
+    const greeting = document.createElement("p");
+    greeting.id = "dashboardGreeting";
+    greeting.className = "dashboard-greeting";
+    const hour = new Date().getHours();
+    const phrase = hour < 11 ? "Selamat pagi" : hour < 15 ? "Selamat siang" : hour < 18 ? "Selamat sore" : "Selamat malam";
+    greeting.textContent = `${phrase}, Trader.`;
+    hero.insertBefore(greeting, hero.firstElementChild);
+  }
+
+  const secondary = document.querySelector("#trading-growth .growth-secondary-grid");
+  if (secondary && !$("growthMonthlyPerformance")) {
+    const card = document.createElement("article");
+    card.className = "growth-mini-card growth-monthly-card";
+    card.innerHTML = `<span>PERFORMA BULAN INI</span><strong id="growthMonthlyPerformance">—</strong><small id="growthMonthlyCaption">Belum ada transaksi bulan ini</small>`;
+    secondary.appendChild(card);
+  }
+
+  const footer = document.querySelector(".footer");
+  if (footer && !footer.querySelector(".footer-extra")) {
+    const extra = document.createElement("small");
+    extra.className = "footer-extra";
+    extra.textContent = "Berpikir mandiri • Disiplin • Kelola risiko";
+    footer.appendChild(extra);
+  }
+}
+
+/* ============================================================
    NAVIGASI RIWAYAT HALAMAN
    ============================================================ */
 
@@ -40,6 +120,10 @@ function navigateTo(pageId) {
 
   if (pageId === "trading-growth") {
     renderTradingDashboard();
+  }
+
+  if (pageId === "trading-journal") {
+    renderTradingJournal();
   }
 }
 
@@ -195,7 +279,6 @@ function openLevel(levelIndex, openLessonIndex = null, addHistory = true) {
 function restorePageFromHistory() {
   const hash = location.hash.replace("#", "");
 
-  // Jika sedang berada di halaman materi
   const lessonMatch = hash.match(/^lesson-(\d+)$/);
 
   if (lessonMatch) {
@@ -203,13 +286,13 @@ function restorePageFromHistory() {
     return;
   }
 
-  // Jika sedang berada di halaman website biasa
   const validPages = [
     "dashboard",
     "roadmap",
     "brokers",
     "profile",
-    "trading-growth"
+    "trading-growth",
+    "trading-journal"
   ];
 
   if (validPages.includes(hash)) {
@@ -217,6 +300,10 @@ function restorePageFromHistory() {
 
     if (hash === "trading-growth") {
       renderTradingDashboard();
+    }
+
+    if (hash === "trading-journal") {
+      renderTradingJournal();
     }
 
     return;
@@ -228,6 +315,8 @@ function restorePageFromHistory() {
 /* ============================================================
    KLIK NAVIGASI
    ============================================================ */
+
+installJournalPage();
 
 document.querySelectorAll(".nav-link").forEach(link => {
   link.addEventListener("click", event => {
@@ -301,7 +390,8 @@ if (initialLesson) {
     "roadmap",
     "brokers",
     "profile",
-    "trading-growth"
+    "trading-growth",
+    "trading-journal"
   ];
 
   const initialPage = validPages.includes(initialHash)
@@ -318,5 +408,9 @@ if (initialLesson) {
 
   if (initialPage === "trading-growth") {
     renderTradingDashboard();
+  }
+
+  if (initialPage === "trading-journal") {
+    renderTradingJournal();
   }
 }
