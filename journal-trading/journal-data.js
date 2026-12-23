@@ -89,7 +89,7 @@ export const journalData = {
     entryHigh: 3597,
     stopLoss: 3588,
     status: "TP",
-    pips: 90,
+    pips: 130,
     date: "2026-12-23"
   }
 ],
