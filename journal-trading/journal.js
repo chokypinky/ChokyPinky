@@ -572,6 +572,7 @@ function renderZones() {
                 <span class="journal-direction ${directionClass}">
                   ${escapeHTML(direction || "—")}
                 </span>
+
                 <span class="journal-badge ${statusClass}">
                   ${escapeHTML(status || "—")}
                 </span>
@@ -608,12 +609,9 @@ function renderZones() {
         <span>✧</span>
         <h3>
           ${zoneTab === "ACTIVE"
-            ? "Belum ada zona aktif"
-            : "Belum ada riwayat zona"}
+            ? "Belum Ada Zona Aktif"
+            : "Belum Ada Riwayat Zona"}
         </h3>
-        <p>
-          Tambahkan zona BUY atau SELL melalui file journal-data.js.
-        </p>
       </div>
     `;
 }
