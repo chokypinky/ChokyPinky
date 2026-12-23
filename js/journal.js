@@ -793,3 +793,4 @@ window.addEventListener("resize", () => {
     renderCharts();
   }
 });
+
