@@ -59,8 +59,32 @@ export const journalData = {
       entryHigh: 3581,
       stopLoss: 3568,
       status: "ACTIVE"
+    },
+     {
+      id: "ZONE-002",
+      direction: "SELL",
+      entryLow: 3664,
+      entryHigh: 3659,
+      stopLoss: 3669,
+      status: "ACTIVE"
+     },
+     {
+      id: "ZONE-003",
+      direction: "SELL",
+      entryLow: 3671,
+      entryHigh: 3677,
+      stopLoss: 3682,
+      status: "ACTIVE"
+    },
+     
+  ],{
+      id: "ZONE-004",
+      direction: "BUY",
+      entryLow: 3593,
+      entryHigh: 3597,
+      stopLoss: 3592,
+      status: "ACTIVE"
     }
-  ],
 
   // ==========================================================
   // TRADING JOURNAL | RIWAYAT TRANSAKSI
