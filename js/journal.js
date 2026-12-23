@@ -1,4 +1,3 @@
-
 import { journalData } from "./journal-data.js";
 
 const $ = id => document.getElementById(id);
@@ -559,49 +558,49 @@ function renderZones() {
 
   $("journalZones").innerHTML = filtered.length
     ? `
-      <div class="journal-table-scroll">
-        <table class="journal-table">
-          <thead>
-            <tr>
-              <th>TANGGAL</th>
-              <th>ARAH</th>
-              <th>AREA ENTRY</th>
-              <th>STOP LOSS</th>
-              <th>TAKE PROFIT</th>
-              <th>STATUS</th>
-              <th>CATATAN</th>
-            </tr>
-          </thead>
+      <div class="journal-zone-list">
+        ${filtered.map(zone => {
+          const direction = String(zone.direction || "").toUpperCase();
+          const status = String(zone.status || "").toUpperCase();
+          const directionClass = direction.toLowerCase();
+          const statusClass = status.toLowerCase();
+          const range = `${fmt(zone.entryLow)}–${fmt(zone.entryHigh)}`;
 
-          <tbody>
-            ${filtered.map(zone => `
-              <tr>
-                <td>${dateLabel(zone.date)}</td>
+          return `
+            <article class="journal-zone-card ${directionClass}">
+              <div class="journal-zone-card-top">
+                <span class="journal-direction ${directionClass}">
+                  ${escapeHTML(direction || "—")}
+                </span>
+                <span class="journal-badge ${statusClass}">
+                  ${escapeHTML(status || "—")}
+                </span>
+              </div>
 
-                <td>
-                  <span class="journal-direction ${String(zone.direction || "").toLowerCase()}">
-                    ${escapeHTML(zone.direction || "—")}
-                  </span>
-                </td>
+              <strong class="journal-zone-range">${range}</strong>
 
-                <td>
-                  ${fmt(zone.entryLow)} – ${fmt(zone.entryHigh)}
-                </td>
+              <div class="journal-zone-stop">
+                <span>STOP LOSS</span>
+                <strong>${fmt(zone.stopLoss)}</strong>
+              </div>
 
-                <td>${fmt(zone.stopLoss)}</td>
-                <td>${fmt(zone.takeProfit)}</td>
+              ${(zone.takeProfit !== null && zone.takeProfit !== undefined && zone.takeProfit !== "") || zone.date
+                ? `
+                  <div class="journal-zone-meta">
+                    ${zone.takeProfit !== null && zone.takeProfit !== undefined && zone.takeProfit !== ""
+                      ? `<span>TP <strong>${fmt(zone.takeProfit)}</strong></span>`
+                      : ""}
+                    ${zone.date ? `<span>${dateLabel(zone.date)}</span>` : ""}
+                  </div>
+                `
+                : ""}
 
-                <td>
-                  <span class="journal-badge ${String(zone.status).toLowerCase()}">
-                    ${escapeHTML(zone.status)}
-                  </span>
-                </td>
-
-                <td>${escapeHTML(zone.note || "—")}</td>
-              </tr>
-            `).join("")}
-          </tbody>
-        </table>
+              ${zone.note
+                ? `<p class="journal-zone-note">${escapeHTML(zone.note)}</p>`
+                : ""}
+            </article>
+          `;
+        }).join("")}
       </div>
     `
     : `
@@ -613,7 +612,7 @@ function renderZones() {
             : "Belum ada riwayat zona"}
         </h3>
         <p>
-          Zona BUY dan SELL yang kamu catat akan tampil di bagian ini.
+          Tambahkan zona BUY atau SELL melalui file journal-data.js.
         </p>
       </div>
     `;
@@ -793,4 +792,3 @@ window.addEventListener("resize", () => {
     renderCharts();
   }
 });
-
