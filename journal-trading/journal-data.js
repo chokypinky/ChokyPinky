@@ -249,7 +249,27 @@ export const journalData = {
   session: "New York",
   setup: "ZONE-004 | BUY Zone",
   note: "Entry dari zona BUY 3593–3597. TP tercapai di 3608."
+}, 
+{
+  id: "TRD-010",
+  date: "2026-12-23",
+  closeDate: "2026-12-23",
+  symbol: "XAUUSD",
+  direction: "BUY",
+  entry: 3577,
+  exit: 3592,
+  stopLoss: 3568,
+  takeProfit: 3592,
+  lot: 0.10,
+  result: "WIN",
+  pips: 150,
+  pnl: 150.00,
+  riskPercent: 1,
+  session: "New York",
+  setup: "ZONE-001 | BUY Zone",
+  note: "Entry dari zona BUY 3573–3581. TP tercapai."
 }
+     
   ]
 
 };
