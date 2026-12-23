@@ -52,39 +52,47 @@ export const journalData = {
   // ==========================================================
 
   zones: [
-    {
-      id: "ZONE-001",
-      direction: "BUY",
-      entryLow: 3573,
-      entryHigh: 3581,
-      stopLoss: 3568,
-      status: "ACTIVE"
-    },
-     {
-      id: "ZONE-002",
-      direction: "SELL",
-      entryLow: 3659,
-      entryHigh: 3664,
-      stopLoss: 3669,
-      status: "ACTIVE"
-     },
-     {
-      id: "ZONE-003",
-      direction: "SELL",
-      entryLow: 3671,
-      entryHigh: 3677,
-      stopLoss: 3682,
-      status: "ACTIVE"
-    },
-     {
-      id: "ZONE-004",
-      direction: "BUY",
-      entryLow: 3593,
-      entryHigh: 3597,
-      stopLoss: 3588,
-      status: "ACTIVE"
-    }
-     ],
+  {
+    id: "ZONE-001",
+    direction: "BUY",
+    entryLow: 3573,
+    entryHigh: 3581,
+    stopLoss: 3568,
+    status: "ACTIVE",
+    pips: 0,
+    date: "2026-12-23"
+  },
+  {
+    id: "ZONE-002",
+    direction: "SELL",
+    entryLow: 3659,
+    entryHigh: 3664,
+    stopLoss: 3669,
+    status: "ACTIVE",
+    pips: 0,
+    date: "2026-12-23"
+  },
+  {
+    id: "ZONE-003",
+    direction: "SELL",
+    entryLow: 3671,
+    entryHigh: 3677,
+    stopLoss: 3682,
+    status: "ACTIVE",
+    pips: 0,
+    date: "2026-12-23"
+  },
+  {
+    id: "ZONE-004",
+    direction: "BUY",
+    entryLow: 3593,
+    entryHigh: 3597,
+    stopLoss: 3588,
+    status: "ACTIVE",
+    pips: 0,
+    date: "2026-12-23"
+  }
+],
 
   // ==========================================================
   // TRADING JOURNAL | RIWAYAT TRANSAKSI
