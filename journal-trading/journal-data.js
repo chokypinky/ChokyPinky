@@ -63,8 +63,8 @@ export const journalData = {
      {
       id: "ZONE-002",
       direction: "SELL",
-      entryLow: 3664,
-      entryHigh: 3659,
+      entryLow: 3659,
+      entryHigh: 3664,
       stopLoss: 3669,
       status: "ACTIVE"
      },
@@ -81,7 +81,7 @@ export const journalData = {
       direction: "BUY",
       entryLow: 3593,
       entryHigh: 3597,
-      stopLoss: 3592,
+      stopLoss: 3588,
       status: "ACTIVE"
     }
      ],
