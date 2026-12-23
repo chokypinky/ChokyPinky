@@ -47,9 +47,24 @@ export const journalData = {
     timeZone: "Asia/Jakarta"
   },
 
-  // Zona BUY / SELL ditampilkan sebagai range entry + Stop Loss.
-  // Isi array ini dengan zona milikmu; biarkan [] jika belum ada zona.
-  zones: [],
+  // ==========================================================
+  // TRADING ZONES | ZONA BUY / SELL
+  // ==========================================================
+
+  zones: [
+    {
+      id: "ZONE-001",
+      direction: "BUY",
+      entryLow: 3573,
+      entryHigh: 3581,
+      stopLoss: 3568,
+      status: "ACTIVE"
+    }
+  ],
+
+  // ==========================================================
+  // TRADING JOURNAL | RIWAYAT TRANSAKSI
+  // ==========================================================
 
   trades: [
     {
