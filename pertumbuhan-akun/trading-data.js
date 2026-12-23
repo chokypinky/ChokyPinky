@@ -75,6 +75,13 @@ export const tradingData = {
       type: "profit",
       amount: 400000,
       note: "Profit trading XAUUSD"
+    },
+        // 8. PROFIT
+    {
+      date: "2026-12-23",
+      type: "profit",
+      amount: 245686,
+      note: "Profit trading XAUUSD"
     }
 
   ]
