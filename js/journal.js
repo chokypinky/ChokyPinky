@@ -1,173 +1,795 @@
+
 import { journalData } from "./journal-data.js";
 
-const $ = (id) => document.getElementById(id);
+const $ = id => document.getElementById(id);
 
-const formatDate = (value) => {
-  if (!value) return "Tanggal tidak dicantumkan";
+const settings = journalData.settings || {};
+
+const currency = settings.currency || "USD";
+const maxSL = Number(settings.maxDailyStopLoss) || 3;
+const maxRisk = Number(settings.maxRiskPerTrade) || 1;
+const dailyLimitPercent = Number(settings.dailyLossLimitPercent) || 3;
+
+let filters = {
+  search: "",
+  direction: "ALL",
+  result: "ALL",
+  period: "ALL"
+};
+
+let zoneTab = "ACTIVE";
+let eventsBound = false;
+
+function escapeHTML(value = "") {
+  return String(value).replace(/[&<>"']/g, char => ({
+    "&": "&amp;",
+    "<": "&lt;",
+    ">": "&gt;",
+    '"': "&quot;",
+    "'": "&#039;"
+  })[char]);
+}
+
+function number(value) {
+  const result = Number(value);
+  return Number.isFinite(result) ? result : 0;
+}
+
+function fmt(value, digits = 2) {
+  return new Intl.NumberFormat("id-ID", {
+    maximumFractionDigits: digits
+  }).format(number(value));
+}
+
+function money(value) {
+  try {
+    return new Intl.NumberFormat("id-ID", {
+      style: "currency",
+      currency,
+      maximumFractionDigits: 2
+    }).format(number(value));
+  } catch {
+    return `${fmt(value)} ${currency}`;
+  }
+}
+
+function getToday() {
+  return new Intl.DateTimeFormat("en-CA", {
+    timeZone: settings.timeZone || "Asia/Jakarta",
+    year: "numeric",
+    month: "2-digit",
+    day: "2-digit"
+  }).format(new Date());
+}
+
+function dateLabel(value) {
+  if (!value) return "—";
 
   const date = new Date(`${value}T00:00:00`);
 
-  if (Number.isNaN(date.getTime())) return value;
+  if (Number.isNaN(date.getTime())) return escapeHTML(value);
 
   return new Intl.DateTimeFormat("id-ID", {
     day: "2-digit",
-    month: "long",
+    month: "short",
     year: "numeric"
   }).format(date);
-};
-
-const escapeHTML = (value = "") => String(value).replace(/[&<>"']/g, char => ({
-  "&": "&amp;",
-  "<": "&lt;",
-  ">": "&gt;",
-  '"': "&quot;",
-  "'": "&#039;"
-})[char]);
-
-const PERIODS = {
-  daily: "CATATAN HARIAN",
-  weekly: "EVALUASI MINGGUAN",
-  monthly: "REKAP BULANAN"
-};
-
-function listItems(items, heading, className) {
-  if (!Array.isArray(items) || !items.length) return "";
-
-  return `
-    <div class="journal-detail ${className}">
-      <h4>${heading}</h4>
-      <ul>
-        ${items.map(item => `<li>${escapeHTML(item)}</li>`).join("")}
-      </ul>
-    </div>
-  `;
 }
 
-function entryCard(entry, index) {
-  const result = ["profit", "loss"].includes(entry.result)
-    ? entry.result
-    : "general";
+function getTrades() {
+  return (Array.isArray(journalData.trades) ? journalData.trades : [])
+    .filter(Boolean)
+    .map(trade => ({
+      ...trade,
+      direction: String(trade.direction || "").toUpperCase(),
+      result: String(trade.result || "").toUpperCase(),
+      pnl: number(trade.pnl),
+      pips: number(trade.pips),
+      riskPercent: number(trade.riskPercent)
+    }))
+    .filter(trade =>
+      ["BUY", "SELL"].includes(trade.direction) &&
+      ["WIN", "LOSS", "BE"].includes(trade.result) &&
+      trade.date
+    )
+    .sort((a, b) =>
+      String(a.closeDate || a.date).localeCompare(
+        String(b.closeDate || b.date)
+      )
+    );
+}
 
-  const resultLabel = result === "profit"
-    ? "HASIL PROFIT"
-    : result === "loss"
-      ? "EVALUASI LOSS"
-      : "CATATAN PROSES";
+function getStats(trades) {
+  const wins = trades.filter(t => t.result === "WIN");
+  const losses = trades.filter(t => t.result === "LOSS");
+  const breakeven = trades.filter(t => t.result === "BE");
 
-  const period = PERIODS[entry.period] || "JURNAL TRADING";
+  const grossProfit = wins.reduce(
+    (sum, trade) => sum + Math.max(0, trade.pnl),
+    0
+  );
 
-  return `
-    <article class="journal-card" style="--journal-order:${index}">
-      <div class="journal-card-top">
-        <span class="journal-period">${period}</span>
-        <time>${formatDate(entry.date)}</time>
-      </div>
+  const grossLoss = losses.reduce(
+    (sum, trade) => sum + Math.abs(Math.min(0, trade.pnl)),
+    0
+  );
 
-      <div class="journal-card-title-row">
-        <h3>${escapeHTML(entry.title || "Catatan Trading")}</h3>
-        <span class="journal-result ${result}">
-          ${resultLabel}
-        </span>
-      </div>
+  const totalPnl = trades.reduce(
+    (sum, trade) => sum + trade.pnl,
+    0
+  );
 
-      ${
-        entry.summary
-          ? `<p class="journal-summary">${escapeHTML(entry.summary)}</p>`
-          : ""
-      }
+  const totalPips = trades.reduce(
+    (sum, trade) => sum + trade.pips,
+    0
+  );
 
-      <div class="journal-details-grid">
-        ${listItems(
-          entry.mistakes,
-          "Hal yang Perlu Diperbaiki",
-          "mistakes"
-        )}
+  const profitFactor = grossLoss > 0
+    ? grossProfit / grossLoss
+    : grossProfit > 0
+      ? Infinity
+      : 0;
 
-        ${listItems(
-          entry.lessons,
-          "Pelajaran yang Didapat",
-          "lessons"
-        )}
-      </div>
+  const best = [...trades].sort((a, b) => b.pnl - a.pnl)[0] || null;
+  const worst = [...trades].sort((a, b) => a.pnl - b.pnl)[0] || null;
+
+  return {
+    total: trades.length,
+    wins: wins.length,
+    losses: losses.length,
+    breakeven: breakeven.length,
+    winRate: trades.length
+      ? wins.length / trades.length * 100
+      : 0,
+    grossProfit,
+    grossLoss,
+    totalPnl,
+    totalPips,
+    profitFactor,
+    best,
+    worst
+  };
+}
+
+function renderOverview() {
+  const trades = getTrades();
+  const stats = getStats(trades);
+
+  const cards = [
+    {
+      label: "TOTAL TRADES",
+      value: stats.total,
+      note: "Jumlah transaksi selesai"
+    },
+    {
+      label: "WIN RATE",
+      value: `${fmt(stats.winRate)}%`,
+      note: "Persentase kemenangan"
+    },
+    {
+      label: "WIN",
+      value: stats.wins,
+      note: "Transaksi profit"
+    },
+    {
+      label: "LOSS",
+      value: stats.losses,
+      note: "Transaksi rugi"
+    },
+    {
+      label: "BREAKEVEN",
+      value: stats.breakeven,
+      note: "Transaksi impas"
+    },
+    {
+      label: "TOTAL PIPS",
+      value: `${stats.totalPips > 0 ? "+" : ""}${fmt(stats.totalPips)}`,
+      note: "Akumulasi pips"
+    },
+    {
+      label: "NET PROFIT / LOSS",
+      value: money(stats.totalPnl),
+      note: "Hasil bersih transaksi"
+    },
+    {
+      label: "PROFIT FACTOR",
+      value: stats.profitFactor === Infinity
+        ? "∞"
+        : fmt(stats.profitFactor),
+      note: "Gross profit ÷ gross loss"
+    }
+  ];
+
+  $("journalOverview").innerHTML = cards.map(card => `
+    <article class="journal-stat-card">
+      <span>${card.label}</span>
+      <strong>${card.value}</strong>
+      <small>${card.note}</small>
+    </article>
+  `).join("");
+
+  $("journalBestWorst").innerHTML = `
+    <article class="journal-highlight-card positive">
+      <span>BEST TRADE</span>
+      <strong>${stats.best ? money(stats.best.pnl) : "—"}</strong>
+      <small>
+        ${stats.best
+          ? `${escapeHTML(stats.best.direction)} • ${dateLabel(stats.best.closeDate || stats.best.date)}`
+          : "Belum ada transaksi"}
+      </small>
+    </article>
+
+    <article class="journal-highlight-card negative">
+      <span>WORST TRADE</span>
+      <strong>${stats.worst ? money(stats.worst.pnl) : "—"}</strong>
+      <small>
+        ${stats.worst
+          ? `${escapeHTML(stats.worst.direction)} • ${dateLabel(stats.worst.closeDate || stats.worst.date)}`
+          : "Belum ada transaksi"}
+      </small>
     </article>
   `;
+
+  $("journalTradeCount").textContent =
+    `${stats.total} TRANSAKSI`;
 }
 
-export function renderTradingJournal() {
-  const entriesRoot = $("journalEntries");
-  const countNode = $("journalEntryCount");
-  const overview = $("journalOverview");
+function filteredTrades() {
+  let trades = getTrades();
 
-  if (!entriesRoot) return;
+  if (filters.period !== "ALL") {
+    const today = getToday();
+    const month = today.slice(0, 7);
 
-  const entries = Array.isArray(journalData.entries)
-    ? [...journalData.entries]
-        .filter(Boolean)
-        .sort((a, b) =>
-          String(b.date || "").localeCompare(String(a.date || ""))
-        )
+    trades = trades.filter(trade => {
+      const date = trade.closeDate || trade.date;
+
+      if (filters.period === "TODAY") {
+        return date === today;
+      }
+
+      if (filters.period === "MONTH") {
+        return date.slice(0, 7) === month;
+      }
+
+      if (filters.period === "WEEK") {
+        const current = new Date(`${today}T00:00:00`);
+        const monday = new Date(current);
+
+        monday.setDate(
+          monday.getDate() - ((monday.getDay() + 6) % 7)
+        );
+
+        const start = monday.toISOString().slice(0, 10);
+
+        return date >= start && date <= today;
+      }
+
+      return true;
+    });
+  }
+
+  if (filters.direction !== "ALL") {
+    trades = trades.filter(
+      trade => trade.direction === filters.direction
+    );
+  }
+
+  if (filters.result !== "ALL") {
+    trades = trades.filter(
+      trade => trade.result === filters.result
+    );
+  }
+
+  if (filters.search) {
+    const query = filters.search.toLowerCase();
+
+    trades = trades.filter(trade =>
+      [
+        trade.id,
+        trade.symbol,
+        trade.direction,
+        trade.setup,
+        trade.session,
+        trade.note
+      ].some(value =>
+        String(value || "").toLowerCase().includes(query)
+      )
+    );
+  }
+
+  return trades.reverse();
+}
+
+function renderTrades() {
+  const trades = filteredTrades();
+
+  $("journalTradeRows").innerHTML = trades.length
+    ? trades.map(trade => `
+      <tr>
+        <td>${dateLabel(trade.closeDate || trade.date)}</td>
+
+        <td>
+          <span class="journal-direction ${trade.direction.toLowerCase()}">
+            ${escapeHTML(trade.direction)}
+          </span>
+          <small class="journal-sub">
+            ${escapeHTML(trade.symbol || "XAUUSD")}
+          </small>
+        </td>
+
+        <td>
+          ${fmt(trade.entry)} / ${fmt(trade.exit)}
+        </td>
+
+        <td>
+          ${fmt(trade.stopLoss)} / ${fmt(trade.takeProfit)}
+        </td>
+
+        <td>${fmt(trade.lot)}</td>
+
+        <td>
+          <span class="journal-badge ${trade.result.toLowerCase()}">
+            ${trade.result}
+          </span>
+        </td>
+
+        <td class="${trade.pips >= 0 ? "positive-text" : "negative-text"}">
+          ${trade.pips > 0 ? "+" : ""}${fmt(trade.pips)}
+        </td>
+
+        <td class="${trade.pnl >= 0 ? "positive-text" : "negative-text"}">
+          ${money(trade.pnl)}
+        </td>
+
+        <td>${fmt(trade.riskPercent)}%</td>
+      </tr>
+
+      ${(trade.setup || trade.note) ? `
+        <tr class="journal-note-row">
+          <td colspan="9">
+            ${trade.setup ? `<strong>${escapeHTML(trade.setup)}</strong>` : ""}
+            ${trade.note ? ` — ${escapeHTML(trade.note)}` : ""}
+          </td>
+        </tr>
+      ` : ""}
+    `).join("")
+    : `
+      <tr>
+        <td colspan="9" class="journal-no-data">
+          Belum ada transaksi yang cocok.
+        </td>
+      </tr>
+    `;
+
+  $("journalTradeCount").textContent =
+    `${trades.length} TRANSAKSI DITAMPILKAN`;
+}
+
+function getWeekStart(dateString) {
+  const date = new Date(`${dateString}T00:00:00`);
+
+  if (Number.isNaN(date.getTime())) return null;
+
+  date.setDate(date.getDate() - ((date.getDay() + 6) % 7));
+
+  return [
+    date.getFullYear(),
+    String(date.getMonth() + 1).padStart(2, "0"),
+    String(date.getDate()).padStart(2, "0")
+  ].join("-");
+}
+
+function groupTrades(trades, mode) {
+  const groups = new Map();
+
+  trades.forEach(trade => {
+    const date = trade.closeDate || trade.date;
+
+    if (!date) return;
+
+    let key = date;
+
+    if (mode === "week") {
+      key = getWeekStart(date);
+    }
+
+    if (mode === "month") {
+      key = date.slice(0, 7);
+    }
+
+    if (!key) return;
+
+    groups.set(
+      key,
+      (groups.get(key) || 0) + trade.pnl
+    );
+  });
+
+  return [...groups.entries()]
+    .sort((a, b) => a[0].localeCompare(b[0]))
+    .slice(-10)
+    .map(([label, value]) => ({
+      label: mode === "week"
+        ? dateLabel(label)
+        : label,
+      value
+    }));
+}
+
+function drawChart(canvasId, emptyId, data) {
+  const canvas = $(canvasId);
+  const empty = $(emptyId);
+
+  if (!canvas || !empty) return;
+
+  const width = Math.max(
+    260,
+    Math.floor(canvas.clientWidth || 400)
+  );
+
+  const height = 210;
+  const ratio = window.devicePixelRatio || 1;
+
+  canvas.width = width * ratio;
+  canvas.height = height * ratio;
+
+  const ctx = canvas.getContext("2d");
+
+  ctx.setTransform(ratio, 0, 0, ratio, 0, 0);
+  ctx.clearRect(0, 0, width, height);
+
+  empty.hidden = data.length > 0;
+
+  if (!data.length) return;
+
+  const pad = {
+    left: 38,
+    right: 12,
+    top: 22,
+    bottom: 43
+  };
+
+  const chartHeight = height - pad.top - pad.bottom;
+  const middle = pad.top + chartHeight / 2;
+
+  const maxValue = Math.max(
+    1,
+    ...data.map(item => Math.abs(item.value))
+  );
+
+  const scale = (chartHeight / 2 - 10) / maxValue;
+  const slot = (width - pad.left - pad.right) / data.length;
+  const barWidth = Math.min(30, slot * 0.55);
+
+  ctx.strokeStyle = "rgba(255,255,255,.16)";
+  ctx.beginPath();
+  ctx.moveTo(pad.left, middle);
+  ctx.lineTo(width - pad.right, middle);
+  ctx.stroke();
+
+  data.forEach((item, index) => {
+    const x = pad.left +
+      index * slot +
+      (slot - barWidth) / 2;
+
+    const barHeight = Math.abs(item.value) * scale;
+
+    const y = item.value >= 0
+      ? middle - barHeight
+      : middle;
+
+    ctx.fillStyle = item.value >= 0
+      ? "#54c99a"
+      : "#e47d82";
+
+    ctx.fillRect(
+      x,
+      y,
+      barWidth,
+      Math.max(2, barHeight)
+    );
+
+    ctx.fillStyle = "#b6bac4";
+    ctx.font = "10px sans-serif";
+    ctx.textAlign = "center";
+
+    ctx.fillText(
+      fmt(item.value, 0),
+      x + barWidth / 2,
+      item.value >= 0
+        ? y - 6
+        : y + barHeight + 12
+    );
+
+    ctx.save();
+
+    ctx.translate(
+      x + barWidth / 2,
+      height - 7
+    );
+
+    ctx.rotate(-0.35);
+    ctx.fillStyle = "#9298a5";
+    ctx.fillText(item.label, 0, 0);
+
+    ctx.restore();
+  });
+}
+
+function renderCharts() {
+  const trades = getTrades();
+
+  drawChart(
+    "journalDailyChart",
+    "journalDailyEmpty",
+    groupTrades(trades, "day")
+  );
+
+  drawChart(
+    "journalWeeklyChart",
+    "journalWeeklyEmpty",
+    groupTrades(trades, "week")
+  );
+
+  drawChart(
+    "journalMonthlyChart",
+    "journalMonthlyEmpty",
+    groupTrades(trades, "month")
+  );
+}
+
+function renderZones() {
+  const zones = Array.isArray(journalData.zones)
+    ? journalData.zones
     : [];
 
-  if (countNode) {
-    countNode.textContent = `${entries.length} CATATAN`;
-  }
+  const filtered = zones
+    .filter(Boolean)
+    .filter(zone => {
+      const status = String(zone.status || "").toUpperCase();
 
-  const weekly = entries.filter(
-    item => item.period === "weekly"
-  ).length;
+      return zoneTab === "ACTIVE"
+        ? status === "ACTIVE"
+        : ["TP", "DONE", "SL"].includes(status);
+    })
+    .sort((a, b) =>
+      String(b.date || "").localeCompare(String(a.date || ""))
+    );
 
-  const monthly = entries.filter(
-    item => item.period === "monthly"
-  ).length;
+  $("journalZones").innerHTML = filtered.length
+    ? `
+      <div class="journal-table-scroll">
+        <table class="journal-table">
+          <thead>
+            <tr>
+              <th>TANGGAL</th>
+              <th>ARAH</th>
+              <th>AREA ENTRY</th>
+              <th>STOP LOSS</th>
+              <th>TAKE PROFIT</th>
+              <th>STATUS</th>
+              <th>CATATAN</th>
+            </tr>
+          </thead>
 
-  const evaluations = entries.filter(
-    item => item.result === "profit" || item.result === "loss"
-  ).length;
+          <tbody>
+            ${filtered.map(zone => `
+              <tr>
+                <td>${dateLabel(zone.date)}</td>
 
-  if (overview) {
-    overview.innerHTML = `
-      <article class="journal-overview-card">
-        <span>TOTAL CATATAN</span>
-        <strong>${entries.length}</strong>
-        <small>Dokumentasi perjalanan</small>
-      </article>
+                <td>
+                  <span class="journal-direction ${String(zone.direction || "").toLowerCase()}">
+                    ${escapeHTML(zone.direction || "—")}
+                  </span>
+                </td>
 
-      <article class="journal-overview-card">
-        <span>EVALUASI MINGGUAN</span>
-        <strong>${weekly}</strong>
-        <small>Catatan per minggu</small>
-      </article>
+                <td>
+                  ${fmt(zone.entryLow)} – ${fmt(zone.entryHigh)}
+                </td>
 
-      <article class="journal-overview-card">
-        <span>REKAP BULANAN</span>
-        <strong>${monthly}</strong>
-        <small>Catatan per bulan</small>
-      </article>
+                <td>${fmt(zone.stopLoss)}</td>
+                <td>${fmt(zone.takeProfit)}</td>
 
-      <article class="journal-overview-card">
-        <span>EVALUASI HASIL</span>
-        <strong>${evaluations}</strong>
-        <small>Profit dan loss</small>
-      </article>
-    `;
-  }
+                <td>
+                  <span class="journal-badge ${String(zone.status).toLowerCase()}">
+                    ${escapeHTML(zone.status)}
+                  </span>
+                </td>
 
-  if (!entries.length) {
-    entriesRoot.innerHTML = `
+                <td>${escapeHTML(zone.note || "—")}</td>
+              </tr>
+            `).join("")}
+          </tbody>
+        </table>
+      </div>
+    `
+    : `
       <div class="journal-empty">
         <span>✧</span>
-        <h3>Catatan akan hadir di sini</h3>
+        <h3>
+          ${zoneTab === "ACTIVE"
+            ? "Belum ada zona aktif"
+            : "Belum ada riwayat zona"}
+        </h3>
         <p>
-          Dokumentasi evaluasi, kesalahan, dan pelajaran trading
-          akan ditampilkan di halaman ini.
+          Zona BUY dan SELL yang kamu catat akan tampil di bagian ini.
         </p>
       </div>
     `;
+}
 
-    return;
+function getDrawdown(trades) {
+  let balance = 0;
+  let peak = 0;
+  let maxDrawdown = 0;
+
+  trades.forEach(trade => {
+    balance += trade.pnl;
+    peak = Math.max(peak, balance);
+
+    maxDrawdown = Math.max(
+      maxDrawdown,
+      peak - balance
+    );
+  });
+
+  return maxDrawdown;
+}
+
+function renderRisk() {
+  const trades = getTrades();
+  const today = getToday();
+
+  const dailyTrades = trades.filter(
+    trade => (trade.closeDate || trade.date) === today
+  );
+
+  const stopLossCount = dailyTrades.filter(
+    trade => trade.result === "LOSS"
+  ).length;
+
+  const dailyLoss = dailyTrades.reduce(
+    (sum, trade) => sum + Math.max(0, -trade.pnl),
+    0
+  );
+
+  const baseBalance = Number(settings.riskBaseBalance);
+  const hasBaseBalance =
+    Number.isFinite(baseBalance) && baseBalance > 0;
+
+  const dailyLimit = hasBaseBalance
+    ? baseBalance * dailyLimitPercent / 100
+    : null;
+
+  const drawdown = getDrawdown(trades);
+
+  const lastRisk = [...trades]
+    .reverse()
+    .find(trade => trade.riskPercent > 0);
+
+  let alertClass = "safe";
+  let alertTitle = "RISK MONITORING AKTIF";
+  let alertText =
+    "Tetap ikuti trading plan dan batas risiko yang sudah kamu tetapkan.";
+
+  if (stopLossCount >= maxSL) {
+    alertClass = "danger";
+    alertTitle = "BATAS STOP LOSS HARIAN TERCAPAI";
+    alertText =
+      `Sudah ${stopLossCount} transaksi LOSS hari ini. Hentikan aktivitas trading sampai hari berikutnya.`;
+  } else if (stopLossCount === maxSL - 1) {
+    alertClass = "warning";
+    alertTitle = "MENDEKATI BATAS STOP LOSS";
+    alertText =
+      `Kamu sudah mengalami ${stopLossCount} transaksi LOSS hari ini. Satu loss lagi akan mencapai batas harian.`;
   }
 
-  entriesRoot.innerHTML = entries
-    .map(entryCard)
-    .join("");
+  if (
+    dailyLimit !== null &&
+    dailyLoss >= dailyLimit &&
+    dailyLimit > 0
+  ) {
+    alertClass = "danger";
+    alertTitle = "BATAS KERUGIAN HARIAN TERCAPAI";
+    alertText =
+      "Kerugian harian sudah mencapai batas nominal yang ditentukan. Hentikan aktivitas trading hari ini.";
+  }
+
+  $("journalRiskAlert").innerHTML = `
+    <div class="journal-risk-alert ${alertClass}">
+      <strong>${alertTitle}</strong>
+      <p>${alertText}</p>
+    </div>
+  `;
+
+  const cards = [
+    {
+      label: "LOSS HARI INI",
+      value: `${stopLossCount} / ${maxSL}`,
+      note: "Jumlah transaksi loss"
+    },
+    {
+      label: "KERUGIAN HARI INI",
+      value: money(dailyLoss),
+      note: dailyLimit === null
+        ? "Isi modal acuan di journal-data.js untuk mengaktifkan batas nominal."
+        : `Batas harian: ${money(dailyLimit)}`
+    },
+    {
+      label: "RISIKO TRANSAKSI TERAKHIR",
+      value: `${fmt(lastRisk?.riskPercent || 0)}%`,
+      note: `Panduan maksimal ${fmt(maxRisk)}%`
+    },
+    {
+      label: "MAX DRAWDOWN",
+      value: money(drawdown),
+      note: "Penurunan dari puncak hasil kumulatif"
+    }
+  ];
+
+  $("journalRiskCards").innerHTML = cards.map(card => `
+    <article class="journal-risk-card">
+      <span>${card.label}</span>
+      <strong>${card.value}</strong>
+      <small>${card.note}</small>
+    </article>
+  `).join("");
 }
+
+function bindEvents() {
+  $("journalSearch").addEventListener("input", event => {
+    filters.search = event.target.value.trim().toLowerCase();
+    renderTrades();
+  });
+
+  $("journalDirectionFilter").addEventListener("change", event => {
+    filters.direction = event.target.value;
+    renderTrades();
+  });
+
+  $("journalResultFilter").addEventListener("change", event => {
+    filters.result = event.target.value;
+    renderTrades();
+  });
+
+  $("journalPeriodFilter").addEventListener("change", event => {
+    filters.period = event.target.value;
+    renderTrades();
+  });
+
+  document.querySelectorAll("[data-journal-zone]").forEach(button => {
+    button.addEventListener("click", () => {
+      zoneTab = button.dataset.journalZone;
+
+      document.querySelectorAll("[data-journal-zone]").forEach(tab => {
+        tab.classList.toggle("active", tab === button);
+      });
+
+      renderZones();
+    });
+  });
+}
+
+export function renderTradingJournal() {
+  if (!$("journalOverview")) return;
+
+  if (!eventsBound) {
+    bindEvents();
+    eventsBound = true;
+  }
+
+  renderOverview();
+  renderTrades();
+  renderCharts();
+  renderZones();
+  renderRisk();
+}
+
+window.addEventListener("resize", () => {
+  const page = $("trading-journal");
+
+  if (page?.classList.contains("active")) {
+    renderCharts();
+  }
+});
