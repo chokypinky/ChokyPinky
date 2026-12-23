@@ -1158,181 +1158,186 @@
       </section>
 
       <!-- TRADING JOURNAL -->
-      <section class="page-section" id="trading-journal">
+      
+<section class="page-section" id="trading-journal">
 
-        <div class="page-heading journal-heading">
-          <span class="eyebrow">CHOKY PINKY • TRADING JOURNAL</span>
-          <h1>Journal <span class="gold-text">Trading</span></h1>
-          <p>Dokumentasikan transaksi, evaluasi performa, pantau zona trading, dan jaga disiplin manajemen risiko.</p>
-        </div>
+  <div class="page-heading journal-heading">
+    <span class="eyebrow">CHOKY PINKY • TRADING JOURNAL</span>
+    <h1>Journal <span class="gold-text">Trading</span></h1>
+    <p>Dokumentasikan transaksi, evaluasi performa, pantau zona trading, dan jaga disiplin manajemen risiko.</p>
+  </div>
 
-        <div class="journal-hero">
-          <div class="journal-hero-mark">▤</div>
-          <div>
-            <span class="eyebrow">TRADE • REVIEW • IMPROVE</span>
-            <h2>Trading Journal &amp; Performance</h2>
-            <p>Catat setiap transaksi dan evaluasi proses trading berdasarkan data.</p>
-          </div>
-        </div>
+  <div class="journal-hero">
+    <div class="journal-hero-mark">▤</div>
+    <div>
+      <span class="eyebrow">TRADE • REVIEW • IMPROVE</span>
+      <h2>Trading Journal &amp; Performance</h2>
+      <p>Catat setiap transaksi dan evaluasi proses trading berdasarkan data.</p>
+    </div>
+  </div>
 
-        <div class="journal-section-heading">
-          <div>
-            <span class="eyebrow">PERFORMANCE OVERVIEW</span>
-            <h2>Ringkasan Performa</h2>
-          </div>
-          <span class="journal-total" id="journalTradeCount">0 TRANSAKSI</span>
-        </div>
+  <!-- 1. TRADING ZONES -->
+  <div class="journal-section-heading">
+    <div>
+      <span class="eyebrow">TRADING ZONES</span>
+      <h2>Zona BUY / SELL</h2>
+    </div>
+  </div>
 
-        <div class="journal-overview" id="journalOverview"></div>
-        <div class="journal-best-worst" id="journalBestWorst"></div>
+  <div class="journal-panel">
+    <div class="journal-zone-tabs">
+      <button type="button" class="active" data-journal-zone="ACTIVE">
+        Zona Aktif
+      </button>
+      <button type="button" data-journal-zone="HISTORY">
+        Riwayat Zona
+      </button>
+    </div>
 
-        <div class="journal-section-heading">
-          <div>
-            <span class="eyebrow">PERFORMANCE ANALYSIS</span>
-            <h2>Grafik Hasil Trading</h2>
-          </div>
-        </div>
+    <div id="journalZones"></div>
+  </div>
 
-        <div class="journal-chart-grid">
+  <!-- 2. PERFORMANCE OVERVIEW -->
+  <div class="journal-section-heading">
+    <div>
+      <span class="eyebrow">PERFORMANCE OVERVIEW</span>
+      <h2>Ringkasan Performa</h2>
+    </div>
+    <span class="journal-total" id="journalTradeCount">0 TRANSAKSI</span>
+  </div>
 
-          <article class="journal-panel">
-            <div class="journal-panel-title">
-              <h3>Hasil Harian</h3>
-              <span>DAILY P/L</span>
-            </div>
-            <canvas id="journalDailyChart" aria-label="Grafik hasil trading harian"></canvas>
-            <p id="journalDailyEmpty" class="journal-chart-empty" hidden>Belum ada data grafik.</p>
-          </article>
+  <div class="journal-overview" id="journalOverview"></div>
+  <div class="journal-best-worst" id="journalBestWorst"></div>
 
-          <article class="journal-panel">
-            <div class="journal-panel-title">
-              <h3>Hasil Mingguan</h3>
-              <span>WEEKLY P/L</span>
-            </div>
-            <canvas id="journalWeeklyChart" aria-label="Grafik hasil trading mingguan"></canvas>
-            <p id="journalWeeklyEmpty" class="journal-chart-empty" hidden>Belum ada data grafik.</p>
-          </article>
+  <!-- 3. PERFORMANCE ANALYSIS -->
+  <div class="journal-section-heading">
+    <div>
+      <span class="eyebrow">PERFORMANCE ANALYSIS</span>
+      <h2>Grafik Hasil Trading</h2>
+    </div>
+  </div>
 
-          <article class="journal-panel">
-            <div class="journal-panel-title">
-              <h3>Hasil Bulanan</h3>
-              <span>MONTHLY P/L</span>
-            </div>
-            <canvas id="journalMonthlyChart" aria-label="Grafik hasil trading bulanan"></canvas>
-            <p id="journalMonthlyEmpty" class="journal-chart-empty" hidden>Belum ada data grafik.</p>
-          </article>
+  <div class="journal-chart-grid">
 
-        </div>
+    <article class="journal-panel">
+      <div class="journal-panel-title">
+        <h3>Hasil Harian</h3>
+        <span>DAILY P/L</span>
+      </div>
+      <canvas id="journalDailyChart"></canvas>
+      <p id="journalDailyEmpty" class="journal-chart-empty" hidden>
+        Belum ada data grafik.
+      </p>
+    </article>
 
-        <div class="journal-section-heading">
-          <div>
-            <span class="eyebrow">TRADE HISTORY</span>
-            <h2>Riwayat Transaksi</h2>
-          </div>
-        </div>
+    <article class="journal-panel">
+      <div class="journal-panel-title">
+        <h3>Hasil Mingguan</h3>
+        <span>WEEKLY P/L</span>
+      </div>
+      <canvas id="journalWeeklyChart"></canvas>
+      <p id="journalWeeklyEmpty" class="journal-chart-empty" hidden>
+        Belum ada data grafik.
+      </p>
+    </article>
 
-        <div class="journal-panel journal-history">
+    <article class="journal-panel">
+      <div class="journal-panel-title">
+        <h3>Hasil Bulanan</h3>
+        <span>MONTHLY P/L</span>
+      </div>
+      <canvas id="journalMonthlyChart"></canvas>
+      <p id="journalMonthlyEmpty" class="journal-chart-empty" hidden>
+        Belum ada data grafik.
+      </p>
+    </article>
 
-          <div class="journal-filters">
+  </div>
 
-            <input
-              id="journalSearch"
-              type="search"
-              placeholder="Cari transaksi..."
-              aria-label="Cari transaksi"
-            >
+  <!-- 4. RISK MANAGEMENT -->
+  <div class="journal-section-heading">
+    <div>
+      <span class="eyebrow">RISK MANAGEMENT</span>
+      <h2>Monitoring Manajemen Risiko</h2>
+    </div>
+  </div>
 
-            <select id="journalDirectionFilter" aria-label="Filter arah transaksi">
-              <option value="ALL">Semua arah</option>
-              <option value="BUY">BUY</option>
-              <option value="SELL">SELL</option>
-            </select>
+  <div id="journalRiskAlert"></div>
+  <div class="journal-risk-grid" id="journalRiskCards"></div>
 
-            <select id="journalResultFilter" aria-label="Filter hasil transaksi">
-              <option value="ALL">Semua hasil</option>
-              <option value="WIN">WIN</option>
-              <option value="LOSS">LOSS</option>
-              <option value="BE">BREAKEVEN</option>
-            </select>
+  <div class="journal-risk-reminder">
+    <strong>DISIPLIN ADALAH BAGIAN DARI STRATEGI.</strong>
+    <p>
+      Patuhi batas risiko per transaksi dan batas kerugian harian.
+      Jangan memaksakan entry untuk mengejar kerugian.
+    </p>
+  </div>
 
-            <select id="journalPeriodFilter" aria-label="Filter periode transaksi">
-              <option value="ALL">Semua periode</option>
-              <option value="TODAY">Hari ini</option>
-              <option value="WEEK">Minggu ini</option>
-              <option value="MONTH">Bulan ini</option>
-            </select>
+  <!-- 5. TRADE HISTORY -->
+  <div class="journal-section-heading">
+    <div>
+      <span class="eyebrow">TRADE HISTORY</span>
+      <h2>Riwayat Transaksi</h2>
+    </div>
+  </div>
 
-          </div>
+  <div class="journal-panel journal-history">
 
-          <div class="journal-table-scroll">
+    <div class="journal-filters">
 
-            <table class="journal-table">
+      <input
+        id="journalSearch"
+        type="search"
+        placeholder="Cari transaksi..."
+      >
 
-              <thead>
-                <tr>
-                  <th>TANGGAL</th>
-                  <th>ARAH / SYMBOL</th>
-                  <th>ENTRY / EXIT</th>
-                  <th>SL / TP</th>
-                  <th>LOT</th>
-                  <th>HASIL</th>
-                  <th>PIPS</th>
-                  <th>PROFIT / LOSS</th>
-                  <th>RISIKO</th>
-                </tr>
-              </thead>
+      <select id="journalDirectionFilter">
+        <option value="ALL">Semua arah</option>
+        <option value="BUY">BUY</option>
+        <option value="SELL">SELL</option>
+      </select>
 
-              <tbody id="journalTradeRows"></tbody>
+      <select id="journalResultFilter">
+        <option value="ALL">Semua hasil</option>
+        <option value="WIN">WIN</option>
+        <option value="LOSS">LOSS</option>
+        <option value="BE">BREAKEVEN</option>
+      </select>
 
-            </table>
+      <select id="journalPeriodFilter">
+        <option value="ALL">Semua periode</option>
+        <option value="TODAY">Hari ini</option>
+        <option value="WEEK">Minggu ini</option>
+        <option value="MONTH">Bulan ini</option>
+      </select>
 
-          </div>
+    </div>
 
-        </div>
+    <div class="journal-table-scroll">
 
-        <div class="journal-section-heading">
-          <div>
-            <span class="eyebrow">TRADING ZONES</span>
-            <h2>Zona BUY / SELL</h2>
-          </div>
-        </div>
+      <table class="journal-table">
+        <thead>
+          <tr>
+            <th>TANGGAL</th>
+            <th>ARAH / SYMBOL</th>
+            <th>ENTRY / EXIT</th>
+            <th>SL / TP</th>
+            <th>LOT</th>
+            <th>HASIL</th>
+            <th>PIPS</th>
+            <th>PROFIT / LOSS</th>
+            <th>RISIKO</th>
+          </tr>
+        </thead>
 
-        <div class="journal-panel">
+        <tbody id="journalTradeRows"></tbody>
+      </table>
 
-          <div class="journal-zone-tabs">
-            <button type="button" class="active" data-journal-zone="ACTIVE">
-              Zona Aktif
-            </button>
+    </div>
 
-            <button type="button" data-journal-zone="HISTORY">
-              Riwayat Zona
-            </button>
-          </div>
+  </div>
 
-          <div id="journalZones"></div>
-
-        </div>
-
-        <div class="journal-section-heading">
-          <div>
-            <span class="eyebrow">RISK MANAGEMENT</span>
-            <h2>Monitoring Manajemen Risiko</h2>
-          </div>
-        </div>
-
-        <div id="journalRiskAlert"></div>
-
-        <div class="journal-risk-grid" id="journalRiskCards"></div>
-
-        <div class="journal-risk-reminder">
-          <strong>DISIPLIN ADALAH BAGIAN DARI STRATEGI.</strong>
-          <p>
-            Patuhi batas risiko per transaksi dan batas kerugian harian.
-            Jangan memaksakan entry untuk mengejar kerugian.
-          </p>
-        </div>
-
-      </section>
+</section>
 
       <!-- PROFILE -->
       <section class="page-section" id="profile">
