@@ -76,8 +76,7 @@ export const journalData = {
       stopLoss: 3682,
       status: "ACTIVE"
     },
-     
-  ],{
+     {
       id: "ZONE-004",
       direction: "BUY",
       entryLow: 3593,
@@ -85,6 +84,7 @@ export const journalData = {
       stopLoss: 3592,
       status: "ACTIVE"
     }
+     ],
 
   // ==========================================================
   // TRADING JOURNAL | RIWAYAT TRANSAKSI
