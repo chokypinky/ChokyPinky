@@ -1,4 +1,3 @@
-
 /* ============================================================
    CHOKY PINKY | TRADING JOURNAL & DASHBOARD STYLE
 ============================================================ */
@@ -650,5 +649,106 @@
 
   .journal-chart-grid {
     gap: 10px;
+  }
+}
+
+
+/* ============================================================
+   ZONE CARDS - ENTRY RANGE + STOP LOSS
+============================================================ */
+
+.journal-zone-list {
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  gap: 12px;
+}
+
+.journal-zone-card {
+  min-width: 0;
+  padding: 17px;
+  border: 1px solid var(--border);
+  border-left: 3px solid var(--gold);
+  border-radius: 12px;
+  background: linear-gradient(145deg, #171b25, #10131a);
+}
+
+.journal-zone-card.buy {
+  border-left-color: var(--green);
+}
+
+.journal-zone-card.sell {
+  border-left-color: var(--red);
+}
+
+.journal-zone-card-top {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 8px;
+  margin-bottom: 15px;
+}
+
+.journal-zone-range {
+  display: block;
+  color: var(--gold-light);
+  font-size: clamp(20px, 2vw, 25px);
+  line-height: 1.3;
+  letter-spacing: .2px;
+  overflow-wrap: anywhere;
+}
+
+.journal-zone-stop {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 12px;
+  padding-top: 12px;
+  margin-top: 13px;
+  border-top: 1px solid rgba(255,255,255,.07);
+}
+
+.journal-zone-stop span {
+  color: var(--muted);
+  font-size: 9px;
+  font-weight: 700;
+  letter-spacing: .8px;
+}
+
+.journal-zone-stop strong {
+  color: var(--red);
+  font-size: 15px;
+}
+
+.journal-zone-meta {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: space-between;
+  gap: 8px;
+  margin-top: 11px;
+  color: var(--muted);
+  font-size: 10px;
+}
+
+.journal-zone-meta strong {
+  color: var(--text);
+  font-weight: 600;
+}
+
+.journal-zone-note {
+  margin-top: 10px;
+  color: var(--muted);
+  font-size: 10px;
+  line-height: 1.6;
+}
+
+@media (max-width: 850px) {
+  .journal-zone-list {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
+}
+
+@media (max-width: 520px) {
+  .journal-zone-list {
+    grid-template-columns: 1fr;
   }
 }
