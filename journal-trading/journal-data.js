@@ -62,6 +62,16 @@ export const journalData = {
     pips: 150,
     date: "2026-12-23"
   },
+     {
+    id: "ZONE-005",
+    direction: "BUY",
+    entryLow: 3573,
+    entryHigh: 3578,
+    stopLoss: 3568,
+    status: "ACTIVE",
+    pips: 0,
+    date: "2026-12-24"
+  },
   {
     id: "ZONE-004",
     direction: "BUY",
