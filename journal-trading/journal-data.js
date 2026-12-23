@@ -250,7 +250,26 @@ export const journalData = {
       session: "New York",
       setup: "Bearish Continuation",
       note: "Entry mengikuti tekanan seller."
-    }
+    },
+     {
+  id: "TRD-009",
+  date: "2026-12-23",
+  closeDate: "2026-12-23",
+  symbol: "XAUUSD",
+  direction: "BUY",
+  entry: 3595,
+  exit: 3608,
+  stopLoss: 3588,
+  takeProfit: 3608,
+  lot: 0.10,
+  result: "WIN",
+  pips: 130,
+  pnl: 130.00,
+  riskPercent: 1,
+  session: "New York",
+  setup: "ZONE-004 | BUY Zone",
+  note: "Entry dari zona BUY 3593–3597. TP tercapai di 3608."
+}
   ]
 
 };
