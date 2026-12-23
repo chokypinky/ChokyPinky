@@ -48,67 +48,159 @@ export const journalData = {
     timeZone: "Asia/Jakarta"
   },
 
-  trades: [
-    /*
-    {
-      id: "TRD-001",
-
-      // Tanggal entry dan tanggal posisi ditutup.
-      date: "2026-12-20",
-      closeDate: "2026-12-20",
-
-      symbol: "XAUUSD",
-      direction: "BUY",
-
-      entry: 4200.00,
-      exit: 4210.00,
-
-      stopLoss: 4195.00,
-      takeProfit: 4210.00,
-
-      lot: 0.10,
-
-      // WIN / LOSS / BE
-      result: "WIN",
-
-      // Isi sesuai konvensi pip platform kamu.
-      pips: 1000,
-
-      // Hasil bersih transaksi.
-      pnl: 65.50,
-
-      // Risiko aktual yang direncanakan dalam persen.
-      riskPercent: 1,
-
-      session: "London",
-      setup: "Breakout",
-
-      note: "Entry setelah candle konfirmasi."
-    }
-    */
-  ],
-
-  zones: [
-    /*
-    {
-      id: "ZONE-001",
-      date: "2026-12-20",
-
-      symbol: "XAUUSD",
-      direction: "BUY",
-
-      entryLow: 4200.00,
-      entryHigh: 4205.00,
-
-      stopLoss: 4190.00,
-      takeProfit: 4220.00,
-
-      // ACTIVE / TP / DONE / SL
-      status: "ACTIVE",
-
-      note: "Menunggu reaksi harga di area demand."
-    }
-    */
-  ]
+trades: [
+  {
+    id: "TRD-001",
+    date: "2026-12-17",
+    closeDate: "2026-12-17",
+    symbol: "XAUUSD",
+    direction: "BUY",
+    entry: 4300.00,
+    exit: 4310.00,
+    stopLoss: 4295.00,
+    takeProfit: 4310.00,
+    lot: 0.10,
+    result: "WIN",
+    pips: 100,
+    pnl: 50.00,
+    riskPercent: 1,
+    session: "London",
+    setup: "Breakout",
+    note: "Entry setelah candle konfirmasi bullish."
+  },
+  {
+    id: "TRD-002",
+    date: "2026-12-17",
+    closeDate: "2026-12-17",
+    symbol: "XAUUSD",
+    direction: "SELL",
+    entry: 4320.00,
+    exit: 4315.00,
+    stopLoss: 4325.00,
+    takeProfit: 4310.00,
+    lot: 0.10,
+    result: "WIN",
+    pips: 50,
+    pnl: 25.00,
+    riskPercent: 1,
+    session: "New York",
+    setup: "Resistance Rejection",
+    note: "Harga gagal menembus area resistance."
+  },
+  {
+    id: "TRD-003",
+    date: "2026-12-18",
+    closeDate: "2026-12-18",
+    symbol: "XAUUSD",
+    direction: "BUY",
+    entry: 4290.00,
+    exit: 4285.00,
+    stopLoss: 4285.00,
+    takeProfit: 4300.00,
+    lot: 0.10,
+    result: "LOSS",
+    pips: -50,
+    pnl: -25.00,
+    riskPercent: 1,
+    session: "Asia",
+    setup: "Demand Rejection",
+    note: "Entry terlalu cepat sebelum konfirmasi."
+  },
+  {
+    id: "TRD-004",
+    date: "2026-12-19",
+    closeDate: "2026-12-19",
+    symbol: "XAUUSD",
+    direction: "SELL",
+    entry: 4310.00,
+    exit: 4310.00,
+    stopLoss: 4315.00,
+    takeProfit: 4300.00,
+    lot: 0.10,
+    result: "BE",
+    pips: 0,
+    pnl: 0,
+    riskPercent: 1,
+    session: "London",
+    setup: "Trend Continuation",
+    note: "Posisi ditutup impas setelah harga kehilangan momentum."
+  },
+  {
+    id: "TRD-005",
+    date: "2026-12-20",
+    closeDate: "2026-12-20",
+    symbol: "XAUUSD",
+    direction: "BUY",
+    entry: 4280.00,
+    exit: 4292.00,
+    stopLoss: 4275.00,
+    takeProfit: 4295.00,
+    lot: 0.10,
+    result: "WIN",
+    pips: 120,
+    pnl: 60.00,
+    riskPercent: 1,
+    session: "New York",
+    setup: "Bullish Structure",
+    note: "Mengikuti arah struktur market."
+  },
+  {
+    id: "TRD-006",
+    date: "2026-12-21",
+    closeDate: "2026-12-21",
+    symbol: "XAUUSD",
+    direction: "SELL",
+    entry: 4305.00,
+    exit: 4310.00,
+    stopLoss: 4310.00,
+    takeProfit: 4295.00,
+    lot: 0.10,
+    result: "LOSS",
+    pips: -50,
+    pnl: -30.00,
+    riskPercent: 1,
+    session: "London",
+    setup: "Supply Rejection",
+    note: "Harga berhasil menembus area supply."
+  },
+  {
+    id: "TRD-007",
+    date: "2026-12-22",
+    closeDate: "2026-12-22",
+    symbol: "XAUUSD",
+    direction: "BUY",
+    entry: 4275.00,
+    exit: 4283.00,
+    stopLoss: 4270.00,
+    takeProfit: 4285.00,
+    lot: 0.10,
+    result: "WIN",
+    pips: 80,
+    pnl: 40.00,
+    riskPercent: 1,
+    session: "Asia",
+    setup: "Support Rejection",
+    note: "Entry setelah rejection pada area support."
+  },
+  {
+    id: "TRD-008",
+    date: "2026-12-23",
+    closeDate: "2026-12-23",
+    symbol: "XAUUSD",
+    direction: "SELL",
+    entry: 4295.00,
+    exit: 4287.00,
+    stopLoss: 4300.00,
+    takeProfit: 4285.00,
+    lot: 0.10,
+    result: "WIN",
+    pips: 80,
+    pnl: 40.00,
+    riskPercent: 1,
+    session: "New York",
+    setup: "Bearish Continuation",
+    note: "Entry mengikuti tekanan seller."
+  }
+],
 
 };
