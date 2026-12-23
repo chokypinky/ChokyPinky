@@ -826,9 +826,3 @@
     font-size: 10px;
   }
 }
-
-.journal-zone-card {
-  outline: 3px solid red !important;
-  padding: 8px !important;
-  background: #252525 !important;
-}
