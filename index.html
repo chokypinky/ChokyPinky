@@ -10,6 +10,7 @@
   <title>Choky Pinky | XAUUSD Learning</title>
 
   <link rel="stylesheet" href="./style.css">
+  <link rel="stylesheet" href="./journal.css">
 
   <style>
     /* =================================
@@ -415,6 +416,7 @@
       letter-spacing: 0.12em;
       font-weight: 800;
     }
+
   </style>
 
   <script type="module" src="./js/script.js"></script>
@@ -461,7 +463,6 @@
           ◉ Pertumbuhan Akun
         </a>
 
-        <!-- MENU BARU -->
         <a href="#trading-journal" class="nav-link" data-page="trading-journal">
           ▤ Journal Trading
         </a>
@@ -520,10 +521,28 @@
 
         </div>
 
+        <!-- STATISTIK -->
+        <div class="stats-grid">
+
+          <div class="stat-card">
+            <span>Total Level Pembelajaran</span>
+            <strong id="totalLevels">0</strong>
+          </div>
+
+          <div class="stat-card">
+            <span>Total Materi Pembelajaran</span>
+            <strong id="totalLessons">0</strong>
+          </div>
+
+        </div>
+
+        <!-- TENTANG WEBSITE -->
         <div class="dashboard-section">
+
           <div class="dashboard-section-heading">
             <span class="eyebrow">ABOUT THIS LEARNING SPACE</span>
             <h2>Bukan Sekadar Belajar Entry dan Exit</h2>
+
             <p>
               Tujuan belajar trading bukan hanya mengetahui kapan harus
               membeli atau menjual. Lebih dari itu, kita perlu memahami
@@ -533,16 +552,16 @@
 
           <div class="learning-grid">
 
-            <article class="learning-card">
+            <div class="learning-card">
               <div class="learning-icon">◈</div>
               <h3>Memahami Market</h3>
               <p>
                 Pelajari bagaimana market bekerja, memahami pergerakan
                 harga, serta mengenali karakter XAUUSD secara bertahap.
               </p>
-            </article>
+            </div>
 
-            <article class="learning-card">
+            <div class="learning-card">
               <div class="learning-icon">⌁</div>
               <h3>Menguji Strategi</h3>
               <p>
@@ -550,9 +569,9 @@
                 Pelajari, lakukan backtesting, evaluasi, dan cari tahu
                 apakah strategi tersebut sesuai dengan pemahamanmu.
               </p>
-            </article>
+            </div>
 
-            <article class="learning-card">
+            <div class="learning-card">
               <div class="learning-icon">◎</div>
               <h3>Membangun Pendirian</h3>
               <p>
@@ -560,14 +579,19 @@
                 Jangan bergantung pada signal atau mengikuti entry
                 orang lain tanpa memahami alasannya.
               </p>
-            </article>
+            </div>
 
           </div>
+
         </div>
 
+        <!-- PRINSIP BELAJAR -->
         <div class="dashboard-philosophy">
+
           <span class="eyebrow">THE WAY WE LEARN</span>
+
           <h2>Belajar dengan Pemahaman, Bukan Ketergantungan.</h2>
+
           <p>
             Saya percaya setiap trader perlu memiliki alasan sendiri
             sebelum mengambil keputusan di market. Signal mungkin
@@ -575,22 +599,28 @@
             kita mengetahui mengapa harus entry, kapan harus menunggu,
             dan kapan sebaiknya tidak melakukan transaksi.
           </p>
-          <p style="margin-top: 12px;">
+
+          <p style="margin-top: 13px;">
             Karena itu, materi di website ini disusun untuk membantu
             kamu belajar secara mandiri. Pelajari setiap pembahasan,
             uji apa yang dipelajari, dan kembangkan sistem trading
             berdasarkan proses serta hasil evaluasimu sendiri.
           </p>
+
           <div class="philosophy-quote">
             "Jangan hanya mencari tahu di mana harus entry.
             Belajarlah memahami mengapa kamu harus entry,
             bagaimana mengelola risikonya, dan kapan harus berhenti."
           </div>
+
         </div>
 
+        <!-- AJAKAN MENUJU PERTUMBUHAN AKUN TRADING -->
         <div class="dashboard-start">
+
           <div>
             <h3>Setiap Proses Punya Cerita, Setiap Perjalanan Punya Hasil.</h3>
+
             <p>
               Tidak semua perjalanan trading berjalan mulus. Ada hari ketika
               kita memperoleh keuntungan, ada pula hari ketika harus menerima
@@ -606,18 +636,25 @@
              data-page="trading-growth">
             Lihat Pertumbuhan Akun →
           </a>
+
         </div>
 
+        <!-- AJAKAN MENUJU BROKER PARTNER -->
         <div class="dashboard-start broker-dashboard-cta">
 
           <div>
             <span class="eyebrow">OUR BROKER PARTNERS</span>
+
             <h3>Temukan Partner Trading yang Tepat.</h3>
+
             <p>
               Setiap trader memiliki kebutuhan yang berbeda.
               Kenali broker partner Choky Pinky, pelajari pilihan akun,
               platform, dan fasilitas yang ditawarkan sebelum menentukan
               pilihan untuk perjalanan tradingmu.
+            </p>
+
+            <p style="margin-top: 10px;">
               Pilih dengan pemahaman, bukan sekadar mengikuti orang lain.
             </p>
           </div>
@@ -630,6 +667,7 @@
 
         </div>
 
+        <!-- AJAKAN MENUJU TRADING JOURNAL -->
         <div class="dashboard-start broker-dashboard-cta journal-dashboard-cta">
 
           <div>
@@ -697,118 +735,261 @@
             Setiap trader memiliki kebutuhan yang berbeda. Ada yang
             mengutamakan pilihan akun, ada yang memperhatikan platform,
             dan ada pula yang lebih fokus pada kondisi trading.
+          </p>
+          <p>
             Berikut beberapa broker partner yang saya bagikan agar kamu
             bisa mengenal pilihan yang tersedia sebelum memutuskan
             untuk membuka akun.
           </p>
         </div>
 
-        <!-- BROKER 01 -->
-        <article class="broker-card">
-          <span class="eyebrow">BROKER 01</span>
-          <h2>HFM</h2>
-          <h3>Pilihan Platform Trading yang Beragam</h3>
-          <p>
-            HFM menyediakan beberapa pilihan akun dan platform
-            yang bisa digunakan untuk mengakses pasar trading.
-          </p>
+        <div class="broker-grid">
 
-          <h4>Keunggulan yang Ditawarkan</h4>
-          <ul>
-            <li>Beragam pilihan akun: Cent, Zero, Pro, dan Premium.</li>
-            <li>Platform populer: MetaTrader 4 dan MetaTrader 5.</li>
-            <li>WebTrader: Mengakses chart TradingView melalui browser.</li>
-            <li>Akses mobile: Tersedia aplikasi HFM untuk perangkat seluler.</li>
-            <li>Beragam instrumen: Forex, logam, energi, indeks, dan instrumen lainnya.</li>
-          </ul>
+          <!-- HFM -->
+          <article class="broker-card">
+            <div class="broker-number">BROKER 01</div>
+            <div class="broker-logo hfm-logo">HFM</div>
 
-          <a href="#" target="_blank" rel="noopener noreferrer">Daftar HFM →</a>
-          <p><small>Pendaftaran melalui link referral Choky Pinky</small></p>
-        </article>
+            <h2>HFM</h2>
 
-        <!-- BROKER 02 -->
-        <article class="broker-card">
-          <span class="eyebrow">BROKER 02</span>
-          <h2>Valetax</h2>
-          <h3>Banyak Pilihan Akun untuk Berbagai Kebutuhan</h3>
-          <p>
-            Valetax menawarkan beberapa jenis akun yang dapat
-            dipelajari sesuai kebutuhan dan gaya trading masing-masing.
-          </p>
+            <p class="broker-tagline">
+              Pilihan Platform Trading yang Beragam
+            </p>
 
-          <h4>Keunggulan yang Ditawarkan</h4>
-          <ul>
-            <li>Beragam pilihan akun: Cent, Standard, ECN, Booster, Bonus, dan PRO.</li>
-            <li>Akun Cent: Mendukung transaksi dengan ukuran mikro.</li>
-            <li>Platform populer: Mendukung MetaTrader 4 dan MetaTrader 5.</li>
-            <li>Beragam instrumen: Forex, logam, energi, indeks, dan kripto.</li>
-          </ul>
+            <p>
+              HFM menyediakan beberapa pilihan akun dan platform
+              yang bisa digunakan untuk mengakses pasar trading.
+            </p>
 
-          <a href="#" target="_blank" rel="noopener noreferrer">Daftar Valetax →</a>
-          <p><small>Pendaftaran melalui link referral Choky Pinky</small></p>
-        </article>
+            <div class="broker-features">
+              <h3>Keunggulan yang Ditawarkan</h3>
+              <ul>
+                <li>
+                  <strong>Beragam pilihan akun:</strong>
+                  Cent, Zero, Pro, dan Premium.
+                </li>
+                <li>
+                  <strong>Platform populer:</strong>
+                  MetaTrader 4 dan MetaTrader 5.
+                </li>
+                <li>
+                  <strong>WebTrader:</strong>
+                  Mengakses chart TradingView melalui browser.
+                </li>
+                <li>
+                  <strong>Akses mobile:</strong>
+                  Tersedia aplikasi HFM untuk perangkat seluler.
+                </li>
+                <li>
+                  <strong>Beragam instrumen:</strong>
+                  Forex, logam, energi, indeks, dan instrumen lainnya.
+                </li>
+              </ul>
+            </div>
 
-        <!-- BROKER 03 -->
-        <article class="broker-card">
-          <span class="eyebrow">BROKER 03</span>
-          <h2>XM</h2>
-          <h3>Pilihan Akun dan Akses ke Berbagai Pasar Global</h3>
-          <p>
-            XM menyediakan pilihan akun trading dan akses ke berbagai
-            instrumen melalui platform MetaTrader. Pelajari ketentuan
-            setiap akun sebelum menentukan pilihan.
-          </p>
+            <a
+              href="https://www.hfmtrade-ind.com/sv/en/?refid=30438351"
+              class="broker-button"
+              target="_blank"
+              rel="noopener noreferrer"
+            >
+              Daftar HFM →
+            </a>
 
-          <h4>Keunggulan yang Ditawarkan</h4>
-          <ul>
-            <li>Beragam pilihan akun: Micro, Standard, Ultra Low Micro, dan Ultra Low Standard (ketersediaan dapat bergantung pada entitas dan wilayah).</li>
-            <li>Platform trading: Mendukung MetaTrader 4 (MT4) dan MetaTrader 5 (MT5), serta akses melalui aplikasi XM.</li>
-            <li>Beragam instrumen: Forex, logam mulia, energi, indeks saham, dan instrumen lainnya sesuai platform serta ketentuan akun.</li>
-            <li>Kondisi trading: XM mengiklankan spread kompetitif dan eksekusi cepat; spread bersifat variabel dan dapat melebar saat volatilitas tinggi.</li>
-            <li>Leverage fleksibel: Penawaran hingga 1000:1 pada ketentuan tertentu. Leverage meningkatkan potensi keuntungan sekaligus risiko kerugian.</li>
-            <li>Fasilitas akun: Tersedia akun demo untuk berlatih; ketentuan swap-free hanya berlaku pada instrumen atau kondisi tertentu.</li>
-          </ul>
+            <span class="broker-link-label">
+              Pendaftaran melalui link referral Choky Pinky
+            </span>
+          </article>
 
-          <a href="#" target="_blank" rel="noopener noreferrer">Daftar XM →</a>
-          <p><small>Pendaftaran melalui link referral Choky Pinky</small></p>
+          <!-- VALETAX -->
+          <article class="broker-card">
+            <div class="broker-number">BROKER 02</div>
+            <div class="broker-logo valetax-logo">VALETAX</div>
 
-          <p>
-            <small>
+            <h2>Valetax</h2>
+
+            <p class="broker-tagline">
+              Banyak Pilihan Akun untuk Berbagai Kebutuhan
+            </p>
+
+            <p>
+              Valetax menawarkan beberapa jenis akun yang dapat
+              dipelajari sesuai kebutuhan dan gaya trading masing-masing.
+            </p>
+
+            <div class="broker-features">
+              <h3>Keunggulan yang Ditawarkan</h3>
+              <ul>
+                <li>
+                  <strong>Beragam pilihan akun:</strong>
+                  Cent, Standard, ECN, Booster, Bonus, dan PRO.
+                </li>
+                <li>
+                  <strong>Akun Cent:</strong>
+                  Mendukung transaksi dengan ukuran mikro.
+                </li>
+                <li>
+                  <strong>Platform populer:</strong>
+                  Mendukung MetaTrader 4 dan MetaTrader 5.
+                </li>
+                <li>
+                  <strong>Beragam instrumen:</strong>
+                  Forex, logam, energi, indeks, dan kripto.
+                </li>
+              </ul>
+            </div>
+
+            <a
+              href="https://ma.valetaxid.com/p/6402719"
+              class="broker-button"
+              target="_blank"
+              rel="noopener noreferrer"
+            >
+              Daftar Valetax →
+            </a>
+
+            <span class="broker-link-label">
+              Pendaftaran melalui link referral Choky Pinky
+            </span>
+          </article>
+
+          <!-- XM -->
+          <article class="broker-card">
+            <div class="broker-number">BROKER 03</div>
+            <div class="broker-logo xm-logo">XM</div>
+
+            <h2>XM</h2>
+
+            <p class="broker-tagline">
+              Pilihan Akun dan Akses ke Berbagai Pasar Global
+            </p>
+
+            <p>
+              XM menyediakan pilihan akun trading dan akses ke berbagai
+              instrumen melalui platform MetaTrader. Pelajari ketentuan
+              setiap akun sebelum menentukan pilihan.
+            </p>
+
+            <div class="broker-features">
+              <h3>Keunggulan yang Ditawarkan</h3>
+              <ul>
+                <li>
+                  <strong>Beragam pilihan akun:</strong>
+                  Micro, Standard, Ultra Low Micro, dan Ultra Low Standard
+                  (ketersediaan dapat bergantung pada entitas dan wilayah).
+                </li>
+                <li>
+                  <strong>Platform trading:</strong>
+                  Mendukung MetaTrader 4 (MT4) dan MetaTrader 5 (MT5),
+                  serta akses melalui aplikasi XM.
+                </li>
+                <li>
+                  <strong>Beragam instrumen:</strong>
+                  Forex, logam mulia, energi, indeks saham, dan instrumen
+                  lainnya sesuai platform serta ketentuan akun.
+                </li>
+                <li>
+                  <strong>Kondisi trading:</strong>
+                  XM mengiklankan spread kompetitif dan eksekusi cepat;
+                  spread bersifat variabel dan dapat melebar saat volatilitas tinggi.
+                </li>
+                <li>
+                  <strong>Leverage fleksibel:</strong>
+                  Penawaran hingga 1000:1 pada ketentuan tertentu.
+                  Leverage meningkatkan potensi keuntungan sekaligus risiko kerugian.
+                </li>
+                <li>
+                  <strong>Fasilitas akun:</strong>
+                  Tersedia akun demo untuk berlatih; ketentuan swap-free
+                  hanya berlaku pada instrumen atau kondisi tertentu.
+                </li>
+              </ul>
+            </div>
+
+            <a
+              href="https://www.xmidtrade.com/referral?token=FKHRH6Ahi1HC4AbEAaa7vw"
+              class="broker-button"
+              target="_blank"
+              rel="noopener noreferrer"
+            >
+              Daftar XM →
+            </a>
+
+            <span class="broker-link-label">
+              Pendaftaran melalui link referral Choky Pinky
+            </span>
+
+            <p class="broker-note">
               Catatan: Bonus promosi, jika tersedia, memiliki syarat dan
               ketentuan. Bonus tidak dapat ditarik; hanya profit yang
               memenuhi ketentuan yang dapat ditarik. Periksa detail promo,
               biaya, dan ketentuan akun sebelum melakukan deposit.
-            </small>
-          </p>
-        </article>
+            </p>
+          </article>
 
-        <!-- BROKER 05 -->
-        <article class="broker-card">
-          <span class="eyebrow">BROKER 05</span>
-          <h2>JunoMarket</h2>
-          <h3>Pilihan Akun STP dan ECN</h3>
-          <p>
-            JunoMarket menawarkan beberapa jenis akun dengan
-            karakteristik trading yang berbeda untuk dipelajari
-            sebelum memilih akun.
-          </p>
+          <!-- JUNOMARKET -->
+          <article class="broker-card">
+            <div class="broker-number">BROKER 05</div>
+            <div class="broker-logo juno-logo">JUNO MARKET</div>
 
-          <h4>Keunggulan yang Ditawarkan</h4>
-          <ul>
-            <li>Pilihan akun: STP dan ECN.</li>
-            <li>Akun demo: Tersedia fasilitas latihan menggunakan akun demo.</li>
-            <li>Instrumen trading: Forex, logam, indeks saham, dan minyak.</li>
-            <li>Swap-free: Tersedia pada pilihan akun atau ketentuan tertentu.</li>
-            <li>Fleksibilitas akun: Pilihan akun dapat dipelajari sesuai kebutuhan trading.</li>
-          </ul>
+            <h2>JunoMarket</h2>
 
-          <a href="#" target="_blank" rel="noopener noreferrer">Daftar JunoMarket →</a>
-          <p><small>Pendaftaran melalui link referral Choky Pinky</small></p>
-        </article>
+            <p class="broker-tagline">
+              Pilihan Akun STP dan ECN
+            </p>
 
-        <div class="notice-card">
+            <p>
+              JunoMarket menawarkan beberapa jenis akun dengan
+              karakteristik trading yang berbeda untuk dipelajari
+              sebelum memilih akun.
+            </p>
+
+            <div class="broker-features">
+              <h3>Keunggulan yang Ditawarkan</h3>
+              <ul>
+                <li>
+                  <strong>Pilihan akun:</strong>
+                  STP dan ECN.
+                </li>
+                <li>
+                  <strong>Akun demo:</strong>
+                  Tersedia fasilitas latihan menggunakan akun demo.
+                </li>
+                <li>
+                  <strong>Instrumen trading:</strong>
+                  Forex, logam, indeks saham, dan minyak.
+                </li>
+                <li>
+                  <strong>Swap-free:</strong>
+                  Tersedia pada pilihan akun atau ketentuan tertentu.
+                </li>
+                <li>
+                  <strong>Fleksibilitas akun:</strong>
+                  Pilihan akun dapat dipelajari sesuai kebutuhan trading.
+                </li>
+              </ul>
+            </div>
+
+            <a
+              href="https://www.my.junoportal.com/id/auth?refercode=XTPryD"
+              class="broker-button"
+              target="_blank"
+              rel="noopener noreferrer"
+            >
+              Daftar JunoMarket →
+            </a>
+
+            <span class="broker-link-label">
+              Pendaftaran melalui link referral Choky Pinky
+            </span>
+          </article>
+
+        </div>
+
+        <div class="broker-cta">
           <span class="eyebrow">YOUR TRADING JOURNEY STARTS HERE</span>
-          <h3>Kenali Pilihanmu. Bangun Pendirianmu.</h3>
+          <h2>Kenali Pilihanmu. Bangun Pendirianmu.</h2>
+
           <p>
             Jangan memilih broker hanya karena mengikuti orang lain.
             Pelajari ketentuan, pahami biaya, sesuaikan dengan kebutuhan,
@@ -816,8 +997,9 @@
           </p>
         </div>
 
-        <div class="notice-card">
+        <div class="broker-disclaimer">
           <h3>Informasi dan Transparansi Referral</h3>
+
           <p>
             Link pendaftaran di halaman ini merupakan link referral
             Choky Pinky. Saya mungkin menerima manfaat atau komisi
@@ -975,45 +1157,180 @@
 
       </section>
 
-      <!-- JOURNAL TRADING BARU -->
+      <!-- TRADING JOURNAL -->
       <section class="page-section" id="trading-journal">
 
-        <div class="page-heading">
-          <span class="eyebrow">TRADING JOURNAL &amp; PERFORMANCE</span>
+        <div class="page-heading journal-heading">
+          <span class="eyebrow">CHOKY PINKY • TRADING JOURNAL</span>
           <h1>Journal <span class="gold-text">Trading</span></h1>
-          <p>
-            Catat setiap transaksi, dokumentasikan alasan entry dan exit,
-            lalu evaluasi hasil trading secara konsisten.
-          </p>
+          <p>Dokumentasikan transaksi, evaluasi performa, pantau zona trading, dan jaga disiplin manajemen risiko.</p>
         </div>
 
-        <div class="notice-card">
-          <h3>Catatan Perjalanan Trading</h3>
-          <p>
-            Gunakan halaman ini sebagai ruang untuk mendokumentasikan proses
-            trading XAUUSD. Setiap catatan sebaiknya memuat rencana transaksi,
-            alasan mengambil posisi, pengelolaan risiko, hasil akhir, dan
-            evaluasi agar keputusan berikutnya dibuat berdasarkan proses
-            yang terukur.
-          </p>
+        <div class="journal-hero">
+          <div class="journal-hero-mark">▤</div>
+          <div>
+            <span class="eyebrow">TRADE • REVIEW • IMPROVE</span>
+            <h2>Trading Journal &amp; Performance</h2>
+            <p>Catat setiap transaksi dan evaluasi proses trading berdasarkan data.</p>
+          </div>
         </div>
 
-        <div class="notice-card">
-          <h3>Prinsip Evaluasi</h3>
-          <p>
-            Jangan hanya mencatat transaksi yang menghasilkan profit.
-            Catat juga transaksi yang mengalami loss, kesalahan analisis,
-            pelanggaran trading plan, serta kondisi ketika memilih untuk
-            tidak masuk market. Konsistensi pencatatan membantu melihat
-            pola dan kebiasaan trading dari waktu ke waktu.
-          </p>
+        <div class="journal-section-heading">
+          <div>
+            <span class="eyebrow">PERFORMANCE OVERVIEW</span>
+            <h2>Ringkasan Performa</h2>
+          </div>
+          <span class="journal-total" id="journalTradeCount">0 TRANSAKSI</span>
         </div>
 
-        <p class="growth-disclaimer">
-          Halaman Journal Trading ini merupakan halaman informasi.
-          Formulir input, penyimpanan catatan, dan statistik jurnal belum
-          terhubung pada versi ini.
-        </p>
+        <div class="journal-overview" id="journalOverview"></div>
+        <div class="journal-best-worst" id="journalBestWorst"></div>
+
+        <div class="journal-section-heading">
+          <div>
+            <span class="eyebrow">PERFORMANCE ANALYSIS</span>
+            <h2>Grafik Hasil Trading</h2>
+          </div>
+        </div>
+
+        <div class="journal-chart-grid">
+
+          <article class="journal-panel">
+            <div class="journal-panel-title">
+              <h3>Hasil Harian</h3>
+              <span>DAILY P/L</span>
+            </div>
+            <canvas id="journalDailyChart" aria-label="Grafik hasil trading harian"></canvas>
+            <p id="journalDailyEmpty" class="journal-chart-empty" hidden>Belum ada data grafik.</p>
+          </article>
+
+          <article class="journal-panel">
+            <div class="journal-panel-title">
+              <h3>Hasil Mingguan</h3>
+              <span>WEEKLY P/L</span>
+            </div>
+            <canvas id="journalWeeklyChart" aria-label="Grafik hasil trading mingguan"></canvas>
+            <p id="journalWeeklyEmpty" class="journal-chart-empty" hidden>Belum ada data grafik.</p>
+          </article>
+
+          <article class="journal-panel">
+            <div class="journal-panel-title">
+              <h3>Hasil Bulanan</h3>
+              <span>MONTHLY P/L</span>
+            </div>
+            <canvas id="journalMonthlyChart" aria-label="Grafik hasil trading bulanan"></canvas>
+            <p id="journalMonthlyEmpty" class="journal-chart-empty" hidden>Belum ada data grafik.</p>
+          </article>
+
+        </div>
+
+        <div class="journal-section-heading">
+          <div>
+            <span class="eyebrow">TRADE HISTORY</span>
+            <h2>Riwayat Transaksi</h2>
+          </div>
+        </div>
+
+        <div class="journal-panel journal-history">
+
+          <div class="journal-filters">
+
+            <input
+              id="journalSearch"
+              type="search"
+              placeholder="Cari transaksi..."
+              aria-label="Cari transaksi"
+            >
+
+            <select id="journalDirectionFilter" aria-label="Filter arah transaksi">
+              <option value="ALL">Semua arah</option>
+              <option value="BUY">BUY</option>
+              <option value="SELL">SELL</option>
+            </select>
+
+            <select id="journalResultFilter" aria-label="Filter hasil transaksi">
+              <option value="ALL">Semua hasil</option>
+              <option value="WIN">WIN</option>
+              <option value="LOSS">LOSS</option>
+              <option value="BE">BREAKEVEN</option>
+            </select>
+
+            <select id="journalPeriodFilter" aria-label="Filter periode transaksi">
+              <option value="ALL">Semua periode</option>
+              <option value="TODAY">Hari ini</option>
+              <option value="WEEK">Minggu ini</option>
+              <option value="MONTH">Bulan ini</option>
+            </select>
+
+          </div>
+
+          <div class="journal-table-scroll">
+
+            <table class="journal-table">
+
+              <thead>
+                <tr>
+                  <th>TANGGAL</th>
+                  <th>ARAH / SYMBOL</th>
+                  <th>ENTRY / EXIT</th>
+                  <th>SL / TP</th>
+                  <th>LOT</th>
+                  <th>HASIL</th>
+                  <th>PIPS</th>
+                  <th>PROFIT / LOSS</th>
+                  <th>RISIKO</th>
+                </tr>
+              </thead>
+
+              <tbody id="journalTradeRows"></tbody>
+
+            </table>
+
+          </div>
+
+        </div>
+
+        <div class="journal-section-heading">
+          <div>
+            <span class="eyebrow">TRADING ZONES</span>
+            <h2>Zona BUY / SELL</h2>
+          </div>
+        </div>
+
+        <div class="journal-panel">
+
+          <div class="journal-zone-tabs">
+            <button type="button" class="active" data-journal-zone="ACTIVE">
+              Zona Aktif
+            </button>
+
+            <button type="button" data-journal-zone="HISTORY">
+              Riwayat Zona
+            </button>
+          </div>
+
+          <div id="journalZones"></div>
+
+        </div>
+
+        <div class="journal-section-heading">
+          <div>
+            <span class="eyebrow">RISK MANAGEMENT</span>
+            <h2>Monitoring Manajemen Risiko</h2>
+          </div>
+        </div>
+
+        <div id="journalRiskAlert"></div>
+
+        <div class="journal-risk-grid" id="journalRiskCards"></div>
+
+        <div class="journal-risk-reminder">
+          <strong>DISIPLIN ADALAH BAGIAN DARI STRATEGI.</strong>
+          <p>
+            Patuhi batas risiko per transaksi dan batas kerugian harian.
+            Jangan memaksakan entry untuk mengejar kerugian.
+          </p>
+        </div>
 
       </section>
 
@@ -1170,6 +1487,36 @@
     </main>
 
   </div>
+
+  <!-- TRADING JOURNAL MODULE -->
+  <script type="module">
+    import { renderTradingJournal } from "./journal.js";
+
+    const journalPage = document.getElementById("trading-journal");
+
+    if (journalPage) {
+
+      let wasActive = false;
+
+      const renderWhenVisible = () => {
+
+        const isActive = journalPage.classList.contains("active");
+
+        if (isActive && !wasActive) {
+          requestAnimationFrame(() => renderTradingJournal());
+        }
+
+        wasActive = isActive;
+      };
+
+      new MutationObserver(renderWhenVisible).observe(journalPage, {
+        attributes: true,
+        attributeFilter: ["class"]
+      });
+
+      renderWhenVisible();
+    }
+  </script>
 
 </body>
 </html>
