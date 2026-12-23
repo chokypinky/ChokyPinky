@@ -58,28 +58,8 @@ export const journalData = {
     entryLow: 3573,
     entryHigh: 3581,
     stopLoss: 3568,
-    status: "ACTIVE",
-    pips: 0,
-    date: "2026-12-23"
-  },
-  {
-    id: "ZONE-002",
-    direction: "SELL",
-    entryLow: 3659,
-    entryHigh: 3664,
-    stopLoss: 3669,
-    status: "ACTIVE",
-    pips: 0,
-    date: "2026-12-23"
-  },
-  {
-    id: "ZONE-003",
-    direction: "SELL",
-    entryLow: 3671,
-    entryHigh: 3677,
-    stopLoss: 3682,
-    status: "ACTIVE",
-    pips: 0,
+    status: "TP",
+    pips: 150,
     date: "2026-12-23"
   },
   {
