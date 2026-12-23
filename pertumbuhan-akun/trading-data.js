@@ -82,7 +82,13 @@ export const tradingData = {
       type: "profit",
       amount: 245686,
       note: "Profit trading XAUUSD"
-    }
+    },
+      {
+    date: "2026-12-24",
+    type: "withdrawal",
+    amount: 3000000,
+    note: "Tarik Profit"
+  }
 
   ]
 };
