@@ -1,4 +1,3 @@
-
 <!DOCTYPE html>
 <html lang="id">
 <head>
@@ -409,14 +408,14 @@
         padding: 22px 19px;
       }
     }
-  
+
     .nozax-logo {
       color: #f2c46d;
       letter-spacing: 0.12em;
       font-weight: 800;
     }
 
-</style>
+  </style>
 
   <script type="module" src="./js/script.js"></script>
 </head>
@@ -439,9 +438,15 @@
         <p>Independent Retail Trader</p>
       </div>
 
+      <!-- NAVIGASI UTAMA -->
       <nav class="navigation">
+
         <a href="#dashboard" class="nav-link active" data-page="dashboard">
           ⌂ Dashboard
+        </a>
+
+        <a href="#profile" class="nav-link" data-page="profile">
+          ◎ Profil Trader
         </a>
 
         <a href="#roadmap" class="nav-link" data-page="roadmap">
@@ -452,13 +457,10 @@
           ◈ Broker Partner
         </a>
 
-        <a href="#profile" class="nav-link" data-page="profile">
-          ◎ Profil Trader
-        </a>
-
         <a href="#trading-growth" class="nav-link" data-page="trading-growth">
           ◉ Pertumbuhan Akun
         </a>
+
       </nav>
 
       <div class="sidebar-bottom">
@@ -655,6 +657,36 @@
              class="primary-button nav-link"
              data-page="brokers">
             Jelajahi Broker Partner →
+          </a>
+
+        </div>
+
+        <!-- AJAKAN MENUJU TRADING JOURNAL -->
+        <div class="dashboard-start broker-dashboard-cta journal-dashboard-cta">
+
+          <div>
+            <span class="eyebrow">TRADING JOURNAL &amp; PERFORMANCE</span>
+
+            <h3>Jangan Hanya Melihat Hasil. Pelajari Setiap Prosesnya.</h3>
+
+            <p>
+              Setiap transaksi punya cerita dan setiap keputusan punya alasan.
+              Catat perjalanan tradingmu, evaluasi hasil BUY dan SELL,
+              pahami kesalahan, serta lihat perkembangan performamu dari
+              waktu ke waktu.
+            </p>
+
+            <p style="margin-top: 10px;">
+              Trader yang berkembang bukan hanya mencari keuntungan,
+              tetapi juga belajar dari setiap keputusan dan menjaga disiplin
+              dalam mengelola risiko.
+            </p>
+          </div>
+
+          <a href="#trading-journal"
+             class="primary-button nav-link"
+             data-page="trading-journal">
+            Buka Trading Journal →
           </a>
 
         </div>
@@ -988,6 +1020,7 @@
 
       <!-- PERTUMBUHAN AKUN TRADING -->
       <section class="page-section" id="trading-growth">
+
         <div class="page-heading growth-heading">
           <span class="eyebrow">CHOKY PINKY • TRADING PERFORMANCE</span>
           <h1>Pertumbuhan Akun <span class="gold-text">Trading Live</span></h1>
@@ -1001,82 +1034,121 @@
         </div>
 
         <div class="growth-summary-grid">
+
           <article class="growth-card growth-card-primary">
             <span class="growth-card-label">SALDO AKUN SAAT INI</span>
             <strong id="growthCurrentBalance">Rp0</strong>
             <small id="growthBalanceCaption">Saldo setelah transaksi tercatat</small>
           </article>
+
           <article class="growth-card">
             <span class="growth-card-label">TOTAL PROFIT TRADING</span>
             <strong id="growthTotalProfit" class="growth-positive">Rp0</strong>
             <small>Akumulasi profit kotor</small>
           </article>
+
           <article class="growth-card">
             <span class="growth-card-label">TOTAL LOSS TRADING</span>
             <strong id="growthTotalLoss" class="growth-negative">Rp0</strong>
             <small>Akumulasi kerugian</small>
           </article>
+
           <article class="growth-card">
             <span class="growth-card-label">TOTAL WITHDRAWAL</span>
             <strong id="growthTotalWithdrawal">Rp0</strong>
             <small>Total dana yang ditarik</small>
           </article>
+
         </div>
 
         <div class="growth-secondary-grid">
+
           <article class="growth-mini-card">
             <span>MODAL AWAL</span>
             <strong id="growthInitialBalance">Rp0</strong>
           </article>
+
           <article class="growth-mini-card">
             <span>NET PROFIT / LOSS</span>
             <strong id="growthNetProfit">Rp0</strong>
           </article>
+
           <article class="growth-mini-card">
             <span>PERTUMBUHAN TRADING</span>
             <strong id="growthPercentage">0,00%</strong>
           </article>
+
           <article class="growth-mini-card">
             <span>TOTAL DEPOSIT</span>
             <strong id="growthTotalDeposit">Rp0</strong>
           </article>
+
         </div>
 
         <div class="growth-panel">
+
           <div class="growth-panel-heading">
             <div>
               <span class="eyebrow">ACCOUNT PERFORMANCE</span>
               <h2>Grafik Perkembangan Saldo</h2>
             </div>
+
             <span class="growth-chart-unit">IDR / RUPIAH</span>
           </div>
+
           <div class="growth-chart-wrap">
             <canvas id="growthBalanceChart" height="280" aria-label="Grafik perkembangan saldo akun" role="img"></canvas>
           </div>
-          <p id="growthChartEmpty" class="growth-empty" hidden>Grafik akan terbentuk setelah transaksi ditambahkan di file js/trading-data.js.</p>
+
+          <p id="growthChartEmpty" class="growth-empty" hidden>
+            Grafik akan terbentuk setelah transaksi ditambahkan di file js/trading-data.js.
+          </p>
+
         </div>
 
         <div class="growth-panel">
+
           <div class="growth-panel-heading">
             <div>
               <span class="eyebrow">TRANSACTION RECORD</span>
               <h2>Riwayat Pertumbuhan Akun</h2>
             </div>
+
             <span id="growthTransactionCount" class="growth-count">0 TRANSAKSI</span>
           </div>
+
           <div class="growth-table-wrap">
+
             <table class="growth-table">
+
               <thead>
-                <tr><th>Tanggal</th><th>Jenis</th><th>Keterangan</th><th class="number-cell">Nominal</th><th class="number-cell">Saldo</th></tr>
+                <tr>
+                  <th>Tanggal</th>
+                  <th>Jenis</th>
+                  <th>Keterangan</th>
+                  <th class="number-cell">Nominal</th>
+                  <th class="number-cell">Saldo</th>
+                </tr>
               </thead>
+
               <tbody id="growthTransactionRows">
-                <tr><td colspan="5" class="growth-empty-cell">Belum ada transaksi.</td></tr>
+                <tr>
+                  <td colspan="5" class="growth-empty-cell">
+                    Belum ada transaksi.
+                  </td>
+                </tr>
               </tbody>
+
             </table>
+
           </div>
+
         </div>
 
-        <p class="growth-disclaimer">Informasi ini merupakan rekap berdasarkan data yang dimasukkan secara manual ke file JavaScript. Angka bukan sinkronisasi otomatis dari broker atau MetaTrader.</p>
+        <p class="growth-disclaimer">
+          Informasi ini merupakan rekap berdasarkan data yang dimasukkan secara manual ke file JavaScript. Angka bukan sinkronisasi otomatis dari broker atau MetaTrader.
+        </p>
+
       </section>
 
       <!-- PROFILE -->
@@ -1220,10 +1292,13 @@
 
       <!-- FOOTER -->
       <footer class="footer">
+
         <p>
           © <span id="currentYear"></span> Choky Pinky
         </p>
+
         <span>Learn Independently. Trade Responsibly.</span>
+
       </footer>
 
     </main>
