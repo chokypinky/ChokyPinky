@@ -692,8 +692,8 @@ const part17DeepDive = `
 // DATA LEVEL 17
 // ======================================================
 
-const level17 = {
-  title: "Judol vs Trading Mirip di Layar, Beda 180 Derajat",
+const level17 = {title 
+  title: "JUDOL vs TRADING MIRIP di LAYAR, BEDA 180 DERAJAT",
   description:
     "Materi lengkap tentang perbedaan judi online dan trading, psikologi, probabilitas, expectancy, risk-reward, position sizing, drawdown, martingale, trading edge, backtesting, jurnal, dan disiplin risiko.",
   lessons: [
