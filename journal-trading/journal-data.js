@@ -50,10 +50,10 @@ export const journalData = {
   zones: [
     {
       id: "ZONE-006",
-      direction: "SELL",
-      entryLow: 3671,
-      entryHigh: 3677,
-      stopLoss: 3682,
+      direction: "BUY",
+      entryLow: 3612,
+      entryHigh: 3619,
+      stopLoss: 3624,
       status: "ACTIVE",
       pips: 0,
       date: "2026-12-24"
