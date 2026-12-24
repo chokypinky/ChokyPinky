@@ -1,25 +1,13 @@
 
-import { levels } from "./levels/index.js";
+import { levels } from "../levels/index.js";
 import { renderTradingDashboard } from "../pertumbuhan-akun/trading.js";
 import { renderTradingJournal } from "../journal-trading/journal.js";
 
 const $ = (id) => document.getElementById(id);
 
 /* ============================================================
-   DASHBOARD
+   UTILITIES
 ============================================================ */
-
-function totalLessonCount() {
-  return levels.reduce(
-    (sum, level) => sum + level.lessons.length,
-    0
-  );
-}
-
-function renderDashboard() {
-  $("totalLevels").textContent = levels.length;
-  $("totalLessons").textContent = totalLessonCount();
-}
 
 function escapeHTML(value = "") {
   return String(value).replace(/[&<>"']/g, char => ({
@@ -31,16 +19,41 @@ function escapeHTML(value = "") {
   })[char]);
 }
 
+function safeRender(callback, featureName) {
+  try {
+    callback();
+  } catch (error) {
+    console.error(`Gagal menjalankan ${featureName}:`, error);
+  }
+}
+
+/* ============================================================
+   DASHBOARD
+============================================================ */
+
+function totalLessonCount() {
+  return levels.reduce(
+    (sum, level) => sum + (level.lessons?.length || 0),
+    0
+  );
+}
+
+function renderDashboard() {
+  const totalLevels = $("totalLevels");
+  const totalLessons = $("totalLessons");
+
+  if (totalLevels) totalLevels.textContent = levels.length;
+  if (totalLessons) totalLessons.textContent = totalLessonCount();
+}
+
 /* ============================================================
    INSTALL TRADING JOURNAL
-   Halaman dibuat secara dinamis.
-   Menu lama tetap digunakan.
 ============================================================ */
 
 function installJournalPage() {
 
-  // Memuat stylesheet tambahan.
-  if (!document.querySelector('link[data-journal-style]')) {
+  // Stylesheet
+  if (!document.querySelector("[data-journal-style]")) {
     const stylesheet = document.createElement("link");
 
     stylesheet.rel = "stylesheet";
@@ -50,7 +63,7 @@ function installJournalPage() {
     document.head.appendChild(stylesheet);
   }
 
-  // Menambahkan menu Trading Journal jika belum ada.
+  // Menu
   const navigation = document.querySelector(".navigation");
 
   if (
@@ -67,7 +80,7 @@ function installJournalPage() {
     navigation.appendChild(link);
   }
 
-  // Membuat halaman Trading Journal.
+  // Halaman Journal
   const main = document.querySelector(".main-content");
   const profile = $("profile");
 
@@ -78,11 +91,7 @@ function installJournalPage() {
     section.id = "trading-journal";
 
     section.innerHTML = `
-
-      <!-- HEADER -->
-
       <div class="page-heading journal-heading">
-
         <span class="eyebrow">
           CHOKY PINKY • PERFORMANCE &amp; RISK
         </span>
@@ -95,23 +104,13 @@ function installJournalPage() {
           Catat transaksi, ukur performa, dan jaga disiplin
           trading XAUUSD.
         </p>
-
       </div>
 
-
-      <!-- HERO -->
-
       <div class="journal-hero">
-
-        <div class="journal-hero-mark">
-          ✦
-        </div>
+        <div class="journal-hero-mark">✦</div>
 
         <div>
-
-          <span class="eyebrow">
-            TRADING IS A PROCESS
-          </span>
+          <span class="eyebrow">TRADING IS A PROCESS</span>
 
           <h2>
             Jangan hanya melihat hasil. Pahami prosesnya.
@@ -121,66 +120,32 @@ function installJournalPage() {
             Semua statistik dihitung dari riwayat transaksi
             yang kamu catat secara manual.
           </p>
-
         </div>
-
       </div>
 
-
-      <!-- OVERVIEW -->
-
       <div class="journal-section-heading">
-
         <div>
-          <span class="eyebrow">
-            PERFORMANCE OVERVIEW
-          </span>
-
-          <h2>
-            Ringkasan Performa
-          </h2>
+          <span class="eyebrow">PERFORMANCE OVERVIEW</span>
+          <h2>Ringkasan Performa</h2>
         </div>
 
-        <span
-          class="journal-total"
-          id="journalTradeCount"
-        >
+        <span class="journal-total" id="journalTradeCount">
           0 TRANSAKSI
         </span>
-
       </div>
 
-      <div
-        class="journal-overview"
-        id="journalOverview"
-      ></div>
-
-      <div
-        class="journal-best-worst"
-        id="journalBestWorst"
-      ></div>
-
-
-      <!-- CHARTS -->
+      <div class="journal-overview" id="journalOverview"></div>
+      <div class="journal-best-worst" id="journalBestWorst"></div>
 
       <div class="journal-section-heading">
-
         <div>
-          <span class="eyebrow">
-            PERFORMANCE ANALYSIS
-          </span>
-
-          <h2>
-            Grafik Performa
-          </h2>
+          <span class="eyebrow">PERFORMANCE ANALYSIS</span>
+          <h2>Grafik Performa</h2>
         </div>
-
       </div>
 
       <div class="journal-chart-grid">
-
         <article class="journal-panel">
-
           <div class="journal-panel-title">
             <h3>Performa Harian</h3>
             <span>NET P/L</span>
@@ -188,19 +153,12 @@ function installJournalPage() {
 
           <canvas id="journalDailyChart"></canvas>
 
-          <p
-            id="journalDailyEmpty"
-            class="journal-chart-empty"
-            hidden
-          >
+          <p id="journalDailyEmpty" class="journal-chart-empty" hidden>
             Belum ada data transaksi.
           </p>
-
         </article>
 
-
         <article class="journal-panel">
-
           <div class="journal-panel-title">
             <h3>Performa Mingguan</h3>
             <span>NET P/L</span>
@@ -208,19 +166,12 @@ function installJournalPage() {
 
           <canvas id="journalWeeklyChart"></canvas>
 
-          <p
-            id="journalWeeklyEmpty"
-            class="journal-chart-empty"
-            hidden
-          >
+          <p id="journalWeeklyEmpty" class="journal-chart-empty" hidden>
             Belum ada data transaksi.
           </p>
-
         </article>
 
-
         <article class="journal-panel">
-
           <div class="journal-panel-title">
             <h3>Performa Bulanan</h3>
             <span>NET P/L</span>
@@ -228,40 +179,21 @@ function installJournalPage() {
 
           <canvas id="journalMonthlyChart"></canvas>
 
-          <p
-            id="journalMonthlyEmpty"
-            class="journal-chart-empty"
-            hidden
-          >
+          <p id="journalMonthlyEmpty" class="journal-chart-empty" hidden>
             Belum ada data transaksi.
           </p>
-
         </article>
-
       </div>
-
-
-      <!-- TRADE HISTORY -->
 
       <div class="journal-section-heading">
-
         <div>
-          <span class="eyebrow">
-            TRADE HISTORY
-          </span>
-
-          <h2>
-            Riwayat Transaksi
-          </h2>
+          <span class="eyebrow">TRADE HISTORY</span>
+          <h2>Riwayat Transaksi</h2>
         </div>
-
       </div>
 
-
       <div class="journal-panel journal-history">
-
         <div class="journal-filters">
-
           <input
             id="journalSearch"
             type="search"
@@ -269,70 +201,28 @@ function installJournalPage() {
           >
 
           <select id="journalPeriodFilter">
-
-            <option value="ALL">
-              Semua Periode
-            </option>
-
-            <option value="TODAY">
-              Hari Ini
-            </option>
-
-            <option value="WEEK">
-              Minggu Ini
-            </option>
-
-            <option value="MONTH">
-              Bulan Ini
-            </option>
-
+            <option value="ALL">Semua Periode</option>
+            <option value="TODAY">Hari Ini</option>
+            <option value="WEEK">Minggu Ini</option>
+            <option value="MONTH">Bulan Ini</option>
           </select>
-
 
           <select id="journalDirectionFilter">
-
-            <option value="ALL">
-              BUY &amp; SELL
-            </option>
-
-            <option value="BUY">
-              BUY
-            </option>
-
-            <option value="SELL">
-              SELL
-            </option>
-
+            <option value="ALL">BUY &amp; SELL</option>
+            <option value="BUY">BUY</option>
+            <option value="SELL">SELL</option>
           </select>
-
 
           <select id="journalResultFilter">
-
-            <option value="ALL">
-              Semua Hasil
-            </option>
-
-            <option value="WIN">
-              WIN
-            </option>
-
-            <option value="LOSS">
-              LOSS
-            </option>
-
-            <option value="BE">
-              BREAKEVEN
-            </option>
-
+            <option value="ALL">Semua Hasil</option>
+            <option value="WIN">WIN</option>
+            <option value="LOSS">LOSS</option>
+            <option value="BE">BREAKEVEN</option>
           </select>
-
         </div>
 
-
         <div class="journal-table-scroll">
-
           <table class="journal-table">
-
             <thead>
               <tr>
                 <th>TANGGAL</th>
@@ -348,35 +238,19 @@ function installJournalPage() {
             </thead>
 
             <tbody id="journalTradeRows"></tbody>
-
           </table>
-
         </div>
-
       </div>
-
-
-      <!-- ZONES -->
 
       <div class="journal-section-heading">
-
         <div>
-          <span class="eyebrow">
-            BUY &amp; SELL PLANNING
-          </span>
-
-          <h2>
-            Zona Trading
-          </h2>
+          <span class="eyebrow">BUY &amp; SELL PLANNING</span>
+          <h2>Zona Trading</h2>
         </div>
-
       </div>
 
-
       <div class="journal-panel">
-
         <div class="journal-zone-tabs">
-
           <button
             type="button"
             class="active"
@@ -391,66 +265,37 @@ function installJournalPage() {
           >
             Riwayat Zona
           </button>
-
         </div>
 
         <div id="journalZones"></div>
-
       </div>
-
-
-      <!-- RISK MANAGEMENT -->
 
       <div class="journal-section-heading">
-
         <div>
-          <span class="eyebrow">
-            RISK MANAGEMENT
-          </span>
-
-          <h2>
-            Kontrol Risiko
-          </h2>
+          <span class="eyebrow">RISK MANAGEMENT</span>
+          <h2>Kontrol Risiko</h2>
         </div>
-
       </div>
 
-
       <div id="journalRiskAlert"></div>
-
-      <div
-        class="journal-risk-grid"
-        id="journalRiskCards"
-      ></div>
-
+      <div class="journal-risk-grid" id="journalRiskCards"></div>
 
       <div class="journal-risk-reminder">
-
-        <strong>
-          Aturan Disiplin Choky Pinky
-        </strong>
+        <strong>Aturan Disiplin Choky Pinky</strong>
 
         <p>
           Jika sudah mengalami 3 transaksi loss dalam satu hari,
           berhenti trading. Jangan mengejar kerugian dengan
           memaksakan entry baru.
         </p>
-
       </div>
-
     `;
 
     main.insertBefore(section, profile);
   }
 
-
-  // ==========================================================
-  // DASHBOARD GREETING
-  // ==========================================================
-
-  const hero = document.querySelector(
-    "#dashboard .hero-content"
-  );
+  // Greeting Dashboard
+  const hero = document.querySelector("#dashboard .hero-content");
 
   if (hero && !$("dashboardGreeting")) {
     const greeting = document.createElement("p");
@@ -461,28 +306,17 @@ function installJournalPage() {
     const hour = new Date().getHours();
 
     const phrase =
-      hour < 11
-        ? "Selamat pagi"
-        : hour < 15
-          ? "Selamat siang"
-          : hour < 18
-            ? "Selamat sore"
-            : "Selamat malam";
+      hour < 11 ? "Selamat pagi" :
+      hour < 15 ? "Selamat siang" :
+      hour < 18 ? "Selamat sore" :
+      "Selamat malam";
 
     greeting.textContent = `${phrase}, Trader.`;
 
-    hero.insertBefore(
-      greeting,
-      hero.firstElementChild
-    );
+    hero.insertBefore(greeting, hero.firstElementChild);
   }
 
-
-  // ==========================================================
-  // GROWTH MONTHLY CARD
-  // Tetap mempertahankan tambahan pada fitur Pertumbuhan Akun.
-  // ==========================================================
-
+  // Growth Monthly Card
   const secondary = document.querySelector(
     "#trading-growth .growth-secondary-grid"
   );
@@ -495,9 +329,7 @@ function installJournalPage() {
     card.innerHTML = `
       <span>PERFORMA BULAN INI</span>
 
-      <strong id="growthMonthlyPerformance">
-        —
-      </strong>
+      <strong id="growthMonthlyPerformance">—</strong>
 
       <small id="growthMonthlyCaption">
         Belum ada transaksi bulan ini
@@ -507,36 +339,72 @@ function installJournalPage() {
     secondary.appendChild(card);
   }
 
-
-  // ==========================================================
-  // FOOTER EXTRA
-  // ==========================================================
-
+  // Footer
   const footer = document.querySelector(".footer");
 
-  if (
-    footer &&
-    !footer.querySelector(".footer-extra")
-  ) {
+  if (footer && !footer.querySelector(".footer-extra")) {
     const extra = document.createElement("small");
 
     extra.className = "footer-extra";
-
     extra.textContent =
       "Berpikir mandiri • Disiplin • Kelola risiko";
 
     footer.appendChild(extra);
   }
-
 }
 
-
 /* ============================================================
-   NAVIGASI HALAMAN
+   RENDER FITUR BERDASARKAN HALAMAN
 ============================================================ */
 
+function renderPageFeature(pageId) {
+  if (pageId === "trading-growth") {
+    safeRender(renderTradingDashboard, "Trading Dashboard");
+  }
+
+  if (pageId === "trading-journal") {
+    safeRender(renderTradingJournal, "Trading Journal");
+  }
+}
+
+/* ============================================================
+   NAVIGASI
+============================================================ */
+
+function showPage(pageId) {
+  const target = $(pageId);
+
+  if (!target) {
+    console.warn(`Halaman tidak ditemukan: ${pageId}`);
+    return;
+  }
+
+  const lessonPage = $("lessonPage");
+
+  if (lessonPage) {
+    lessonPage.classList.add("hidden");
+  }
+
+  document.querySelectorAll(".page-section").forEach(section => {
+    section.classList.toggle("active", section.id === pageId);
+  });
+
+  document.querySelectorAll(".nav-link").forEach(link => {
+    link.classList.toggle("active", link.dataset.page === pageId);
+  });
+
+  $("sidebar")?.classList.remove("open");
+
+  window.scrollTo({
+    top: 0,
+    behavior: "smooth"
+  });
+
+  renderPageFeature(pageId);
+}
+
 function navigateTo(pageId) {
-  if (!document.getElementById(pageId)) return;
+  if (!$ (pageId)) return;
 
   history.pushState(
     {
@@ -548,41 +416,7 @@ function navigateTo(pageId) {
   );
 
   showPage(pageId);
-
-  if (pageId === "trading-growth") {
-    renderTradingDashboard();
-  }
-
-  if (pageId === "trading-journal") {
-    renderTradingJournal();
-  }
 }
-
-function showPage(pageId) {
-  $("lessonPage").classList.add("hidden");
-
-  document.querySelectorAll(".page-section").forEach(section => {
-    section.classList.toggle(
-      "active",
-      section.id === pageId
-    );
-  });
-
-  document.querySelectorAll(".nav-link").forEach(link => {
-    link.classList.toggle(
-      "active",
-      link.dataset.page === pageId
-    );
-  });
-
-  $("sidebar").classList.remove("open");
-
-  window.scrollTo({
-    top: 0,
-    behavior: "smooth"
-  });
-}
-
 
 /* ============================================================
    ROADMAP
@@ -591,49 +425,31 @@ function showPage(pageId) {
 function renderRoadmap() {
   const container = $("roadmapGrid");
 
+  if (!container) return;
+
   container.innerHTML = levels.map((level, index) => `
-
     <article class="level-card">
-
       <div class="level-top">
-
-        <span class="level-number">
-          LEVEL ${index}
-        </span>
+        <span class="level-number">LEVEL ${index}</span>
 
         <span class="level-status">
           ${level.lessons.length} Materi
         </span>
-
       </div>
 
-      <h3>
-        ${escapeHTML(level.title)}
-      </h3>
+      <h3>${escapeHTML(level.title)}</h3>
 
-      <p>
-        ${escapeHTML(level.description)}
-      </p>
+      <p>${escapeHTML(level.description)}</p>
 
       <div class="level-footer">
+        <span>${level.lessons.length} materi pembelajaran</span>
 
-        <span>
-          ${level.lessons.length} materi pembelajaran
-        </span>
-
-        <button
-          class="level-button"
-          data-level="${index}"
-        >
+        <button class="level-button" data-level="${index}">
           Buka Level →
         </button>
-
       </div>
-
     </article>
-
   `).join("");
-
 
   container.querySelectorAll("[data-level]").forEach(button => {
     button.addEventListener("click", () => {
@@ -641,7 +457,6 @@ function renderRoadmap() {
     });
   });
 }
-
 
 /* ============================================================
    MEMBUKA MATERI
@@ -672,53 +487,43 @@ function openLevel(
     section.classList.remove("active");
   });
 
-  $("lessonPage").classList.remove("hidden");
+  const lessonPage = $("lessonPage");
 
-  $("lessonHeader").innerHTML = `
+  if (!lessonPage) return;
 
+  lessonPage.classList.remove("hidden");
+
+  const lessonHeader = $("lessonHeader");
+  const lessonList = $("lessonList");
+
+  if (!lessonHeader || !lessonList) return;
+
+  lessonHeader.innerHTML = `
     <div class="lesson-heading">
-
       <span class="eyebrow">
         LEARNING ROADMAP / LEVEL ${levelIndex}
       </span>
 
-      <h1>
-        ${escapeHTML(level.title)}
-      </h1>
+      <h1>${escapeHTML(level.title)}</h1>
 
-      <p>
-        ${escapeHTML(level.description)}
-      </p>
-
+      <p>${escapeHTML(level.description)}</p>
     </div>
-
   `;
 
-
-  $("lessonList").innerHTML = level.lessons.map(
+  lessonList.innerHTML = level.lessons.map(
     (lesson, lessonIndex) => `
-
-      <article
-        class="lesson-item"
-        id="lesson-${lessonIndex}"
-      >
-
+      <article class="lesson-item" id="lesson-${lessonIndex}">
         <button
           class="lesson-title"
           data-lesson="${lessonIndex}"
         >
-
           <span>
             MATERI ${lessonIndex + 1}
             · ${escapeHTML(lesson.title)}
           </span>
 
-          <span class="lesson-toggle">
-            +
-          </span>
-
+          <span class="lesson-toggle">+</span>
         </button>
-
 
         <div
           class="lesson-body material-content hidden"
@@ -726,55 +531,41 @@ function openLevel(
         >
           ${lesson.content}
         </div>
-
       </article>
-
     `
   ).join("");
 
+  lessonList.querySelectorAll("[data-lesson]").forEach(button => {
+    button.addEventListener("click", () => {
+      const index = Number(button.dataset.lesson);
+      const body = $(`body-${index}`);
+      const icon = button.querySelector(".lesson-toggle");
 
-  $("lessonList")
-    .querySelectorAll("[data-lesson]")
-    .forEach(button => {
+      if (!body || !icon) return;
 
-      button.addEventListener("click", () => {
+      body.classList.toggle("hidden");
 
-        const index = Number(button.dataset.lesson);
-
-        const body = $("body-" + index);
-
-        const icon = button.querySelector(".lesson-toggle");
-
-        body.classList.toggle("hidden");
-
-        icon.textContent =
-          body.classList.contains("hidden")
-            ? "+"
-            : "−";
-
-      });
-
+      icon.textContent = body.classList.contains("hidden")
+        ? "+"
+        : "−";
     });
-
+  });
 
   if (openLessonIndex !== null) {
-    const body = $("body-" + openLessonIndex);
+    const body = $(`body-${openLessonIndex}`);
 
     if (body) {
       body.classList.remove("hidden");
 
-      const button = document.querySelector(
+      const button = lessonList.querySelector(
         `[data-lesson="${openLessonIndex}"]`
       );
 
-      if (button) {
-        button.querySelector(
-          ".lesson-toggle"
-        ).textContent = "−";
-      }
+      button?.querySelector(".lesson-toggle") &&
+        (button.querySelector(".lesson-toggle").textContent = "−");
 
       setTimeout(() => {
-        $("lesson-" + openLessonIndex).scrollIntoView({
+        $(`lesson-${openLessonIndex}`)?.scrollIntoView({
           behavior: "smooth",
           block: "start"
         });
@@ -782,8 +573,7 @@ function openLevel(
     }
   }
 
-
-  $("sidebar").classList.remove("open");
+  $("sidebar")?.classList.remove("open");
 
   window.scrollTo({
     top: 0,
@@ -791,9 +581,8 @@ function openLevel(
   });
 }
 
-
 /* ============================================================
-   MEMBACA HALAMAN DARI RIWAYAT BROWSER
+   RESTORE HALAMAN DARI HISTORY
 ============================================================ */
 
 function restorePageFromHistory() {
@@ -802,12 +591,7 @@ function restorePageFromHistory() {
   const lessonMatch = hash.match(/^lesson-(\d+)$/);
 
   if (lessonMatch) {
-    openLevel(
-      Number(lessonMatch[1]),
-      null,
-      false
-    );
-
+    openLevel(Number(lessonMatch[1]), null, false);
     return;
   }
 
@@ -820,85 +604,57 @@ function restorePageFromHistory() {
     "trading-journal"
   ];
 
-  if (validPages.includes(hash)) {
-    showPage(hash);
+  const pageId = validPages.includes(hash)
+    ? hash
+    : "dashboard";
 
-    if (hash === "trading-growth") {
-      renderTradingDashboard();
-    }
-
-    if (hash === "trading-journal") {
-      renderTradingJournal();
-    }
-
-    return;
-  }
-
-  showPage("dashboard");
+  showPage(pageId);
 }
 
-
 /* ============================================================
-   INSTALL FITUR TAMBAHAN
+   EVENT LISTENERS
 ============================================================ */
 
+// Pasang fitur tambahan
 installJournalPage();
 
+// Navigasi menggunakan event delegation.
+// Menu yang dibuat dinamis juga tetap bisa diklik.
+document.addEventListener("click", event => {
+  const link = event.target.closest(".nav-link");
 
-/* ============================================================
-   KLIK NAVIGASI
-============================================================ */
+  if (!link) return;
 
-document.querySelectorAll(".nav-link").forEach(link => {
+  const pageId = link.dataset.page;
 
-  link.addEventListener("click", event => {
+  if (!pageId) return;
 
-    event.preventDefault();
-
-    const page = link.dataset.page;
-
-    if (page) {
-      navigateTo(page);
-    }
-
-  });
-
+  event.preventDefault();
+  navigateTo(pageId);
 });
 
-
-/* ============================================================
-   TOMBOL KEMBALI DI HALAMAN MATERI
-============================================================ */
-
-$("backButton").addEventListener("click", () => {
+// Tombol kembali dari materi
+$("backButton")?.addEventListener("click", () => {
   history.back();
 });
 
-
-/* ============================================================
-   TOMBOL MENU MOBILE
-============================================================ */
-
-$("menuToggle").addEventListener("click", () => {
-  $("sidebar").classList.toggle("open");
+// Menu mobile
+$("menuToggle")?.addEventListener("click", () => {
+  $("sidebar")?.classList.toggle("open");
 });
 
-
-/* ============================================================
-   TOMBOL BACK HP / BROWSER
-============================================================ */
-
-window.addEventListener("popstate", () => {
-  restorePageFromHistory();
-});
-
+// Tombol Back HP / Browser
+window.addEventListener("popstate", restorePageFromHistory);
 
 /* ============================================================
    TAHUN FOOTER
 ============================================================ */
 
-$("currentYear").textContent = new Date().getFullYear();
+const currentYear = $("currentYear");
 
+if (currentYear) {
+  currentYear.textContent = new Date().getFullYear();
+}
 
 /* ============================================================
    RENDER AWAL
@@ -907,35 +663,29 @@ $("currentYear").textContent = new Date().getFullYear();
 renderDashboard();
 renderRoadmap();
 
-
 /* ============================================================
    HALAMAN AWAL
 ============================================================ */
 
 const initialHash = location.hash.replace("#", "");
-
 const initialLesson = initialHash.match(/^lesson-(\d+)$/);
 
 if (initialLesson) {
+  const levelIndex = Number(initialLesson[1]);
 
   history.replaceState(
     {
       appNavigation: true,
       page: "lesson",
-      levelIndex: Number(initialLesson[1])
+      levelIndex
     },
     "",
-    location.href
+    `#lesson-${levelIndex}`
   );
 
-  openLevel(
-    Number(initialLesson[1]),
-    null,
-    false
-  );
+  openLevel(levelIndex, null, false);
 
 } else {
-
   const validPages = [
     "dashboard",
     "roadmap",
@@ -959,13 +709,4 @@ if (initialLesson) {
   );
 
   showPage(initialPage);
-
-  if (initialPage === "trading-growth") {
-    renderTradingDashboard();
-  }
-
-  if (initialPage === "trading-journal") {
-    renderTradingJournal();
-  }
-
 }
