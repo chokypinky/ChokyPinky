@@ -13,82 +13,41 @@ export const tradingData = {
   currency: "IDR",
 
   // Modal awal akun
-  initialBalance: 10000000,
+  initialBalance: 2000000,
 
   // Tanggal mulai pencatatan
-  startDate: "2026-12-01",
+  startDate: "2027-01-01",
 
   // Riwayat seluruh transaksi
   transactions: [
 
     // 1. DEPOSIT
     {
-      date: "2026-12-02",
+      date: "2027-01-01",
       type: "deposit",
       amount: 2000000,
-      note: "Deposit tambahan modal"
+      note: "Deposit Modal Awal"
     },
-
-    // 2. PROFIT
     {
-      date: "2026-12-03",
-      type: "profit",
-      amount: 500000,
-      note: "Profit trading XAUUSD"
-    },
-
-    // 3. LOSS
-    {
-      date: "2026-12-04",
+      date: "2027-01-01",
       type: "loss",
-      amount: 150000,
+      amount: 80250,
       note: "Loss trading XAUUSD"
     },
-
-    // 4. PROFIT
     {
-      date: "2026-12-05",
+      date: "2027-01-01",
       type: "profit",
-      amount: 750000,
+      amount: 235400,
       note: "Profit trading XAUUSD"
     },
-
-    // 5. WITHDRAWAL
     {
-      date: "2026-12-06",
+      date: "2027-01-02",
       type: "withdrawal",
-      amount: 1000000,
+      amount: 700000,
       note: "Withdrawal ke rekening bank"
-    },
+    }
 
-    // 6. LOSS
-    {
-      date: "2026-12-07",
-      type: "loss",
-      amount: 200000,
-      note: "Loss trading XAUUSD"
-    },
 
-    // 7. PROFIT
-    {
-      date: "2026-12-08",
-      type: "profit",
-      amount: 400000,
-      note: "Profit trading XAUUSD"
-    },
-        // 8. PROFIT
-    {
-      date: "2026-12-23",
-      type: "profit",
-      amount: 245686,
-      note: "Profit trading XAUUSD"
-    },
-      {
-    date: "2026-12-24",
-    type: "withdrawal",
-    amount: 3000000,
-    note: "Tarik Profit"
-  }
 
   ]
 };
