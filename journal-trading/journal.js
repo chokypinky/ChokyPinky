@@ -1,3 +1,4 @@
+
 import { journalData } from "./journal-data.js";
 
 const $ = id => document.getElementById(id);
@@ -66,7 +67,9 @@ function dateLabel(value) {
 
   const date = new Date(`${value}T00:00:00`);
 
-  if (Number.isNaN(date.getTime())) return escapeHTML(value);
+  if (Number.isNaN(date.getTime())) {
+    return escapeHTML(value);
+  }
 
   return new Intl.DateTimeFormat("id-ID", {
     day: "2-digit",
@@ -233,12 +236,37 @@ function renderOverview() {
     `${stats.total} TRANSAKSI`;
 }
 
+function getWeekStart(dateString) {
+  const parts = String(dateString || "").split("-").map(Number);
+
+  if (
+    parts.length !== 3 ||
+    parts.some(value => !Number.isFinite(value))
+  ) {
+    return null;
+  }
+
+  const [year, month, day] = parts;
+  const date = new Date(year, month - 1, day);
+
+  if (Number.isNaN(date.getTime())) return null;
+
+  date.setDate(date.getDate() - ((date.getDay() + 6) % 7));
+
+  return [
+    date.getFullYear(),
+    String(date.getMonth() + 1).padStart(2, "0"),
+    String(date.getDate()).padStart(2, "0")
+  ].join("-");
+}
+
 function filteredTrades() {
   let trades = getTrades();
 
   if (filters.period !== "ALL") {
     const today = getToday();
     const month = today.slice(0, 7);
+    const weekStart = getWeekStart(today);
 
     trades = trades.filter(trade => {
       const date = trade.closeDate || trade.date;
@@ -252,16 +280,9 @@ function filteredTrades() {
       }
 
       if (filters.period === "WEEK") {
-        const current = new Date(`${today}T00:00:00`);
-        const monday = new Date(current);
-
-        monday.setDate(
-          monday.getDate() - ((monday.getDay() + 6) % 7)
-        );
-
-        const start = monday.toISOString().slice(0, 10);
-
-        return date >= start && date <= today;
+        return weekStart &&
+          date >= weekStart &&
+          date <= today;
       }
 
       return true;
@@ -365,20 +386,6 @@ function renderTrades() {
     `${trades.length} TRANSAKSI DITAMPILKAN`;
 }
 
-function getWeekStart(dateString) {
-  const date = new Date(`${dateString}T00:00:00`);
-
-  if (Number.isNaN(date.getTime())) return null;
-
-  date.setDate(date.getDate() - ((date.getDay() + 6) % 7));
-
-  return [
-    date.getFullYear(),
-    String(date.getMonth() + 1).padStart(2, "0"),
-    String(date.getDate()).padStart(2, "0")
-  ].join("-");
-}
-
 function groupTrades(trades, mode) {
   const groups = new Map();
 
@@ -434,6 +441,8 @@ function drawChart(canvasId, emptyId, data) {
   canvas.height = height * ratio;
 
   const ctx = canvas.getContext("2d");
+
+  if (!ctx) return;
 
   ctx.setTransform(ratio, 0, 0, ratio, 0, 0);
   ctx.clearRect(0, 0, width, height);
@@ -735,22 +744,22 @@ function renderRisk() {
 }
 
 function bindEvents() {
-  $("journalSearch").addEventListener("input", event => {
+  $("journalSearch")?.addEventListener("input", event => {
     filters.search = event.target.value.trim().toLowerCase();
     renderTrades();
   });
 
-  $("journalDirectionFilter").addEventListener("change", event => {
+  $("journalDirectionFilter")?.addEventListener("change", event => {
     filters.direction = event.target.value;
     renderTrades();
   });
 
-  $("journalResultFilter").addEventListener("change", event => {
+  $("journalResultFilter")?.addEventListener("change", event => {
     filters.result = event.target.value;
     renderTrades();
   });
 
-  $("journalPeriodFilter").addEventListener("change", event => {
+  $("journalPeriodFilter")?.addEventListener("change", event => {
     filters.period = event.target.value;
     renderTrades();
   });
