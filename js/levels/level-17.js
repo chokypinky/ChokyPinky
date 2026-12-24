@@ -698,11 +698,11 @@ const level17 = {
     "Materi lengkap tentang perbedaan judi online dan trading, psikologi, probabilitas, expectancy, risk-reward, position sizing, drawdown, martingale, trading edge, backtesting, jurnal, dan disiplin risiko.",
   lessons: [
     {
-      title: "Bagian 1 — Judol vs Trading: Memahami Perbedaannya",
+      title: "Judol vs Trading Memahami Perbedaannya",
       content: part17
     },
     {
-      title: "Bagian 2 — Deep Dive: Matematika, Risiko, dan Disiplin",
+      title: "Deep Dive Matematika, Risiko, dan Disiplin",
       content: part17DeepDive
     }
   ]
