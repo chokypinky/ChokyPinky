@@ -1,7 +1,0 @@
-/* CHOKY PINKY — EDUCATION MODULE
-   Penyempurnaan CSS khusus Education. Style dasar lama tetap di ../style.css
-   untuk menjaga tampilan dan responsivitas tetap sama selama migrasi. */
-#roadmap .level-card, #lessonPage .lesson-item { min-width: 0; }
-#roadmap .level-button, #lessonPage .lesson-title { cursor: pointer; }
-#lessonPage .material-content img, #lessonPage .material-content table,
-#lessonPage .material-content svg { max-width: 100%; }
