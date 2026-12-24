@@ -35,7 +35,7 @@ const part17 = `
 <p>Jangan menilai sebuah aktivitas hanya dari nama atau tampilannya. Lihat bagaimana keputusan dibuat, bagaimana peluang dihitung, dan bagaimana risiko dikendalikan.</p>
 </div>
 
-<h3>17.1 Mengapa Judol dan Trading Terlihat Mirip?</h3>
+<h3>1 Mengapa Judol dan Trading Terlihat Mirip?</h3>
 
 <p>Keduanya dapat menampilkan angka yang bergerak, saldo yang berubah, warna merah dan hijau, serta hasil yang tidak selalu bisa dipastikan sebelumnya.</p>
 
@@ -52,7 +52,7 @@ const part17 = `
 
 <p>Namun, tampilan dan emosi yang mirip tidak berarti mekanisme keduanya sama.</p>
 
-<h3>17.2 Bagaimana Judi Online Bekerja?</h3>
+<h3>2 Bagaimana Judi Online Bekerja?</h3>
 
 <p>Dalam permainan slot, hasil putaran ditentukan oleh sistem permainan, termasuk Random Number Generator (RNG), aturan permainan, dan tabel pembayaran.</p>
 
@@ -68,7 +68,7 @@ const part17 = `
 
 <p>Jika seseorang memasang taruhan Rp100.000, bukan berarti ia pasti kehilangan Rp5.000. Ia bisa kehilangan lebih banyak atau mendapatkan kemenangan. RTP merupakan konsep pengembalian teoretis dalam jumlah permainan yang besar, bukan kepastian hasil satu sesi.</p>
 
-<h3>17.3 Apa Itu House Edge?</h3>
+<h3>3 Apa Itu House Edge?</h3>
 
 <p><strong>House edge</strong> adalah keunggulan matematis yang dimiliki penyelenggara permainan terhadap pemain dalam jangka panjang.</p>
 
@@ -87,7 +87,7 @@ const part17 = `
 
 <p>Inilah alasan mengapa terus bermain bukan cara matematis untuk menghilangkan house edge.</p>
 
-<h3>17.4 Bagaimana Trading Bekerja?</h3>
+<h3>4 Bagaimana Trading Bekerja?</h3>
 
 <p>Trading adalah aktivitas membeli dan menjual instrumen keuangan untuk memperoleh keuntungan dari perubahan harga atau kondisi pasar.</p>
 
@@ -109,7 +109,7 @@ const part17 = `
 
 <p>Strategi harus diuji menggunakan data. Hasilnya juga perlu memperhitungkan spread, komisi, swap, slippage, dan kemungkinan kesalahan eksekusi.</p>
 
-<h3>17.5 Perbedaan Judol dan Trading</h3>
+<h3>5 Perbedaan Judol dan Trading</h3>
 
 <table style="width:100%;border-collapse:collapse;font-size:12px;">
 <thead>
@@ -130,7 +130,7 @@ const part17 = `
 
 <p>Catatan: tidak semua instrumen trading memiliki struktur ekonomi yang sama. Beberapa bentuk perdagangan dapat bersifat zero-sum sebelum biaya, sementara setelah biaya transaksi hasil agregat pelaku dapat menjadi negatif. Jadi, jangan menyederhanakan trading sebagai aktivitas yang pasti menguntungkan.</p>
 
-<h3>17.6 Kapan Trading Berubah Menjadi Judi?</h3>
+<h3>6 Kapan Trading Berubah Menjadi Judi?</h3>
 
 <p>Trading mulai menyerupai perjudian ketika keputusan tidak lagi didasarkan pada aturan yang dapat dipertanggungjawabkan.</p>
 
@@ -149,7 +149,7 @@ const part17 = `
 
 <p>Yang membedakan bukan sekadar aplikasi yang digunakan. Yang membedakan adalah proses pengambilan keputusan.</p>
 
-<h3>17.7 Dopamin dan Sensasi Kemenangan</h3>
+<h3>7 Dopamin dan Sensasi Kemenangan</h3>
 
 <p>Dopamin adalah zat kimia otak yang terlibat dalam motivasi, pembelajaran, dan sistem penghargaan.</p>
 
@@ -169,7 +169,7 @@ const part17 = `
 
 <p>Trader perlu belajar membedakan antara menikmati proses belajar dengan ketergantungan pada sensasi transaksi.</p>
 
-<h3>17.8 Variable Reward: Hadiah yang Tidak Bisa Diprediksi</h3>
+<h3>8 Variable Reward: Hadiah yang Tidak Bisa Diprediksi</h3>
 
 <p>Dalam psikologi perilaku, <em>variable-ratio reinforcement</em> menggambarkan pola penguatan ketika hadiah muncul setelah jumlah respons yang tidak tetap.</p>
 
@@ -181,7 +181,7 @@ const part17 = `
 
 <p>Namun, hasil transaksi sebelumnya tidak membuat transaksi berikutnya wajib menang.</p>
 
-<h3>17.9 Lima Perangkap Pikiran Trader</h3>
+<h3>9 Lima Perangkap Pikiran Trader</h3>
 
 <p><strong>1. Gambler's Fallacy</strong></p>
 <p>Beranggapan bahwa setelah beberapa kali loss, transaksi berikutnya pasti menang. Padahal, hasil sebelumnya tidak otomatis mengubah peluang transaksi berikutnya.</p>
@@ -198,7 +198,7 @@ const part17 = `
 <p><strong>5. Recency Bias</strong></p>
 <p>Memberikan bobot terlalu besar pada hasil terbaru. Baru profit tiga kali, lalu merasa market pasti mudah ditaklukkan.</p>
 
-<h3>17.10 Near-Miss Effect: Hampir Menang Bukan Berarti Akan Menang</h3>
+<h3>10 Near-Miss Effect: Hampir Menang Bukan Berarti Akan Menang</h3>
 
 <p>Near-miss adalah pengalaman ketika hasil terasa hampir sesuai harapan.</p>
 
@@ -208,7 +208,7 @@ const part17 = `
 
 <p>Jangan mengubah rasa kecewa karena hampir profit menjadi alasan untuk menambah posisi secara emosional.</p>
 
-<h3>17.11 Revenge Trading: Membalas Kerugian</h3>
+<h3>11 Revenge Trading: Membalas Kerugian</h3>
 
 <p>Revenge trading adalah perilaku membuka atau mengelola transaksi karena dorongan untuk membalas kerugian.</p>
 
@@ -226,7 +226,7 @@ const part17 = `
 <p>Market tidak punya kewajiban mengembalikan uang yang sudah kamu hilangkan. Jangan menjadikan transaksi berikutnya sebagai alat balas dendam.</p>
 </div>
 
-<h3>17.12 Kesimpulan Bagian 1</h3>
+<h3>12 Kesimpulan Bagian 1</h3>
 
 <p>Judol dan trading dapat sama-sama memunculkan emosi serta sensasi. Namun, mekanisme dan dasar matematis keduanya berbeda.</p>
 
@@ -253,7 +253,7 @@ const part17DeepDive = `
 
 <p>Sekarang kita masuk ke bagian yang lebih teknis. Kita akan membahas bagaimana seorang trader mengevaluasi strategi, menghitung risiko, dan melindungi modal.</p>
 
-<h3>17.13 Memahami Probabilitas</h3>
+<h3>13 Memahami Probabilitas</h3>
 
 <p>Probabilitas adalah ukuran kemungkinan terjadinya suatu peristiwa.</p>
 
@@ -265,7 +265,7 @@ const part17DeepDive = `
 
 <p>Probabilitas adalah cara memahami ketidakpastian, bukan alat untuk meramal hasil transaksi secara pasti.</p>
 
-<h3>17.14 Win Rate Bukan Segalanya</h3>
+<h3>14 Win Rate Bukan Segalanya</h3>
 
 <p>Win rate adalah persentase transaksi yang menghasilkan keuntungan.</p>
 
@@ -281,7 +281,7 @@ const part17DeepDive = `
 
 <p>Kita perlu mengetahui berapa rata-rata profit dan rata-rata loss.</p>
 
-<h3>17.15 Memahami Risk-Reward Ratio</h3>
+<h3>15 Memahami Risk-Reward Ratio</h3>
 
 <p>Risk-reward ratio membandingkan potensi keuntungan dengan risiko yang direncanakan.</p>
 
@@ -296,7 +296,7 @@ const part17DeepDive = `
 
 <p>Namun, risk-reward yang besar tidak otomatis membuat strategi menguntungkan. Kita tetap harus memperhitungkan kemungkinan target tercapai dan kerugian yang benar-benar terjadi.</p>
 
-<h3>17.16 Expectancy: Mengukur Harapan Hasil Strategi</h3>
+<h3>16 Expectancy: Mengukur Harapan Hasil Strategi</h3>
 
 <p>Expectancy adalah rata-rata hasil yang diharapkan per transaksi berdasarkan statistik strategi.</p>
 
@@ -324,7 +324,7 @@ const part17DeepDive = `
 
 <p>Namun, hasil ini hanya berlaku berdasarkan asumsi angka yang digunakan. Biaya transaksi, slippage, perubahan kondisi pasar, dan kualitas data dapat mengubah hasil aktual.</p>
 
-<h3>17.17 Berapa Win Rate Minimum Agar Impas?</h3>
+<h3>17 Berapa Win Rate Minimum Agar Impas?</h3>
 
 <p>Dengan rata-rata profit dan loss yang tetap, kita dapat menghitung win rate impas sebelum biaya.</p>
 
@@ -345,7 +345,7 @@ const part17DeepDive = `
 
 <p>Jika biaya transaksi diperhitungkan, win rate minimum yang dibutuhkan bisa menjadi lebih tinggi.</p>
 
-<h3>17.18 Simulasi Sepuluh Transaksi</h3>
+<h3>18 Simulasi Sepuluh Transaksi</h3>
 
 <p>Misalkan seorang trader melakukan sepuluh transaksi dengan hasil berikut:</p>
 
@@ -370,7 +370,7 @@ const part17DeepDive = `
 
 <p>Inilah alasan mengapa trader tidak boleh menilai strategi hanya berdasarkan jumlah kemenangan.</p>
 
-<h3>17.19 Position Sizing: Menentukan Ukuran Posisi</h3>
+<h3>19 Position Sizing: Menentukan Ukuran Posisi</h3>
 
 <p>Position sizing adalah proses menentukan ukuran posisi berdasarkan batas risiko yang telah ditentukan.</p>
 
@@ -394,7 +394,7 @@ const part17DeepDive = `
 
 <p>Jangan menyamakan ukuran lot antar-instrumen. Nilai per pip pada setiap instrumen dan jenis kontrak dapat berbeda.</p>
 
-<h3>17.20 Mengapa Stop Loss Penting?</h3>
+<h3>20 Mengapa Stop Loss Penting?</h3>
 
 <p>Stop loss adalah instruksi untuk menutup posisi ketika harga mencapai tingkat tertentu sesuai rencana.</p>
 
@@ -404,7 +404,7 @@ const part17DeepDive = `
 
 <p>Karena itu, trader harus memahami risiko eksekusi dan tidak menggunakan ukuran posisi yang terlalu besar.</p>
 
-<h3>17.21 Drawdown: Bahaya Kerugian Beruntun</h3>
+<h3>21 Drawdown: Bahaya Kerugian Beruntun</h3>
 
 <p>Drawdown adalah penurunan saldo atau ekuitas dari titik tertinggi sebelumnya ke titik terendah berikutnya.</p>
 
@@ -430,7 +430,7 @@ const part17DeepDive = `
 
 <p>Jangan meremehkan drawdown. Kerugian besar tidak hanya merusak saldo, tetapi juga dapat mengganggu psikologi dan disiplin.</p>
 
-<h3>17.22 Simulasi Risiko 2% dan 20%</h3>
+<h3>22 Simulasi Risiko 2% dan 20%</h3>
 
 <p>Misalkan dua trader memulai dengan modal Rp10.000.000 dan mengalami lima kali loss beruntun.</p>
 
@@ -458,7 +458,7 @@ const part17DeepDive = `
 
 <p>Angka tersebut merupakan simulasi matematis dengan risiko dihitung dari saldo berjalan, bukan rekomendasi besaran risiko yang harus digunakan.</p>
 
-<h3>17.23 Martingale: Menggandakan Lot Setelah Loss</h3>
+<h3>23 Martingale: Menggandakan Lot Setelah Loss</h3>
 
 <p>Martingale adalah pendekatan yang meningkatkan ukuran taruhan setelah mengalami kekalahan.</p>
 
@@ -482,7 +482,7 @@ const part17DeepDive = `
 <p>Menambah lot untuk membalas kerugian bukan manajemen risiko. Itu adalah peningkatan eksposur ketika kondisi emosional justru sedang tidak stabil.</p>
 </div>
 
-<h3>17.24 Trading Edge: Apa Itu Keunggulan Strategi?</h3>
+<h3>24 Trading Edge: Apa Itu Keunggulan Strategi?</h3>
 
 <p>Trading edge adalah keunggulan statistik yang dapat dijelaskan dan diuji melalui aturan serta data.</p>
 
@@ -496,7 +496,7 @@ const part17DeepDive = `
 
 <p>Namun, aturan tersebut baru menjadi hipotesis strategi. Kita masih perlu mengujinya.</p>
 
-<h3>17.25 Backtesting: Menguji Strategi pada Data Historis</h3>
+<h3>25 Backtesting: Menguji Strategi pada Data Historis</h3>
 
 <p>Backtesting adalah pengujian aturan strategi menggunakan data historis.</p>
 
@@ -516,7 +516,7 @@ const part17DeepDive = `
 
 <p>Jangan hanya memilih data yang menghasilkan profit. Data harus diuji secara konsisten berdasarkan aturan yang sama.</p>
 
-<h3>17.26 Out-of-Sample dan Forward Testing</h3>
+<h3>26 Out-of-Sample dan Forward Testing</h3>
 
 <p>Strategi yang terlihat bagus pada data historis belum tentu bekerja pada data baru.</p>
 
@@ -548,7 +548,7 @@ const part17DeepDive = `
 
 <p>Ingat, satu transaksi profit belum membuktikan strategi bagus. Satu transaksi loss juga belum membuktikan strategi buruk.</p>
 
-<h3>17.28 Protokol Perlindungan Modal</h3>
+<h3>28 Protokol Perlindungan Modal</h3>
 
 <p>Trader harus mempunyai aturan kapan boleh masuk dan kapan harus berhenti.</p>
 
@@ -569,7 +569,7 @@ const part17DeepDive = `
 <p>Jangan mencari transaksi keempat hanya karena ingin mengembalikan kerugian. Evaluasi kembali kondisi market, strategi, dan psikologi.</p>
 </div>
 
-<h3>17.29 Studi Kasus: Dua Trader dengan Modal Sama</h3>
+<h3>29 Studi Kasus: Dua Trader dengan Modal Sama</h3>
 
 <p>Bayangkan dua orang memulai trading dengan modal yang sama.</p>
 
@@ -595,7 +595,7 @@ const part17DeepDive = `
 
 <p>Trader B tetap dapat mengalami kerugian. Perbedaannya adalah proses pengambilan keputusan yang lebih terukur dan lebih mudah dievaluasi.</p>
 
-<h3>17.30 Latihan: Kenali Perilaku Trading Kamu</h3>
+<h3>30 Latihan: Kenali Perilaku Trading Kamu</h3>
 
 <p>Jawab pertanyaan berikut secara jujur:</p>
 
@@ -614,7 +614,7 @@ const part17DeepDive = `
 
 <p>Tujuan latihan ini bukan untuk menghakimi diri sendiri. Tujuannya adalah mengenali kebiasaan yang perlu diperbaiki.</p>
 
-<h3>17.31 Kapan Harus Berhenti dan Mencari Bantuan?</h3>
+<h3>31 Kapan Harus Berhenti dan Mencari Bantuan?</h3>
 
 <p>Jika aktivitas trading mulai sulit dikendalikan, mengganggu hubungan keluarga, pekerjaan, tidur, atau kondisi keuangan, jangan abaikan tanda tersebut.</p>
 
@@ -622,7 +622,7 @@ const part17DeepDive = `
 
 <p>Jika merasa tidak mampu menghentikan perilaku mengejar kerugian, pertimbangkan berbicara dengan orang tepercaya atau tenaga profesional yang sesuai.</p>
 
-<h3>17.32 Kesimpulan Besar Level 17</h3>
+<h3>32 Kesimpulan Besar Level 17</h3>
 
 <p>Judol dan trading bukan hal yang sama dari sisi mekanisme. Namun, trading dapat berubah menjadi aktivitas yang menyerupai perjudian ketika dilakukan tanpa aturan dan pengendalian risiko.</p>
 
@@ -648,7 +648,7 @@ const part17DeepDive = `
 <p><strong>Market tidak wajib memberikan uang kepadamu. Tugasmu adalah mengelola keputusan dan risiko yang berada dalam kendalimu.</strong></p>
 </div>
 
-<h3>17.33 Ujian Pemahaman Level 17</h3>
+<h3>33 Ujian Pemahaman Level 17</h3>
 
 <p>Gunakan pertanyaan berikut untuk menguji pemahaman setelah menyelesaikan seluruh materi.</p>
 
@@ -665,7 +665,7 @@ const part17DeepDive = `
 <li>Apa yang harus dilakukan setelah tiga kali stop loss dalam sehari?</li>
 </ol>
 
-<h3>17.34 Prinsip yang Harus Dibawa ke Level Berikutnya</h3>
+<h3>34 Prinsip yang Harus Dibawa ke Level Berikutnya</h3>
 
 <p>Sebelum melanjutkan pembelajaran, pastikan kamu memahami lima prinsip berikut:</p>
 
