@@ -886,3 +886,4 @@ window.addEventListener("resize", () => {
     renderCharts();
   }
 });
+
