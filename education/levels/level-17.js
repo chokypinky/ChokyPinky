@@ -60,9 +60,9 @@ const part17 = `
 
 <p>Salah satu konsep penting adalah <strong>RTP atau Return to Player</strong>.</p>
 
-<p>Misalnya sebuah permainan memiliki RTP teoretis 95%. Secara sederhana, dalam jumlah permainan yang sangat besar dan berdasarkan asumsi matematis permainan tersebut, total pengembalian teoretis kepada pemain adalah sekitar Rp95 dari setiap Rp100 total taruhan.</p>
+<p>Misalnya sebuah permainan memiliki RTP teoretis 95%. Secara sederhana, dalam jumlah permainan yang sangat besar dan berdasarkan asumsi matematis permainan tersebut, total pengembalian teoretis kepada pemain adalah sekitar 95.000 dari setiap Rp100.000 total taruhan.</p>
 
-<p>Artinya, secara rata-rata teoretis terdapat selisih Rp5 yang menjadi keunggulan penyelenggara.</p>
+<p>Artinya, secara rata-rata teoretis terdapat selisih 5.000 yang sudah pasti milik bandar penyelenggara.</p>
 
 <p>Namun, RTP bukan janji bahwa setiap pemain akan menerima kembali tepat 95% uangnya. Hasil individu dapat sangat berbeda.</p>
 
