@@ -288,6 +288,25 @@ export const journalData = {
   session: "New York",
   setup: "ZONE-001 | BUY Zone",
   note: "Entry dari zona BUY 3573–3581. TP tercapai."
+},
+     {
+  id: "TRD-011",
+  date: "2026-12-24",
+  closeDate: "2026-12-24",
+  symbol: "XAUUSD",
+  direction: "SELL",
+  entry: 3661,
+  exit: 3649,
+  stopLoss: 3666,
+  takeProfit: 3649,
+  lot: 0.10,
+  result: "WIN",
+  pips: 120,
+  pnl: 120.00,
+  riskPercent: 1,
+  session: "London",
+  setup: "Fibo Level Kematian",
+  note: "Zone Fibo"
 }
      
   ]
