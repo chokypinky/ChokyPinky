@@ -53,7 +53,7 @@ export const journalData = {
       direction: "BUY",
       entryLow: 3612,
       entryHigh: 3619,
-      stopLoss: 3624,
+      stopLoss: 3607,
       status: "ACTIVE",
       pips: 0,
       date: "2026-12-24"
