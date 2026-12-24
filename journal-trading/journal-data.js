@@ -214,7 +214,7 @@ export const journalData = {
   note: "Harga berhasil menembus area supply."
 },
     {
-      id: "TRD-007",
+      id: "TRD-011",
       date: "2026-12-22",
       closeDate: "2026-12-22",
       symbol: "XAUUSD",
@@ -290,7 +290,7 @@ export const journalData = {
   note: "Entry dari zona BUY 3573–3581. TP tercapai."
 },
      {
-  id: "TRD-011",
+  id: "TRD-007",
   date: "2026-12-24",
   closeDate: "2026-12-24",
   symbol: "XAUUSD",
@@ -305,8 +305,8 @@ export const journalData = {
   pnl: 120.00,
   riskPercent: 1,
   session: "London",
-  setup: "Fibo Level Kematian",
-  note: "Zone Fibo"
+  setup: "ZONE-007 | SELL Zone | Fibo Level Kematian",
+note: "Entry SELL dari zona 3659–3664. TP tercapai di 3649."
 }
      
   ]
