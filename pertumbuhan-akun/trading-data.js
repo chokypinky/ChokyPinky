@@ -107,7 +107,7 @@ export const tradingData = {
       {
     date: "2027-01-04",
     type: "withdrawal",
-    amount: 3000000,
+    amount: 120000,
     note: "Tarik Profit"
   }
 
