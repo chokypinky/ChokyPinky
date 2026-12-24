@@ -73,7 +73,7 @@ export const journalData = {
     date: "2026-12-23"
   },
      {
-    id: "ZONE-006",
+    id: "ZONE-007",
     direction: "SELL",
     entryLow: 3659,
     entryHigh: 3664,
