@@ -44,74 +44,12 @@ export const tradingData = {
   // Riwayat seluruh transaksi
   transactions: [
 
-    // 1. DEPOSIT
-    {
-      date: "2027-01-01",
-      type: "deposit",
-      amount: 100000,
-      note: "Deposit tambahan modal"
-    },
-
-    // 2. PROFIT
     {
       date: "2027-01-01",
       type: "profit",
       amount: 128000,
       note: "Profit trading XAUUSD"
-    },
-
-    // 3. LOSS
-    {
-      date: "2027-01-01",
-      type: "loss",
-      amount: 95210,
-      note: "Loss trading XAUUSD"
-    },
-
-    // 4. PROFIT
-    {
-      date: "2027-01-01",
-      type: "profit",
-      amount: 75500,
-      note: "Profit trading XAUUSD"
-    },
-
-    // 5. WITHDRAWAL
-    {
-      date: "2027-01-02",
-      type: "withdrawal",
-      amount: 500000,
-      note: "Withdrawal ke rekening bank"
-    },
-
-    // 6. LOSS
-    {
-      date: "2027-01-02",
-      type: "loss",
-      amount: 121000,
-      note: "Loss trading XAUUSD"
-    },
-
-    // 7. PROFIT
-    {
-      date: "2027-01-03",
-      type: "profit",
-      amount: 145710,
-      note: "Profit trading XAUUSD"
-    },
-        // 8. PROFIT
-    {
-      date: "2027-01-03",
-      type: "profit",
-      amount: 245686,
-      note: "Profit trading XAUUSD"
-    },
-      {
-    date: "2027-01-04",
-    type: "withdrawal",
-    amount: 120000,
-    note: "Tarik Profit"
-  }
+    }
 
   ]
 };
