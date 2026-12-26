@@ -149,7 +149,7 @@ const materi7 = `
 `;
 
 const level22 = {
-  title: "FIBONACCI MENDALAM: RETRACEMENT, EXTENSION, DAN CONFLUENCE",
+  title: "FIBONACCI MENDALAM, RETRACEMENT, EXTENSION, DAN CONFLUENCE",
   description:
     "Cara menarik Fibonacci yang konsisten, retracement, extension, confluence, invalidasi, dan cara menguji apakah alat ini benar membantu.",
   lessons: [
