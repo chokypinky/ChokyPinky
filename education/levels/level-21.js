@@ -133,7 +133,7 @@ const materi7 = `
 `;
 
 const level21 = {
-  title: "DATA POSISI PELAKU BESAR: COT, ETF, DAN BANK SENTRAL",
+  title: "DATA POSISI PELAKU BESAR, COT, ETF, DAN BANK SENTRAL",
   description:
     "Membaca laporan COT (termasuk jadwal baru), COT Index, open interest, arus ETF emas, pembelian bank sentral, dan bias mingguan.",
   lessons: [
