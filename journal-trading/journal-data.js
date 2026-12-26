@@ -53,7 +53,13 @@ export const journalData = {
   // { id: "ZONE-001", direction: "BUY", entryLow: 3573, entryHigh: 3581,
   //   stopLoss: 3568, status: "ACTIVE", pips: 0, date: "2027-01-04" },
   zones: [
-
+  { id: "ZONE-001", direction: "BUY", 
+    entryLow: 3573, 
+    entryHigh: 3581,
+    stopLoss: 3568, 
+    status: "TP", 
+    pips: 75, 
+    date: "2027-01-04" },
   ],
 
   /* ==========================================================
@@ -65,7 +71,7 @@ export const journalData = {
   // { id: "TRD-002", date: "2027-01-05", direction: "SELL", pips: -30, lot: 0.01,
   //   setup: "Supply Rejection", note: "Catatan", riskPercent: 1 },
   trades: [
-{ id: "TRD-001", date: "2027-01-04", direction: "BUY", pips: 50, lot: 0.01 },
+
   ]
 };
 
