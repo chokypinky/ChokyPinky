@@ -188,7 +188,7 @@ const materi7 = `
 `;
 
 const level18 = {
-  title: "MODAL KECIL: BIAYA, AKUN CENT, DAN TAHAPAN NAIK LOT",
+  title: "MODAL KECIL, BIAYA, AKUN CENT, DAN TAHAPAN NAIK LOT",
   description:
     "Matematika risiko pada modal kecil, pengaruh spread terhadap SL pendek, akun cent, tangga lot berbasis data, dan cara menilai target besar secara jujur.",
   lessons: [
