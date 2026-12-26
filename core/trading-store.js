@@ -85,16 +85,43 @@ function withPnl(trade) {
   };
 }
 
+// Zona yang selesai (TP / SL / DONE) otomatis menjadi Riwayat Transaksi.
+// Tidak disimpan terpisah: selalu dibaca dari zones di journal-data.js.
+function zoneTrades(existing) {
+  const recorded = new Set(existing.flatMap(t => [t?.zoneId, t?.id]).filter(Boolean));
+  return (journalData.zones || []).flatMap(zone => {
+    const status = String(zone?.status || "").toUpperCase();
+    if (!["TP", "SL", "DONE"].includes(status) || recorded.has(zone.id)) return [];
+    let pips = Number(zone.pips) || 0;
+    if (status === "TP") pips = Math.abs(pips);
+    if (status === "SL") pips = -Math.abs(pips);
+    return [{
+      id: zone.id,
+      zoneId: zone.id,
+      fromZone: true,
+      date: zone.closeDate || zone.date,
+      direction: zone.direction,
+      pips,
+      lot: zone.lot,
+      kurs: zone.kurs,
+      riskPercent: zone.riskPercent,
+      setup: zone.setup,
+      note: zone.note,
+      result: status === "TP" ? "WIN" : status === "SL" ? "LOSS" : undefined
+    }];
+  });
+}
+
 export function getTrades() {
   const saved = read(KEYS.trades, null);
   const trades = Array.isArray(saved) ? saved : [...(journalData.trades || [])];
   // Transaksi sebelum tanggal mulai tidak dihitung.
-  return trades
+  return [...trades, ...zoneTrades(trades.filter(Boolean))]
     .filter(trade => trade && String(trade.date || "") >= (tradingData.startDate || ""))
     .map(withPnl);
 }
 export function saveTrades(trades) {
-  const ok = write(KEYS.trades, trades);
+  const ok = write(KEYS.trades, trades.filter(trade => !trade?.fromZone));
   if (ok) window.dispatchEvent(new CustomEvent("cp:trades-updated"));
   return ok;
 }
