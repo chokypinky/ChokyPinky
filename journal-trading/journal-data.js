@@ -1,0 +1,72 @@
+
+/* ============================================================
+   CHOKY PINKY | TRADING JOURNAL DATA
+   FINAL VERSION
+   ============================================================
+
+   Semua data Trading Journal diisi manual melalui file ini.
+
+   trades = riwayat transaksi yang sudah selesai
+   zones  = zona BUY / SELL
+
+   HASIL TRANSAKSI:
+   WIN  = profit
+   LOSS = loss
+   BE   = breakeven
+
+   STATUS ZONA:
+   ACTIVE = zona masih aktif dipantau
+   TP     = zona mencapai take profit
+   DONE   = zona selesai
+   SL     = zona terkena stop loss
+
+   ATURAN RISIKO:
+   - Risiko maksimal per transaksi: 1%
+   - Batas kerugian harian: 3%
+   - 3 kali LOSS/SL = STOP trading hari itu
+   - BE tidak dihitung sebagai LOSS
+
+   CATATAN:
+   - PnL tidak perlu diisi: dihitung otomatis dari pips, lot, dan kurs.
+   - SL TRD-011 disesuaikan menjadi 3669.
+   ============================================================ */
+
+export const journalData = {
+  settings: {
+    currency: "IDR",
+    kursUsdIdr: 18440,     // Kurs cadangan, hanya dipakai bila kurs otomatis tidak tersedia
+    defaultLot: 0.01,      // Dipakai bila "lot" tidak diisi. Lot 0.01: 10 pips = 1 USD
+    riskBaseBalance: null,
+
+    maxRiskPerTrade: 1,
+    dailyLossLimitPercent: 3,
+    maxDailyStopLoss: 3,
+
+    timeZone: "Asia/Jakarta"
+  },
+
+  /* ==========================================================
+     MASTER ZONA
+     Salin contoh ke dalam [ ], hapus tanda //, lalu ganti isinya.
+     ========================================================== */
+
+  // { id: "ZONE-001", direction: "BUY", entryLow: 3573, entryHigh: 3581,
+  //   stopLoss: 3568, status: "ACTIVE", pips: 0, date: "2027-01-04" },
+  zones: [
+
+  ],
+
+  /* ==========================================================
+     RIWAYAT TRANSAKSI (mulai 1 Januari 2027)
+     PnL tidak perlu diisi: dihitung otomatis dari pips dan lot.
+     ========================================================== */
+
+  // { id: "TRD-001", date: "2027-01-04", direction: "BUY", pips: 50, lot: 0.01 },
+  // { id: "TRD-002", date: "2027-01-05", direction: "SELL", pips: -30, lot: 0.01,
+  //   setup: "Supply Rejection", note: "Catatan", riskPercent: 1 },
+  trades: [
+
+  ]
+};
+
+export default journalData;
