@@ -1,0 +1,45 @@
+/* CHOKY PINKY - lapisan responsif. Dimuat paling akhir; warna dan font tidak diubah. */
+*,*::before,*::after{box-sizing:border-box}
+html{-webkit-text-size-adjust:100%;scroll-padding-top:80px}
+img,video,canvas,svg{max-width:100%}
+.main-content,.main-content *{min-width:0}
+.main-content{width:100%;overflow-wrap:break-word;padding-inline:clamp(14px,3vw,48px)}
+.page-section{width:100%;max-width:1600px;margin-inline:auto}
+
+/* Header */
+.topbar{position:sticky;top:0;z-index:40;gap:10px}
+.menu-toggle{width:44px;height:44px;flex:none;padding:0}
+.brand{white-space:nowrap}
+.ui-icon-button{width:44px;height:44px;flex:none}
+
+/* Area sentuh */
+.main-content button,.main-content select,.main-content input:not([type=checkbox]):not([type=radio]),.nav-link{min-height:44px}
+.main-content textarea,.main-content input,.main-content select{max-width:100%}
+.dashboard-planning .growth-panel-heading{flex-wrap:wrap;gap:12px}
+.dashboard-planning .growth-panel-heading .hero-secondary{width:auto;min-height:44px;display:inline-flex;align-items:center;margin:0}
+
+/* Keterbacaan label kecil */
+.main-content :is(.broker-link-label,.growth-updated,.growth-card-label,.growth-chart-unit,.growth-count,.journal-total,.journal-table th,#growthMonthlyCaption){font-size:11px}
+.journal-panel small,.journal-section-heading span,.page-heading span,.dashboard-hero span{font-size:max(11px,1em)}
+
+/* Grafik, tabel, materi */
+.journal-table-scroll,.lesson-page table{max-width:100%;overflow-x:auto;-webkit-overflow-scrolling:touch}
+.lesson-page table{display:block}
+.lesson-page{line-height:1.75}
+.lesson-page :is(img,svg){height:auto}
+
+@media (min-width:1921px){.page-section{max-width:1760px}}
+
+@media (max-width:800px){
+  #sidebarCollapse{display:none}
+  .sidebar{width:min(280px,85vw)!important;top:70px;overscroll-behavior:contain;padding-bottom:calc(24px + env(safe-area-inset-bottom,0px))}
+  body:has(.sidebar.open){overflow:hidden}
+  body:has(.sidebar.open)::after{content:"";position:fixed;inset:70px 0 0;background:rgba(0,0,0,.55);z-index:25}
+  .main-content :is(input,select,textarea){font-size:16px} /* cegah zoom otomatis iOS */
+}
+@media (max-width:420px){
+  .top-label{display:none}
+  .brand{font-size:15px;letter-spacing:1px}
+  .journal-section-heading{flex-wrap:wrap;gap:8px}
+}
+@media (prefers-reduced-motion:reduce){.sidebar{transition:none}}
