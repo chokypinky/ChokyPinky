@@ -714,6 +714,18 @@ $("menuToggle").addEventListener("click", () => {
   $("sidebar").classList.toggle("open");
 });
 
+// Drawer HP: tutup saat mengetuk area di luar sidebar atau menekan Escape.
+document.addEventListener("click", (event) => {
+  const sidebar = $("sidebar");
+  if (!sidebar.classList.contains("open")) return;
+  if (event.target.closest("#sidebar, #menuToggle")) return;
+  sidebar.classList.remove("open");
+});
+document.addEventListener("keydown", (event) => {
+  if (event.key === "Escape") $("sidebar").classList.remove("open");
+});
+
+
 
 /* ============================================================
    TOMBOL BACK HP / BROWSER
