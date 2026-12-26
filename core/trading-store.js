@@ -88,7 +88,10 @@ function withPnl(trade) {
 export function getTrades() {
   const saved = read(KEYS.trades, null);
   const trades = Array.isArray(saved) ? saved : [...(journalData.trades || [])];
-  return trades.filter(Boolean).map(withPnl);
+  // Transaksi sebelum tanggal mulai tidak dihitung.
+  return trades
+    .filter(trade => trade && String(trade.date || "") >= (tradingData.startDate || ""))
+    .map(withPnl);
 }
 export function saveTrades(trades) {
   const ok = write(KEYS.trades, trades);
@@ -105,6 +108,6 @@ export function saveGrowthSettings() {
 }
 export function getUiSettings() { return read(KEYS.ui, { theme: "dark", compactSidebar: false }); }
 export function saveUiSettings(settings) { return write(KEYS.ui, settings); }
-export function getSeedGrowthTransactions() { return [...(tradingData.transactions || [])]; }
+export function getSeedGrowthTransactions() { return (tradingData.transactions || []).filter(item => String(item?.date || "") >= (tradingData.startDate || "")); }
 
 refreshRates();
