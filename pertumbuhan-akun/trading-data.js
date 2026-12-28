@@ -31,13 +31,13 @@ export const tradingData = {
   compounding: {
     capital: 2000000,          // Modal awal rencana (IDR)
     target: 112000000,         // Target saldo akhir (IDR)
-    startDate: "2027-01-01",
+    startDate: "2026-12-28",
     endDate: "2027-12-31",
     holidays: ["2027-01-01"]   // Hari libur market (Sabtu/Minggu sudah otomatis dilewati)
   },
 
   // Tanggal mulai pencatatan
-  startDate: "2026-12-28",
+  startDate: "2026-12-01",
 
   // Di sini CUKUP isi deposit dan withdrawal (mulai 1 Januari 2027).
   // Profit dan loss trading otomatis diambil dari journal-trading/journal-data.js,
