@@ -1,4 +1,3 @@
-
 /* ============================================================
    CHOKY PINKY | TRADING JOURNAL DATA
    FINAL VERSION
@@ -35,7 +34,8 @@ export const journalData = {
   settings: {
     currency: "IDR",
     kursUsdIdr: 18440,     // Kurs cadangan, hanya dipakai bila kurs otomatis tidak tersedia
-    defaultLot: 0.01,      // Dipakai bila "lot" tidak diisi. Lot 0.01: 10 pips = 1 USD
+    accountType: "cent",   // "cent" atau "standard"
+    defaultLot: 0.01,      // Dipakai bila "lot" tidak diisi. Akun cent, lot 0.01: 10 pips = 1 USC
     riskBaseBalance: null,
 
     maxRiskPerTrade: 1,
@@ -53,10 +53,10 @@ export const journalData = {
   // { id: "ZONE-001", direction: "BUY", entryLow: 3573, entryHigh: 3581,
   //   stopLoss: 3568, status: "ACTIVE", pips: 0, date: "2027-01-04" },
   zones: [
-{ id: "ZONE-001", direction: "BUY", entryLow: 3587, entryHigh: 3591, stopLoss: 3582, status: "ACTIVE", pips: 0, date: "2026-12-28" },
-{ id: "ZONE-002", direction: "BUY", entryLow: 3577, entryHigh: 3581, stopLoss: 3572, status: "ACTIVE", pips: 0, date: "2026-12-28" },
-{ id: "ZONE-003", direction: "SELL", entryLow: 3571, entryHigh: 3677, stopLoss: 3682, status: "ACTIVE", pips: 0, date: "2026-12-28" },
-{ id: "ZONE-004", direction: "SELL", entryLow: 3694, entryHigh: 3700, stopLoss: 3705, status: "ACTIVE", pips: 0, date: "2026-12-28" },
+{ id: "ZONE-001", direction: "BUY", entryLow: 3587, entryHigh: 3591, stopLoss: 3582, status: "ACTIVE", pips: 0, lot: 0.01, date: "2026-12-28" },
+{ id: "ZONE-002", direction: "BUY", entryLow: 3577, entryHigh: 3581, stopLoss: 3572, status: "ACTIVE", pips: 0, lot: 0.01, date: "2026-12-28" },
+{ id: "ZONE-003", direction: "SELL", entryLow: 3571, entryHigh: 3677, stopLoss: 3682, status: "ACTIVE", pips: 0, lot: 0.01, date: "2026-12-28" },
+{ id: "ZONE-004", direction: "SELL", entryLow: 3694, entryHigh: 3700, stopLoss: 3705, status: "ACTIVE", pips: 0, lot: 0.01, date: "2026-12-28" },
 
      
   ],
