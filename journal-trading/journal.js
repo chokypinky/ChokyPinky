@@ -1,8 +1,7 @@
-
 import { journalData } from "./journal-data.js";
 import { getTradingAccountSnapshot } from "../pertumbuhan-akun/trading.js";
 import { tradingData } from "../pertumbuhan-akun/trading-data.js";
-import { getTrades as getStoredTrades, saveTrades, getKursInfo } from "../core/trading-store.js";
+import { getTrades as getStoredTrades, saveTrades, getKursInfo, hitungPnl, autoRate } from "../core/trading-store.js";
 
 const $ = id => document.getElementById(id);
 
@@ -393,6 +392,7 @@ function renderTrades() {
 
         <td class="${trade.pnl >= 0 ? "positive-text" : "negative-text"}">
           ${money(trade.pnl)}
+          <small class="journal-sub">${fmt(trade.usc)} USC</small>
         </td>
 
         <td>${fmt(trade.riskPercent)}%</td>
@@ -612,6 +612,15 @@ function renderZones() {
           const statusClass = status.toLowerCase();
           const range = `${fmt(zone.entryLow)}–${fmt(zone.entryHigh)}`;
 
+          // Zona aktif: estimasi risiko dari entry terjauh ke SL. Zona selesai: hasil dari pips.
+          const entry = Number(direction === "BUY" ? zone.entryHigh : zone.entryLow);
+          const slPips = Math.round(Math.abs(entry - Number(zone.stopLoss)) * 10);
+          let pips = Number(zone.pips) || 0;
+          if (status === "TP") pips = Math.abs(pips);
+          if (status === "SL") pips = -Math.abs(pips);
+          const hasil = hitungPnl(status === "ACTIVE" ? slPips : pips, zone.lot, zone.kurs || (status === "ACTIVE" ? 0 : autoRate(zone.closeDate || zone.date)));
+          const hasilLabel = status === "ACTIVE" ? `Risiko SL (${fmt(slPips)} pips)` : `Hasil (${fmt(pips)} pips)`;
+
           return `
             <article class="journal-zone-card ${directionClass}">
               <div class="journal-zone-card-top">
@@ -629,6 +638,11 @@ function renderZones() {
               <div class="journal-zone-stop">
                 <span>STOP LOSS</span>
                 <strong>${fmt(zone.stopLoss)}</strong>
+              </div>
+
+              <div class="journal-zone-meta">
+                <span>LOT <strong>${fmt(hasil.lot)}</strong></span>
+                <span>${hasilLabel} <strong>${money(hasil.idr)}</strong> (${fmt(hasil.usc)} USC)</span>
               </div>
 
               ${(zone.takeProfit !== null && zone.takeProfit !== undefined && zone.takeProfit !== "") || zone.date
