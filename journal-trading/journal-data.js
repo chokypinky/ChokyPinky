@@ -54,10 +54,9 @@ export const journalData = {
   //   stopLoss: 3568, status: "ACTIVE", pips: 0, date: "2027-01-04" },
   zones: [
 { id: "ZONE-001", direction: "BUY", entryLow: 3587, entryHigh: 3591, stopLoss: 3582, status: "TP", pips: 300, lot: 0.25, date: "2026-12-28" },
-{ id: "ZONE-002", direction: "BUY", entryLow: 3577, entryHigh: 3581, stopLoss: 3572, status: "ACTIVE", pips: 0, lot: 0.01, date: "2026-12-28" },
-{ id: "ZONE-003", direction: "SELL", entryLow: 3571, entryHigh: 3677, stopLoss: 3682, status: "ACTIVE", pips: 0, lot: 0.01, date: "2026-12-28" },
-{ id: "ZONE-004", direction: "SELL", entryLow: 3694, entryHigh: 3700, stopLoss: 3705, status: "ACTIVE", pips: 0, lot: 0.01, date: "2026-12-28" },
-{ id: "ZONE-005", direction: "SELL", entryLow: 3631, entryHigh: 3637, stopLoss: 3642, status: "ACTIVE", pips: 0, lot: 0.01, date: "2026-12-28" },
+{ id: "ZONE-002", direction: "SELL", entryLow: 3571, entryHigh: 3677, stopLoss: 3682, status: "ACTIVE", pips: 0, lot: 0.01, date: "2026-12-28" },
+{ id: "ZONE-003", direction: "SELL", entryLow: 3694, entryHigh: 3700, stopLoss: 3705, status: "ACTIVE", pips: 0, lot: 0.01, date: "2026-12-28" },
+{ id: "ZONE-004", direction: "SELL", entryLow: 3631, entryHigh: 3637, stopLoss: 3642, status: "ACTIVE", pips: 0, lot: 0.01, date: "2026-12-28" },
 
 
      
