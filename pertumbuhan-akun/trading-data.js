@@ -37,7 +37,7 @@ export const tradingData = {
   },
 
   // Tanggal mulai pencatatan
-  startDate: "2026-12-01",
+  startDate: "2026-12-28",
 
   // Di sini CUKUP isi deposit dan withdrawal (mulai 1 Januari 2027).
   // Profit dan loss trading otomatis diambil dari journal-trading/journal-data.js,
