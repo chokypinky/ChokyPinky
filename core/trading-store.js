@@ -33,7 +33,7 @@ const FX_KEY = "chokyPinky.fx.v1";
 let fxRates = read(FX_KEY, {});   // { "YYYY-MM-DD": kurs }
 
 // Kurs pada tanggal transaksi (atau hari kerja terakhir sebelumnya), agar riwayat tidak berubah-ubah.
-function autoRate(date) {
+export function autoRate(date) {
   const days = Object.keys(fxRates).sort().filter(day => day <= String(date || "9999-12-31").slice(0, 10));
   return days.length ? fxRates[days[days.length - 1]] : 0;
 }
@@ -69,19 +69,30 @@ async function refreshRates() {
 }
 
 // P/L dihitung otomatis dalam Rupiah dari pips dan lot.
-// Lot 0.01: 10 pips (100 poin) XAUUSD = 1 USD.
+// Akun cent  : lot 0.01, 10 pips XAUUSD = 1 USC (0,01 USD).
+// Akun standar: lot 0.01, 10 pips XAUUSD = 1 USD.
+export function hitungPnl(pips, lot, rate) {
+  const settings = journalData.settings || {};
+  const cent = settings.accountType === "cent";
+  const lotPakai = Number(lot) || Number(settings.defaultLot) || 0.01;
+  const kurs = Number(rate) || getKursInfo().rate;
+  const nilai = (Number(pips) || 0) / 10 * (lotPakai / 0.01); // USC bila cent, USD bila standar
+  const usd = cent ? nilai / 100 : nilai;
+  return { lot: lotPakai, usc: cent ? nilai : nilai * 100, idr: Math.round(usd * kurs) };
+}
+
 function withPnl(trade) {
   const settings = journalData.settings || {};
   const pips = Number(trade.pips) || 0;
-  const lot = Number(trade.lot) || Number(settings.defaultLot) || 0.01;
   const rate = Number(trade.kurs) || autoRate(trade.date) || Number(settings.kursUsdIdr) || 18440;
-  const usd = (pips / 10) * (lot / 0.01);
+  const { lot, usc, idr } = hitungPnl(pips, trade.lot, rate);
   return {
     ...trade,
     lot,
     pips,
     result: trade.result || (pips > 0 ? "WIN" : pips < 0 ? "LOSS" : "BE"),
-    pnl: Math.round(usd * rate)
+    usc,
+    pnl: idr
   };
 }
 
