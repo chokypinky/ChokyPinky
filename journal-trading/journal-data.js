@@ -77,7 +77,6 @@ export const journalData = {
   trades: [
 { id: "TRD-001", date: "2026-12-29", direction: "BUY", pips: 160, lot: 0.22, setup: "Demand Rejection", note: "Catatan", riskPercent: 1},
 { id: "TRD-002", date: "2026-12-29", direction: "BUY", pips: 127, lot: 0.27, setup: "Fibo Level", note: "Catatan", riskPercent: 1},
-  
   ]
 };
 
