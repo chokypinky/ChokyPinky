@@ -53,6 +53,7 @@ export const journalData = {
   // { id: "ZONE-001", direction: "BUY", entryLow: 3573, entryHigh: 3581,
   //   stopLoss: 3568, status: "ACTIVE", pips: 0, date: "2027-01-04" },
   zones: [
+{ id: "ZONE-006", direction: "BUY", entryLow: 3603, entryHigh: 3606, stopLoss: 3598, status: "ACTIVE", pips: 0, lot: 0.01, date: "2026-12-29" },
 { id: "ZONE-005", direction: "SELL", entryLow: 3671, entryHigh: 3677, stopLoss: 3682, status: "ACTIVE", pips: 0, lot: 0.01, date: "2026-12-28" },
 { id: "ZONE-003", direction: "SELL", entryLow: 3694, entryHigh: 3700, stopLoss: 3705, status: "ACTIVE", pips: 0, lot: 0.01, date: "2026-12-28" },
 { id: "ZONE-004", direction: "SELL", entryLow: 3631, entryHigh: 3637, stopLoss: 3642, status: "ACTIVE", pips: 0, lot: 0.01, date: "2026-12-28" },
