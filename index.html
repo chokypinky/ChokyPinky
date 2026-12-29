@@ -540,6 +540,14 @@
 
         <!-- TRADING PERFORMANCE OVERVIEW -->
         <section class="dashboard-performance" aria-label="Ringkasan aktivitas trading">
+          <div class="growth-tools-panel dashboard-zones">
+            <div class="growth-panel-heading"><div><span class="eyebrow">TRADING ZONES</span><h2>Zona BUY / SELL</h2></div><a href="#trading-journal" class="hero-secondary nav-link" data-page="trading-journal">Buka Journal →</a></div>
+            <div class="journal-zone-tabs" id="dashZoneTabs">
+              <button type="button" class="active" data-dash-zone="ACTIVE">Zona Aktif</button>
+              <button type="button" data-dash-zone="HISTORY">Riwayat Zona</button>
+            </div>
+            <div id="dashZones"><p class="dashboard-empty">Belum ada zona.</p></div>
+          </div>
           <div class="growth-tools-panel dashboard-planning">
             <div class="growth-panel-heading"><div><span class="eyebrow">TRADING ROADMAP 2027</span><h2>Road to Rp 112 Juta</h2></div><a href="#trading-growth" class="hero-secondary nav-link" data-page="trading-growth">Detail →</a></div>
             <div class="compound-result"><span>Persentase wajib agar target tercapai</span><strong id="dashCompoundResult">—</strong><small id="dashCompoundProfit"></small></div>
@@ -553,10 +561,10 @@
             </div>
             <div id="calcResult"></div>
           </div>
-          <div class="dashboard-chart-panel">
-            <div class="dashboard-chart-heading"><div><span class="eyebrow">ACCOUNT PERFORMANCE</span><h3>Aktivitas Trading Terbaru</h3></div><a href="#trading-journal" class="hero-secondary nav-link" data-page="trading-journal">Buka Journal →</a></div>
-            <canvas id="dashboardEquityChart" height="180" aria-label="Grafik hasil trading" role="img"></canvas>
-            <div id="dashboardRecentTrades" class="dashboard-recent-trades"><p class="dashboard-empty">Belum ada transaksi tercatat.</p></div>
+          <!-- Disembunyikan, tetap ada agar script lama tidak error -->
+          <div hidden>
+            <canvas id="dashboardEquityChart" height="180"></canvas>
+            <div id="dashboardRecentTrades"></div>
           </div>
         </section>
 
@@ -1441,5 +1449,63 @@
     </main>
 
   </div>
+  <script>
+    // Zona di dashboard menyalin isi #journalZones, jadi data dan logikanya tetap satu sumber
+    (() => {
+      const src = document.getElementById('journalZones');
+      const dst = document.getElementById('dashZones');
+      if (!src || !dst) return;
+      const tab = key => document.querySelector(`[data-journal-zone="${key}"]`);
+
+      const sync = () => {
+        if (src.childElementCount) {
+          const copy = src.cloneNode(true);
+          copy.querySelectorAll('[id]').forEach(el => el.removeAttribute('id'));
+          dst.replaceChildren(...copy.childNodes);
+          // pilihan <select> tidak ikut tersalin oleh cloneNode
+          const from = src.querySelector('select'), to = dst.querySelector('select');
+          if (from && to) to.value = from.value;
+        }
+        document.querySelectorAll('[data-dash-zone]').forEach(btn => {
+          const real = tab(btn.dataset.dashZone);
+          if (!real) return;
+          btn.innerHTML = real.innerHTML; // termasuk jumlah zona
+          btn.classList.toggle('active', real.classList.contains('active'));
+        });
+      };
+
+      const watch = new MutationObserver(sync);
+      watch.observe(src, { childList: true, subtree: true, characterData: true, attributes: true });
+      document.querySelectorAll('[data-journal-zone]').forEach(btn =>
+        watch.observe(btn, { attributes: true, attributeFilter: ['class'] }));
+
+      document.getElementById('dashZoneTabs').addEventListener('click', e => {
+        const btn = e.target.closest('[data-dash-zone]');
+        if (btn) tab(btn.dataset.dashZone)?.click();
+      });
+
+      // Tombol di dalam daftar zona (mis. halaman) diteruskan ke tombol asli di Journal
+      dst.addEventListener('click', e => {
+        const btn = e.target.closest('button');
+        if (!btn) return;
+        const i = [...dst.querySelectorAll('button')].indexOf(btn);
+        src.querySelectorAll('button')[i]?.click();
+      });
+
+      dst.addEventListener('change', e => {
+        const real = src.querySelector('select');
+        if (!real || !e.target.matches('select')) return;
+        real.value = e.target.value;
+        real.dispatchEvent(new Event('change', { bubbles: true }));
+      });
+
+      sync();
+    })();
+  </script>
+  <script type="module">
+    // Render zona saat website dibuka, tanpa menunggu halaman Journal diklik
+    import { renderTradingJournal } from './journal-trading/journal.js';
+    renderTradingJournal();
+  </script>
 </body>
 </html>
