@@ -47,6 +47,6 @@ export const tradingData = {
   // { date: "2027-01-06", type: "deposit",    amount: 100000, note: "Tambah modal" },
   // { date: "2027-01-07", type: "withdrawal", amount: 50000,  note: "Tarik profit" },
   transactions: [
-
+{ date: "2026-12-29", type: "withdrawal", amount: 720000,  note: "Tarik profit" },
   ]
 };
