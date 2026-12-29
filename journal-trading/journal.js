@@ -20,6 +20,22 @@ let filters = {
 };
 
 let zoneTab = "ACTIVE";
+
+// Tampilan daftar zona saja (pagination & filter). Data zona tidak diubah.
+const PAGE_SIZES = [5, 10];
+const PAGE_SIZE_KEY = "cp:zone-page-size";
+const zonePages = { ACTIVE: 1, HISTORY: 1 };
+let zoneDirection = "ALL";
+let zonePageSize = readPageSize();
+
+function readPageSize() {
+  try {
+    const saved = Number(localStorage.getItem(PAGE_SIZE_KEY));
+    return PAGE_SIZES.includes(saved) ? saved : PAGE_SIZES[0];
+  } catch {
+    return PAGE_SIZES[0];
+  }
+}
 let eventsBound = false;
 
 function escapeHTML(value = "") {
@@ -584,96 +600,189 @@ function renderCharts() {
   );
 }
 
+function zoneGroup(zone) {
+  const status = String(zone.status || "").toUpperCase();
+  if (status === "ACTIVE") return "ACTIVE";
+  return ["TP", "DONE", "SL"].includes(status) ? "HISTORY" : null;
+}
+
+function zoneCard(zone) {
+  const direction = String(zone.direction || "").toUpperCase();
+  const status = String(zone.status || "").toUpperCase();
+  const directionClass = direction === "BUY" ? "buy" : direction === "SELL" ? "sell" : "";
+  const statusClass = status.toLowerCase();
+  const hasTp = zone.takeProfit !== null && zone.takeProfit !== undefined && zone.takeProfit !== "";
+
+  // Zona aktif: estimasi risiko dari entry terjauh ke SL. Zona selesai: hasil dari pips.
+  const entry = Number(direction === "BUY" ? zone.entryHigh : zone.entryLow);
+  const slPips = Math.round(Math.abs(entry - Number(zone.stopLoss)) * 10);
+  let pips = Number(zone.pips) || 0;
+  if (status === "TP") pips = Math.abs(pips);
+  if (status === "SL") pips = -Math.abs(pips);
+  const hasil = hitungPnl(status === "ACTIVE" ? slPips : pips, zone.lot, zone.kurs || (status === "ACTIVE" ? 0 : autoRate(zone.closeDate || zone.date)));
+  const hasilLabel = status === "ACTIVE" ? `Risiko SL (${fmt(slPips)} pips)` : `Hasil (${fmt(pips)} pips)`;
+  const hasilClass = status === "ACTIVE" ? "" : hasil.idr > 0 ? "positive-text" : hasil.idr < 0 ? "negative-text" : "";
+
+  return `
+    <li class="journal-zone-card ${directionClass}">
+      <div class="zone-head">
+        <span class="journal-direction ${directionClass}">${escapeHTML(direction || "—")}</span>
+        <span class="zone-pair">${escapeHTML(zone.symbol || zone.pair || "XAUUSD")}</span>
+        <span class="journal-badge ${escapeHTML(statusClass)}">${escapeHTML(status || "—")}</span>
+        ${zone.date ? `<span class="zone-date">${dateLabel(zone.date)}${zone.closeDate && zone.closeDate !== zone.date ? ` – ${dateLabel(zone.closeDate)}` : ""}</span>` : ""}
+      </div>
+      <div class="zone-area">
+        <span class="zone-label">Area harga</span>
+        <strong class="journal-zone-range">${fmt(zone.entryLow)}–${fmt(zone.entryHigh)}</strong>
+      </div>
+      <div class="zone-levels">
+        <span><span class="zone-label">Stop loss</span><strong class="negative-text">${fmt(zone.stopLoss)}</strong></span>
+        ${hasTp ? `<span><span class="zone-label">Take profit</span><strong class="positive-text">${fmt(zone.takeProfit)}</strong></span>` : ""}
+      </div>
+      <div class="zone-lot">
+        <span class="zone-label">Lot</span>
+        <strong>${fmt(hasil.lot)}</strong>
+      </div>
+      <div class="zone-result">
+        <span class="zone-label">${hasilLabel}</span>
+        <strong class="${hasilClass}">${money(hasil.idr)}</strong>
+        <small>${fmt(hasil.usc)} USC</small>
+      </div>
+      ${zone.note ? `<p class="journal-zone-note">${escapeHTML(zone.note)}</p>` : ""}
+    </li>
+  `;
+}
+
+// Nomor halaman ringkas: maksimal 7 kotak, mis. 1 … 4 5 6 … 12
+function pageNumbers(current, total) {
+  if (total <= 7) return Array.from({ length: total }, (_, i) => i + 1);
+  if (current <= 4) return [1, 2, 3, 4, 5, "…", total];
+  if (current >= total - 3) return [1, "…", total - 4, total - 3, total - 2, total - 1, total];
+  return [1, "…", current - 1, current, current + 1, "…", total];
+}
+
+function zonePagination(current, total) {
+  if (total <= 1) return "";
+
+  return `
+    <nav class="zone-pagination" aria-label="Halaman zona">
+      <button type="button" class="zone-prev" data-zone-page="${current - 1}" ${current === 1 ? "disabled" : ""}>Sebelumnya</button>
+      <div class="zone-pages">
+        ${pageNumbers(current, total).map(page => page === "…"
+          ? `<span class="zone-gap">…</span>`
+          : `<button type="button" data-zone-page="${page}" aria-label="Halaman ${page}" ${page === current ? `class="active" aria-current="page"` : ""}>${page}</button>`
+        ).join("")}
+      </div>
+      <button type="button" class="zone-next" data-zone-page="${current + 1}" ${current === total ? "disabled" : ""}>Berikutnya</button>
+    </nav>
+  `;
+}
+
 function renderZones() {
-  const zones = Array.isArray(journalData.zones)
-    ? journalData.zones
-    : [];
+  const container = $("journalZones");
+  if (!container) return;
 
-  const filtered = zones
+  const zones = (Array.isArray(journalData.zones) ? journalData.zones : [])
     .filter(Boolean)
-    .filter(zone => {
-      const status = String(zone.status || "").toUpperCase();
-
-      return zoneTab === "ACTIVE"
-        ? status === "ACTIVE"
-        : ["TP", "DONE", "SL"].includes(status);
-    })
     .sort((a, b) =>
       String(b.date || "").localeCompare(String(a.date || ""))
     );
 
-  $("journalZones").innerHTML = filtered.length
-    ? `
-      <div class="journal-zone-list">
-        ${filtered.map(zone => {
-          const direction = String(zone.direction || "").toUpperCase();
-          const status = String(zone.status || "").toUpperCase();
-          const directionClass = direction.toLowerCase();
-          const statusClass = status.toLowerCase();
-          const range = `${fmt(zone.entryLow)}–${fmt(zone.entryHigh)}`;
+  // Jumlah zona pada tombol tab
+  document.querySelectorAll("[data-journal-zone]").forEach(tab => {
+    const group = tab.dataset.journalZone;
+    const label = group === "ACTIVE" ? "Zona Aktif" : "Riwayat Zona";
+    tab.innerHTML = `${label} <span class="zone-count">${zones.filter(z => zoneGroup(z) === group).length}</span>`;
+    tab.setAttribute("aria-pressed", String(group === zoneTab));
+  });
 
-          // Zona aktif: estimasi risiko dari entry terjauh ke SL. Zona selesai: hasil dari pips.
-          const entry = Number(direction === "BUY" ? zone.entryHigh : zone.entryLow);
-          const slPips = Math.round(Math.abs(entry - Number(zone.stopLoss)) * 10);
-          let pips = Number(zone.pips) || 0;
-          if (status === "TP") pips = Math.abs(pips);
-          if (status === "SL") pips = -Math.abs(pips);
-          const hasil = hitungPnl(status === "ACTIVE" ? slPips : pips, zone.lot, zone.kurs || (status === "ACTIVE" ? 0 : autoRate(zone.closeDate || zone.date)));
-          const hasilLabel = status === "ACTIVE" ? `Risiko SL (${fmt(slPips)} pips)` : `Hasil (${fmt(pips)} pips)`;
+  const inTab = zones.filter(zone => zoneGroup(zone) === zoneTab);
+  const filtered = zoneDirection === "ALL"
+    ? inTab
+    : inTab.filter(zone => String(zone.direction || "").toUpperCase() === zoneDirection);
 
-          return `
-            <article class="journal-zone-card ${directionClass}">
-              <div class="journal-zone-card-top">
-                <span class="journal-direction ${directionClass}">
-                  ${escapeHTML(direction || "—")}
-                </span>
+  const totalPages = Math.max(1, Math.ceil(filtered.length / zonePageSize));
+  const page = Math.min(Math.max(1, zonePages[zoneTab]), totalPages);
+  zonePages[zoneTab] = page;
 
-                <span class="journal-badge ${statusClass}">
-                  ${escapeHTML(status || "—")}
-                </span>
-              </div>
+  const start = (page - 1) * zonePageSize;
+  const visible = filtered.slice(start, start + zonePageSize);
+  const noun = zoneTab === "ACTIVE" ? "zona" : "riwayat zona";
 
-              <strong class="journal-zone-range">${range}</strong>
+  const emptyTitle = inTab.length
+    ? `Tidak ada ${noun} ${zoneDirection}`
+    : zoneTab === "ACTIVE" ? "Belum Ada Zona Aktif" : "Belum Ada Riwayat Zona";
+  const emptyText = inTab.length
+    ? "Pilih Semua untuk melihat zona lainnya."
+    : zoneTab === "ACTIVE" ? "Zona baru akan tampil di sini." : "Zona yang sudah TP, SL, atau selesai akan tampil di sini.";
 
-              <div class="journal-zone-stop">
-                <span>STOP LOSS</span>
-                <strong>${fmt(zone.stopLoss)}</strong>
-              </div>
-
-              <div class="journal-zone-meta">
-                <span>LOT <strong>${fmt(hasil.lot)}</strong></span>
-                <span>${hasilLabel} <strong>${money(hasil.idr)}</strong> (${fmt(hasil.usc)} USC)</span>
-              </div>
-
-              ${(zone.takeProfit !== null && zone.takeProfit !== undefined && zone.takeProfit !== "") || zone.date
-                ? `
-                  <div class="journal-zone-meta">
-                    ${zone.takeProfit !== null && zone.takeProfit !== undefined && zone.takeProfit !== ""
-                      ? `<span>TP <strong>${fmt(zone.takeProfit)}</strong></span>`
-                      : ""}
-                    ${zone.date ? `<span>${dateLabel(zone.date)}</span>` : ""}
-                  </div>
-                `
-                : ""}
-
-              ${zone.note
-                ? `<p class="journal-zone-note">${escapeHTML(zone.note)}</p>`
-                : ""}
-            </article>
-          `;
-        }).join("")}
+  container.innerHTML = `
+    <div class="zone-toolbar">
+      <div class="zone-filter" role="group" aria-label="Filter arah zona">
+        ${[["ALL", "Semua"], ["BUY", "BUY"], ["SELL", "SELL"]].map(([value, label]) =>
+          `<button type="button" data-zone-direction="${value}" class="${value.toLowerCase()}${value === zoneDirection ? " active" : ""}" aria-pressed="${value === zoneDirection}">${label}</button>`
+        ).join("")}
       </div>
-    `
-    : `
-      <div class="journal-empty">
-        <span>✧</span>
-        <h3>
-          ${zoneTab === "ACTIVE"
-            ? "Belum Ada Zona Aktif"
-            : "Belum Ada Riwayat Zona"}
-        </h3>
+      <label class="zone-size">
+        Per halaman
+        <select data-zone-size>
+          ${PAGE_SIZES.map(size => `<option value="${size}" ${size === zonePageSize ? "selected" : ""}>${size}</option>`).join("")}
+        </select>
+      </label>
+    </div>
+
+    ${visible.length
+      ? `<ul class="journal-zone-list">${visible.map(zoneCard).join("")}</ul>`
+      : `<div class="journal-empty"><h3>${emptyTitle}</h3><p>${emptyText}</p></div>`}
+
+    ${filtered.length ? `
+      <div class="zone-footer">
+        <p class="zone-summary" aria-live="polite">Menampilkan ${start + 1}–${start + visible.length} dari ${filtered.length} ${noun}</p>
+        ${zonePagination(page, totalPages)}
       </div>
-    `;
+    ` : ""}
+  `;
+}
+
+// Satu listener untuk semua kontrol di dalam daftar zona (isinya dirender ulang).
+function bindZoneControls() {
+  const container = $("journalZones");
+  if (!container) return;
+
+  container.addEventListener("click", event => {
+    const button = event.target.closest("button");
+    if (!button || button.disabled) return;
+
+    let focusSelector;
+    if (button.dataset.zonePage) {
+      zonePages[zoneTab] = Number(button.dataset.zonePage);
+      focusSelector = ".zone-pages .active";
+    } else if (button.dataset.zoneDirection) {
+      zoneDirection = button.dataset.zoneDirection;
+      zonePages.ACTIVE = zonePages.HISTORY = 1;
+      focusSelector = `[data-zone-direction="${zoneDirection}"]`;
+    } else {
+      return;
+    }
+
+    renderZones();
+    container.querySelector(focusSelector)?.focus({ preventScroll: true });
+
+    // Bila awal daftar sudah terlewat di layar, kembali ke atas panel.
+    const panel = container.closest(".journal-panel");
+    if (panel && panel.getBoundingClientRect().top < 0) panel.scrollIntoView({ block: "start" });
+  });
+
+  container.addEventListener("change", event => {
+    if (!event.target.matches("[data-zone-size]")) return;
+
+    zonePageSize = Number(event.target.value);
+    zonePages.ACTIVE = zonePages.HISTORY = 1;
+    try { localStorage.setItem(PAGE_SIZE_KEY, String(zonePageSize)); } catch { /* penyimpanan diblokir */ }
+
+    renderZones();
+    container.querySelector("[data-zone-size]")?.focus({ preventScroll: true });
+  });
 }
 
 function getDrawdown(trades) {
@@ -813,6 +922,8 @@ function bindEvents() {
     filters.period = event.target.value;
     renderTrades();
   });
+
+  bindZoneControls();
 
   document.querySelectorAll("[data-journal-zone]").forEach(button => {
     button.addEventListener("click", () => {
