@@ -711,3 +711,9 @@
 @container (max-width: 300px) {
   .journal-zone-range { font-size: 17px; white-space: nowrap; }
 }
+
+/* Zona di dashboard: gaya kartu mengikuti lebar panel, sama seperti di Journal */
+.dashboard-zones { grid-column: 1 / -1; min-width: 0; }
+#dashZones { container-type: inline-size; }
+#dashZones button:focus-visible,
+#dashZones select:focus-visible { outline: 2px solid var(--gold-light); outline-offset: 2px; }
