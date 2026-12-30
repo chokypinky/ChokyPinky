@@ -67,6 +67,7 @@ export const journalData = {
 { id: "ZONE-007", direction: "BUY", entryLow: 3536, entryHigh: 3540, stopLoss: 3531, status: "SL", pips: -50, lot: 0.62, date: "2026-12-30" },
 { id: "ZONE-008", direction: "BUY", entryLow: 3521, entryHigh: 3525, stopLoss: 3516, status: "TP", pips: 243, lot: 0.35, date: "2026-12-30" },
 { id: "ZONE-009", direction: "SELL", entryLow: 3544, entryHigh: 3547, stopLoss: 3552, status: "SL", pips: -50, lot: 0.72, date: "2026-12-30" },
+{ id: "ZONE-011", direction: "SELL", entryLow: 3556, entryHigh: 3558, stopLoss: 3563, status: "TP", pips: 188, lot: 0.58, date: "2026-12-31" },
 
      
   ],
@@ -83,6 +84,8 @@ export const journalData = {
 { id: "TRD-001", date: "2026-12-29", direction: "BUY", pips: 162, lot: 0.22 },
 { id: "TRD-002", date: "2026-12-29", direction: "BUY", pips: 127, lot: 0.27 },
 { id: "TRD-003", date: "2026-12-30", direction: "BUY", pips: 60, lot: 0.3 },
+{ id: "TRD-004", date: "2026-12-31", direction: "BUY", pips: 92, lot: 0.7 },
+{ id: "TRD-005", date: "2026-12-31", direction: "SELL", pips: 120, lot: 0.63 },
      
   ]
 };
