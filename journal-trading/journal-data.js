@@ -86,7 +86,10 @@ export const journalData = {
 { id: "TRD-003", date: "2026-12-30", direction: "BUY", pips: 60, lot: 0.3 },
 { id: "TRD-004", date: "2026-12-31", direction: "BUY", pips: 92, lot: 0.7 },
 { id: "TRD-005", date: "2026-12-31", direction: "SELL", pips: 120, lot: 0.63 },
-{ id: "TRD-006", date: "2026-12-31", direction: "SELL", pips: -70, lot: 0.73 },
+{ id: "TRD-006", date: "2026-12-31", direction: "SELL", pips: -50, lot: 0.73 },
+{ id: "TRD-007", date: "2026-12-31", direction: "SELL", pips: -50, lot: 0.73 },
+{ id: "TRD-008", date: "2026-12-31", direction: "BUY", pips: -50, lot: 0.32 },
+     
      
   ]
 };
