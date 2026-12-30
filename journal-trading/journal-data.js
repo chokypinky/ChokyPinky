@@ -55,6 +55,8 @@ export const journalData = {
   zones: [
 { id: "ZONE-005", direction: "SELL", entryLow: 3586, entryHigh: 3590, stopLoss: 3595, status: "ACTIVE", pips: 0, lot: 0.02, date: "2026-12-30" },
 { id: "ZONE-004", direction: "SELL", entryLow: 3573, entryHigh: 3576, stopLoss: 3581, status: "ACTIVE", pips: 0, lot: 0.02, date: "2026-12-30" },
+{ id: "ZONE-006", direction: "SELL", entryLow: 3564, entryHigh: 3568, stopLoss: 3573, status: "ACTIVE", pips: 0, lot: 0.02, date: "2026-12-30" },
+{ id: "ZONE-007", direction: "BUY", entryLow: 3536, entryHigh: 3540, stopLoss: 3531, status: "ACTIVE", pips: 0, lot: 0.02, date: "2026-12-30" },
 
       //   Zone Yang Sudah Ke HIT/TP/SL/BE
      //   Zone Yang Sudah Ke HIT/TP/SL/BE
