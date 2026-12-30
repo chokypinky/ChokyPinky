@@ -48,5 +48,6 @@ export const tradingData = {
   // { date: "2027-01-07", type: "withdrawal", amount: 50000,  note: "Tarik profit" },
   transactions: [
 { date: "2026-12-29", type: "withdrawal", amount: 720000,  note: "Tarik profit" },
+{ date: "2026-12-30", type: "withdrawal", amount: 420000,  note: "Tarik profit" },
   ]
 };
